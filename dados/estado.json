@@ -29,6 +29,14 @@
    "falhas": [],
    "acessos": 153,
    "eventos": 294
+  },
+  {
+   "inicio": "2026-12-11 18:04",
+   "tipo": "reclassificacao",
+   "fim": "2026-12-11 18:04",
+   "falhas": [],
+   "acessos": 0,
+   "eventos": 294
   }
  ],
  "camara": {
