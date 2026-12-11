@@ -33,7 +33,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 240
     steps:
+      # parte sempre da versão mais recente (inclui a base salva por uma execução anterior que estava na fila)
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -60,7 +63,15 @@ jobs:
           git add dados
           if git diff --cached --quiet; then echo "Sem alterações na base."; exit 0; fi
           git commit -q -m "Coleta $(TZ=America/Sao_Paulo date '+%Y-%m-%d %H:%M')"
-          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 10; done
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            # conflito em dados/: vale a base desta execução (a mais recente), aplicada sobre o main atual
+            git rebase --abort 2>/dev/null || true
+            git fetch -q origin main && git reset -q --soft origin/main
+            git commit -q -m "Coleta $(TZ=America/Sao_Paulo date '+%Y-%m-%d %H:%M')" || true
+            git push -q origin HEAD:main && exit 0
+            sleep 10
+          done
           exit 1
 
       - name: Preparar publicação
