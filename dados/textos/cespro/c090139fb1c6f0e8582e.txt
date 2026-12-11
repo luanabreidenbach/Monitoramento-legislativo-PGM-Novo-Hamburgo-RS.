@@ -1,0 +1,82 @@
+DECRETO MUNICIPAL Nº 12.480, DE 27/05/2026 ABRE CRÉDITO ADICIONAL SUPLEMENTAR NAS DOTAÇÕES ORÇAMENTÁRIAS, APONTA RECURSO E DÁ OUTRAS PROVIDÊNCIAS. 
+ O PREFEITO MUNICIPAL DE NOVO HAMBURGO, no uso de suas atribuições legais e nos termos da Lei Municipal nº 3.670/2025 de 17 de dezembro de 2025, artigo 9º, inciso III.
+DECRETA:
+ Art. 1º É aberto crédito adicional suplementar, num total de R$ 350.000,00 (trezentos e cinquenta mil reais) a(s) seguinte(s) dotação(ões) orçamentária(s):
+ 02 Gabinete do Prefeito 
+02.013.0004.0122.0001.2398 Manutenção da Unidade de Gestão de Projetos UGP
+33190960000000000000 Ressarcimento de despesas de pessoal ................ 100.000,00
+02.014.0004.0122.0002.2521 Manutenção dos Conselhos Tutelares
+33190040000000000000 Contratação por tempo determinado ................ 25.000,00
+04 Procuradoria Geral do Município
+04.002.0002.0062.0012.2006 Manutenção da Diretoria
+33190040000000000000 Contratação por tempo determinado ................ 25.000,00
+ 06 Secretaria Municipal da Fazenda 
+06.002.0004.0125.0004.2006 Manutenção da Diretoria
+33190040000000000000 Contratação por tempo determinado ................ 20.000,00
+ 10 Secretaria Municipal da Saúde Fundo Municipal Saúde 
+10.002.0010.0305.0022.2721 Agentes de Combate às Endemias ACE
+33390460000000000000 Auxílio-alimentação ................ 25.000,00
+10.004.0010.0126.0022.2731 Manutenção da Diretoria de Informação e Saúde Digital
+33190130000000000000 Obrigações patronais ................ 10.000,00
+10.005.0010.0301.0022.2732 Manutenção da Diretoria Geral de Atenção Integral à Saúde
+33190160000000000000 Outras despesas variáveis pessoal civil ................ 20.000,00
+ 14 Secretaria Municipal de Segurança Pública 
+14.006.0006.0183.0051.2636 Observatório de Segurança Cidadã
+33191130000000000000 Contribuições patronais ................ 10.000,00
+ 15 Secretaria Municipal de Meio Ambiente e Desenvolvimento Urbano 
+15.007.0018.0542.0047.2006 Manutenção da Diretoria
+33190040000000000000 Contratação por tempo determinado ................ 25.000,00
+15.007.0018.0542.0047.2006 Manutenção da Diretoria
+33190130000000000000 Obrigações patronais ................ 25.000,00
+15.011.0026.0453.0046.2006 Manutenção da Diretoria
+33190160000000000000 Outras despesas variáveis pessoal civil ................ 15.000,00
+ 17 Secretaria Municipal de Desenvolvimento Social e Habitação 
+17.002.0008.0122.0011.2469 Manutenção da Diretoria Administrativa
+33190040000000000000 Contratação por tempo determinado ................ 25.000,00
+ 17 Secretaria Municipal de Desenvolvimento Social e Habitação 
+17.003.0008.0122.0011.2523 Manutenção da Diretoria de Assistência Social
+33190040000000000000 Contratação por tempo determinado ................ 25.000,00
+ TOTAL DO CRÉDITO ADICIONAL SUPLEMENTAR ................ 350.000,00 
+ Parágrafo único. Servirá de recurso para atender a(s) despesa(s) prevista(s) a anulação de parte da(s) seguinte(s) dotação(ões) orçamentária(s):
+ 02 Gabinete do Prefeito 
+02.013.0004.0122.0001.2398 Manutenção da Unidade de Gestão de Projetos UGP
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 100.000,00
+02.014.0004.0122.0002.2521 Manutenção dos Conselhos Tutelares
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 25.000,00
+04 Procuradoria Geral do Município
+04.002.0002.0062.0012.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 25.000,00
+ 06 Secretaria Municipal da Fazenda 
+06.002.0004.0125.0004.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 20.000,00
+ 10 Secretaria Municipal da Saúde Fundo Municipal Saúde 
+10.002.0010.0305.0022.2721 Agentes de Combate às Endemias ACE
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 25.000,00
+ 10 Secretaria Municipal da Saúde Fundo Municipal Saúde 
+10.004.0010.0126.0022.2731 Manutenção da Diretoria de Informação e Saúde Digital
+33191130000000000000 Contribuições patronais ................ 10.000,00
+10.005.0010.0301.0022.2732 Manutenção da Diretoria Geral de Atenção Integral à Saúde
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 20.000,00
+ 14 Secretaria Municipal de Segurança Pública 
+14.006.0006.0183.0051.2636 Observatório de Segurança Cidadã
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 10.000,00
+ 15 Secretaria Municipal de Meio Ambiente e Desenvolvimento Urbano 
+15.007.0018.0542.0047.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 25.000,00
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 25.000,00
+15.011.0026.0453.0046.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 15.000,00
+ 17 Secretaria Municipal de Desenvolvimento Social e Habitação 
+17.002.0008.0122.0011.2469 Manutenção da Diretoria Administrativa
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 25.000,00
+17.003.0008.0122.0011.2523 Manutenção da Diretoria de Assistência Social
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 25.000,00
+ TOTAL DA ANULAÇÃO ................ 350.000,00 
+ Art. 2º Este(a) DECRETO entra em vigor na data de sua publicação, com efeito a partir do(s) 27 (vinte e sete) dias do mês de maio 2026, revogadas as disposições em contrário.
+ GABINETE DO PREFEITO MUNICIPAL DE NOVO HAMBURGO, aos 27
+(vinte e sete) dias do mês de maio de 2026.
+GUSTAVO DIOGO FINCK
+Prefeito
+ Registre-se e Publique-se.
+DAIANA DE LEONÇO MONZON
+Secretária Municipal de Gestão Governança e Desburocratização, Interina

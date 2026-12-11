@@ -1,0 +1,436 @@
+DECRETO MUNICIPAL Nº 11.930, DE 11/06/2025 DEFINE AS NORMAS HIGIÊNICO-SANITÁRIAS E TECNOLÓGICAS PARA AS UNIDADES DE BENEFICIAMENTO DE LEITE E DERIVADOS. 
+ O PREFEITO MUNICIPAL DE NOVO HAMBURGO, no uso das atribuições que lhe confere os incisos IV e VI do art. 59, da Lei Orgânica Municipal ,
+CONSIDERANDO a Lei Federal nº 1.283 , de 18 de dezembro de 1950 e a Lei Federal nº 7.889 , de 23 de novembro de 1989, que dispõem sobre inspeção sanitária e industrial dos produtos de origem animal, e o Decreto Federal nº 9.013 , de 29 de março de 2017, que regulamenta as citadas leis;
+CONSIDERANDO a Lei Municipal Complementar nº 3.202 de 19 de agosto de 2019, que reestrutura o Serviço de Inspeção Municipal - SIM, e os procedimentos de inspeção e fiscalização sanitária dos produtos de origem animal produzidos, beneficiados e industrializados e em trânsito no Município de Novo Hamburgo, e o Decreto nº 11.816 , de 02 abril de 2025 que a regulamenta, e estabelece os Procedimentos de Inspeção e Fiscalização Sanitária dos Produtos de Origem Animal Produzidos, Beneficiados, Industrializados e em Trânsito no Município de Novo Hamburgo;
+DECRETA:
+ CAPÍTULO I - DAS DISPOSIÇÕES PRELIMINARES
+ Art. 1º Este Decreto aprova as normas higiênico-sanitárias e tecnológicas para as Unidades de Beneficiamento de Leite e Derivados.
+ Art. 2º Para efeitos do presente Decreto, entende-se por:
+ I - Unidade de beneficiamento de leite e derivados: o estabelecimento de até 250m 2 (duzentos e cinquenta metros quadrados) destinado à recepção, ao pré-beneficiamento, ao beneficiamento, ao envase, ao acondicionamento, à rotulagem, à armazenagem e à expedição de leite para o consumo humano direto, bem como a industrialização, acondicionamento, rotulagem, armazenagem e expedição de quaisquer produtos lácteos, permitida também a expedição de leite fluido a granel de uso industrial;
+ II - Anti-sepsia: operação que visa a redução de microrganismos presentes na pele em níveis seguros, durante a lavagem das mãos com sabonete antisséptico ou por uso de agente antisséptico após a lavagem e secagem das mãos;
+ III - Beneficiamento de leite: tratamento tecnológico desde o recebimento a seleção, por ocasião da entrada no estabelecimento, até o acondicionamento final, compreendendo as seguintes operações:
+ a) seleção, filtração, pré-resfriamento, pré-aquecimento, pasteurização, refrigeração, envase e acondicionamento do leite fluido;
+ b) qualquer prática tecnicamente aceitável de transformação do leite em subprodutos;
+ IV - Boas práticas agropecuárias: conjunto de atividades, procedimentos e ações adotadas na propriedade rural com a finalidade de obter leite de qualidade e seguro ao consumidor, que englobam desde a organização da propriedade, suas instalações e equipamentos, bem como formação e capacitação dos responsáveis pelas tarefas cotidianas realizadas;
+ V - Colostro: o produto da ordenha obtido após o parto e enquanto estiverem presentes os elementos que o caracterizam;
+ VI - Contaminação: presença de substâncias ou agentes estranhos de origem biológica, química ou física, que se considere como nociva ou não para a saúde humana;
+ VII - Contaminação cruzada: presença de qualquer substância, microorganismo, produto químico, alérgeno alimentar não adicionado intencionalmente ao alimento como consequência da produção, manipulação, processamento, preparação, tratamento, armazenamento, embalagem, transporte ou conservação de alimentos, ou como resultado da contaminação ambiental;
+ VIII - Contaminantes: substâncias ou agentes de origem biológica, química ou física, estranhos ao alimento, que sejam considerados nocivos à saúde humana ou que comprometam a sua integridade;
+ IX - Controle integrado de vetores e pragas: sistema que incorpora ações preventivas e corretivas destinadas a impedir a atração, o abrigo, o acesso e/ou a proliferação de vetores e pragas que comprometam a qualidade higiênico-sanitária do alimento;
+ X - Desinfecção: operação de redução, por método físico e/ou agente químico adequados, do número de microrganismos em nível que não comprometa a qualidade higiênico-sanitária do alimento;
+ XI - Equipamentos: tudo que diz respeito ao maquinário, equipamentos e utensílios utilizados no processamento;
+ XII - Estabelecimento: é a instalação industrial que compreende o local e a área que o circunda, na qual sejam abatidos ou industrializados animais produtores de carnes e/ou onde sejam obtidos, recebidos, manipulados, beneficiados, industrializados, fracionados, conservados, armazenados, acondicionados, embalados, rotulados ou expedidos, com finalidade industrial ou comercial, a carne e seus derivados, o pescado e seus derivados, os ovos e seus derivados, o leite e seus derivados ou os produtos de abelhas e seus derivados;
+ XIII - Fracionamento de alimento: operação pela qual o alimento é fracionado sem modificar sua composição original e acondicionado para atender a sua distribuição e comercialização;
+ XIV - Higienização: procedimento que consiste na execução de duas etapas distintas, limpeza e sanitização;
+ XV - Instalações: tudo o que diz respeito à construção civil, das dependências de recebimento, laboratório, guarda, classificação, câmaras frigoríficas ou similares, salas de manipulação/beneficiamento, acondicionamento e expedição, setor administrativo, salas anexas, sistema de tratamento de água, esgoto, geração de vapor, sanitários, vestiário, etc.;
+ XVI - Leite, sem outra especificação: o produto oriundo da ordenha completa, ininterrupta, em condições de higiene, de vacas sadias, bem alimentadas e descansadas;
+ XVII - Leite tipo A: é o leite fluido, produzido, beneficiado e envasado exclusivamente em Granja Leiteira, conforme estabelecido no Regulamento Técnico de Identidade e Qualidade;
+ XVIII - Limpeza: é a operação que promove a remoção física de resíduos orgânicos, inorgânicos ou de outro material indesejável das superfícies das instalações, tais como terra, poeira, gordura e outras sujidades, das instalações, equipamentos e dos utensílios;
+ XIX - Manipulação de alimentos: são as operações que se efetuam sobre a matéria-prima até a obtenção do produto final, subprodutos e resíduos de valor econômico acabado em qualquer etapa do seu processamento, armazenamento e transporte;
+ XX - Manipuladores: qualquer colaborador do estabelecimento que entre em contato direto ou indireto com matérias-primas, insumos e/ou produtos acabados;
+ XXI - Matéria-prima: toda substância que para ser utilizada como alimento necessita sofrer tratamento e/ou transformação de natureza física, química ou biológica;
+ XXII - Operações: tudo que diz respeito às diversas etapas dos trabalhos executados para a obtenção dos produtos e/ou seus subprodutos;
+ XXIII - Produto ou derivado: o produto ou a matéria-prima de origem animal;
+ XXIV - Queijo artesanal: produto fabricado em pequena escala a partir do leite obtido de animais sadios, beneficiado no estabelecimento de origem, de acordo com os processos tradicionais que lhe confere consistência, coloração e sabor próprios;
+ XXV - Rede Brasileira de Laboratórios de Controle da Qualidade do Leite (RBQL): conjunto de laboratórios distribuídos em áreas geográficas de abrangência estratégica, com a finalidade precípua de monitorizar e, dessa forma, contribuir para o aperfeiçoamento da qualidade do leite, em consonância com os objetivos do Programa Nacional de Melhoria da Qualidade do Leite - PNQL;
+ XXVI - Resíduos: materiais a serem descartados, oriundos da área de preparação e das demais áreas do estabelecimento;
+ XXVII - Regulamento técnico de identidade e qualidade (RTIQ): define o conjunto de parâmetros que permite identificar um produto de origem animal quanto à sua natureza, à suas características sensoriais, à sua composição, ao seu tipo de processamento e ao seu modo de apresentação, a serem fixados por meio de Regulamento Técnico de Identidade e Qualidade;
+ XXVIII - Sanitização: aplicação de agentes químicos aprovados pelo órgão regulador da saúde ou de métodos físicos nas superfícies das instalações, dos equipamentos e dos utensílios, posteriormente aos procedimentos de limpeza, com vistas a assegurar nível de higiene microbiologicamente aceitável;
+ XXIX - Sanitizantes: substâncias ou preparações destinadas à higienização, desinfecção ou desinfestação domiciliar, em ambientes coletivos e/ou públicos, em lugares de uso comum e no tratamento de água;
+ XXX - Seção: local destinado à realização de determinada atividade industrial, podendo constituir-se em uma sala, espaço, setor;
+ XXXI - SIM-NH: Serviço de Inspeção Municipal de Novo Hamburgo;
+ XXXII - Tanque de expansão direta: é o tanque de refrigeração dimensionado de modo a permitir a refrigeração do leite cru até temperatura igual ou inferior a 4ºC (quatro graus Celsius) no tempo máximo de 3 (três) horas, independentemente de sua capacidade, com as características de desempenho e eficiência de acordo com regulamento técnico específico.
+ CAPÍTULO II - DAS DISPOSIÇÕES GERAIS Seção I - Das Considerações Iniciais
+ Art. 3º Para obtenção da matéria-prima em condições higiênico-sanitárias adequadas, a propriedade que produzir o próprio leite deve atuar com foco na gestão da propriedade e na implementação das boas práticas agropecuárias como parte de seu programa de autocontrole.
+ Parágrafo único. A sanidade do rebanho leiteiro deve ser acompanhada por médico veterinário, conforme estabelecido em normas específicas.
+ Art. 4º Todo o leite deve ser obtido em condições higiênico-sanitárias adequadas, a propriedade que produz o próprio leite deve atuar com foco na gestão da propriedade e na implementação das boas práticas agropecuárias, conservação e transporte como parte de seu programa de autocontrole.
+ Art. 5º O estabelecimento é responsável por garantir a identidade, a qualidade e a rastreabilidade do leite cru, desde a sua captação na propriedade rural até a recepção no estabelecimento, incluído o seu transporte.
+ Parágrafo único. Para fins de rastreabilidade, na captação de leite por meio de carro-tanque isotérmico, deve ser colhida amostra do leite de cada produtor ou tanque comunitário previamente à captação, identificada e conservada até a recepção no estabelecimento industrial.
+ Art. 6º A sanidade do rebanho leiteiro deve ser acompanhada por médico veterinário, conforme estabelecido em normas específicas, sendo que as atribuições do médico veterinário responsável pela propriedade rural incluem:
+ I - Controle sistemático de parasitoses;
+ II - Controle sistemático de mastites; e
+ III - Controle de brucelose (Brucella abortus) e tuberculose (Mycobacterium bovis), respeitando normas e procedimentos estabelecidos no Regulamento Técnico do Programa Nacional de Controle e Erradicação da Brucelose e Tuberculose Animal.
+ Art. 7º É proibido o envio a qualquer estabelecimento industrial do leite de fêmeas que, independentemente da espécie:
+ I - pertençam à propriedade que esteja sob interdição;
+ II - não se apresentem clinicamente sãs e em bom estado de nutrição;
+ III - estejam no último mês de gestação ou na fase colostral;
+ IV - apresentem diagnóstico clínico ou resultado de provas diagnósticas que indiquem a presença de doenças infectocontagiosas que possam ser transmitidas ao ser humano pelo leite;
+ V - estejam sendo submetidas a tratamento com produtos de uso veterinário durante o período de carência recomendado pelo fabricante; ou
+ VI - recebam alimentos ou produtos de uso veterinário que possam prejudicar a qualidade do leite.
+ Art. 8º Todo produto de origem animal industrializado no estabelecimento deve ter registro prévio no SIM-NH, devendo respeitar os processos tecnológicos, a legislação específica e o Regulamento Técnico de Identidade e Qualidade (RTIQ) do produto, quando houver, sendo permitida a fabricação de produtos que não tenham RTIQ, desde que seu processo de fabricação e sua composição sejam aprovados pelo SIM-NH.
+ Art. 9º Todos os produtos processados no estabelecimento que estiverem acabados e prontos para venda devem ser, obrigatoriamente, embalados e rotulados com rótulo registrado pelo SIM-NH e com a data de fabricação visível.
+ Art. 10. O prazo de validade dos produtos deve ser estabelecido pela empresa, de acordo com o previsto na legislação vigente, observando-se as variáveis dos processos de obtenção, embalagem e conservação.
+ § 1º Para os produtos reembalados, o prazo de validade deve ser igual ou inferior ao da peça original como garantia da segurança dos alimentos.
+ § 2º Para produtos congelados submetidos ao descongelamento, o prazo de validade deve obedecer o indicado na rotulagem original para o produto após o descongelamento, ou estabelecer um prazo inferior ao da rotulagem.
+ Art. 11. A área de preparação dos alimentos deve ser higienizada antes, durante e imediatamente após o término do trabalho e tantas vezes quanto forem necessárias.
+ Parágrafo único. Devem ser tomadas precauções para impedir a contaminação dos alimentos causada por produtos saneantes, pela suspensão de partículas e pela formação de aerossois, não podendo as substâncias odorizantes e ou desodorantes em quaisquer das suas formas ser utilizadas nas áreas de preparação e armazenamento dos alimentos.
+ Art. 12. Os produtos saneantes utilizados devem estar regularizados pelo Ministério da Saúde, sendo que a sua diluição, tempo de contato e modo de uso/aplicação devem obedecer às instruções recomendadas pelo fabricante.
+ Parágrafo único. Os produtos saneantes devem ser identificados e guardados em local reservado para essa finalidade. 
+ Seção II - Das Instalações 
+ Art. 13. A localização do estabelecimento deve observar o Plano Diretor do Município e o Código de Posturas, devendo ser licenciada pelo órgão administrativo competente do Município.
+ Parágrafo único. A licença ambiental ou a dispensa da licença, no caso de estabelecimento isento, deve ser apresentada ao SIM-NH.
+ Art. 14. As Unidades de Beneficiamento de Leite e Derivados devem, conforme sua finalidade:
+ I - localizar-se em pontos distantes de fontes emissoras de mau cheiro e de potencial contaminação biológica, física e química;
+ II - localizar-se em terreno com área suficiente para a circulação e fluxo de veículos de transporte, compatível com a sua operação industrial;
+ III - dispor de área com dimensões suficientes para construção das instalações industriais e das demais dependências, delimitada externamente por barreira física, para evitar a entrada de animais e pessoas não autorizadas;
+ IV - dispor de área de pátio e vias de circulação pavimentadas, para evitar o depósito de poeira, de poça, ou de lama, com perfeita drenagem;
+ V - dispor de pavimentação que permita a lavagem e a higienização nas áreas de circulação de pessoas, recepção e expedição;
+ VI - dispor de área construída compatível com a capacidade do estabelecimento, produtos produzidos e equipamentos de modo que o fluxograma seja adequado à tecnologia utilizada na industrialização dos produtos, devendo-se considerar a posição solar e demais condições climáticas;
+ VII - dispor de pé-direito com altura que viabilize a disposição adequada dos equipamentos, facilite a troca de ar e a entrada de claridade, evitando condensação, e atenda às condições higiênico-sanitárias e tecnológicas específicas para suas finalidades;
+ VIII - organizar as dependências, de forma que as instalações e os equipamentos permitam o livre fluxo operacional, evitando-se a contaminação cruzada;
+ IX - dispor de janelas, portas e demais aberturas construídas e protegidas de forma a prevenir a entrada de vetores e pragas e evitar o acúmulo de sujidades;
+ X - dispor de barreira sanitária, para o acesso de colaboradores à área de beneficiamento e a outros locais, onde se fizer necessário; e
+ XI - dispor de suportes próprios e fixos para guarda de mangueiras nas seções industriais, quando aplicável.
+ Art. 15. Quando a residência for contígua ao prédio industrial, não é permitida a comunicação, bem como o acesso direto entre os dois prédios, devendo possuir acesso independente.
+ Art. 16. As paredes que separam as salas de processamento das salas de produtos não comestíveis e demais áreas não relacionadas à produção, devem sempre ser inteiras, ou seja, fechadas até o forro, construídas em alvenaria ou outro material aprovado pelo SIM-NH, lisas, de cor clara e de fácil higienização, revestidas com material impermeável até a altura mínima de 2m (dois metros), ou totalmente, nos locais que o SIM-NH julgar necessário.
+ Parágrafo único. Acima da altura de 2m (dois metros) as paredes poderão ser rebocadas e pintadas com tinta lavável e não descamável.
+ Art. 17. Fica recomendado o uso de cantoneiras para anular os cantos "vivos" de pilares e paredes.
+ Art. 18. Todas as aberturas para o exterior devem conter obrigatoriamente telas milimétricas à prova de insetos, facilmente removíveis para sua higienização.
+ Art. 19. As portas e janelas devem ser sempre de material impermeável, de fácil abertura, de modo a ficarem livres os corredores e passagens, não se tolerando madeira.
+ Art. 20. As portas devem ter altura e largura suficientes para possibilitar a circulação de pessoal, trânsito de equipamentos e carrinhos, quando existente.
+ Parágrafo único. Todas as portas com comunicação para o exterior devem possuir dispositivos para permanecer sempre fechadas, evitando assim, a entrada de insetos.
+ Art. 21. As janelas devem ser construídas de forma a facilitar a limpeza e a ventilação, sugerindo-se peitoris chanfrados em ângulo para facilitar a limpeza.
+ Parágrafo único. A janela deve ficar, preferencialmente, mais alta nas salas de manipulação, para facilitar a limpeza e a ventilação.
+ Art. 22. Fica recomendado o uso de óculo com tampa articulada, entre as seções para evitar o trânsito de pessoas e o contrafluxo.
+ Parágrafo único. Permite-se o uso de porta holandesa como óculo.
+ Art. 23. O teto deve ser de material impermeável, liso, resistente à umidade e vapores e de fácil higienização.
+ § 1º O forro, quando presente, também deve ser de material impermeável, liso e adequado em todas as dependências onde se realizem trabalhos de recebimento, manipulação e preparo de matérias-primas e produtos comestíveis, não sendo permitido o uso de madeira ou outro material de difícil higienização.
+ § 2º Pode ser dispensado o uso do forro, quando a estrutura do telhado for metálica e de boa conservação, ou em outros casos, com a autorização do SIM-NH.
+ Art. 24. As instalações necessitam de iluminação adequada para as atividades industriais, podendo ser luz natural e/ou artificial, que possibilitem a realização das tarefas e não comprometam a visualização das operações e das condições higiênicas do ambiente de trabalho.
+ § 1º A iluminação artificial, quando necessária, deverá ser com luz fria, protegida contra rompimentos, sendo dispensável quando forem utilizadas lâmpadas do tipo LED.
+ § 2º É proibida a utilização de luz colorida que mascare ou produza falsa impressão quanto à coloração dos produtos ou que dificulte a visualização de sujidades.
+ Art. 25. Deve-se utilizar sistema de ventilação natural ou artificial, que possibilite conforto térmico dos colaboradores e evite a introdução de risco às condições higiênico-sanitárias do ambiente, devendo a ventilação ser suficiente em todas as dependências, respeitadas as peculiaridades de ordem tecnológica cabíveis.
+ § 1º Quando a ventilação natural não for suficiente para evitar condensações, desconforto térmico ou contaminações, devem ser instalados exaustores providos de telas milimétricas ou se a tecnologia do produto exigir, sistema para climatização do ambiente.
+ § 2º É proibida a instalação de ventiladores nas áreas de processamento.
+ Art. 26. O estabelecimento deve dispor de rede de abastecimento de água para atender suficientemente às necessidades do trabalho industrial e as dependências sanitárias e, quando for o caso, de instalações para o tratamento de água.
+ § 1º Toda água utilizada deve ser clorada.
+ § 2º Quando o estabelecimento se utilizar de água de superfícies, tais como vertentes, açudes, lagos, córregos, rios, poços rasos, entre outros para seu abastecimento, deve possuir estação de tratamento hidráulico, onde a água deve passar, obrigatoriamente, por floculação, decantação, filtração e cloração.
+ § 3º Quando a água for proveniente de poços artesianos, deve possuir clorador, preferencialmente automático, sempre instalado antes da entrada da água no reservatório.
+ § 4º Os estabelecimentos devem dispor de reservatórios de água, sendo que estes devem permanecer sempre fechados para evitar a sua contaminação, além de impedir uma maior volatilização do cloro.
+ § 5º Os reservatórios de água deverão ser higienizados na frequência exigida pela legislação vigente e sempre que for necessário.
+ § 6º O controle do teor de cloro deve ser sempre realizado imediatamente antes do início das atividades do estabelecimento.
+ Art. 27. O piso deve ser de cor clara, de material resistente ao impacto e a ação de ácidos e álcalis, impermeável, de fácil higienização e antiderrapante, com declive em direção às canaletas e ralos para uma perfeita drenagem de água residual, para os efluentes sanitários e industriais.
+ Parágrafo único. Nos estabelecimentos que adotarem canaletas no piso para o escoamento das águas residuais, estas devem ser preferencialmente côncavas e cobertas com grades ou chapas metálicas perfuradas, não se permitindo pranchões de madeira.
+ Art. 28. A rede de esgotos em todas as dependências deve ter dispositivos adequados, que evite refluxo de odores e água servida e a entrada de roedores e outros insetos e animais, devendo ser ligado a tubos coletores e estes ao sistema geral de escoamento, dotado de canalização e instalações para retenção de gorduras, resíduos e corpos flutuantes, bem como de dispositivos de depuração artificial.
+ Parágrafo único. O diâmetro dos condutores deve ser estabelecido em função da superfície da sala, devendo os coletores estarem localizados em pontos convenientes, de modo a dar vazão, não sendo permitido, sob hipótese alguma, o retorno das águas servidas.
+ Art. 29. O estabelecimento deve dispor de sistema adequado de tratamento de resíduos e efluentes, compatível com a solução escolhida para destinação final, aprovado pelo órgão ambiental do Município.
+ Art. 30. Sugere-se a seguinte convenção de cores para tubulações:
+ I - Vermelha......................................................incêndio;
+ II - Preta............................................................ esgoto;
+ III - Verde............................................................água potável;
+ IV - Marrom........................................................ água hiperclorada;
+ V - Amarela........................................................ amônia;
+ VI - Branca.......................................................... vapor;
+ VII - Cinza............................................................ força;
+ VIII - Azul............................................................. ar comprimido.
+ Art. 31. A barreira sanitária deve:
+ I - estar localizada em todos os acessos para a área limpa da indústria;
+ II - ser coberta;
+ III - dispor de lavador de botas com água corrente, escova e sabão líquido;
+ IV - dispor de pia com torneira com fechamento sem contato manual;
+ V - dispor de sabão líquido inodoro e neutro;
+ VI - dispor de toalhas descartáveis de papel não reciclado ou dispositivo automático de secagem de mãos;
+ VII - dispor de cestas coletoras de papel com tampa acionada sem contato manual;
+ VIII - dispor preferencialmente de substância sanitizante. 
+ Seção III - Dos Equipamentos e Utensílios
+ Art. 32. Devem ser utilizados equipamentos e utensílios resistentes à corrosão, de fácil higienização e atóxicos, e que não transmitam odores e sabores aos produtos, que evitem o acúmulo de resíduos, e que sejam instalados de forma a permitir a perfeita higienização, sendo vedado o uso de madeira e recipiente de alvenaria.
+ § 1º O material empregado nos equipamentos, tubulações, utensílios e recipientes deve ser atóxico, impermeável e de fácil higienização, preferencialmente de aço inoxidável ou outros materiais aceitos pelo SIM-NH.
+ § 2º O uso de equipamentos de material plástico atóxico fica condicionado à comprovação, pelo fabricante, de sua inocuidade, mediante apresentação de certificado de análise emitido pelo órgão competente.
+ Art. 33. A localização dos equipamentos deve obedecer a um fluxograma operacional racionalizado que evite contaminação cruzada, facilitando os trabalhos de inspeção e de higienização, recomendando-se um afastamento entre si e em relação às paredes, colunas e divisórias.
+ Art. 34. É proibido modificar as características dos equipamentos sem autorização prévia do SIM-NH, bem como utilizá-los acima de sua capacidade operacional.
+ Art. 35. Não é permitido o uso de qualquer tipo de tecido ou toalha de papel reciclado nas áreas de recepção, manipulação e armazenamento de produtos comestíveis.
+ Art. 36. Os equipamentos e utensílios devem apresentar perfeito acabamento, sugerindo-se que suas superfícies sejam lisas e planas, sem cantos vivos, frestas, juntas, poros e soldas salientes, devendo apresentar resistência frente às repetidas operações de limpeza e desinfecção.
+ Parágrafo único. Os equipamentos e utensílios devem ser desmontados com facilidade para a realização de adequada higienização.
+ Art. 37. Se o estabelecimento utilizar bombonas e outros recipientes para depositar subprodutos não-comestíveis ou resíduos, estes devem permanecer devidamente tampados, íntegros, limpos, de fácil higienização e transporte, serem de uso exclusivo, devidamente identificados e em número e capacidade suficientes para conter os resíduos.
+ Parágrafo único. Os resíduos devem ser retirados das áreas de trabalho quantas vezes forem necessárias de forma a impedir a contaminação.
+ Art. 38. Os utensílios utilizados na higienização de instalações devem ser distintos daqueles usados para higienização das partes dos equipamentos e utensílios que entrem em contato com o alimento.
+ Art. 39. Os carrinhos para produtos comestíveis, quando houver, devem ser construídos em material inoxidável ou plástico adequado, sendo que os carrinhos para produtos não comestíveis podem ser construídos em outros materiais impermeáveis e pintados na cor vermelha com a inscrição "NÃO COMESTÍVEIS".
+ Art. 40. Todas as mesas devem ser de aço inoxidável ou de material impermeável aprovado pelo SIM-NH, de superfície lisa, de fácil higienização e sem cantos angulares para os trabalhos de manipulação e preparo de matérias-primas e produtos comestíveis, podendo ter sua estrutura de sustentação de ferro galvanizado ou outro material impermeável.
+ Art. 41. Todas as salas nas quais se manipulam produtos de origem animal devem dispor de lavatórios de mãos com torneiras com acionamento não manual, providos de sabão líquido neutro e inodoro e toalhas descartáveis de papel não reciclado, ou dispositivo automático de secagem de mãos, devendo, se forem utilizadas toalhas de papel, ter recipientes coletores, com tampa acionada a pedal.
+ Parágrafo único. Quando o SIM-NH julgar necessário, devem ser instalados higienizadores de mãos para álcool gel ou outro antisséptico autorizado pelo órgão de saúde competente.
+ Art. 42. O estabelecimento deve dispor de equipamentos e instrumentos de controle de processo de fabricação, necessários para o controle técnico e sanitário da produção, calibrados e aferidos. 
+ Seção IV - Das Instalações de Frio para Estocagem de Matéria-Prima e Produtos Prontos
+ Art. 43. O estabelecimento deve possuir instalações de frio com sistema compatível com a capacidade de produção e comercialização.
+ Parágrafo único. As instalações de frio industrial poderão ser supridas por balcão de resfriamento, freezer, ou outro mecanismo de frio, com termômetro externo, desde que compatíveis com os volumes de produção e particularidades dos processos produtivos.
+ Art. 44. As câmaras frias devem ser construídas em alvenaria, com paredes lisas e de fácil higienização ou totalmente construídas de painel termoisolante com tratamento anticorrosivo, sendo que o piso deve ser de concreto ou outro material de alta resistência, liso, impermeável e de fácil higienização e com declive em direção a porta, de forma a facilitar o escoamento dos resíduos, sem ralos no seu interior.
+ Parágrafo único. As portas devem ser sempre metálicas ou de material plástico resistente a impactos e a mudanças bruscas de temperatura e devem ter, preferencialmente, largura mínima de 1,20 m (um metro e vinte centímetros), não se tolerando portas e marcos de madeira.
+ Art. 45. É permitida no interior da câmara fria, o uso de prateleiras metálicas e estrados metálicos ou de plástico, não sendo permitido o uso de madeira de qualquer tipo ou de equipamentos oxidados ou com descamação de pintura.
+ Parágrafo único. Tolera-se o uso de madeira exclusivamente nas prateleiras das câmaras de maturação de queijos.
+ Art. 46. De acordo com a capacidade da câmara, permite-se, mediante aprovação prévia do SIM-NH, o uso da mesma câmara para matérias-primas e estocagem de produtos prontos, desde que não haja interferência de qualquer natureza que possa prejudicar a identidade e a inocuidade dos produtos, devendo, nesses casos, ser delimitadas as áreas para os respectivos fins e claramente identificadas.
+ Art. 47. Os equipamentos de frio devem ser mantidos conservados e higienizados, ser adequados quanto ao volume armazenado e dispor de termômetro de leitura externa para o monitoramento de sua temperatura.
+ Parágrafo único. É proibido desligar os equipamentos de frio durante o armazenamento de produtos ou ingredientes.
+ Art. 48. Pode ser admitida a utilização de equipamentos de frio de uso doméstico como câmara, mediante autorização do SIM-NH, desde que estes sejam utilizados exclusivamente para o SIM-NH, atendam a temperatura mínima exigida pela legislação vigente e possuam sistema de controle de temperatura externo.
+ Art. 49. O armazenamento de matérias-prima deve obedecer às condições:
+ § 1º Produtos resfriados e produtos congelados exigem câmaras frias distintas.
+ § 2º Devem ser armazenados com afastamento que permita a circulação de frio e sem contato direto com o piso.
+ § 3º O uso da mesma câmara para matérias-primas e estocagem de produtos prontos deve obedecer ao disposto no art. 46.
+ Art. 50. A câmara fria de produtos prontos, quando existente, deve ser, preferencialmente, contígua à expedição e à seção de processamento e deve obedecer às condições:
+ § 1º A temperatura da câmara deve manter o produto armazenado na temperatura indicada na rotulagem.
+ § 2º Devem ser armazenados adequadamente embalados, rotulados e com afastamento das paredes e do teto que permita a circulação de frio e sem contato direto com o piso.
+ Art. 51. Todos os locais refrigerados deverão estar providos de termômetro, para assegurar a uniformidade da temperatura na conservação das matérias-primas e dos produtos e durante os processos industriais.
+ Parágrafo único. É proibido utilizar termômetros de haste de vidro para aferição de temperatura em qualquer etapa do processo produtivo e durante o transporte.
+ CAPÍTULO III - DAS PARTICULARIDADES DA PRODUÇÃO, INSTALAÇÕES, EQUIPAMENTOS E UTENSÍLIOS 
+Seção I - Da Sala de Ordenha e Anexos
+ Art. 52. Os estabelecimentos de leite e derivados, respeitadas as particularidades tecnológicas cabíveis, também podem dispor de instalações e equipamentos para a ordenha, separados fisicamente das dependências industriais.
+ Art. 53. O leite deve ser produzido em condições higiênicas, abrangendo o manejo do gado leiteiro e os procedimentos de ordenha, conservação e transporte.
+ § 1º Logo após a ordenha, manual ou mecânica, o leite deve ser filtrado por meio de utensílios específicos previamente higienizados.
+ § 2º O vasilhame ou o equipamento para conservação do leite na propriedade rural até a sua captação deve permanecer em local próprio e específico e deve ser mantido em condições de higiene.
+ Art. 54. A sala de ordenha e suas dependências devem ser mantidas limpas antes, durante e após a obtenção da matéria-prima.
+ Art. 55. A higienização e a manutenção do equipamento de ordenha devem ser realizadas imediatamente após a ordenha, de acordo com as recomendações do fabricante, e respeitando a legislação vigente.
+ Art. 56. Devem ser adotadas as Boas Práticas Agropecuárias, devendo permanecer limpas e higienizadas imediatamente antes e após o uso: as teteiras, tubulações, mangueiras e outros utensílios, devendo ficar armazenados em local adequado, limpo e que não represente fonte de contaminação para o leite.
+ Parágrafo único. Os utensílios elencados no caput devem ser depositados afastados do piso.
+ Art. 57. Para a refrigeração do leite cru na propriedade rural devem ser utilizados sistema de pré-resfriamento, tanque de expansão direta ou ambos, dimensionado de modo a permitir a refrigeração do leite cru até temperatura igual ou inferior a 4ºC (quatro graus Celsius) no tempo máximo de 3 (três) horas.
+ Art. 58. O tanque de refrigeração e armazenagem do leite, de uso individual ou comunitário, deve:
+ I - ser instalado na propriedade rural em local adequado, provido de paredes, cobertura, pavimentação, iluminação, ventilação e ponto de água corrente;
+ II - apresentar condição de acesso apropriado ao veículo coletor;
+ III - ser mantido sob condições de limpeza e higiene; e
+ IV - ter capacidade mínima de armazenar a produção de acordo com a estratégia de coleta.
+ Art. 59. O local para a instalação do tanque de imersão ou expansão para armazenagem do leite deve ser mantido em condições de limpeza e de higiene, devendo, ainda, ser coberto, arejado, pavimentado, recomendando-se o isolamento através de paredes da sala de ordenha.
+ Art. 60. O tanque de refrigeração e armazenagem do leite, de uso individual ou comunitário, deve:
+ I - ser instalado na propriedade rural em local adequado, provido de paredes, cobertura, pavimentação, iluminação, ventilação e ponto de água corrente;
+ II - apresentar condição de acesso apropriado ao veículo coletor;
+ III - ser mantido sob condições de higiene; e
+ IV - ter capacidade mínima de armazenar a produção de acordo com a estratégia de coleta.
+ Seção II - Coleta do Leite
+ Art. 61. O processo de coleta de leite cru refrigerado na propriedade rural consiste em recolher o produto em veículo com tanque isotérmico, através de mangueira e bomba sanitárias, diretamente do tanque de refrigeração, em circuito fechado.
+ Parágrafo único. O veículo transportador de leite cru refrigerado, bem como as condições do transporte, o transportador, a coleta das amostras para análises e demais etapas devem atender às especificações previstas na legislação vigente.
+ Art. 62. É permitido o transporte de leite em latões ou tarros, em temperatura ambiente, desde que seja entregue ao estabelecimento processador em até 2 (duas) horas após o final de cada ordenha.
+ Parágrafo único. O veículo transportador de leite em latões ou tarros deve ter proteção contra intempéries. 
+ Seção III - Recepção do leite
+ Art. 63. O estabelecimento deve possuir área de recepção de tamanho suficiente para realizar a recepção de leite, separada por paredes inteiras das demais dependências, devendo possuir:
+ I - projeção de cobertura com prolongamento suficiente para proteção das operações nela realizadas;
+ II - equipamentos ou utensílios destinados à filtração do leite;
+ III - tanque de recepção de leite, que deve manter a temperatura de conservação do leite cru refrigerado em até 7ºC (sete graus Celsius) constituído de aço inoxidável, quando necessário.
+ Art. 64. Admite-se o uso de latões ou tarros para o transporte do leite da sala de ordenha até o tanque de resfriamento e/ou estabelecimento, desde que estes sejam de material aprovado pelo SIM-NH, permaneçam limpos antes e após a utilização e fiquem armazenados em local adequado, limpo e que não represente fonte de contaminação da matéria-prima.
+ Parágrafo único. Para leite recebido em tarros, a área de recepção do estabelecimento deve possuir:
+ I - cuba para recepção ou bomba de coleta de leite, sendo proibida a entrada dos tarros para o interior da agroindústria.
+ II - área destinada a lavagem e higienização dos tarros localizada de forma a garantir que não ocorra a contaminação do leite.
+ Art. 65. Ficam dispensados de possuir resfriador a placas e tanque de estocagem os estabelecimentos que:
+ I - realizam o beneficiamento ou processamento imediatamente após a recepção do leite, sendo proibida a estocagem de leite cru;
+ II - recebem exclusivamente leite previamente refrigerado nas propriedades rurais fornecedoras, permitindo-se a recepção e estocagem de leite em tanques de expansão; e
+ III - industrializem apenas leite da propriedade rural onde está instalado o estabelecimento, sendo permitida a refrigeração em tanque de expansão.
+ Art. 66. A temperatura do leite cru refrigerado no ato de sua recepção pelo estabelecimento não deve ser superior a 7ºC (sete graus Celsius), admitindo-se, excepcionalmente, o recebimento até 9ºC (nove graus Celsius).
+ Parágrafo único. O programa de autocontrole do estabelecimento deve buscar garantir, com base no volume de produção, na frequência de coleta, na capacidade do equipamento de refrigeração da propriedade rural e no tempo de transporte até o estabelecimento, que a temperatura de recepção do leite atenda à temperatura de 7ºC (sete graus Celsius) estabelecida no caput.
+ Seção IV - Do Laboratório
+ Art. 67. O laboratório para as análises do leite recebido deve estar localizado de maneira estratégica, de modo a facilitar a colheita de amostras e a realização de todas as análises de rotina necessárias à seleção do leite e exigidas na legislação.
+ Art. 68. O laboratório deve estar convenientemente equipado para realização das análises necessárias para o controle da matéria-prima e processo de fabricação.
+ § 1º Não é obrigatória a instalação de laboratório nos estabelecimentos que processam exclusivamente leite oriundo da propriedade rural onde estão localizadas, ou que processem até 250 (duzentos e cinquenta) litros de leite por dia, desde que as análises de matéria-prima e de produto sejam realizadas em laboratórios externos.
+ § 2º A dispensa de laboratório previsto no parágrafo anterior não desobriga a realização no estabelecimento das análises de fosfatase alcalina e peroxidase para controle do processo de pasteurização do leite para industrialização.
+ Art. 69. Na ocasião da recepção do leite devem ser realizadas as análises para o controle diário do leite cru refrigerado, conforme determina a legislação vigente, contemplando as seguintes análises:
+ I - temperatura;
+ II - teste do Álcool/Alizarol na concentração mínima de 72% v/v (setenta e dois por cento volume/volume);
+ III - acidez titulável;
+ IV - índice crioscópico;
+ V - densidade relativa a 15/15oC (quinze/quinze graus Celsius);
+ VI - teor de gordura;
+ VII - teor de sólidos totais e teor de sólidos não gordurosos;
+ VIII - pesquisas de neutralizantes de acidez;
+ IX - pesquisas de reconstituintes de densidade ou do índice crioscópico; e
+ X - pesquisas de substâncias conservadoras.
+ Art. 70. A detecção de resíduos de produtos de uso veterinário deve ser realizada de acordo com o programa de autocontrole do estabelecimento e conforme a legislação.
+ Seção V - Recepção de Ingredientes, Insumos e Embalagens 
+ Art. 71. Os insumos, ingredientes e as embalagens utilizados para preparação do alimento devem estar em condições higiênico-sanitárias adequadas, dentro do prazo validade, devidamente rotulado, e em conformidade com a legislação específica.
+ Art. 72. Os lotes das matérias-primas, dos ingredientes ou das embalagens reprovadas ou com prazos de validade vencidos devem ser imediatamente devolvidos ao fornecedor e, na impossibilidade, devem ser devidamente identificados e armazenados separadamente, sendo que sua destinação final deve ser determinada pela empresa.
+ Art. 73. A seção de beneficiamento do leite in natura deve localizar-se próxima aos tanques de armazenamento e estes das máquinas de envasar, quando possuírem, devendo possuir equipamentos e utensílios mínimos necessários para a elaboração dos produtos lácteos fabricados pelo estabelecimento.
+ Art. 74. O estabelecimento industrial é responsável pelo controle das condições de recepção e seleção do leite destinado ao beneficiamento ou à industrialização, conforme especificações definidas nesta norma e na legislação vigente.
+ § 1º Somente o leite que atenda aos parâmetros exigidos pela legislação vigente pode ser beneficiado.
+ § 2º Quando detectada qualquer não conformidade nos resultados de análises de seleção do leite, o estabelecimento será responsável pela destinação adequada do leite, de acordo com o programa de autocontrole do estabelecimento, em conformidade com a legislação vigente.
+ § 3º O estabelecimento deve manter registros auditáveis das análises realizadas e dos controles de rastreabilidade e destinação quando esta ocorrer em suas instalações.
+ Art. 75. O leite cru refrigerado da granja leiteira deve ser analisado em Laboratórios da Rede Brasileira de Laboratórios de Qualidade do Leite (RBQL), com frequência mínima quinzenal, para avaliação dos parâmetros estabelecidos na legislação vigente.
+ Parágrafo único. As amostras coletadas para envio aos laboratórios da RBQL devem ser representativas de todas as ordenhas realizadas em um mesmo dia de produção leiteira.
+ Art. 76. O Beneficiamento do leite para consumo direto, em qualquer estabelecimento compreende, entre outros processos:
+ I - pré-beneficiamento do leite: compreendidas, de forma isolada ou combinada, as etapas de filtração sob pressão, clarificação, bactofugação, microfiltração, padronização do teor de gordura, termização (pré-aquecimento), homogeneização e refrigeração, devendo ter equipamento adequado para estas etapas;
+ II - beneficiamento do leite: além do disposto no inciso I, inclui os tratamentos térmicos de pasteurização ou ultra-alta temperatura e etapa de envase, devendo ter equipamento adequado para estas etapas.
+ Parágrafo único. É obrigatória a homogeneização do leite pasteurizado tipo A integral e semidesnatado.
+ Art. 77. Para realizar o beneficiamento de leite para consumo direto, são necessários os seguintes equipamentos:
+ I - filtro de linha sob pressão ou clarificadora;
+ II - pasteurizador a placas, no caso de pasteurização rápida;
+ III - tanque de dupla camisa e resfriador a placas, no caso de pasteurização lenta; e
+ IV - envasadora semiautomática ou automática em circuito fechado.
+ § 1º O leite destinado à pasteurização para consumo direto deve passar previamente por clarificadora ou sistema de filtros de linha que apresente efeito equivalente ao da clarificadora.
+ § 2º O tanque de dupla camisa deve dispor de sistema uniforme de aquecimento e resfriamento, controle automático de temperatura, termorregistradores e termômetros.
+ Art. 78. Permitem-se os seguintes processos de pasteurização do leite:
+ I - pasteurização lenta: que consiste no aquecimento indireto do leite entre 63 º C (sessenta e três graus Celsius) e 65 º C (sessenta e cinco graus Celsius) pelo período de 30 (trinta) minutos, mantendo-se o leite sob agitação mecânica, lenta, em aparelhagem própria;
+ II - pasteurização rápida: que consiste no aquecimento do leite em camada laminar entre 72 º C (setenta e dois graus Celsius) e 75 º C (setenta e cinco graus Celsius) pelo período de 15 (quinze) a 20 (vinte) segundos, em aparelhagem própria.
+ § 1º Podem ser aceitos pelo SIM-NH outros binômios de tempo e temperatura, desde que comprovada a equivalência aos processos estabelecidos na pasteurização lenta e pasteurização rápida.
+ § 2º Fica obrigatória a utilização de aparelhagem convenientemente instalada e em perfeito funcionamento, provida de dispositivos de controle automático de temperatura, registradores de temperatura, termômetros e outros que venham a ser exigidos para o controle técnico e sanitário da operação.
+ § 3º Fica proibida a pasteurização de leite pré-envasado.
+ § 4º Fica proibida a repasteurização do leite para consumo direto.
+ § 5º Fica permitido o armazenamento do leite pasteurizado em tanques isotérmicos providos de agitadores automáticos, à temperatura de 2ºC a 4ºC (dois a quatro graus Celsius).
+ Art. 79. Após a pasteurização, seja para consumo direto ou para elaboração de produtos lácteos, devem ser realizadas as provas de fosfatase alcalina e peroxidase do leite, que devem apresentar resultado negativo para fosfatase alcalina e positivo para peroxidase.
+ Art. 80. O leite pasteurizado destinado ao consumo humano direto deve ser:
+ I - refrigerado imediatamente após a pasteurização e mantido em temperatura de 2ºC a 4ºC (dois a quatro graus Celsius) durante todo o período de estocagem;
+ II - envasado em sistema semiautomático ou automático, em circuito fechado, no menor prazo possível;
+ III - ser acondicionado em embalagem inviolável e específica para as condições previstas de armazenamento; e
+ IV - expedido ao consumo ou armazenado em câmara frigorífica em temperatura não superior a 5 º C (cinco graus Celsius).
+ Art. 81. Os equipamentos de envase devem possuir dispositivos que garantam a manutenção das condições assépticas das embalagens de acordo com as especificidades do processo.
+ Art. 82. A área deve ser suficiente para a industrialização do leite, oferecer condições higiênico-sanitárias aos produtos, facilitar os trabalhos de inspeção, de manipulação de matérias-primas e elaboração de produtos e subprodutos.
+ Art. 83. As dependências da industrialização devem ser construídas de maneira a oferecer um fluxograma racionalizado em relação à chegada da matéria-prima até a expedição.
+ Parágrafo único. O beneficiamento e a industrialização poderão ser realizados na mesma sala desde que não haja interferência de qualquer natureza que possa prejudicar a identidade e a inocuidade dos produtos.
+ Art. 84. A seção de industrialização deve dispor de misturador de água/vapor ou outro equipamento gerador de água quente, conforme a necessidade do estabelecimento.
+ Art. 85. Os produtos industrializados devem atender os processos tecnológicos previstos em legislação. 
+ Seção VI - Da Produção de Queijos
+ Art. 86. O leite utilizado na fabricação de queijos deve ser filtrado por meios mecânicos e submetido à pasteurização ou ao tratamento térmico equivalente para assegurar a fosfatase residual negativa, combinado ou não com outros processos físicos ou biológicos que garantam a inocuidade do produto.
+ Art. 87. A produção de queijos compreende, as seções:
+ I - Seção de Salga em Salmoura;
+ II - Seção de Maturação e Estocagem do Queijo;
+ III - Seção de Defumação;
+ IV - Seção de Fatiamento e Ralação do Queijo.
+ Art. 88. A produção de queijos pode ser realizada na sala de industrialização e beneficiamento e deve obedecer os processos previstos em legislação.
+ Art. 89. Para fabricação de queijos são necessários os seguintes equipamentos:
+ I - tanque de fabricação de camisa dupla;
+ II - tanque de camisa simples associado a equipamento de pasteurização ou tratamento térmico equivalente autorizado pelo SIM-NH.
+ § 1º O tratamento térmico utilizado deverá assegurar o resultado negativo para a prova de fosfatase alcalina.
+ § 2º Quando utilizada a injeção direta de vapor, deve ser utilizado filtro de vapor culinário.
+ § 3º Quando a legislação permitir a fabricação de queijo a partir de leite cru, fica dispensado o uso de equipamentos de pasteurização.
+ § 4º A pasteurização lenta para a produção de queijos não necessita ser realizada sob agitação mecânica.
+ Art. 90. Para fabricação de ricota, são necessários os seguintes equipamentos:
+ I - tanque em aço inoxidável de dupla camisa;
+ II - tanque de camisa simples com injetor de vapor direto.
+ Parágrafo único. Quando utilizada a injeção direta de vapor, deverá ser utilizado filtro de vapor culinário. 
+ Subseção I - Da Salga em Salmoura
+ Art. 91. As etapas de salga por salmoura e secagem de queijos devem ser realizadas em câmaras frias ou equipamento de frio de uso industrial próprios, sendo proibida a maturação dos queijos no mesmo local.
+ Parágrafo único. Fica permitido apenas a realização da salga por salmoura e secagem no mesmo local.
+ Art. 92. É proibido o emprego de salmouras turvas, sujas, alcalinas, com cheiro amoniacal, fermentadas ou inadequadas por qualquer outra razão.
+ Parágrafo único. É permitido o tratamento com vistas à recuperação de salmouras por meio de métodos como filtração por processo contínuo, pasteurização ou pelo uso de substâncias químicas autorizadas pelo órgão competente, desde que não apresentem alterações de suas características originais. 
+ Subseção II - Da Maturação e Estocagem do Queijo
+ Art. 93. A maturação e estocagem de queijos devem ser realizadas em local que atenda às condições de temperatura e umidade definidas no Regulamento Técnico de Identidade e Qualidade (RTIQ) específico do queijo produzido.
+ Parágrafo único. A maturação dos queijos deve ser realizada em temperatura superior à temperatura de conservação do produto, de forma a propiciar as trocas físicas e químicas desejáveis à sua identidade.
+ Art. 94. A maturação dos queijos pode ser realizada em câmaras frias com prateleiras de madeira, desde que em boas condições de conservação e que não impliquem em risco de contaminação do produto, podendo ser utilizado outros métodos desde que aprovados pelo SIM-NH.
+ Parágrafo único. Os sistemas produtores de frio, quando necessários, deverão atingir as temperaturas exigidas e em todos os casos serão instalados termômetros externos.
+ Art. 95. Quando a tecnologia de fabricação estabelecer maturação e estocagem em temperatura ambiente, não é obrigatória a instalação de equipamento de refrigeração.
+ Art. 96. A maturação dos queijos poderá ocorrer em estruturas equivalentes a prateleiras, desde que tais estruturas permitam a viragem, visualização das peças e a devida troca hídrica/gasosa entre as peças de queijo e o ambiente.
+ Parágrafo único. Deve ser mantida a rastreabilidade, com a identificação dos lotes dos queijos, durante todo o processo, inclusive durante sua permanência na câmara de maturação.
+ Art. 97. Os queijos de baixa umidade ou massa dura somente poderão ser maturados em câmara de maturação.
+ § 1º É vedada a maturação de queijos de baixa umidade ou massa dura em embalagens secundárias.
+ § 2º A maturação de queijos de massa dura deve ocorrer em prateleiras, permitindo-se prateleiras de material inerte, sanitário, ou madeira quando comprovada a tecnologia de processo artesanal.
+ Art. 98. O uso de câmara de maturação para estocagem simultânea de queijos de média umidade e demais produtos lácteos em embalagem secundária pode ser permitido para derivados lácteos sob mesma amplitude de temperatura, desde que a câmara apresente as condições necessárias para que o queijo adquira as características sensoriais e físico-químicas próprias, previstas em legislação e/ou RTIQ, e na falta deste, a temperatura de maturação deve ser superior a 10 ºC (dez graus Celsius).
+ Parágrafo único. Os queijos para maturação deverão permanecer separados dos demais produtos. 
+ Subseção III - Da Sala de Defumação
+ Art. 99. Para a fabricação de produto defumado, o defumador deve ser contíguo à área de processamento, devendo ser construído inteiramente em alvenaria ou outro material autorizado pelo SIM-NH, não se permitindo pisos e portas de madeira.
+ Parágrafo único. O defumador deve, preferencialmente, possuir ante-fumeiro que permita a circulação indireta, devendo ser abastecido por alimentação externa à agroindústria de forma a não oferecer prejuízos à identidade e à inocuidade dos produtos nas demais áreas de processamento.
+ Art. 100. O defumador pode estar localizado em dependência separada do prédio industrial desde que o trajeto entre os dois seja pavimentado, as operações de carga e descarga dos produtos no ambiente de defumação ocorram em dependência fechada e os produtos sejam transportados em recipientes fechados.
+ Parágrafo único. Nos casos de defumador em dependência separada, deve possuir, na entrada da antessala, barreira sanitária com bancada para apoio dos recipientes citados no caput, de forma a permitir que o colaborador realize a lavagem de botas e mãos antes de entrar na antessala do fumeiro, devendo possuir a mesma estrutura no retorno à área de processamento. 
+ Subseção IV - Do Fatiamento e da Ralação do Queijo
+ Art. 101. O estabelecimento que executar fatiamento de produtos deve preferencialmente possuir sala específica para esta finalidade, isolada das demais seções e obrigatoriamente climatizada, com temperatura ambiente de 10ºC (dez graus Celsius), tolerando-se como máxima a temperatura de 15ºC (quinze graus Celsius).
+ Art. 102. O equipamento usado para o fatiamento deve ser de aço inoxidável e rigorosamente limpo, devendo as máquinas serem desmontadas, totalmente higienizadas e desinfetadas com produtos aprovados pelo órgão de saúde . 
+ Parágrafo único. O equipamento de fatiar deve ser higienizado, com procedimentos descritos em planilha, sempre que se fizer necessário e:
+ I - imediatamente após o uso;
+ II - a cada 3 (três) horas durante os trabalhos;
+ III - quando permanecer em desuso por pelo menos 30 (trinta) minutos; e
+ IV - devem ser higienizadas sempre que houver troca do produto que será fatiado.
+ Art. 103. Os produtos fatiados devem receber a sua embalagem primária e rotulagem na seção de fatiamento, e posteriormente serem enviados à seção de embalagem secundária, se necessário.
+ Art. 104. Após o fatiamento, os produtos devem ser conservados conforme temperatura estabelecida pelo fabricante.
+ Art. 105. O uso de luvas de borracha, com os cuidados de higiene que este acessório requer, será de caráter obrigatório para os operários que trabalham na seção de fatiamento e ralação, sendo também recomendado o uso de máscaras.
+ Art. 106. Para a ralação do queijo, a seção deverá dispor de equipamento adequado para as devidas operações conforme indicado na legislação e/ou processo tecnológico.
+ § 1º Antes da ralação do queijo, o mesmo deverá sofrer uma limpeza ou toalete, a fim de eliminar a casca, possíveis manchas e flora indesejável no produto final.
+ § 2º Para facilitar a ralação, o produto poderá ser cortado em porções menores ou fatias. 
+ Seção VII - Da Industrialização de Derivados Lácteos
+ Art. 107. Para fabricação de leite fermentado e bebida láctea fermentada, são necessários os seguintes equipamentos:
+ I - fermenteira;
+ II - envasadora ou bico dosador acoplado ao registro da fermenteira;
+ III - equipamento para lacrar a embalagem, assegurando a inviolabilidade do produto.
+ § 1º A alimentação da envasadora deverá ocorrer por meio de bomba sanitária, não se permitindo o transvase manual.
+ § 2º A fermentação de produtos pré-envasados deverá ser realizada em ambiente com temperatura compatível com o processo de fabricação.
+ Art. 108. Para fabricação de creme de leite, são necessários os seguintes equipamentos:
+ I - padronizadora ou desnatadeira;
+ II - tanque de fabricação de camisa dupla;
+ III - envasadora e lacradora que assegure a inviolabilidade do produto.
+ Parágrafo único. Quando o estabelecimento produzir apenas creme de leite cru de uso industrial não é obrigatório o tanque de fabricação de camisa dupla.
+ Art. 109. Para fabricação de requeijão, são necessários os seguintes equipamentos:
+ I - tacho de dupla camisa e coifa voltada para o exterior;
+ II - equipamento para lacrar a embalagem, assegurando a inviolabilidade do produto.
+ Parágrafo único. O estabelecimento que produz creme e massa para elaborar requeijão deve possuir ainda os equipamentos listados nesta Norma Técnica para produção de queijo e creme de leite.
+ Art. 110. Para fabricação de manteiga, são necessários os seguintes equipamentos:
+ I - tanque de fabricação de camisa dupla;
+ II - batedeira;
+ III - lacradora que assegure a inviolabilidade do produto quando envasado em potes plásticos.
+ § 1º O estabelecimento que produz creme para produção de manteiga deve possuir ainda os equipamentos listados nesta Norma Técnica para produção de creme de leite, exceto a envasadora.
+ § 2º A água gelada utilizada no processo de fabricação de manteiga pode ser obtida pelo uso de tanque de refrigeração por expansão, o qual deverá ser instalado de forma a impossibilitar o risco de contaminação cruzada.
+ Art. 111. Para fabricação de doce de leite, são necessários os seguintes equipamentos:
+ I - tacho de dupla camisa e coifa voltada para o exterior;
+ II - equipamento para lacrar a embalagem que assegure inviolabilidade do produto. 
+ Seção VIII - Da Embalagem Secundária
+ Art. 112. A seção de embalagem secundária, quando existente, deve ser anexa à seção de processamento, separada desta através de parede e serve para o acondicionamento secundário dos produtos que já receberam a sua embalagem primária na seção de processamento, fatiamento, etc.
+ Art. 113. A operação de embalagem secundária pode também ser realizada na seção de expedição quando esta for totalmente fechada e possuir espaços que permitam tal operação sem prejuízo das demais.
+ Seção IX - Da Expedição
+ Art. 114. A seção de expedição deve ter comunicação com a parte externa através de porta com fechamento automático e com tela milimétrica para evitar a entrada de insetos.
+ Art. 115. Pode ser permitida a estocagem de produto pronto na seção de expedição desde que a temperatura indicada na sua rotulagem permita o seu armazenamento em temperatura ambiente, sendo que este ambiente deverá ser fresco, limpo e que tenha área suficiente, não interferindo nas operações da expedição.
+ Art. 116. A expedição deve obedecer a um fluxograma operacional racionalizado em relação à estocagem e a saída do produto do estabelecimento, a qual pode ser feita através de óculo, porta holandesa ou outra aprovada pelo SIM-NH.
+ Art. 117. Fica permitida a rotulagem e embalagem secundária na seção de expedição quando esta possuir espaço que permita tal operação sem prejuízo das demais.
+ Seção X - Do Transporte dos Produtos
+ Art. 118. Os produtos acabados devem permanecer devidamente acondicionados conforme o tipo e tecnologia exigida para cada um e devem ser transportados em veículos adequados e quando cabível, devidamente registrados na Vigilância Sanitária.
+ Art. 119. Os produtos resfriados e/ou congelados podem ser transportados em veículo sem unidade frigorífica, desde que sejam acondicionados em recipiente isotérmico e que a temperatura de conservação indicada no rótulo do produto seja mantida em todo o percurso até o local de entrega.
+ Art. 120. No transporte de produtos, os recipientes isotérmicos e os veículos com unidade frigorífica devem ser equipados com aparelhos para mensuração de temperatura, sendo obrigatório o monitoramento e o registro das temperaturas entre a expedição na agroindústria e o local da entrega.
+ CAPÍTULO IV - DOS ANEXOS
+ Art. 121. O estabelecimento deve possuir áreas de armazenagem e depósitos em número suficiente, dimensão compatível com o volume de produção e temperatura adequada, de modo a atender as particularidades dos processos produtivos.
+ § 1º O acesso aos depósitos deve preferencialmente, ser independente da indústria, podendo ter comunicação com esta através de óculo para passagem de material.
+ § 2º Produtos diferentes podem ser armazenados em uma mesma área desde que não haja interferência de qualquer natureza que possa prejudicar a identidade e a inocuidade dos produtos.
+ Art. 122. Os depósitos devem ser organizados de acordo a natureza do material:
+ I - uniformes e materiais de trabalho;
+ II - embalagens e rótulos;
+ III - condimentos e demais insumos;
+ IV - peças de reposição dos equipamentos;
+ V - materiais de limpeza;
+ VI - outros.
+ § 1º Os depósitos devem estar organizados, não se permitindo contaminações de nenhuma natureza, adequadamente protegidos de poeiras, roedores, etc., podendo ser utilizados armários de material não absorvente e de fácil limpeza.
+ § 2º Os depósitos devem ser ventilados e possuir dispositivos de proteção contra insetos em suas aberturas.
+ § 3º Nenhum material pode ser depositado diretamente sobre o piso, devendo ser utilizados estrados e/ou prateleiras para este fim.
+ § 4º Outras formas de armazenamento podem ser autorizadas pelo SIM-NH.
+ Art. 123. A armazenagem de materiais de limpeza e de produtos químicos deve ser realizada em local próprio e isolado dos produtos, matérias-primas e insumos e utensílios.
+ Seção I - Da Higienização dos Utensílios
+ Art. 124. Os tanques de higienização dos utensílios, devem ser de alvenaria revestidos de azulejos, material inoxidável ou de fibra de vidro, lisos e de fácil higienização, não sendo permitidos tanques de cimento amianto ou outro material poroso.
+ Art. 125. A seção de higienização de formas, caixas, bandejas e carrinhos deve dispor de água quente sob pressão para higienização, podendo o uso de água quente ser dispensado desde que o estabelecimento comprove a eficácia do método de higienização utilizado.
+ Parágrafo único. Deve dispor de estrados plásticos ou galvanizados para que o material não seja colocado diretamente no chão, sendo o uso de madeira rigorosamente proibido em seu interior.
+ Art. 126. A lavagem de formas, caixas e bandejas pode ser feita na sala de beneficiamento, desde que os produtos utilizados para tal não fiquem ali depositados e esta operação não seja executada durante os trabalhos de manipulação.
+ Art. 127. Os equipamentos e utensílios já higienizados só poderão ficar depositados nesta seção se o local dispuser de espaço físico e condições de armazenamento sem que haja risco de contaminação.
+ Parágrafo único. No caso descrito no caput , devem estar devidamente identificados, e com anuência do SIM-NH, que poderá, se julgar necessário, a qualquer momento, solicitar a guarda do material higienizado em outro local.
+ Seção II - Da Higienização do Veículos 
+ Art. 128. O posto de lavagem externa e lubrificação de veículos, quando existentes, devem ser afastados do prédio industrial.
+ Art. 129. A higienização interna dos tanques dos caminhões deve ser realizada em local coberto, dispondo de água sob pressão e dos produtos de limpeza necessários, podendo ser realizada na área de recepção. 
+ Seção III - Dos Vestiários e Sanitários
+ Art. 130. Os vestiários e sanitários devem ser sempre de alvenaria, com piso e paredes impermeáveis e de fácil higienização, e suas dimensões e instalações devem ser compatíveis com o número de trabalhadores do estabelecimento.
+ Parágrafo único. Devem dispor de 1 (uma) unidade de sanitário/vestiário para cada 10 (dez) trabalhadores do mesmo sexo, considerando os familiares e os contratados.
+ Art. 131. No caso de agroindústrias de pequeno porte, pode ser utilizado sanitário já existente na propriedade, desde que não fique a uma distância superior a 40 m (quarenta metros), sendo que o acesso deve ser pavimentado e não deve passar por áreas que ofereçam risco de contaminação de qualquer natureza.
+ § 1º Os estabelecimentos operados somente por membros da família proprietária poderão ser dispensados de instalações separadas por sexo.
+ § 2º No caso descrito no caput, o estabelecimento deve designar um local específico e de fácil acesso à fiscalização e a visitantes.
+ Art. 132. Os sanitários devem ser providos de vasos sanitários, de assento com tampa, papel higiênico e cestas coletoras de papeis com tampa acionada sem contato manual.
+ Parágrafo único. Na saída dos sanitários deve haver lavatórios para mãos com torneiras, preferencialmente, de fechamento não manual, toalhas descartáveis de papel não reciclado ou dispositivo automático de secagem de mãos, sabão líquido inodoro e neutro e cestas coletoras de papeis com tampa acionada sem contato manual.
+ Art. 133. Os vestiários para troca e guarda de roupas deverão ser preferencialmente separados fisicamente da área dos sanitários, sendo providos de armários individuais em número suficiente.
+ Art. 134. Todas as aberturas dos vestiários, banheiros e sanitários devem ser dimensionadas de maneira a permitir um adequado arejamento do ambiente, não devendo ter, em hipótese alguma, abertura para dentro da agroindústria.
+ Seção IV - Da Sala de Máquinas
+ Art. 135. A sala de máquinas, quando existente, deve dispor de área suficiente, instalações e equipamentos de acordo com a capacidade e a finalidade do estabelecimento.
+ Parágrafo único. Quando localizada no prédio industrial, deve estar separada das outras dependências, recomendando-se, para melhor arejamento, que as paredes externas, quando existentes, sejam em elemento vazado.
+ Seção V - Da Caldeira
+ Art. 136. A caldeira, localizada em prédio específico, deverá manter afastamento mínimo de 3 (três) metros em relação a outras construções, bem como, atender a legislação específica.
+ Parágrafo único. Quando alimentada a lenha, esta terá que ser depositada em local adequado de modo a não prejudicar a higiene do estabelecimento. 
+ Seção VI - Do Refeitório
+ Art. 137. Quando houver refeitório, deve ser instalado em local próprio, dimensionado em função do número de operários, proibindo-se as refeições nos locais onde se desenvolvem trabalhos industriais. 
+ CAPÍTULO V - DOS UNIFORMES E EQUIPAMENTOS DE PROTEÇÃO INDIVIDUAIS
+ Art. 138. Todo o pessoal que trabalha com produtos comestíveis, desde o recebimento até a embalagem, deve usar uniformes próprios para o desempenho das atividades e de uso exclusivo para tal finalidade.
+ Parágrafo único. O uniforme deve ser de cor clara e consistir, no mínimo, de calça, jaleco/camisa, touca e bota, sendo que outros acessórios e/ou vestimentas devem ser utilizados quando a atividade industrial exigir.
+ Art. 139. O pessoal que exerce atividades não relacionadas a produtos comestíveis, concomitantemente ao funcionamento das áreas onde ocorre manipulação de produtos comestíveis, deve usar uniforme de cor que permita a diferenciação dos demais trabalhadores, consistindo esse, no mínimo, em bota, calça e jaleco ou macacão.
+ Art. 140. Todo o pessoal que manipule alimentos deve, obrigatoriamente, permanecer perfeitamente barbeado ou fazer uso de máscara tipo balaclava ou tipo burca com máscara protetora bucal.
+ Art. 141. Fica proibida a circulação dos funcionários uniformizados entre áreas de diferentes riscos sanitários ou fora do perímetro industrial.
+ Art. 142. A lavagem de uniformes deve atender aos princípios das boas práticas de higiene, seja em lavanderia própria ou terceirizada.
+ Art. 143. Fica recomendada a instalação de lavanderia, para que sejam evitados os inconvenientes da lavagem caseira dos uniformes.
+ Parágrafo único. Quando existente, a lavanderia localizar-se-á, de preferência, próximo aos vestiários. 
+ CAPÍTULO VI - RELAÇÃO INDÚSTRIA-VAREJO
+ Art. 144. A existência de varejo na mesma área da indústria implica no seu registro no órgão competente, independente do registro da indústria no SIM-NH.
+ Art. 145. As atividades e os acessos para o varejo, quando existirem, devem ser preferencialmente independentes, recomendando-se que, quando houver comunicação interna com a indústria, seja feita através de óculo. 
+ CAPÍTULO VII - DAS CONSIDERAÇÕES FINAIS
+ Art. 146. O proprietário do estabelecimento é responsável pela qualidade dos alimentos que produz e somente pode expor à venda ou distribuir produtos que:
+ I - não representem risco à saúde pública, não tenham sido fraudados, falsificados ou adulterados;
+ II - tenham assegurada a rastreabilidade nas fases de recepção, fabricação e expedição; e
+ III - estejam rotulados e apresentem informações conforme a legislação pertinente, de forma correta, clara, precisa, ostensiva e em língua portuguesa.
+ Art. 147. O proprietário do estabelecimento agroindustrial responde, nos termos legais, por infrações ou danos causados à saúde pública ou aos interesses do consumidor.
+ Art. 148. Os casos omissos ou dúvidas que surgirem na implantação e execução da presente Norma Técnica devem ser resolvidos pelo SIM-NH, ficando o Coordenador do SIM-NH autorizado recomendar a edição atos que se fizerem necessários para o cumprimento destas normas ao órgão administrativo superior competente, sendo considerados como de procedimento interno do serviço.
+ Art. 149. A inobservância dessa norma técnica constitui infração de natureza sanitária nos termos da legislação sanitária em vigor, sujeitando o infrator aos processos e penalidades previstas, sem prejuízo das responsabilidades civil e penal cabíveis.
+ Art. 150. Essa norma técnica não exime o cumprimento das demais legislações pertinentes à matéria.
+ Art. 151. Este Decreto entra em vigor na data de sua publicação.
+ GABINETE DO PREFEITO DO MUNICÍPIO DE NOVO HAMBURGO, aos 11 (onze) dias do mês de junho do ano de 2025.
+GUSTAVO DIOGO FINCK
+Prefeito
+ Registre-se e Publique-se
+ANDREA SCHNEIDER PASCOAL
+Secretária Municipal de Gestão, Governança e Desburocratização

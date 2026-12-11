@@ -1,0 +1,475 @@
+DECRETO MUNICIPAL Nº 11.932, DE 11/06/2025 DEFINE AS NORMAS HIGIÊNICO-SANITÁRIAS E TECNOLÓGICAS PARA OS MICROABATEDOUROS FRIGORÍFICOS. 
+ O PREFEITO MUNICIPAL DE NOVO HAMBURGO, no uso das atribuições que lhe confere os incisos IV e VI do art. 59, da Lei Orgânica Municipal ,
+CONSIDERANDO a Lei Federal nº 1.283 , de 18 de dezembro de 1950 e a Lei Federal nº 7.889 , de 23 de novembro de 1989, que dispõem sobre inspeção sanitária e industrial dos produtos de origem animal, e o Decreto Federal nº 9.013 , de 29 de março de 2017, que regulamenta as citadas leis;
+CONSIDERANDO a Lei Municipal Complementar nº 3.202 de 19 de agosto de 2019, que reestrutura o Serviço de Inspeção Municipal SIM, e os procedimentos de inspeção e fiscalização sanitária dos produtos de origem animal produzidos, beneficiados e industrializados e em trânsito no Município de Novo Hamburgo, e o Decreto nº 11.816 , de 02 abril de 2025 que a regulamenta, e estabelece os Procedimentos de Inspeção e Fiscalização Sanitária dos Produtos de Origem Animal Produzidos, Beneficiados, Industrializados e em Trânsito no Município de Novo Hamburgo,
+DECRETA:
+ CAPÍTULO I - DAS DISPOSIÇÕES PRELIMINARES
+Art. 1º Este Decreto aprova as normas higiênico-sanitárias e tecnológicas para os microabatedouros frigoríficos.
+ Art. 2º Para efeitos do presente Decreto, entende-se por:
+ I - Microabatedouro frigorífico: o estabelecimento de até 250m² (duzentos e cinquenta metros quadrados) destinado ao abate dos animais produtores de carne, à recepção, à manipulação, ao acondicionamento, à rotulagem, à armazenagem e à expedição dos produtos oriundos do abate, dotado de instalações de frio industrial, que pode realizar também o recebimento, a manipulação, a industrialização, o acondicionamento, a rotulagem, a armazenagem e a expedição de outros produtos cárneos comestíveis, respeitadas as particularidades de cada espécie, inclusive quanto à higienização das instalações e equipamentos;
+ II - Abate: processo intencional que provoque a morte de um animal, no âmbito de estabelecimentos regularizados pelos serviços oficiais de inspeção, cujos produtos são destinados ao consumo humano ou para outros fins comerciais;
+ III - Carcaça: entende-se por carcaça de bovino, ou bubalino, o animal abatido, sangrado, esfolado, eviscerado, desprovido de cabeça, patas, rabada, gordura perirrenal e inguinal, medula, glândula mamária na fêmea, ou verga, exceto suas raízes, e testículos no macho;
+ IV - Carne: são as massas musculares e os demais tecidos que as acompanham, incluída ou não a base óssea correspondente, procedentes das diferentes espécies animais, julgadas aptas para o consumo pela Inspeção Veterinária Oficial;
+ V - Carne temperada: produto cárneo obtido dos cortes ou de carnes das diferentes espécies animais, condimentado, com adição ou não de ingredientes;
+ VI - Congelamento rápido: processo de congelamento em que o produto ultrapassa rapidamente os limites de temperatura de cristalização máxima, e somente pode ser considerado concluído quando o produto atingir a temperatura de -18ºC (dezoito graus Celsius negativos);
+ VII - Contaminação: presença de substâncias ou agentes estranhos de origem biológica, química ou física, que se considere como nociva ou não para a saúde humana;
+ VIII - Contaminação cruzada: presença de qualquer substância, microorganismo, produto químico, alérgeno alimentar não adicionado intencionalmente ao alimento como consequência da produção, manipulação, processamento, preparação, tratamento, armazenamento, embalagem, transporte ou conservação de alimentos, ou como resultado da contaminação ambiental;
+ IX - Contenção: é a aplicação de meios físicos pelos quais se limita a movimentação do animal;
+ X - Embutidos: produtos cárneos elaborados com carne ou miúdos, curados ou não, condimentados, cozidos ou não, defumados e dessecados ou não, tendo como envoltório a tripa, a bexiga ou outra membrana animal, sendo permitido o emprego de envoltórios artificiais;
+ XI - Envoltórios naturais: tripas, bexigas, esôfagos, peritônio, etc.;
+ XII - Equipamentos: tudo que diz respeito ao maquinário, equipamentos e utensílios utilizados no processamento;
+ XIII - Espécies de açougue: bovídeos, bovinos, búfalos, equídeos, suídeos, ovinos, caprinos, lagomorfos e aves domésticas, bem como os animais silvestres criados em cativeiro, abatidos em estabelecimentos sob inspeção veterinária;
+ XIV - Estabelecimento: é a instalação industrial que compreende o local e a área que o circunda, na qual sejam abatidos ou industrializados animais produtores de carnes e/ou onde sejam obtidos, recebidos, manipulados, beneficiados, industrializados, fracionados, conservados, armazenados, acondicionados, embalados, rotulados ou expedidos, com finalidade industrial ou comercial, a carne e seus derivados, o pescado e seus derivados, os ovos e seus derivados, o leite e seus derivados ou os produtos de abelhas e seus derivados;
+ XV - Fatiamento: ato de cortar, dividir ou reduzir a fatias;
+ XVI - Fracionamento de alimento: operação pela qual o alimento é fracionado sem modificar sua composição original e acondicionado para atender a sua distribuição e comercialização;
+ XVII - Higienização: procedimento que consiste na execução de duas etapas distintas, limpeza e sanitização;
+ XVIII - Insensibilização: é o processo ou procedimento aplicado intencionalmente ao animal para promover um estado de inconsciência e insensibilidade, podendo ou não provocar morte instantânea;
+ XIX - Instalações: tudo o que diz respeito à construção civil, das dependências de recebimento, laboratório, guarda, classificação, câmaras frigoríficas ou similares, salas de manipulação/beneficiamento, acondicionamento e expedição, setor administrativo, salas anexas, sistema de tratamento de água, esgoto, geração de vapor, sanitários, vestiário, etc.;
+ XX - Limpeza: é a operação que promove a remoção física de resíduos orgânicos, inorgânicos ou de outro material indesejável das superficies das instalações, tais como terra, poeira, gordura e outras sujidades, das instalações, equipamentos e dos utensílios;
+ XXI - Manipulação de alimentos: são as operações que se efetuam sobre a matéria-prima até a obtenção do produto final, subprodutos e resíduos de valor econômico acabado em qualquer etapa do seu processamento, armazenamento e transporte;
+ XXII - Manipuladores: qualquer colaborador do estabelecimento que entre em contato direto ou indireto com matérias-primas, insumos e/ou produtos acabados;
+ XXIII - Matéria-prima: toda substância que para ser utilizada como alimento necessita sofrer tratamento e/ou transformação de natureza física, química ou biológica;
+ XXIV - Miúdos: são os órgãos e as partes de animais de abate julgados aptos para o consumo humano pela Inspeção Veterinária Oficial:
+ a) ruminantes: encéfalo, língua, coração, fígado, rins, rúmen, retículo, omaso, rabo e mocotó;
+ b) suídeos: língua, figado, coração, encéfalo, estômago, rins, pés, orelhas, máscara e rabo;
+ c) aves: figado, coração e moela sem o revestimento interno;
+ XXV - Operações: tudo que diz respeito às diversas etapas dos trabalhos executados para a obtenção dos produtos e/ou seus subprodutos;
+ XXVI - Produto ou derivado: 0 produto ou a matéria-prima de origem animal;
+ XXVII - Produtos defumados: são os produtos cárneos que, após o processo de cura, são submetidos à defumação, para lhes dar cheiro e sabor característicos, além de um maior prazo de vida comercial por desidratação parcial;
+ XXVIII - Resíduos: materiais a serem descartados, oriundos da área de preparação e das demais áreas do estabelecimento;
+ XXIX - Sanitizantes: substâncias ou preparações destinadas à higienização, desinfecção ou desinfestação domiciliar, em ambientes coletivos e/ou públicos, em lugares de uso comum e no tratamento de água;
+ XXX - Seção: local destinado à realização de determinada atividade industrial, podendo constituir-se em uma sala, espaço, setor;
+ XXXI - SIM-NH: Serviço de Inspeção Municipal de Novo Hamburgo.
+ CAPÍTULO II - DAS DISPOSIÇÕES GERAIS
+Seção I - Das Considerações Iniciais
+ Art. 3º O microabatedouro frigorífico pode abater até 3 (três) bovinos, ou 1 (um) bovino e 4 (quatro) suínos/ovinos, ou 6 (seis) suínos/ovinos por dia, sendo que o abate do animal seguinte só pode ocorrer após o término das operações do animal anterior.
+ Art. 4º Todo produto de origem animal industrializado no estabelecimento deve ter registro prévio no SIM-NH, devendo respeitar os processos tecnológicos, a legislação específica e o Regulamento Técnico de Identidade e Qualidade (RTIQ) do produto, quando houver, sendo permitida a fabricação de produtos que não tenham RTIQ, desde que seu processo de fabricação e sua composição sejam aprovados pelo SIM-NH.
+ Art. 5º Todos os produtos processados no estabelecimento que estiverem acabados e prontos para venda devem ser, obrigatoriamente, embalados e rotulados com rótulo registrado pelo SIM-NH e com a data de fabricação visível.
+ Art. 6º O prazo de validade dos produtos deve ser estabelecido pela empresa, de acordo com o previsto na legislação vigente, observando-se as variáveis dos processos de obtenção, embalagem e conservação.
+ Art. 7º A área de preparação dos alimentos deve ser higienizada antes, durante e imediatamente após o término do trabalho e tantas vezes quanto forem necessárias. 
+ Parágrafo único. Devem ser tomadas precauções para impedir a contaminação dos alimentos causada por produtos saneantes, pela suspensão de partículas e pela formação de aerossois, não podendo as substâncias odorizantes e ou desodorantes em quaisquer das suas formas ser utilizadas nas áreas de preparação e armazenamento dos alimentos.
+ Art. 8º Os produtos saneantes utilizados devem estar regularizados pelo Ministério da Saúde, sendo que a sua diluição, tempo de contato e modo de uso/aplicação devem obedecer às instruções recomendadas pelo fabricante. 
+ Parágrafo único. Os produtos saneantes devem ser identificados e guardados em local reservado para essa finalidade.
+ Art. 9º É proibida a entrada de embalagens secundárias em qualquer seção que ocorra manipulação de alimentos. 
+ Seção II - Das Instalações
+ Art. 10. A localização do estabelecimento deve observar o Plano Diretor do Município e o Código de Posturas, devendo ser licenciada pelo órgão administrativo competente do Município. 
+ Parágrafo único. A licença ambiental deve ser apresentada ao SIM-NH na ocasião do registro.
+ Art. 11. Os microabatedouros frigoríficos devem, conforme sua finalidade:
+ I - localizar-se em pontos distantes de fontes emissoras de mau cheiro e de potencial contaminação biológica, física e química;
+ II - localizar-se em terreno com área suficiente para a circulação e fluxo de veículos de transporte, compatível com a sua operação industrial;
+ III - dispor de área com dimensões suficientes para construção das instalações industriais e das demais dependências, delimitada externamente por barreira física, para evitar a entrada de animais e pessoas não autorizadas;
+ IV - dispor de área de pátio e vias de circulação pavimentadas, para evitar o depósito de poeira, de poça, ou de lama, com perfeita drenagem;
+ V - dispor de pavimentação que permita a lavagem e a higienização nas áreas de circulação de pessoas, recepção e expedição;
+ VI - dispor de área construída compatível com a capacidade do estabelecimento, produtos produzidos e equipamentos de modo que o fluxograma seja adequado à tecnologia utilizada na industrialização dos produtos, devendo-se considerar a posição solar e demais condições climáticas;
+ VII - dispor de pé-direito com altura que viabilize a disposição adequada dos equipamentos, trilhamento, facilite a troca de ar e a entrada de claridade, evitando condensação, e atenda às condições higiênico-sanitárias e tecnológicas específicas para suas finalidades;
+ VIII - organizar as dependências, de forma que as instalações e os equipamentos permitam o livre fluxo operacional, evitando-se a contaminação cruzada;
+ IX - dispor de janelas, portas e demais aberturas construídas e protegidas de forma a prevenir a entrada de vetores e pragas e evitar o acúmulo de sujidades;
+ X - dispor de barreira sanitária, para o acesso de colaboradores à área de beneficiamento e a outros locais, onde se fizer necessário; e
+ XI - dispor de suportes próprios e fixos para guarda de mangueiras nas seções industriais, quando aplicável.
+ Art. 12. As paredes que separam as salas de processamento das salas de produtos não comestíveis e demais áreas não relacionadas à produção, devem sempre ser inteiras, ou seja, fechadas até o forro, construídas em alvenaria ou outro material aprovado pelo SIM-NH, lisas, de cor clara e de fácil higienização, revestidas com material impermeável até a altura mínima de 2m (dois metros), ou totalmente, nos locais que o SIM-NH julgar necessário. 
+ Parágrafo único. Acima da altura de 2m (dois metros) as paredes poderão ser rebocadas e pintadas com tinta lavável e não descamável.
+ Art. 13. Fica recomendado o uso de cantoneiras para anular os cantos "vivos" de pilares e paredes.
+ Art. 14. Todas as aberturas para o exterior devem conter obrigatoriamente telas milimétricas à prova de insetos, facilmente removíveis para sua higienização.
+ Art. 15. As portas e janelas devem ser sempre de material impermeável, de fácil abertura, de modo a ficarem livres os corredores e passagens, não se tolerando madeira.
+ Art. 16. As portas devem ter altura e largura suficientes para possibilitar a circulação de pessoal, trânsito de equipamentos e carrinhos, quando existente. 
+ Parágrafo único. Todas as portas com comunicação para o exterior devem possuir dispositivos para permanecer sempre fechadas, evitando assim, a entrada de insetos.
+ Art. 17. As janelas devem ser construídas de forma a facilitar a limpeza e a ventilação, sugerindo-se peitoris chanfrados em ângulo para facilitar a limpeza. 
+ Parágrafo único. A janela deve ficar, preferencialmente, mais alta nas salas de manipulação, para facilitar a limpeza e a ventilação. 
+ Art. 18. Fica recomendado o uso de óculo com tampa articulada, entre as seções para evitar o trânsito de pessoas e o contrafluxo. 
+ Parágrafo único. Permite-se o uso de porta holandesa como óculo.
+ Art. 19. O teto deve ser de material impermeável, liso, resistente à umidade e vapores e de fácil higienização.
+ § 1º O forro, quando presente, também deve ser de material impermeável, liso e adequado em todas as dependências onde se realizem trabalhos de recebimento, manipulação e preparo de matérias-primas e produtos comestíveis, não sendo permitido o uso de madeira ou outro material de dificil higienização.
+ § 2º Pode ser dispensado o uso do forro, quando a estrutura do telhado for metálica e de boa conservação, ou em outros casos, com a autorização do SIM-NH.
+ Art. 20. As instalações necessitam de iluminação adequada para as atividades industriais, podendo ser luz natural e/ou artificial, que possibilitem a realização das tarefas e não comprometam a visualização das operações e das condições higiênicas do ambiente de trabalho.
+ § 1º A iluminação artificial, quando necessária, deverá ser com luz fria, protegida contra rompimentos, sendo dispensável quando forem utilizadas lâmpadas do tipo LED.
+ § 2º É proibida a utilização de luz colorida que mascare ou produza falsa impressão quanto à coloração dos produtos ou que dificulte a visualização de sujidades.
+ Art. 21. Deve-se utilizar sistema de ventilação natural ou artificial, que possibilite conforto térmico dos colaboradores e evite a introdução de risco às condições higiênico sanitárias do ambiente, devendo a ventilação ser suficiente em todas as dependências, respeitadas as peculiaridades de ordem tecnológica cabíveis.
+ § 1º Quando a ventilação natural não for suficiente para evitar condensações, desconforto térmico ou contaminações, devem ser instalados exaustores providos de telas milimétricas ou se a tecnologia do produto exigir, sistema para climatização do ambiente.
+ § 2º É proibida a instalação de ventiladores nas áreas de processamento.
+ Art. 22. O estabelecimento deve dispor de rede de abastecimento de água para atender suficientemente às necessidades do trabalho industrial e as dependências sanitárias e, quando for o caso, de instalações para o tratamento de água.
+ § 1º Toda água utilizada deve ser clorada. 
+ § 2º Quando o estabelecimento se utilizar de água de superfícies, tais como vertentes, açudes, lagos, córregos, rios, poços rasos, entre outros para seu abastecimento, deve possuir estação de tratamento hidráulico, onde a água deve passar, obrigatoriamente, por floculação, decantação, filtração e cloração.
+ § 3º Quando a água for proveniente de poços artesianos, deve possuir clorador, preferencialmente automático, sempre instalado antes da entrada da água no reservatório.
+ § 4º Os estabelecimentos devem dispor de reservatórios de água, sendo que estes devem permanecer sempre fechados para evitar a sua contaminação, além de impedir uma maior volatilização do cloro.
+ § 5º Os reservatórios de água deverão ser higienizados na frequência exigida pela legislação vigente e sempre que for necessário.
+ § 6º O controle do teor de cloro deve ser sempre realizado imediatamente antes do início das atividades do estabelecimento.
+ Art. 23. O piso deve ser de cor clara, de material resistente ao impacto e a ação de ácidos e álcalis, impermeável, de fácil higienização e antiderrapante, com declive em direção às canaletas e ralos para uma perfeita drenagem de água residual, para os efluentes sanitários e industriais. 
+ Parágrafo único. Nos estabelecimentos que adotarem canaletas no piso para o escoamento das águas residuais, estas devem ser preferencialmente côncavas e cobertas com grades ou chapas metálicas perfuradas, não se permitindo pranchões de madeira.
+ Art. 24. A rede de esgotos em todas as dependências deve ter dispositivos adequados, que evite refluxo de odores e água servida e a entrada de roedores e outros insetos e animais, devendo ser ligado a tubos coletores e estes ao sistema geral de escoamento, dotado de canalização e instalações para retenção de gorduras, resíduos e corpos flutuantes, bem como de dispositivos de depuração artificial. 
+ Parágrafo único. o diâmetro dos condutores deve ser estabelecido em função da superficie da sala, devendo os coletores estarem localizados em pontos convenientes, de modo a dar vazão, não sendo permitido, sob hipótese alguma, o retorno das águas servidas.
+ Art. 25. O estabelecimento deve dispor de sistema adequado de tratamento de resíduos e efluentes, compatível com a solução escolhida para destinação final, aprovado pelo
+órgão ambiental do Município.
+ Art. 26. Sugere-se a seguinte convenção de cores para tubulações:
+ I - Vermelha ........ incêndio;
+ II - Preta ........ esgoto;
+ III - Verde ........ água potável;
+ IV - Marrom ........ água hiperclorada;
+ V - Amarela ........ amônia;
+ VI - Branca ........ vapor;
+ VII - Cinza ........ força;
+ VIII - Azul ........ ar comprimido.
+ Art. 27. A barreira sanitária deve:
+ I - estar localizada em todos os acessos para a área limpa da indústria;
+ II - ser coberta;
+ III - dispor de lavador de botas com água corrente, escova e sabão líquido;
+ IV - dispor de pia com torneira com fechamento sem contato manual;
+ V - dispor de sabão líquido inodoro e neutro;
+ VI - dispor de toalhas descartáveis de papel não reciclado ou dispositivo automático de secagem de mãos;
+ VII - dispor de cestas coletoras de papel com tampa acionada sem contato manual;
+ VIII - dispor preferencialmente de substância sanitizante.
+ Seção III - Dos Equipamentos e Utensílios
+ Art. 28. Devem ser utilizados equipamentos e utensílios resistentes à corrosão, de fácil higienização e atóxicos, e que não transmitam odores e sabores aos produtos, que evitem o acúmulo de resíduos, e que sejam instalados de forma a permitir a perfeita higienização, sendo vedado o uso de madeira e recipiente de alvenaria.
+ § 1º o material empregado nos equipamentos, tubulações, utensílios e recipientes deve ser atóxico, impermeável e de fácil higienização, preferencialmente de aço inoxidável ou outros materiais aceitos pelo SIM-NH.
+ § 2º o uso de equipamentos de material plástico atóxico fica condicionado à comprovação, pelo fabricante, de sua inocuidade, mediante apresentação de certificado de análise emitido pelo órgão competente.
+Art. 29. A localização dos equipamentos deve obedecer a um fluxograma operacional racionalizado que evite contaminação cruzada, facilitando os trabalhos de inspeção e de higienização, recomendando-se um afastamento entre si e em relação às paredes, colunas e divisórias.
+ Art. 30. É proibido modificar as características dos equipamentos sem autorização prévia do SIM-NH, bem como utilizá-los acima de sua capacidade operacional.
+ Art. 31. Não é permitido o uso de qualquer tipo de tecido ou toalha de papel reciclado nas áreas de recepção, manipulação e armazenamento de produtos comestíveis.
+ Art. 32. Os equipamentos e utensílios devem apresentar perfeito acabamento, sugerindo-se que suas superfícies sejam lisas e planas, sem cantos vivos, frestas, juntas, poros e soldas salientes, devendo apresentar resistência frente às repetidas operações de limpeza e desinfecção. 
+ Parágrafo único. Os equipamentos e utensílios devem ser desmontados com facilidade para a realização de adequada higienização.
+ Art. 33. Se o estabelecimento utilizar bombonas e outros recipientes para depositar subprodutos não-comestíveis ou resíduos, estes devem permanecer devidamente tampados, integros, limpos, de fácil higienização e transporte, serem de uso exclusivo, devidamente identificados e em número e capacidade suficientes para conter os resíduos. 
+ Parágrafo único. Os resíduos devem ser retirados das áreas de trabalho quantas vezes forem necessárias de forma a impedir a contaminação.
+ Art. 34. Os utensílios utilizados na higienização de instalações devem ser distintos daqueles usados para higienização das partes dos equipamentos e utensílios que entrem em contato com o alimento. 
+ Art. 35. Os carrinhos para produtos comestíveis, quando houver, devem ser construídos em material inoxidável ou plástico adequado, sendo que os carrinhos para produtos não comestíveis podem ser construídos em outros materiais impermeáveis e pintados na cor vermelha com a inscrição "NÃO COMESTÍVEIS".
+ Art. 36. Os chutes destinados aos produtos comestíveis devem ser de material inoxidável. 
+ Parágrafo único. Os chutes para produtos não comestíveis podem ser construídos em chapa galvanizada e devem ser identificados por pintura externa de cor vermelha, possuindo as mesmas características de janelas ou tampas ajustáveis, assim como nos destinados a produtos comestíveis.
+ Art. 37. Todas as mesas devem ser de aço inoxidável ou de material impermeável aprovado pelo SIM-NH, de superficie lisa, de fácil higienização e sem cantos angulares para os trabalhos de manipulação e preparo de matérias-primas e produtos comestíveis, podendo ter sua estrutura de sustentação de ferro galvanizado ou outro material impermeável.
+ Art. 38. Todas as salas nas quais se manipulam produtos de origem animal devem dispor de lavatórios de mãos com torneiras com acionamento não manual, providos de sabão líquido neutro e inodoro e toalhas descartáveis de papel não reciclado, ou dispositivo automático de secagem de mãos, devendo, se forem utilizadas toalhas de papel, ter recipientes coletores, com tampa acionada a pedal. 
+ Parágrafo único. Quando o SIM-NH julgar necessário, devem ser instalados higienizadores de mãos para álcool gel ou outro antisséptico autorizado pelo órgão de saúde competente.
+ Art. 39. O estabelecimento deve dispor de equipamentos e instrumentos de controle de processo de fabricação, necessários para o controle técnico e sanitário da produção, calibrados e aferidos.
+ Seção IV - Das Instalações de Frio para Estocagem de Matéria-Prima e Produtos Prontos
+ Art. 40. O estabelecimento deve possuir instalações de frio com sistema compatível com a capacidade de produção.
+ Art. 41. As câmaras frias devem ser construídas em alvenaria, com paredes lisas e de fácil higienização ou totalmente construídas de painel termoisolante com tratamento anticorrosivo, sendo que o piso deve ser de concreto ou outro material de alta resistência, liso, impermeável e de fácil higienização e com declive em direção a porta, de forma a facilitar o escoamento dos resíduos, sem ralos no seu interior.
+ § 1º A câmara fria deve ter altura suficiente para as carcaças penduradas manterem distância mínima de 50 cm (cinquenta centímetros) do piso.
+ § 2º No caso de estabelecimentos já construídos, esta deve possuir altura adequada à manipulação higiênica das carcaças, não sendo permitido o depósito de meias carcaças em contato com o piso.
+ § 3º As portas devem ser sempre metálicas ou de material plástico resistente a impactos e a mudanças bruscas de temperatura e devem ter, preferencialmente, largura mínima de 1,20 m (um metro e vinte centímetros), não se tolerando portas e marcos de madeira.
+ § 4º Deve ser mantida distância mínima entre as carcaças de modo que elas não fiquem encostadas, sendo permitido 5 (cinco) meias carcaças de bovinos para cada 2 (dois) metros lineares de trilho e 4 (quatro) meias carcaças de suínos/ovinos em gancho isolado ou 6 (seis) meias carcaças em balancins por metro linear de trilho.
+ Art. 42. É permitida no interior da câmara fria, o uso de prateleiras metálicas e estrados metálicos ou de plástico, não sendo permitido, sob hipótese alguma, o uso de madeira de qualquer tipo ou de equipamentos oxidados ou com descamação de pintura.
+ Art. 43. De acordo com a capacidade da câmara fria, permite-se, mediante aprovação prévia do SIM-NH, o uso da mesma câmara para matérias-primas e estocagem de produtos prontos, desde que não haja interferência de qualquer natureza que possa prejudicar a identidade e a inocuidade dos produtos, devendo, nesses casos, ser delimitadas as áreas para os respectivos fins, e claramente identificadas.
+ Art. 44. Os equipamentos de frio devem ser mantidos conservados e higienizados, ser adequados quanto ao volume armazenado e dispor de termômetro de leitura externa para O monitoramento de sua temperatura. 
+ Parágrafo único. É proibido desligar os equipamentos de frio durante o armazenamento de produtos ou ingredientes.
+ Art. 45. Pode ser admitida a utilização de equipamentos de frio de uso doméstico como câmara fria, mediante autorização do SIM-NH, desde que estes sejam utilizados exclusivamente para o SIM-NH, atendam a temperatura mínima exigida pela legislação vigente e possuam sistema de controle de temperatura externo.
+ Art. 46. O armazenamento de matérias-prima deve obedecer às condições:
+ § 1º Produtos resfriados e produtos congelados exigem câmaras frias distintas.
+ § 2º Devem ser armazenados com afastamento que permita a circulação de frio e sem contato direto com o piso.
+ § 3º O uso da mesma câmara para matérias-primas e estocagem de produtos prontos deve obedecer ao disposto no art. 43.
+ Art. 47. A câmara fria de produtos prontos, quando existente, deve ser, preferencialmente, contígua à expedição e à seção de processamento e deve obedecer às condições:
+ § 1º A temperatura da câmara deve manter o produto armazenado na temperatura indicada na rotulagem.
+ § 2º Devem ser armazenados adequadamente embalados, rotulados e com afastamento das paredes e do teto que permita a circulação de frio e sem contato direto com o piso.
+ Art. 48. Todos os locais refrigerados deverão estar providos de termômetro, para assegurar a uniformidade da temperatura na conservação das matérias-primas e dos produtos e durante os processos industriais. 
+ Parágrafo único. É proibido utilizar termômetros de haste de vidro para aferição de temperatura em qualquer etapa do processo produtivo e durante o transporte.
+ Seção V - Das Instalações para Produção de Água Quente ou Geração de Vapor
+ Art. 49. É obrigatória a instalação de sistema produtor de água quente ou vapor em quantidade suficiente para os trabalhos, sendo também obrigatório que a água aquecida chegue a todos os seus pontos de utilização com temperatura mínima de 85ºC (oitenta e cinco graus Celsius) e com o controle da temperatura da água quente realizado com termômetro próprio para O sistema. 
+ Parágrafo único. Para bovinos, toma-se como referência a proporção de 100 (cem) litros de água quente por animal abatido.
+ CAPÍTULO III - DAS PARTICULARIDADES DAS INSTALAÇÕES, EQUIPAMENTOS E UTENSÍLIOS PARA ABATE
+Seção I - Dos Currais de Espera
+ Art. 50. Os currais, pocilgas, apriscos e outras dependências que por sua natureza produzam mau cheiro devem estar localizados de maneira que os ventos predominantes e a situação topográfica do terreno não levem em direção ao estabelecimento poeiras ou emanações, sendo necessária uma distância mínima de 10 m (dez metros), podendo ser redefinida pelo técnico do SIM-NH no momento da inspeção do local, não sendo permitido que os currais fiquem encostados às dependências onde se elaboram produtos comestíveis.
+ Art. 51. O estabelecimento deve possuir no mínimo 2 (dois) currais/pocilgas, para facilitar a separação dos lotes e evitar o excesso de movimentação dos animais no mesmo curral. 
+ Parágrafo único. Em caso de abate de mais de uma espécie no mesmo dia, os bovinos não podem ficar no mesmo curral dos suínos ou ovinos.
+ Art. 52. O estabelecimento deve possuir curral para sequestro e observação dos animais doentes ou lesionados, que deverá, preferencialmente, ser exclusivo para esta finalidade. 
+ Parágrafo único. No caso do estabelecimento não possuir curral de sequestro, um dos currais de abate pode ser usado com dupla finalidade, desde que, após a retirada de animais doentes e antes da colocação de animais para o abate normal seja este adequadamente desinfetado com desinfetantes comprovadamente eficazes.
+ Art. 53. A área dos currais não pode ser inferior à capacidade máxima de abate diário do estabelecimento, sendo que a área mínima nos currais deve atender ao seguinte:
+ § 1º Para alojamento de bovinos, a área mínima deve ser de 2,5m² (dois vírgula cinco metros quadrados) por animal.
+ § 2º Para o alojamento de ovinos os apriscos devem ser cobertos, devendo possuir área mínima de 1,75 m² (um vírgula setenta e cinco metro quadrado) por animal.
+ § 3º Para o alojamento de suínos as pocilgas devem ser cobertas e possuir área mínima de 0,60m² (zero vírgula sessenta metro quadrado) por animal de até 100 kg (cem quilos), ou 1m² (um metro quadrado) por animal de mais de 100 kg (cem quilos).
+ Art. 54. Todos os currais devem possuir bebedouros tipo cocho individualizados, construídos em alvenaria, concreto armado ou outro material adequado, devendo ser impermeabilizados e isentos de cantos vivos ou saliências vulnerantes e de fácil higienização.
+ § 1º Os currais devem ter provimento constante de água potável e mantida limpa.
+ § 2º Nos bebedouros, preferencialmente devem ser usadas boias de nível constante.
+ § 3º As dimensões do bebedouro devem proporcionar que 20% (vinte por cento) dos animais bebam simultaneamente, sendo usado como parâmetro, a medida de 60 cm (sessenta centímetros) por animal.
+ Art. 55. Os currais devem possuir água em abundância para sua limpeza, ficando dispensada a necessidade de instalação de equipamento de pressurização nos estabelecimentos de pequeno porte.
+ Art. 56. Os currais devem ser providos de iluminação artificial e/ou natural suficientes para a inspeção ante-mortem. 
+ Parágrafo único. Se não houver iluminação artificial suficiente, ficam impedidos os procedimentos de inspeção ante-mortem nos horários nos quais não haja luz do dia suficiente para a sua realização e, consequentemente, as demais operações.
+ Art. 57. Os currais devem ter como anexos, no mínimo:
+ I - desembarcadouro;
+ II - local apropriado para lavagem ou outra medida de higienização dos veículos destinados ao transporte de animais;
+ III - corredor/seringa de acesso à sala de abate; e
+ IV - banheiro de aspersão para o banho dos animais antes do abate.
+ Subseção I - Do Desembarcadouro
+ Art. 58. Os desembarcadouros devem possuir:
+ I - cercas metálicas, de alvenaria ou madeira, com altura mínima de 2 m (dois metros);
+ II - piso pavimentado com material impermeável e de fácil higienização e desinfecção, superficie plana, integra, sem fendas, rachaduras ou buracos que possam provocar acidentes nos animais, possuindo antiderrapantes no raio das porteiras; e
+ III - a rampa para desembarque deve respeitar ângulo de inclinação que garanta o conforto e a segurança dos animais, evitando estresse e lesões, sendo de, no máximo de 25º (vinte e cinco graus). 
+ Parágrafo único. Todos os profissionais envolvidos no embarque e desembarque dos animais devem ser capacitados e têm a responsabilidade de respeitar as recomendações técnicas vigentes, visando reduzir a incidência de ferimentos e minimizar o sofrimento dos animais.
+ Subseção II - Das Instalações para Lavagem e Desinfecção do Veículo Transportador de Animais
+ Art. 59. As instalações para lavagem e desinfecção do veículo transportador de animais devem estar localizadas o mais próximo possível do desembarcadouro, ter piso impermeável, possuir água com pressão suficiente para lavagem adequada dos veículos para posterior desinfecção através de aspersor adequado, sendo o resíduo destinado à esterqueira. 
+ Parágrafo único. É tolerada a lavagem do veículo dentro do curral desde que respeitada a sua capacidade e haja condições para tal operação.
+ Subseção III - Do Acesso à Sala de Abate
+ Art. 60. O corredor ou seringa que conduz até a área de abate deve ser de alvenaria, com paredes revestidas com cimento liso, sem apresentar bordas ou extremidades salientes, contundentes ou que possa ferir os animais, piso de concreto ou de paralelepípedos rejuntados com cimento.
+ Subseção IV - Do Banho de Aspersão
+ Art. 61. Antes de chegar à sala de abate, os animais devem passar por banho de aspersão com água suficiente ou processo equivalente para promover a limpeza e a remoção de sujidades, respeitadas as particularidades de cada espécie.
+ Art. 62. O banho de aspersão deve estar localizado na seringa imediatamente anterior ao box de insensibilização.
+ Art. 63. Os animais, antes da insensibilização devem ser lavados pelo tempo mínimo de 3 (três) minutos sobre piso impermeável com água potável sob pressão de forma que os jatos atinjam todas as partes do animal com uma pressão adequada.
+ Parágrafo único. Não é tolerado uso de banheiro de imersão ou simples uso do pedilúvio.
+ Seção II - Do Box de Insensibilização
+ Art. 64. Os animais devem ser contidos em equipamento com dimensões próprias para a espécie que será abatida, com cobertura adequada, sendo vedado:
+ I - a contenção de animais através de uso de cordas, choque elétrico ou equipamento eletromagnético;
+ II - o uso de madeira no box de insensibilização; e
+ III - box de insensibilização situado dentro da sala de abate.
+ Art. 65. Os boxes para insensibilização de bovinos devem ser individuais, de construção em concreto armado de superficie lisa e com as partes móveis metálicas, ou totalmente metálico. 
+ Parágrafo único. Os boxes devem ter as seguintes dimensões: 
+ I - comprimento total: de 2,40m (dois metros e quarenta centímetros) a 2,70m (dois metros e setenta centímetros);
+ II - largura interna: de 0,80m (oitenta centimetros) a no máximo 0,95m (noventa e cinco centímetros);
+ III - altura total: 3,40m (três metros e quarenta centímetros).
+ Art. 66. O atordoamento deve ser efetuado sempre por concussão cerebral, empregando-se pistola de dardo cativo ou pneumática, eletrochoque para suínos, ou outro método aprovado pela legislação vigente, sendo proibido o uso de choupa ou picada no bulbo. 
+ Parágrafo único. Será facultativa a insensibilização dos bovinos e bubalinos apenas para atender preceitos religiosos (jugulação cruenta), desde que as carcaças se destinem ao consumo dos povos que por doutrina religiosa exigem este tipo de sacrificio.
+ Art. 67. O animal somente deve ser conduzido ao box de atordoamento quando todos os operadores e equipamentos estiverem prontos para o serviço.
+ Art. 68. O intervalo de insensibilização apropriado deve ser calculado de acordo com o método de insensibilização predominante e as situações de abate.
+ Seção III - Da Sala de Abate
+ Art. 69. A sala de abate deve ser separada de todas as demais seções por paredes inteiras, com área suficiente para a sustentação dos equipamentos e utensílios necessários aos trabalhos de sangria, esfola, evisceração, inspeção de carcaças e vísceras, toalete, lavagem de carcaças e classificação, além de área disponível para circulação de carrinhos e pessoas.
+ Art. 70. As pessoas que exercem operações na área suja não podem exercer operações na área limpa.
+ Art. 71. As pessoas que exercem operações na área externa não poderão exercer operações na área interna antes de passarem por processos de higienização e troca de vestimentas.
+ Art. 72. As operações após a sangria devem ser realizadas na trilhagem aérea, exceto a depilação dos suínos. 
+ Parágrafo único. Sob autorização do SIM-NH, pode ser admitido que as operações de sangria, esfola e/ou depilação e evisceração sejam realizadas em ponto fixo.
+ Art. 73. Para estabelecimentos de abate de bovinos ou abate misto, a trilhagem deve ter altura mínima de 5 m (cinco metros) no ponto de sangria e esfola, de maneira a assegurar, no mínimo, uma distância de 0,75m (setenta e cinco centímetros) da extremidade inferior do animal (focinho) ao piso, tendo na parte mais baixa a altura mínima de 4m (quatro metros).
+ § 1º Para abate de suínos ou abate misto de suínos e ovinos/caprinos, deve ter altura mínima de 4m (quatro metros) da sangria até o chuveiro de carcaças e após este no mínimo 3m (três metros) até a câmara de resfriamento.
+ § 2º Quando o matadouro for construído especificamente para ovinos/caprinos, terá altura mínima de 2,5 m (dois metros e cinquenta centímetros) da sangria até a câmara de resfriamento.
+ Art. 74. Os trilhos devem manter um afastamento adequado das paredes e das colunas, e todo o equipamento situado no trajeto da trilhagem deve dispor-se de tal forma que as carcaças não possam tocá-lo.
+ Art. 75. Para o manejo das chaves de trilhagem e comando de guinchos de descida e elevação de carcaças, é proibido o uso de cordas, devendo ser utilizado material específico para este fim.
+ Subseção I - Da Área de Vômito
+ Art. 76. A área de vômito deve localizar-se ao lado do box de atordoamento e deve ser destinado à recepção dos animais insensibilizados que daí serão imediatamente alçados e destinados à sangria.
+ Art. 77. A área de vômito deve ter largura mínima de 1,50m (um metro e cinquenta centímetros) e comprimento (distância entre a tampa do box de atordoamento e a canaleta de sangria) de no mínimo 1,50m (um metro e cinquenta centímetros), para que os trabalhos nesta área não fiquem prejudicados.
+ .
+ Subseção II - Da Sangria
+ Art. 78. A sangria deve ser a mais completa possível e realizada com o animal suspenso pelos membros posteriores ou com o emprego de outro método aprovado pelo SIM-NH, sendo realizada imediatamente após a insensibilização. 
+ Parágrafo único. Todos os animais devem estar inconscientes no momento da sangria e devem permanecer nesse estado até o momento da morte.
+ Art. 79. A operação de sangria consiste no corte dos grandes vasos dos animais e deve provocar um rápido, profuso e o mais completo possível escoamento do sangue, impedindo que o animal recupere a sensibilidade.
+ § 1º Para a realização da sangria em em bovinos deve-se fazer secção dos grandes vasos que emergem do coração (artérias carótidas e artérias vertebrais), localizados próximos às vértebras cervicais ou outro método aceito na legislação.
+ § 2º Nos suínos, a sangria consiste na secção dos grandes vasos do pescoço na entrada do peito.
+ § 3º Nos caprinos e ovinos, a sangria pode ser realizada por uma incisão feita no pescoço próximo à cabeça, garantindo que as artérias carótidas e as veias jugulares sejam cortadas.
+ Art. 80. O tempo de sangria deve ser longo o suficiente para permitir a morte dos animais, sendo que a morte deve ser confirmada antes do início do processamento da carcaça. 
+ Parágrafo único. Nenhuma manipulação pode ser iniciada antes que o sangue tenha escoado o máximo possível, respeitado o período mínimo de sangria previsto em legislação.
+ Art. 81. A canaleta de sangria deve ser construída em alvenaria, inteiramente impermeabilizada com reboco de cimento alisado ou outro material adequado, inclusive o aço inoxidável.
+ Subseção III - Da Escaldagem e Depilação de Suínos
+ Art. 82. No do abate de suínos, no caso de uso do método de depilação, deverá dispor de local adequado para tal operação. 
+ Parágrafo único. Caso seja feito apenas o coureamento, esta operação deve ser realizada em trilhagem aérea.
+ Art. 83. A depilação dos suínos deve ocorrer após o chuveiro pós-sangria.
+ § 1º No caso do uso de tanques de escaldagem, devem ser metálicos ou de outro material aprovado pelo SIM-NH, com renovação constante de água, através de "ladrão", controle da temperatura, que deverá estar entre 62ºC a 72ºC (sessenta e dois a setenta e dois graus Celsius), dependendo da pelagem do animal.
+ § 2º O tempo de escaldagem deve ser entre 2 (dois) e 5 (cinco) minutos.
+ § 3º O tanque terá dimensões mínimas para manter a carcaça submersa.
+ § 4º Não é permitida a simples derrubada dos suínos, diretamente do trilho no tanque.
+ § 5º A saída da depiladeira deve ser feita sobre mesa de canos, chapa de aço inoxidável ou ainda outro material aprovado pelo SIM-NH.
+ § 6º Pode ser permitido o uso de outros processos de escaldagem e depilação, desde que aprovado pelo SIM-NH.
+ Art. 84. A depilação pode ser mecânica ou manual, devendo ser feita sobre mesa de canos, chapa de aço inoxidável ou outro material aprovado pelo SIM-NH.
+ Art. 85. A operação de depilação deve ser seguida de toalete da depilagem com o suíno suspenso na trilhagem aérea, seguido da lavagem da carcaça para sua entrada na zona limpa.
+ Art. 86. O chamuscamento é permitido como complemento da depilação. 
+ Parágrafo único. É proibido o chamuscamento de suídeos sem escaldagem e depilação prévias.
+ Subseção IV - Das Plataformas
+ Art. 87. As plataformas, devem ser em número suficiente para realizar as operações de troca de patas, esfola, serra, evisceração, inspeção, toalete, carimbagem e lavagem das carcaças.
+ Art. 88. As plataformas devem ser sempre construídas em metal, de preferência ferro galvanizado, aço inoxidável, ou outro material aprovado pelo SIM-NH, sem pintura, fixas ou móveis, com proteção lateral, equipadas com lavatórios para mãos e esterilizadores, em número suficiente aos trabalhos e que atendam às exigências de ordem higiênico sanitárias 
+ Parágrafo único. O piso das plataformas deve ser antiderrapante, galvanizado, de alumínio ou outro material aprovado pelo SIM-NH, com a borda dianteira dobrada para cima, em ângulo arredondado, na altura mínima de 0,10m (dez centímetros), tendo como finalidade evitar o contato das botas dos operários com as carcaças e providas de escadas laterais, inclinadas e dotadas de corrimão.
+ Subseção V - Da Limpeza e da Inspeção das Cabeças
+ Art. 89. A lavagem da parte externa do conjunto cabeça-língua é indispensável, bem como à meticulosa limpeza de suas cavidades (boca, narinas, faringe e laringe), com a perfeita remoção de resíduos, a fim de apresentar-se o conjunto em condições satisfatórias para a inspeção e garantir a higiene das porções comestíveis.
+ Art. 90. O equipamento para a inspeção do conjunto cabeça-lingua compreende o lavadouro de cabeças e a mesa de inspeção.
+ § 1º A inspeção pode ser realizada com a cabeça presa à carcaça, sendo inspecionada no momento da inspeção da papada, antes da evisceração.
+ § 2º É tolerado o uso de bandejas de aço inoxidável, com dimensões mínimas de 0,60m X 0,80m (sessenta por oitenta centímetros), ajustáveis a uma armação metálica apropriada.
+ § 3º As mesas e bandejas devem ser obrigatoriamente lavadas e higienizadas, entre o exame de uma cabeça e o da seguinte.
+ Art. 91. A lavagem da cabeça de bovinos e ovinos é feita com o auxílio de uma mangueira em cuja extremidade ajusta-se um cano bifurcado, que se introduz nas narinas e na cabeça, tal dispositivo pode ser substituído por pistola própria apta à introdução nas narinas.
+ § 1º A lavagem deve ser feita com água abundante e sob forte pressão.
+ § 2º O esgoto deve ser dispor tubulação grossa a fim de evitar déficit de vazão.
+ § 3º Outros modelos de lavadouros de cabeças devem ser submetidos à aprovação do SIM-NH.
+ Subseção VI - Da Lavagem das Meias Carcaças
+ Art. 92. O estabelecimento deve dispor obrigatoriamente de pistola apropriada, com jato de água sob pressão para a adequada lavagem das meias-carcaças antes destas ingressarem às câmaras de resfriamento:
+ § 1º A temperatura da água para lavagem de carcaças deve ser de 38ºC (trinta e oito graus Celsius), preferencialmente.
+ § 2º Na falta de pistola apropriada poderá ser adaptado um bico metálico acoplado à extremidade da mangueira, desde que este apresente a mesma eficiência.
+ § 3º A lavagem das meias carcaças deve ser realizada em local próprio, com anteparo que evite o respingamento de água para outras áreas da sala de abate ou que atinja outros produtos.
+ Subseção VII - Das Mesas de Evisceração e Inspeção
+ Art. 93. O estabelecimento deve possuir duas mesas de evisceração, sendo uma para inspeção de vísceras vermelhas e outra para inspeção de vísceras brancas.
+ Parágrafo único. No caso de suínos, poderá ser utilizado 2 (duas) bandejas para cada suíno, sendo uma para vísceras brancas e a outra para vísceras vermelhas.
+ Art. 94. A mesa de vísceras vermelhas destina-se à recepção e à inspeção de coração, língua, pulmões, fígado e rins e deverá ter rebordo de no mínimo, 0,05m (cinco centímetros) de altura, orificio para drenagem das águas servidas e esgoto canalizado.
+ Art. 95. A mesa de vísceras brancas destina-se à recepção e à inspeção do conjunto constituído pelo trato digestivo (esôfago, estômago e intestinos) e pâncreas, bexiga,
+útero e baço.
+ § 1º Os úteros cheios devem ser removidos antes da retirada das demais vísceras, não podendo cair sobre a mesa de evisceração e inspeção, sendo encaminhados diretamente para a graxaria.
+ § 2º Não é permitida a abertura de úteros, nem a esfola de fetos na sala de abate.
+ Art. 96. Deve haver fonte de água fria nas mesas de inspeção que propiciem a lavagem das vísceras.
+ Seção IV - Da Bucharia, Triparia, Ossos, Patas e Peles
+ Art. 97. A seção de bucharia, triparia, ossos, patas e peles deve ser anexa à sala de abate e é para onde são conduzidos e esvaziados estômagos e intestinos previamente inspecionados.
+ Art. 98. A seção de bucharia, triparia, ossos, patas e peles terá somente área suja, não sendo, portanto, aproveitados os produtos desta seção como comestíveis.
+ Art. 99. As peles devem ser armazenadas até sua expedição ou seu salgamento, em depósitos mantidos sempre com as portas fechadas e com as janelas providas de telas à prova de insetos.
+ Seção V - Dos Produtos e Subprodutos Não-Comestíveis
+ Art. 100. As operações de processamento dos produtos e subprodutos não comestíveis e condenados devem ser terceirizadas por estabelecimento devidamente registrado no órgão competente, devendo haver um contrato entre as partes. 
+ Parágrafo único. Os produtos condenados devem ser previamente desnaturados.
+ Art. 101. A seção para armazenamento dos produtos e subprodutos não comestíveis e condenados deve ser afastada do prédio da indústria e possuir piso lavável, teto e tela contra insetos. 
+ Parágrafo único. Quando este afastamento não ocorrer, não deve haver comunicação com as demais seções, podendo apenas haver apenas a comunicação com a sala de abate através de chute ou óculo com tampa articulada.
+ Art. 102. O recipiente de coleta do sangue deve estar protegido contra insetos. 
+ Parágrafo único. A coleta do sangue, quando não for terceirizada, será sempre cozido, visto que jamais poderá ser lançado in natura nos efluentes da indústria.
+ Art. 103. Se o recolhimento dos produtos e subprodutos não comestíveis e condenados for diário, estes poderão ficar depositados na bucharia/triparia sujas.
+ CAPÍTULO IV - DAS PARTICULARIDADES DA INDUSTRIALIZAÇÃO DE PRODUTOS CÁRNEOS
+ Art. 104. Para estabelecimentos que industrializam produtos cárneos, o estabelecimento deve, além das dependências já solicitadas na presente norma técnica, possuir outras seções, de acordo com o processo tecnológico dos produtos a serem industrializados, respeitando as exigências legais, as exigências quanto à natureza das instalações e equipamentos, sempre mantendo fluxo contínuo de produção.
+ Seção I - Da Recepção de Matérias-Primas, Insumos e Embalagens
+ Art. 105. A recepção de outras matérias-primas deve ser obrigatoriamente coberta e localizada contígua à câmara fria, sala de desossa ou à sala de processamento, de maneira que essas matéria-primas não transitem pelo interior de nenhuma outra seção até chegar a uma das três dependências supra relacionadas, podendo ainda dispor de trilhagem aérea para o transporte de carcaças e carnes com osso. 
+ Parágrafo único. O armazenamento das matérias-primas deve respeitar a temperatura indicada em sua rotulagem: matérias-primas resfriadas devem ser mantidas resfriadas, enquanto que as matérias-primas congeladas devem ser mantidas congeladas.
+ Art. 106. Toda matéria-prima, para ser recebida, deve:
+ I - ser procedente de estabelecimento sob inspeção oficial e ter sua procedência comprovada por documento emitido pelo órgão competente;
+ II - estar identificada por meio de rótulo;
+ III - apresentar-se na temperatura indicada na rotulagem;
+ IV - apresentar-se com a embalagem intacta; e 
+ V - estar no prazo de validade. 
+ Parágrafo único. Os lotes das matérias-primas, dos ingredientes ou das embalagens reprovadas ou com prazos de validade vencidos, devem ser imediatamente devolvidos ao fornecedor e, na impossibilidade, devem ser devidamente identificados e armazenados separadamente, sendo que sua destinação final deve ser determinada pela empresa.
+ Art. 107. Os insumos, os ingredientes e as embalagens utilizados para preparação dos alimentos devem estar em conformidade com a legislação específica e:
+ I - em condições higiênico-sanitárias adequadas;
+ II - na temperatura indicada na rotulagem, se aplicável;
+ III - estar no prazo de validade; e
+ IV - com identificação de origem e/ou rotulados.
+ Art. 108. Antes de iniciar a preparação dos alimentos, deve-se proceder à adequada limpeza das embalagens primárias das matérias-primas e dos ingredientes, minimizando o risco de contaminação.
+ Art. 109. Quando as matérias-primas e os ingredientes não forem utilizados em sua totalidade, devem ser adequadamente acondicionados e identificados com, no mínimo, as seguintes informações: designação do produto, data de fracionamento e prazo de validade após a abertura ou retirada da embalagem original.
+ Seção II - Da Sala de Desossa
+ Art. 110. Na sala de desossa e/ou processamento, o pé-direito deve ter altura suficiente para as carcaças penduradas manterem distância mínima de 50 cm (cinquenta centímetros) do teto e do piso. 
+ Parágrafo único. No caso de estabelecimento já construído, este deve possuir altura adequada à manipulação higiênica das carcaças, não sendo permitido que as meias carcaças entrem em contato com o piso.
+ Art. 111. A sala de desossa, processamento e manipulação deve possuir as seguintes características: 
+ I - localizar-se contígua às câmaras frias, de maneira que as carcaças ao saírem das câmaras com destino à sala de desossa não transitem pelo interior de nenhuma outra seção, bem como manter proximidade com o túnel de congelamento, se existente e demais sessões, respeitando o fluxograma;
+ II - sistema de climatização que mantenha a temperatura da sala inferior a 16ºC
+(dezesseis graus Celsius) durante os trabalhos, sendo conveniente que as paredes e o teto possuam isolamento térmico, para facilitar a climatização da sala, podendo ser construídos totalmente com paineis isotérmicos, sendo proibido o uso de ventiladores; e
+ III - as portas devem possuir sistema de fechamento automático e serem mantidas sempre fechadas, a critério do SIM-NH, podem ser utilizados outros métodos. 
+ Parágrafo único. Nas agroindústrias de pequeno porte, a seção de desossa, processamento e manipulação podem estar localizadas na mesma sala, desde que previamente aprovado pelo SIM-NH.
+ Art. 112. As tábuas de corte, caixas e outros utensílios plásticos utilizados para os produtos comestíveis devem ser preferencialmente brancos, e, no caso de o estabelecimento optar pelo uso desses utensílios coloridos, deve ser utilizada uma cor para cada categoria de produto, devendo ser adequadamente limpos e higienizados, descartando-os quando estiverem muito desgastados, manchados, com incrustações, sendo proibido o uso de madeira.
+ Art. 113. As seções de desossa e manipulação devem dispor também de higienizadores de facas, chairas, ganchos, serras e outros utensílios, com temperatura mínima de
+85ºC (oitenta e cinco graus Celsius). 
+ Parágrafo único. A critério do SIM-NH, poderão ser aprovados outros métodos de higienização de utensílios.
+ Seção III - Do Processamento e Manipulação
+ Art. 114. A seção de processamento e manipulação deve ser contígua à sala de desossa ou à câmara fria de matéria-prima, devendo ser dimensionada de acordo com os equipamentos instalados em seu interior e com volume de produção/hora e produção/dia, além da diversificação de produtos processados.
+ Art. 115. A seção de processamento e manipulação deve dispor de todos os equipamentos mínimos necessários para a elaboração dos produtos cárneos fabricados pelo estabelecimento. 
+ Art. 116. Para que haja a manipulação de diferentes produtos, e/ou de diferentes espécies na mesma sala, esta deve ocorrer em momentos distintos, com a devida higienização entre as operações, sendo que essas operações devem seguir um cronograma previamente estabelecido pela agroindústria.
+ Art. 117. O gelo para utilização em alimentos deve ser fabricado a partir de água potável e mantido em condições higiênico-sanitárias, impedindo sua contaminação.
+ Seção IV - Da Preparação de Envoltórios Naturais
+ Art. 118. A preparação dos envoltórios naturais compreende a sua lavagem com água potável, a retirada do sal, sua seleção e sua desinfecção com produtos aprovados pelo órgão competente para tal finalidade.
+ Art. 119. A seção de preparação de envoltórios naturais serve como local para preparação dos envoltórios naturais, servindo também, para depósito de envoltórios, em recipientes tampados, desde que rigorosamente limpos interna e externamente.
+ § 1º Esta seção deve ter acesso independente, sem trânsito pelo interior das demais seções, devendo ter apenas um óculo de comunicação para a sala de processamento.
+ § 2º A sala deve dispor de tanques de aço inoxidável ou plástico, mesas de aço inoxidável, pias conforme as normas técnicas, entre outros.
+ Art. 120. A preparação dos envoltórios naturais pode ser feita na própria sala de processamento, quando autorizado pelo SIM-NH, em uma mesa e pia independentes. 
+ Parágrafo único. A preparação não pode ser executada simultaneamente a outro processamento.
+ Seção V - Da Preparação de Condimentos
+ Art. 121. Os condimentos e ingredientes devem estar adequadamente protegidos de poeira, umidade, insetos e roedores, devendo ficar sempre afastados do piso e paredes, sendo que todos os recipientes com condimentos devem estar claramente identificados.
+ Art. 122. A sala de preparação de condimentos deve ser contígua à sala de processamento ou manipulação de produtos, comunicando-se diretamente com esta através de porta holandesa ou óculo.
+ § 1º Se a sala possuir área suficiente, pode servir como depósito de condimentos e ingredientes, devendo, no entanto, ser o acesso independente da sala de processamento.
+ § 2º Os condimentos e ingredientes podem ser armazenados em local específico dentro da sala de processamento, em armário específico de material impermeável e de fácil higienização, desde que aprovado pelo SIM-NH.
+ § 3º Como equipamentos possuirá balanças, mesas, prateleiras, recipientes com tampa, bandejas ou caixas plásticas, entre outros.
+ Art. 123. Não é permitida a reutilização de embalagens.
+ Art. 124. Os ingredientes e insumos, tais como salmoura, farinha, entre outros, não podem ser reaproveitados.
+ Seção VI - Do Resfriamento de Massas
+ Art. 125. A seção de resfriamento das massas deve ser contígua à seção de processamento de produtos.
+ Art. 126. As massas podem ser armazenadas na câmara fria de matérias-primas quando houver espaço suficiente, em recipientes tampados, desde que em local separado e devidamente identificados com lote/data de produção, preferencialmente em prateleiras.
+ Art. 127. Pode, a critério do SIM-NH, ser admitida a utilização de equipamentos de frio de uso doméstico como câmara, desde que estes sejam utilizados exclusivamente para este fim, e que atendam a temperatura mínima exigida pela legislação vigente e possuam sistema de controle de temperatura externo com registros diários. 
+ Parágrafo único. A temperatura na seção de resfriamento das massas deve permanecer em torno de 0ºC (zero graus Celsius).
+ Seção VII - Do Cozimento
+ Art. 128. O estabelecimento que pretende fabricar produtos cozidos, tais como salames cozidos, morcela, presunto cozido e mortadela, deve ter sala específica para tal finalidade, devendo ser independente das demais seções, e ter portas com fechamento automático.
+ § 1º Deve possuir os equipamentos necessários para o processamento e sistema de exaustão adequado.
+ § 2º Fica permitido o cozimento através de fogo direto, desde que autorizado pelo SIM-NH.
+ Seção VIII - Da Fabricação de Banha
+ Art. 129. Para a fabricação de banha, o estabelecimento deve possuir as seguintes dependências:
+ I - seção para fusão e tratamento dos tecidos adiposos de suínos, sendo permitido o uso de processos contínuos, cozimento através de fogo direto ou outro processo aprovado pelo SIM-NH para a fusão à baixa temperatura; e
+ II - seção de tratamento, cristalização e embalagem: deve ser dimensionada de acordo com as operações e equipamentos empregados para o tratamento da banha após a fusão, lavagem, filtração, cristalização ou resfriamento e embalagem, devendo ser localizada contígua à sala de fusão, sendo que o tanque de cristalização deve ser de uso exclusivo para este fim e de material inoxidável. 
+ Parágrafo único. Será permitida a estocagem de produtos prontos e embalados na seção de tratamento, cristalização e embalagem, desde que o ambiente seja fresco e que haja área suficiente sem interferir nas operações.
+ Art. 130. A critério do SIM-NH, a seção de cozimento e a seção de banha poderão estar localizadas na mesma sala, desde que as operações sejam realizadas em momentos diferentes, sendo necessária completa higienização entre os processos.
+ Seção IX - Da Defumação
+ Art. 131. Quando se tratar de fabricação de produtos defumados, o defumador deve estar instalado de forma a não acarretar prejuízos à identidade e à inocuidade dos produtos nas demais áreas de processamento.
+ Art. 132. Para a fabricação de produtos cárneos defumados o estabelecimento deve possuir estufas ou fumeiros construídos para essa finalidade, devendo a defumação ser realizada com a queima de madeiras não resinosas, secas e duras.
+ § 1º Deve ser construído inteiramente em alvenaria, ou outro material autorizado pelo SIM-NH, não se permitindo pisos e portas em madeira, devendo possuir preferencialmente ante-fumeiro, que permita circulação indireta.
+ § 2º As aberturas para acesso da lenha e para a limpeza, devem estar localizadas na parte inferior e externamente à agroindústria.
+ § 3º No caso de uso de equipamentos e processos alternativos, ficará a autorização a critério do SIM-NH.
+ § 4º É permitida a defumação a quente ou a frio.
+ Art. 133. O defumador pode estar localizado em dependência separada do prédio industrial desde que o trajeto entre os dois seja pavimentado, as operações de carga e descarga dos produtos no ambiente de defumação ocorram em dependência fechada e os produtos sejam transportados em recipientes fechados. 
+ Parágrafo único. Nos casos de defumador em dependência separada, deve possuir, na entrada da antessala, barreira sanitária com bancada para apoio dos recipientes citados no caput, de forma a permitir que o colaborador realize a lavagem de botas e mãos antes de entrar na antessala do fumeiro, devendo possuir a mesma estrutura no retorno à área de processamento.
+ Seção X - Da Fabricação de Produtos Curados
+ Art. 134. O estabelecimento que pretende fabricar produtos curados, tais como como salames, copas, presunto cru defumado, entre outros, necessita de câmara de cura, onde os mesmos permanecerão dependurados em estaleiros a uma temperatura e umidade relativa do ar adequadas, pelo tempo necessário para sua completa cura, conforme a sua tecnologia de fabricação, descrito no Registro dos Produtos e Rótulos, aprovado e registrado no SIM-NH. 
+ Art. 135. A câmara de cura deve possuir controle de temperatura e umidade relativa do ar, podendo possuir sistema de climatização artificial. 
+ Parágrafo único. Quando não houver sistema de climatização artificial, a temperatura ambiente e a umidade relativa do ar devem ser controladas pela abertura e fechamento das portas e janelas, as quais terão, obrigatoriamente, telas milimétricas de proteção contra insetos.
+ Art. 136. Fica tolerado estaleiro de madeira na câmara de cura, desde que mantido em perfeitas condições de conservação, higiene, seco e sem pintura.
+ Art. 137. Os estabelecimentos que produzirem presuntos, apresuntados ou outros produtos curados que necessitam de frio no seu processo de cura deverão possuir câmara de resfriamento específica ou utilizar a câmara de resfriamento de massas quando esta dispor de espaço suficiente, desde que completamente separada dos recipientes com massas.
+ Seção XI - Do Fatiamento
+ Art. 138. O estabelecimento que executar fatiamento de produtos deve preferencialmente possuir sala específica para esta finalidade, isolada das demais seções e obrigatoriamente climatizada, com temperatura ambiente de 10ºC (dez graus Celsius), tolerando-se como máxima a temperatura de 15ºC (quinze graus Celsius).
+ Art. 139. O equipamento usado para o fatiamento deve ser de aço inoxidável e rigorosamente limpo, devendo as máquinas serem desmontadas, totalmente higienizadas e desinfetadas com produtos aprovados pelo órgão de saúde.
+ Art. 140. O equipamento de fatiar deve ser higienizado, com procedimentos descritos em planilha, sempre que se fizer necessário e:
+ I - imediatamente após o uso;
+ II - a cada 3 (três) horas durante os trabalhos;
+ III - quando permanecer em desuso por pelo menos 30 (trinta) minutos; e
+ IV - devem ser higienizadas sempre que houver troca do produto que será fatiado.
+ Art. 141. Os produtos fatiados devem receber a sua embalagem primária e rotulagem na seção de fatiamento, e posteriormente serem enviados à seção de embalagem secundária, se necessário.
+ Art. 142. Nos estabelecimentos que não possuírem sala específica, poderá o fatiamento ocorrer na sala de processamento, desde que seja em momento distinto das demais operações, devendo ser feito um cronograma de manipulação estabelecido pela agroindústria.
+ Art. 143. Após o fatiamento, os produtos devem ser conservados conforme temperatura estabelecida pelo fabricante e separados do depósito e da exposição de carnes in natura.
+ Art. 144. O uso de luvas de borracha, com os cuidados de higiene que este acessório requer, será de caráter obrigatório para os operários que trabalham na seção de fatiamento, sendo também recomendado o uso de máscaras.
+ Seção XII - Do Congelamento do Produto Final
+ Art. 145. O estabelecimento que fabricar produtos congelados deve possuir câmara fria ou equipamento que atinjam temperaturas não superiores a -18ºC (dezoito graus Celsius negativos) para efetuar o congelamento rápido.
+ § 1º A temperatura no centro dos produtos deve atingir temperatura inferior a -12ºC (doze graus Celsius negativos) em um período inferior a 24 (vinte e quatro) horas.
+ § 2º Os produtos a serem congelados devem ser dispostos em prateleiras ou de maneira que permita o espaçamento entre eles a fim de agilizar o processo.
+ § 3º O mesmo equipamento ou câmara fria não pode ser usada para congelamento rápido e estocagem.
+ § 4º Só devem ser transferidos dos túneis/freezers de congelamento para a câmara de estocagem os produtos que já tenham atingido -12ºC (doze graus Celsius negativos) no seu interior e/ou a temperatura específica para cada espécie.
+ Art. 146. Para estabelecimentos de pequeno porte é admitido o congelamento em equipamentos de frio de uso doméstico, desde que atenda ao disposto no art. 145.
+ Seção XIII - Da Embalagem Secundária
+ Art. 147. A seção de embalagem secundária, quando existente, deve ser anexa à seção de processamento, separada desta através de parede e serve para o acondicionamento secundário dos produtos que já receberam a sua embalagem primária na seção de processamento, fatiamento, etc.
+ Art. 148. A operação de embalagem secundária pode também ser realizada na seção de expedição quando esta for totalmente fechada e possuir espaços que permitam tal operação sem prejuízo das demais.
+ Seção XIV - Da Expedição
+ Art. 149. A expedição deve ter comunicação com a parte externa através de porta com fechamento automático e com tela milimétrica para evitar a entrada de insetos.
+ Art. 150. Pode ser permitida a estocagem de produto pronto na seção de expedição, desde que a temperatura indicada na sua rotulagem permita o seu armazenamento em temperatura ambiente, sendo que este ambiente deverá ser fresco, limpo e que tenha área suficiente, não interferindo nas operações da expedição.
+ Seção XV - Do Transporte dos Produtos
+ Art. 151. Os produtos acabados devem permanecer devidamente acondicionados conforme o tipo e tecnologia exigida para cada um e devem ser transportados em veículos adequados e quando cabível, devidamente registrados na Vigilância Sanitária.
+ Art. 152. Os produtos resfriados e/ou congelados podem ser transportados em veículo sem unidade frigorífica, desde que sejam acondicionados em recipiente isotérmico e que a temperatura de conservação indicada no rótulo do produto seja mantida em todo o percurso até o local de entrega.
+ Art. 153. No transporte de produtos, os recipientes isotérmicos e os veículos com unidade frigorífica devem ser equipados com aparelhos para mensuração de temperatura, sendo obrigatório o monitoramento e o registro das temperaturas entre a expedição na agroindústria e o local da entrega.
+ CAPÍTULO V - DOS ANEXOS
+Seção I - Dos Depósitos
+ Art. 154. O estabelecimento deve possuir áreas de armazenagem e depósitos em número suficiente, dimensão compatível com o volume de produção e temperatura adequada, de modo a atender as particularidades dos processos produtivos.
+ § 1º O acesso aos depósitos deve preferencialmente, ser independente da indústria, podendo ter comunicação com esta através de óculo para passagem de material.
+ § 2º Produtos diferentes podem ser armazenados em uma mesma área desde que não haja interferência de qualquer natureza que possa prejudicar a identidade e a inocuidade dos produtos.
+ Art. 155. Os depósitos devem ser organizados de acordo a natureza do material:
+ I - uniformes e materiais de trabalho;
+ II - embalagens e rótulos;
+ III - condimentos e demais insumos;
+ IV - peças de reposição dos equipamentos;
+ V - materiais de limpeza; e
+ VI - outros.
+ § 1º Os depósitos devem estar organizados, não se permitindo contaminações de nenhuma natureza, adequadamente protegidos de poeiras, roedores, etc., podendo ser utilizados armários de material não absorvente e de fácil limpeza.
+ § 2º Os depósitos devem ser ventilados e possuir dispositivos de proteção contra insetos em suas aberturas. 
+ § 3º Nenhum material pode ser depositado diretamente sobre o piso, devendo ser utilizados estrados e/ou prateleiras para este fim.
+ § 4º Outras formas de armazenamento podem ser autorizadas pelo SIM-NH.
+ Art. 156. A armazenagem de materiais de limpeza e de produtos químicos deve ser realizada em local próprio e isolado dos produtos, matérias-primas e insumos e utensílios.
+ Seção II - Da Higienização dos Utensílios
+ Art. 157. Os tanques utilizados para higienização de utensílios devem ser de alvenaria, revestidos de azulejos, material inoxidável ou de fibra de vidro, lisos e de fácil higienização, não sendo permitidos tanques de cimento amianto ou outro material poroso.
+ Art. 158. A seção de higienização de formas, caixas, bandejas e carrinhos deve dispor de água quente sob pressão para higienização, podendo o uso de água quente ser dispensado desde que o estabelecimento comprove a eficácia do método de higienização utilizado. 
+ Parágrafo único. Deve dispor de estrados plásticos ou galvanizados para que o material não seja colocado diretamente no chão, sendo o uso de madeira rigorosamente proibido em seu interior.
+ Art. 159. A lavagem de formas, caixas, bandejas e carrinhos pode ser feita na sala de desossa/manipulação desde que os produtos utilizados para tal não fiquem ali depositados e esta operação não seja executada durante os trabalhos de desossa/manipulação.
+ Art. 160. Os equipamentos e utensílios já higienizados só poderão ficar depositados nesta seção se o local dispuser de espaço físico e condições de armazenamento sem que haja risco de contaminação. 
+ Parágrafo único. No caso descrito no caput, devem estar devidamente identificados, e com anuência do SIM-NH, que poderá, se julgar necessário, a qualquer momento, solicitar a guarda do material higienizado em outro local.
+ Seção III - Das Instalações para Tratamento de Efluentes
+ Art. 161. O estabelecimento deverá dispor de sistema de tratamento de resíduos e efluentes adequado e compatível com a solução escolhida para destinação final, aprovado pelo
+órgão competente.
+ Seção IV - Dos Vestiários e Sanitários
+ Art. 162. Os vestiários e sanitários devem ser sempre de alvenaria, com piso e paredes impermeáveis e de fácil higienização, e suas dimensões e instalações devem ser compatíveis com o número de trabalhadores do estabelecimento. 
+ Parágrafo único. Devem dispor de 1 (uma) unidade de sanitário/vestiário para cada 10 (dez) trabalhadores do mesmo sexo, considerando os familiares e os contratados.
+ Art. 163. No caso de agroindústrias de pequeno porte, pode ser utilizado sanitário já existente na propriedade, desde que não fique a uma distância superior a 40 m (quarenta metros), sendo que o acesso deve ser pavimentado e não deve passar por áreas que ofereçam risco de contaminação de qualquer natureza.
+ § 1º Os estabelecimentos operados somente por membros da família proprietária poderão ser dispensados de instalações separadas por sexo.
+ § 2º No caso descrito no caput, o estabelecimento deve designar um local específico e de fácil acesso à fiscalização e a visitantes.
+ Art. 164. Os sanitários devem ser providos de vasos sanitários, de assento com tampa, papel higiênico e cestas coletoras de papeis com tampa acionada sem contato manual. 
+ Parágrafo único. Na saída dos sanitários deve haver lavatórios para mãos com torneiras, preferencialmente, de fechamento não manual, toalhas descartáveis de papel não reciclado ou dispositivo automático de secagem de mãos, sabão líquido inodoro e neutro e cestas coletoras de papeis com tampa acionada sem contato manual.
+ Art. 165. Os vestiários para troca e guarda de roupas deverão ser preferencialmente separados fisicamente da área dos sanitários, sendo providos de armários individuais em número suficiente.
+ Art. 166. Todas as aberturas dos vestiários, banheiros e sanitários devem ser dimensionadas de maneira a permitir um adequado arejamento do ambiente, não devendo ter, em hipótese alguma, abertura para dentro da agroindústria.
+ Seção V - Da Sala de Máquinas
+ Art. 167. A sala de máquinas, quando existente, deve dispor de área suficiente, instalações e equipamentos de acordo com a capacidade e a finalidade do estabelecimento. 
+ Parágrafo único. Quando localizada no prédio industrial, deve estar separada das outras dependências, recomendando-se, para melhor arejamento, que as paredes externas, quando existentes, sejam em elemento vazado.
+ Seção VI - Do Refeitório
+ Art. 168. Quando houver refeitório, deve ser instalado em local próprio, dimensionado em função do número de operários, proibindo-se as refeições nos locais onde se desenvolvem trabalhos industriais.
+ CAPÍTULO VI - DOS UNIFORMES E EQUIPAMENTOS DE PROTEÇÃO INDIVIDUAIS<
+ Art. 169. Todo o pessoal que trabalha com produtos comestíveis, desde o recebimento até a embalagem, deve usar uniformes próprios para o desempenho das atividades e de uso exclusivo para tal finalidade. 
+ Parágrafo único. O uniforme deve ser de cor clara e consistir, no mínimo, de calça, jaleco/camisa, touca e bota, sendo que outros acessórios e/ou vestimentas devem ser utilizados quando a atividade industrial exigir.
+ Art. 170. O pessoal que exerce atividades não relacionadas a produtos comestíveis, concomitantemente ao funcionamento das áreas onde ocorre manipulação de produtos comestíveis, deve usar uniforme de cor que permita a diferenciação dos demais trabalhadores, consistindo esse, no mínimo, em bota, calça e jaleco ou macação.
+ Art. 171. Todo o pessoal que manipule alimentos deve, obrigatoriamente, permanecer perfeitamente barbeado ou fazer uso de máscara tipo balaclava ou tipo burca com máscara protetora bucal. 
+ Art. 172. Fica proibida a circulação dos funcionários uniformizados entre áreas de diferentes riscos sanitários ou fora do perímetro industrial.
+ Art. 173. A lavagem de uniformes deve atender aos princípios das boas práticas de higiene, seja em lavanderia própria ou terceirizada.
+ Art. 174. Fica recomendada a instalação de lavanderia, para que sejam evitados os inconvenientes da lavagem caseira dos uniformes.
+ Parágrafo único. Quando existente, a lavanderia localizar-se-á, de preferência, próximo aos vestiários.
+ CAPÍTULO VII - RELAÇÃO INDÚSTRIA-VAREJO
+ Art. 175. A existência de varejo na mesma área da indústria implica no seu registro no órgão competente, independente do registro da indústria no SIM-NH.
+ Art. 176. As atividades e os acessos para o varejo, quando existirem, devem ser preferencialmente independentes, recomendando-se que, quando houver comunicação interna com a indústria, seja feita através de óculo.
+ CAPÍTULO VIII - DAS CONSIDERAÇÕES FINAIS
+ Art. 177. O proprietário do estabelecimento é responsável pela qualidade dos alimentos que produz e somente pode expor à venda ou distribuir produtos que:
+ I - não representem risco à saúde pública, não tenham sido fraudados, falsificados ou adulterados;
+ II - tenham assegurada a rastreabilidade nas fases de recepção, fabricação e expedição; e
+ III - estejam rotulados e apresentem informações conforme a legislação pertinente, de forma correta, clara, precisa, ostensiva e em língua portuguesa.
+ Art. 178. O proprietário do estabelecimento agroindustrial responde, nos termos legais, por infrações ou danos causados à saúde pública ou aos interesses do consumidor. 
+ Art. 179. Os casos omissos ou dúvidas que surgirem na implantação e execução da presente Norma Técnica devem ser resolvidos pelo SIM-NH, ficando o Coordenador do SIM-NH autorizado recomendar a edição atos que se fizerem necessários para o cumprimento destas normas ao órgão administrativo superior competente, sendo considerados como de procedimento interno do serviço.
+ Art. 180. A inobservância dessa norma técnica constitui infração de natureza sanitária nos termos da legislação sanitária em vigor, sujeitando o infrator aos processos e penalidades previstas, sem prejuízo das responsabilidades civil e penal cabíveis.
+ Art. 181. Essa norma técnica não exime o cumprimento das demais legislações pertinentes à matéria.
+ Art. 182. Este Decreto entra em vigor na data de sua publicação.
+ GABINETE DO PREFEITO DO MUNICÍPIO DE NOVO HAMBURGO, aos 11 (onze) dias do mês de junho do ano de 2025.
+GUSTAVO DIOGO FINCK
+Prefeito
+ Registre-se e Publique-se.
+ANDREA SCHNEIDER PASCOAL
+Secretária Municipal de Gestão, Governança e Desburocratização

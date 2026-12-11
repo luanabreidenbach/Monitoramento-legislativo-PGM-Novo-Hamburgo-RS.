@@ -1,0 +1,21 @@
+{
+  "_instrucoes": "Parâmetros da coleta. Novo Hamburgo: TODAS as normativas são monitoradas (as regras de config/regras-pgm.json só destacam as de interesse da PGM). 'sapl.tipos' = espécies de matéria do SAPL da Câmara (código do SAPL: nome); 'sapl.acessorios' = códigos das espécies que são exibidas dentro do projeto principal (substitutivos, emendas, vetos); requerimentos, indicações, pedidos de providências e moções ficam de fora por não serem normativos – acrescente-os aqui se quiser. 'ano_inicio' = a partir de que ano as matérias já encerradas (aprovadas/arquivadas) e as normas do CESPRO entram no painel. 'cespro.tipos_excluidos' = códigos de tipos do CESPRO a ignorar (lista vazia = todos os tipos publicados). 'textos_por_coleta' = limite de textos integrais extraídos por execução (o restante fica para as próximas).",
+  "ano_inicio": 2024,
+  "sapl": {
+    "base": "https://sapl.camaranh.rs.gov.br",
+    "tipos": {
+      "18": "Projeto de Lei Orgânica Municipal", "9": "Projeto de Emenda à Lei Orgânica Municipal",
+      "5": "Projeto de Lei Complementar", "1": "Projeto de Lei", "2": "Projeto de Resolução",
+      "6": "Projeto de Decreto Legislativo", "20": "Projeto de Sugestão",
+      "25": "Substitutivo", "24": "Emenda", "21": "Veto"
+    },
+    "acessorios": ["25", "24", "21"],
+    "detalhar_encerradas_desde": "2024-01-01"
+  },
+  "cespro": {
+    "municipio": "7707",
+    "tipos_excluidos": ["1589", "1630", "1631", "1632"]
+  },
+  "textos_por_coleta": 400,
+  "historico_dias": 400
+}

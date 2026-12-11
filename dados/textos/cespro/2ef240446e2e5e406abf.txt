@@ -1,0 +1,276 @@
+INSTRUÇÃO NORMATIVA SMGGD Nº 016, DE 05/11/2026 DISPÕE SOBRE A INSTRUÇÃO, ANÁLISE E TRAMITAÇÃO DOS PROCESSOS LICITATÓRIOS RELATIVOS A OBRAS E SERVIÇOS DE ENGENHARIA NO ÂMBITO DO MUNICÍPIO DE NOVO HAMBURGO. 
+ A SECRETÁRIA DE GESTÃO, GOVERNANÇA E DESBUROCRATIZAÇÃO DO MUNICÍPIO DE NOVO HAMBURGO, na qualidade de autoridade competente, conforme o estabelecido no artigo 13 do Decreto nº 10.652/2023 e considerando a necessidade de disciplinar acerca da instrução, análise e tramitação dos processos licitatórios relativos a obras e serviços de engenharia:
+DETERMINA:
+ CAPÍTULO I - DO OBJETO E DA FINALIDADE
+Art. 1º Esta Instrução Normativa estabelece os procedimentos, documentos obrigatórios, critérios técnicos e prazos para a correta instrução, análise e tramitação dos processos licitatórios destinados à contratação de obras e serviços de engenharia, no âmbito da Administração Direta do Município de Novo Hamburgo.
+ Art. 2º A presente Instrução Normativa tem como finalidade:
+ I - padronizar a instrução processual;
+ II - garantir segurança jurídica, técnica e administrativa;
+ III - assegurar observância à Lei Federal nº 14.133/2021 ;
+ IV - reduzir retrabalhos, diligências e riscos de nulidade;
+ V - assegurar a adequada avaliação técnica das propostas e documentos.
+ CAPÍTULO II - DA CLASSIFICAÇÃO DAS CONTRATAÇÕES DE ENGENHARIA
+ Seção I - Das Definições
+ Art. 3º Para fins desta Instrução Normativa, considera-se:
+ I - Obra de engenharia: intervenção destinada à construção, reforma, recuperação, ampliação ou modificação de bem imóvel, em conformidade com o conceito estabelecido no art. 6º, inciso XII, da Lei nº 14.133/2021 ;
+ II - Serviço de engenharia: atividade técnica profissional que não resulte, necessariamente, em obra física permanente, incluindo serviços de manutenção, conservação, adequação, reparação, elaboração de projetos, laudos, estudos e serviços técnicos especializados, em conformidade com o conceito estabelecido no art. 6º, inciso XXI, da Lei nº 14.133/2021 ;
+ Seção II - Da Classificação quanto à Complexidade
+ Art. 4º As obras e serviços de engenharia classificam-se, para fins de instrução e exigências técnicas, em:
+ I - Serviço comum de engenharia: aqueles cujos padrões de desempenho e qualidade possam ser objetivamente definidos no Projeto Básico ou Termo de Referência, utilizando-se técnicas usuais de mercado, com baixa complexidade executiva e riscos reduzidos;
+ II - Serviço especial de engenharia: aqueles que envolvem elevada complexidade técnica, metodologias específicas, riscos relevantes, soluções não padronizadas, ou impacto significativo em segurança, meio ambiente ou patrimônio público.
+ § 1º Para os processos de que trata este artigo, a área técnica demandante deverá definir expressamente no Termo de Referência:
+ I - se o objeto se caracteriza como obra ou serviço comum de engenharia ou obra ou serviço especial de engenharia;
+ II - o regime de execução ou critério de julgamento adotado, dentre os previstos no art. 6º, incisos XXVIII a XXXIII, da Lei nº 14.133/2021 :
+ a) Empreitada por preço unitário contratação da execução da obra ou do serviço por preço certo de unidades determinadas (inciso XXVIII);
+ b) Empreitada por preço global - contratação da execução da obra ou do serviço por preço certo e total (inciso XXIX);
+ c) Empreitada integral contratação de empreendimento em sua integralidade, compreendendo a totalidade das etapas de obras, serviços e instalações necessárias, sob inteira responsabilidade do contratado até sua entrega em condições de entrada em operação, atendidos os requisitos técnicos e legais (inciso XXX);
+ d) Contratação por tarefa regime de contratação de mão de obra para pequenos trabalhos por preço certo, com ou sem fornecimento de materiais (inciso XXXI);
+ e) Contratação integrada regime de contratação de obras e serviços de engenharia em que o contratado é responsável pela elaboração e desenvolvimento dos projetos básico e executivo, execução das obras e serviços de engenharia, fornecimento de bens ou prestação de serviços especiais, bem como pelas demais operações necessárias e suficientes para a entrega final do objeto (inciso XXXII);
+ f) Contratação semi-integrada regime de contratação de obras e serviços de engenharia em que o contratado é responsável pela elaboração e desenvolvimento do projeto executivo, execução das obras e serviços de engenharia, fornecimento de bens ou prestação de serviços especiais e demais operações necessárias à entrega final do objeto (inciso XXXIII).
+ § 2º A definição do regime de execução e da classificação do objeto deverá estar devidamente justificada nos Estudos Técnicos Preliminares - ETP e no Termo de Referência - TR, considerando, no mínimo:
+ I - a complexidade técnica do objeto;
+ II - os riscos envolvidos na execução;
+ III - a necessidade de transferência de responsabilidades técnicas, executivas ou operacionais ao contratado;
+ IV - a eficiência na execução, no controle contratual e na fiscalização da contratação.
+ CAPÍTULO III - DA INSTRUÇÃO OBRIGATÓRIA DO PROCESSO
+ Seção I - Dos Documentos Mínimos Obrigatórios
+ Art. 5º O processo licitatório destinado à contratação de obras e serviços de engenharia deverá ser instruído, obrigatoriamente, com os seguintes documentos, conforme a natureza e o regime de execução do objeto:
+ I - Requisição de Compras, devidamente formalizada pela Secretaria demandante;
+ II - Documento de Formalização da Demanda - DFD, conforme modelo padrão instituído pela Diretoria-Geral de Compras e Licitações - DGCL;
+ III - Estudos Técnicos Preliminares - ETP, elaborados conforme modelo padrão instituído pela DGCL;
+ IV - Termo de Referência - TR, elaborado conforme modelo padrão instituído pela DGCL;
+ V - Anteprojeto - AP peça técnica com todos os subsídios necessários à elaboração do projeto básico, que deve conter, no mínimo, os elementos constantes nas alíneas "a" a "j" do inciso XXIV do art. 6º da Lei nº 14.133/2021 , cabendo à área técnica definir, de forma expressa e motivada, a necessidade ou não de sua apresentação, ressalvadas as hipóteses em que a legislação exigir sua elaboração, especialmente nas contratações integradas;
+ VI - Projeto Básico - PB, contendo, no mínimo, os requisitos obrigatórios previstos no inciso XXV do art. 6º da Lei Federal nº 14.133/2021 ;
+ VII - Projeto Executivo - PE, cuja exigência deverá observar a previsão constante no inciso XXVI do art. 6º da Lei Federal nº 14.133/2021 , cabendo à área técnica definir, de forma expressa e motivada, a necessidade ou não de sua apresentação;
+ VIII - Cronograma físico-financeiro, compatível com o escopo e o prazo de execução do objeto;
+ IX - Anotação de Responsabilidade Técnica - ART ou Registro de Responsabilidade Técnica RRT, do profissional legalmente habilitado responsável pela elaboração dos projetos;
+ X - Orçamento detalhado, por meio de Planilha Orçamentária, contendo quantitativos, composições de custos e preços unitários;
+ XI - Declaração de BDI e Encargos Sociais, quando aplicável;
+ XII - Matriz de riscos, obrigatória nas hipóteses previstas na Lei nº 14.133/2021 , especialmente nas contratações integradas, semi-integradas e nas contratações de grande vulto ou que representem risco significativo à Administração; e
+ XIII - Licença Prévia, quando o licenciamento ambiental for de responsabilidade do Município.
+ Parágrafo único. A elaboração dos documentos acima mencionados, especialmente aqueles relacionados aos incisos V, VI, VII, VIII, X e XI, deverão necessariamente observar em sua composição os níveis de projeto para Obras e Serviços de Engenharia ( Anexo I) e estar acompanhado do checklist ( Anexo II) desta Instrução Normativa.
+ Art. 6º Nos processos licitatórios de obras e serviços de engenharia financiados, total ou parcialmente, por meio de contratos de repasse, convênios ou instrumentos congêneres, que envolvam recursos vinculados e obrigações de prestação de contas, a instrução processual deverá observar, além dos documentos previstos no art. 5º desta Instrução Normativa, as exigências específicas estabelecidas neste artigo.
+ § 1º A Secretaria demandante deverá, obrigatoriamente, instruir o processo com os seguintes documentos adicionais:
+ I - Instrumento formal de celebração do contrato de repasse, convênio ou instrumento congênere, contendo plano de trabalho aprovado, objeto, metas, etapas, cronograma de desembolso e vigência;
+ II - Plano de Trabalho, quando exigido pelo órgão concedente, devidamente aprovado;
+ III - Termo de compromisso, autorização ou manifestação do ente concedente, quando houver condicionantes prévias à licitação;
+ IV - Manifestação técnica da Diretoria Geral de Projetos e Captação de Recursos - DGPCR, atestando:
+ a) a regularidade do instrumento de repasse ou convênio;
+ b) a compatibilidade do objeto licitado com o plano de trabalho aprovado;
+ c) a adequação do cronograma físico-financeiro às etapas pactuadas;
+ d) a observância das exigências específicas do órgão financiador.
+ V - Declaração da Secretaria demandante quanto à observância integral das normas, manuais, orientações e sistemas exigidos pelo órgão concedente, inclusive quanto à prestação de contas.
+ § 2º O Termo de Referência ou Projeto Básico deverá conter, de forma expressa:
+ I - a identificação do instrumento de repasse, convênio ou congênere;
+ II - a indicação da fonte dos recursos;
+ III - as obrigações específicas de execução, medição e prestação de contas;
+ IV - as exigências técnicas e operacionais impostas pelo ente concedente;
+ V - a necessidade de compatibilidade entre medições, desembolsos e etapas do plano de trabalho.
+ VI - Todos os demais requisitos obrigatórios estabelecidos na Lei nº 14.133/2021 nos moldes estabelecidos na IN 11/2025.
+ § 3º A Diretoria Geral de Projetos e Captação de Recursos - DGPCR deverá atuar, no âmbito de sua competência, de forma prévia e obrigatória, emitindo manifestação técnica antes do encaminhamento do processo à Diretoria Geral de Compras e Licitações - DGCL, especialmente quanto:
+ I - à conformidade do objeto com o instrumento de repasse ou convênio;
+ II - à aderência dos documentos técnicos às exigências do órgão financiador;
+ III - à viabilidade de execução e de prestação de contas nos prazos pactuados.
+ § 4º A ausência da manifestação da DGPCR ou o descumprimento das exigências específicas do órgão concedente impedirá o regular prosseguimento do processo licitatório, até sua devida regularização.
+ § 5º Durante a execução contratual, a Secretaria demandante deverá assegurar:
+ I - o cumprimento das rotinas de medição e acompanhamento previstas no instrumento de repasse ou convênio;
+ II - a tempestiva prestação de contas nos sistemas e prazos definidos pelo órgão concedente;
+ III - a articulação permanente com a DGPCR para fins de monitoramento e encerramento do ajuste.
+ § 6º O descumprimento das obrigações relacionadas à prestação de contas poderá ensejar:
+ I - suspensão de repasses;
+ II - glosas;
+ III - responsabilização administrativa, sem prejuízo de outras sanções legais.
+ § 7º Com vistas a assegurar a conclusão do procedimento licitatório em tempo hábil para execução do objeto dentro da vigência do contrato de repasse, convênio ou instrumento congênere, a Secretaria demandante deverá encaminhar o processo devidamente instruído à Diretoria Geral de Compras e Licitações DGCL no prazo mínimo de até 180 (cento e oitenta) dias, contados:
+ I - da emissão da manifestação técnica favorável da DGPCR; ou
+ II - da formalização do instrumento de repasse ou convênio, quando esta ocorrer posteriormente.
+ § 8º O prazo referido no § 7º deverá ser definido de modo a garantir margem temporal suficiente para a realização da licitação, eventual fase recursal, homologação, contratação e início da execução, considerando-se, ainda, os prazos máximos de execução e prestação de contas previstos no instrumento de repasse ou congênere.
+ CAPÍTULO IV - DA QUALIFICAÇÃO TÉCNICA E DAS EXIGÊNCIAS DOCUMENTAIS
+ Seção I - Das Parcelas de Maior Relevância
+ Art. 7º A exigência de comprovação de parcelas de maior relevância técnica e valor significativo:
+ I - não é obrigatória para obras e serviços comuns e especiais de engenharia;
+ II - deverá ser exigida quando tecnicamente justificada no ETP e no Projeto Básico.
+ § 1º A definição das parcelas de maior relevância deverá:
+ I - restringir-se às atividades efetivamente críticas à execução do objeto;
+ II - observar o princípio da proporcionalidade;
+ III - restringir-se efetivamente aqueles serviços similares ao tipo de empresa a ser contratada, não cabendo a exigência de parcelas vinculadas a serviços passíveis de subcontratação;
+ IV - preservar a competitividade do certame.
+ § 2º É vedada a exigência de parcelas de maior relevância para obras e serviços de baixa complexidade técnica, os quais são passíveis de comprovação de aptidão pela similaridade do serviço mediante apresentação atestados de capacidade técnica.
+ Seção II - Dos Atestados de Capacidade Técnica
+ Art. 8º A exigência de atestados de capacidade técnica deverá observar a pertinência e compatibilidade com o objeto licitado.
+ Art. 9º Poderão ser exigidos, conforme a complexidade da contratação:
+ I - Atestado de capacidade técnica operacional, em nome da empresa licitante;
+ II - Atestado de capacidade técnica profissional, em nome do responsável técnico indicado.
+ Parágrafo único. A exigência concomitante de ambos os atestados somente será admitida quando tecnicamente justificada.
+ Seção III - Da Certidão de Acervo Técnico - CAT
+ Art. 10. A exigência de Certidão de Acervo Técnico - CAT deverá:
+ I - limitar-se ao profissional responsável técnico detentor do atestado de capacidade técnica;
+ II - vincular-se às atividades tecnicamente relevantes do objeto;
+ Seção IV - Das Garantias
+ Art. 11. A exigência de garantia contratual deverá observar o risco da contratação e a complexidade do objeto, observados os limites estabelecidos no art. 96 da Lei nº 14.133/2021 .
+ § 1º A garantia poderá ser dispensada em contratações de baixo valor ou baixa complexidade técnica.
+ § 2º A exigência de garantia superior ao percentual usual deverá ser expressamente motivada.
+ Seção V - Da Definição e da Autorização de Subcontratação
+ Art. 12. Na elaboração do Projeto Técnico, caberá ao responsável técnico identificar e definir, de forma expressa, as parcelas do objeto passíveis de subcontratação, devendo ser considerados, especialmente, os serviços indiretos ou especializados que não sejam executados diretamente por empresa de engenharia, tais como, exemplificativamente, instalação de elevadores, geradores, persianas em PVC, sistemas específicos e outros serviços correlatos.
+ § 1º A definição das parcelas passíveis de subcontratação deverá:
+ I - constar de forma clara e objetiva no Projeto Básico, Projeto Executivo ou Termo de Referência, conforme o caso;
+ II - restringir-se a parcelas que não comprometam o núcleo técnico essencial da obra ou do serviço de engenharia;
+ III - observar os princípios da segurança técnica, da economicidade e da adequada execução contratual.
+ § 2º A subcontratação somente poderá ser realizada mediante autorização prévia e expressa da Municipalidade, por intermédio do Fiscal do Contrato, observadas as disposições contratuais e editalícias.
+ § 3º Para fins de autorização da subcontratação, a empresa contratada deverá apresentar, previamente, os seguintes documentos de habilitação da empresa subcontratada:
+ I - Contrato Social ou instrumento constitutivo equivalente, devidamente registrado;
+ II - Comprovante de inscrição no CNPJ;
+ III - Certidões negativas ou positivas com efeito de negativas, relativas a:
+ a) Receita Federal;
+ b) Receita Estadual;
+ c) Receita Municipais da sede do licitante;
+ d) Fundo de Garantia por Tempo de Serviço FGTS; 
+ e) Débitos trabalhistas CNDT.
+ IV - Atestado de capacidade técnica profissional, acompanhado da respectiva Certidão de Acervo Técnico - CAT, comprovando a capacidade técnica da parcela a ser contratada;
+ V - Certidão de Registro da Pessoa Jurídica junto ao Conselho profissional competente;
+ VI - Certidão de Registro do Responsável Técnico junto ao Conselho profissional competente:
+ § 4º A documentação apresentada será analisada pela Fiscalização do Contrato, que deverá verificar:
+ I - a compatibilidade técnica da empresa subcontratada com a parcela a ser executada;
+ II - a regularidade jurídica, fiscal e trabalhista;
+ III - a validade e autenticidade dos registros profissionais apresentados.
+ § 5º A subcontratação não exime a empresa contratada da responsabilidade integral pela execução do objeto, permanecendo esta como única responsável perante a Administração Pública, inclusive quanto à qualidade, prazos, encargos trabalhistas, previdenciários e demais obrigações legais.
+ § 6º É vedada a subcontratação de parcelas não previamente definidas no Projeto Técnico ou não autorizadas formalmente pela Municipalidade.
+ CAPÍTULO V - DA ANÁLISE TÉCNICA DAS PROPOSTAS E DOCUMENTOS
+ Seção I - Da designação dos responsáveis pela análise técnica das licitações
+ Art. 13. A Municipalidade designará, por meio de Portaria específica, os servidores responsáveis pela análise técnica dos processos licitatórios de obras e serviços de engenharia, especialmente no que se refere:
+ I - à análise das planilhas orçamentárias apresentadas pelos licitantes;
+ II - à verificação da habilitação técnica dos licitantes;
+ III - à análise técnica de recursos administrativos e impugnações relacionadas a aspectos técnicos do certame.
+ § 1º Para cada uma das atividades previstas nos incisos I ao III do caput poderão ser designados servidores distintos, com a finalidade de:
+ I - promover a segregação de funções;
+ II - conferir maior especialização técnica às análises;
+ III - agilizar o trâmite processual e a tomada de decisão administrativa.
+ § 2º Os servidores designados deverão possuir, necessariamente, formação técnica compatível com as atribuições exercidas, exigindo-se:
+ I - formação superior em Engenharia ou Arquitetura, conforme a natureza do objeto analisado;
+ II - registro ativo no respectivo Conselho profissional competente, quando exigível.
+ § 3º As análises técnicas realizadas deverão ser formalizadas por meio de parecer técnico fundamentado, contendo:
+ I - a identificação do número do processo e objeto;
+ II - a identificação do responsável pela análise;
+ III - a descrição objetiva dos aspectos avaliados;
+ IV - a conclusão técnica devidamente motivada.
+ § 4º A designação dos servidores por Portaria não exime a autoridade competente, o Agente de Contratação ou o Pregoeiro das responsabilidades legais relativas à condução do certame, preservadas as atribuições próprias de cada função.
+ § 5º A atuação dos responsáveis técnicos designados deverá observar os princípios da legalidade, impessoalidade, eficiência, motivação e segurança técnica, respondendo o servidor pelos atos praticados no âmbito de sua competência.
+ Seção II - Dos Prazos de Análise
+ Art. 14. Os prazos máximos para análise técnica serão:
+ I - até 3 (três) dias úteis para análise da planilha orçamentária do licitante vencedor;
+ II - até 2 (dois) dias úteis para análise dos documentos técnicos de habilitação;
+ III - até 2 (dois) dias úteis para análise de recursos administrativos;
+ IV - até 2 (dois) dias úteis para análise de impugnações;
+ V - até 2 (dois) dias úteis para emissão de parecer técnico conclusivo.
+ Parágrafo único. Os prazos poderão ser prorrogados ou reduzidos, de forma motivada, em razão da complexidade do objeto ou diante da urgência da demanda.
+ Seção III - Da Análise da Planilha do Licitante Vencedor
+ Art. 15. A análise da planilha orçamentária deverá verificar:
+ I - compatibilidade com o orçamento de referência;
+ II - coerência de quantitativos;
+ III - adequação das composições de custos;
+ IV - exequibilidade dos preços;
+ V - atendimento às especificações técnicas do Projeto Básico.
+ Art. 16. Na análise das propostas apresentadas em licitações de obras e serviços de engenharia, a aferição da exequibilidade dos preços deverá observar critérios técnicos, objetivos e compatíveis com a realidade de mercado, não se restringindo exclusivamente à comparação percentual com o valor estimado pela Administração.
+ § 1º As propostas cujo valor global seja inferior a 75% (setenta e cinco por cento) do orçamento estimado pela Administração não serão automaticamente desclassificadas, caracterizando-se tal situação como presunção relativa de inexequibilidade, admitida a demonstração da viabilidade econômica da proposta.
+ § 2º Para fins de análise da exequibilidade, a Administração deverá considerar, de forma conjunta e fundamentada:
+ I - a qualidade técnica e a fidedignidade do orçamento de referência;
+ II - a existência de múltiplas propostas em patamares semelhantes, indicando comportamento competitivo de mercado;
+ III - a estrutura de custos, regime tributário, escala operacional e capacidade técnica do licitante;
+ IV - a compatibilidade do preço ofertado com os custos unitários e quantitativos do Projeto Básico;
+ V - o histórico de contratações similares e valores praticados.
+ § 3º A constatação de falhas, inconsistências ou superestimativas no orçamento de referência da Administração mitiga o risco de inexequibilidade da proposta, devendo tais fatores ser considerados na análise técnica, sem prejuízo da adoção de medidas corretivas em futuros certames.
+ § 4º A realização de diligência para comprovação da exequibilidade constitui faculdade da Administração, sendo obrigatória apenas quando os elementos constantes dos autos forem insuficientes para demonstrar, de forma objetiva, a viabilidade da proposta.
+ § 5º A Declaração formal de exequibilidade da proposta, quando apresentada pelo licitante vencedor, não será considerada suficiente, por si só, para fins de demonstração da exequibilidade, devendo ser analisada conjuntamente com outros elementos objetivos constantes do processo.
+ § 6º Para fins de demonstração da exequibilidade da proposta, deverão ser considerados, de forma integrada e fundamentada, no mínimo:
+ I - Declaração formal de exequibilidade da proposta, como manifestação expressa de responsabilidade do licitante;
+ II - Documentos de habilitação técnica, avaliados no respectivo momento processual, capazes de demonstrar a aptidão do licitante para executar as parcelas de maior relevância do objeto;
+ III - Documentos de habilitação econômico-financeira, aptos a evidenciar a capacidade do licitante de suportar os custos da execução contratual;
+ IV - Compatibilidade dos preços ofertados com as parcelas de maior relevância técnica e econômica, especialmente aquelas que concentrem maior risco à execução; e
+ V - Outros elementos técnicos ou econômicos que evidenciem, de forma objetiva, a viabilidade da execução do objeto pelo preço ofertado.
+ § 7º A exigência de garantia adicional, quando prevista na legislação ou no edital, não substitui a análise técnica da exequibilidade, devendo ser tratada como instrumento complementar de mitigação de riscos.
+ § 8º A decisão quanto à aceitação ou rejeição da proposta deverá ser devidamente motivada, com registro expresso no processo administrativo, indicando os fundamentos técnicos, econômicos e jurídicos que embasaram a conclusão.
+ § 9º A análise da exequibilidade das propostas poderá, de forma motivada, concentrar-se nas parcelas de maior relevância técnica e econômica do objeto, desde que tais parcelas:
+ I - representem os principais riscos à execução contratual;
+ II - concentrem parcela significativa do valor global;
+ III - sejam suficientes para demonstrar a viabilidade global da proposta.
+ § 10. Na hipótese prevista no § 9º, a decisão administrativa deverá indicar expressamente:
+ I - as parcelas de maior relevância analisadas;
+ II - os critérios técnicos e econômicos adotados;
+ III - a justificativa técnica para a conclusão de que a análise dessas parcelas é suficiente para aferição da exequibilidade do preço global ofertado.
+ Seção IV - Do Saneamento da Planilha Orçamentária da Proposta
+ Art. 17. O saneamento da planilha orçamentária apresentada pelo licitante vencedor, quando necessário, limitar-se-á preferencialmente a três oportunidades, salvo justificativa técnica em contrário, devendo cada saneamento restringir-se à correção de inconsistências formais, aritméticas ou de adequação às especificações técnicas do Projeto Básico ou Termo de Referência.
+ § 1º O saneamento de propostas e a realização de diligências têm por finalidade a obtenção da proposta mais vantajosa para a Administração, devendo observar os princípios da razoabilidade e proporcionalidade, não se configurando como medidas sancionatórias.
+ § 2º Para fins deste artigo, considera-se saneamento de planilha:
+ I - a correção de erros materiais ou aritméticos;
+ II - o ajuste de quantitativos ou composições para compatibilização com o Projeto Básico;
+ III - a adequação de códigos, descrições ou unidades de medida;
+ IV - a correção de parâmetros de BDI, encargos sociais ou tributos, quando exigida.
+ § 3º O saneamento não poderá:
+ I - alterar o preço global originalmente ofertado;
+ II - modificar a estrutura essencial da proposta;
+ III - implicar inclusão de novos serviços ou exclusão de itens essenciais;
+ IV - caracterizar apresentação de nova proposta.
+ § 4º Ultrapassado o limite de 3 (três) saneamentos, sem que a planilha esteja em conformidade com as exigências técnicas, a proposta deverá ser rejeitada por não atendimento às condições do edital, devidamente motivado em parecer técnico.
+ § 5º O limite estabelecido neste artigo tem por finalidade:
+ I - assegurar a celeridade do procedimento licitatório;
+ II - evitar a morosidade excessiva na fase de julgamento;
+ III - mitigar o risco de perda de recursos vinculados decorrente do atraso na conclusão da licitação;
+ IV - preservar a isonomia entre os licitantes e a eficiência administrativa.
+ § 6º Em contratações financiadas com recursos vinculados, especialmente aquelas oriundas de contratos de repasse, convênios ou instrumentos congêneres, o controle do número de saneamentos deverá observar, ainda, os prazos de vigência, execução e prestação de contas do instrumento de financiamento.
+ § 7º O saneamento deverá ser formalizado por meio de diligência objetiva, com indicação expressa:
+ I - dos itens a serem corrigidos;
+ II - do prazo para resposta;
+ III - da numeração sequencial da oportunidade de saneamento concedida.
+ § 8º A concessão de saneamentos sucessivos não constitui direito subjetivo do licitante, tratando-se de faculdade da Administração, a ser exercida com observância aos princípios da razoabilidade, eficiência e interesse público.
+ § 9º Cada oportunidade de saneamento da planilha orçamentária deverá ser atendida no prazo definido pelo agente de contratação, observada a complexidade da correção, contado a partir da abertura da diligência na plataforma digital onde ocorre a disputa da licitação, pelo Agente de Contratação responsável ou Pregoeiro.
+ § 10. As diligências, saneamentos, desclassificações e inabilitações realizadas no
+âmbito do procedimento licitatório possuem natureza estritamente procedimental, não se confundindo com a aplicação de sanções administrativas.
+ § 11. O prazo previsto no caput poderá ser prorrogado, de forma excepcional, mediante solicitação formal e justificada da empresa licitante, apresentada dentro do prazo originalmente concedido, cabendo ao Agente de Contratação responsável ou Pregoeiro avaliar e decidir quanto ao deferimento, considerando a complexidade da correção solicitada e o interesse público envolvido.
+ CAPÍTULO VI - DOS INSTRUMENTOS DE MANIFESTAÇÃO DOS LICITANTES
+ Seção I - Dos pedidos de esclarecimento, das impugnações e dos recursos administrativos
+ Art. 18. Os pedidos de esclarecimento e as impugnações ao edital, quando envolverem aspectos técnicos relativos ao objeto, às especificações, ao Projeto Básico, à planilha orçamentária, aos critérios de julgamento ou às exigências de qualificação técnica, deverão ser encaminhados à área técnica competente, que emitirá manifestação ou parecer técnico fundamentado, observado que:
+ I - a análise deverá restringir-se às disposições constantes do edital e de seus anexos , bem como aos documentos técnicos que instruem o processo;
+ II - a manifestação deverá ser realizada com base em critérios técnicos objetivos, normas técnicas aplicáveis e fundamentos legais pertinentes;
+ III - deverão ser respeitados os prazos legais e editalícios para resposta, de modo a não comprometer o cronograma do certame.
+ § 1º Os pedidos de esclarecimento terão caráter interpretativo e orientativo, não podendo resultar em alteração do objeto ou das regras do edital, salvo mediante retificação formal do instrumento convocatório.
+ § 2º As impugnações ao edital que versarem sobre matéria técnica deverão ser analisadas pela área técnica competente, com emissão de manifestação técnica quanto à procedência ou improcedência dos argumentos, a ser encaminhada à Diretoria Geral de Compras e Licitações - DGCL, para subsidiar a decisão do Agente de Contratação ou Pregoeiro quanto à manutenção, suspensão ou retificação do edital, devendo a respostas ser encaminhada no prazo máximo de até 2 (dois) dias úteis, contado do recebimento da impugnação.
+ § 3º Em caráter excepcional e devidamente justificado, o Agente de Contratação ou o Pregoeiro poderá reduzir o prazo previsto no § 2º, quando a medida se mostrar necessária para assegurar a continuidade do certame, a observância do cronograma ou a preservação do interesse público, especialmente em licitações vinculadas a recursos com prazo determinado de execução ou prestação de contas.
+ Seção II - Da Análise Técnica dos Recursos Administrativos
+ Art. 19. Os recursos administrativos interpostos em razão de decisões relacionadas a exigências técnicas, habilitação técnica, análise de planilhas, julgamento das propostas ou exequibilidade deverão ser analisados pela área técnica designada, que emitirá parecer técnico conclusivo, devendo para tanto:
+ I - restringir-se às exigências e critérios expressamente previstos no edital;
+ II - realizar a análise sob critérios técnicos objetivos, devidamente fundamentados;
+ III - respeitar os prazos legais estabelecidos na legislação vigente e no instrumento convocatório.
+ Parágrafo único. Não serão admitidas exigências documentais novas em sede recursal, vedada a inovação quanto às regras de habilitação, critérios técnicos ou condições de julgamento originalmente previstas no edital.
+ CAPÍTULO VII - DOS PEDIDOS DE ESCLARECIMENTO, DAS IMPUGNAÇÕES E DOS RECURSOS ADMINISTRATIVOS
+ Art. 20. Nas hipóteses de impugnação de edital e de recurso administrativo, a Procuradoria-Geral do Município atuará como órgão de assessoramento jurídico, auxiliando a autoridade competente no esclarecimento de dúvidas de natureza jurídica, nos termos do art. 168, parágrafo único, da Lei nº 14.133/2021 .
+ § 1º Nas impugnações ao edital, o Agente de Contratação ou o Pregoeiro, após a manifestação técnica da área competente, poderá solicitar, de forma motivada, o auxílio da Procuradoria quando houver dúvida jurídica relevante.
+ § 2º Nos recursos administrativos, não havendo reconsideração da decisão pelo Agente de Contratação ou pelo Pregoeiro, o processo será encaminhado à autoridade competente, acompanhado do respectivo relatório fundamentado e das manifestações técnicas pertinentes, podendo ser submetido à Procuradoria-Geral do Município para assessoramento jurídico quando identificada dúvida jurídica relevante que demande esclarecimento para subsidiar a decisão.
+ § 3º O encaminhamento à Procuradoria-Geral do Município deverá indicar, de forma objetiva, a questão jurídica a ser analisada, admitida sua identificação mediante referência ao relatório do Agente de Contratação ou Pregoeiro e às demais manifestações constantes dos autos. As matérias de natureza exclusivamente técnica permanecerão sob responsabilidade da
+área competente, cabendo à Procuradoria a análise dos aspectos jurídicos e procedimentais relacionados à questão submetida à sua apreciação.
+ § 4º A manifestação jurídica terá natureza opinativa e limitar-se-á à questão jurídica apresentada, podendo abranger:
+ I - a legalidade do procedimento adotado;
+ II - a aderência da decisão aos termos do edital e da legislação vigente;
+ III - a regularidade do rito procedimental, inclusive quanto à observância do contraditório e da ampla defesa;
+ IV - a possibilidade jurídica de manutenção, alteração ou anulação do ato impugnado ou recorrido.
+ § 5º Compete exclusivamente à área técnica a análise do mérito técnico de projetos, orçamentos, planilhas, composições de custos, atestados, exequibilidade de propostas e demais aspectos de engenharia. A manifestação jurídica não substitui essa análise nem sobre ela se pronuncia, ressalvada a indicação de ilegalidade manifesta.
+ § 6º A autoridade competente deverá proferir decisão própria, formalizada em documento específico e registrada no sistema eletrônico utilizado no certame, indicando expressamente:
+ I - a manifestação técnica que a subsidiou;
+ II - a manifestação jurídica, quando solicitada;
+ III - os fundamentos de fato e de direito que motivaram a decisão adotada;
+ IV - o resultado da decisão, com o provimento ou não provimento, total ou parcial, do recurso ou da impugnação.
+ § 7º Quando houver sido solicitada manifestação jurídica nos termos dos §§ 1º e 2º, a decisão final somente será proferida após o seu recebimento.
+ CAPÍTULO VIII - DA PRESTAÇÃO DE CONTAS E DOS PRAZOS
+ Art. 21. Os documentos técnicos exigidos durante a execução contratual deverão ser apresentados nos prazos estabelecidos no contrato.
+ Art. 22. O descumprimento injustificado dos prazos de prestação de contas poderá ensejar:
+ I - aplicação de penalidades;
+ II - retenção de pagamentos;
+ III - instauração de procedimento administrativo próprio.
+ CAPÍTULO IX - DISPOSIÇÕES FINAIS
+ Art. 23. A apuração de infrações administrativas e a eventual aplicação de sanções aos licitantes e contratados observarão o disposto no Decreto Municipal nº 12.340/2026 , assegurado o contraditório e a ampla defesa. 
+ Art. 24. Os casos omissos serão dirimidos pela Diretoria Geral de Compras e Licitações - DGCL, com apoio técnico da Secretaria demandante.
+Art. 25. São partes integrantes desta Instrução Normativa os seguintes anexos :
+ I - Anexo I - Níveis de Projeto para Obras e Serviços de Engenharia
+ II - Anexo II - Checklist documentação técnica para licitação de obras e serviços de engenharia
+ Art. 26. Esta Instrução Normativa entra em vigor na data de sua publicação.
+SECRETARIA DE GESTÃO, GOVERNANÇA E DESBUROCRATIZAÇÃO, aos 05 (cinco) dias do mês de novembro do ano de 2026.
+DAIANA DE LEONÇO MONZON
+Secretária Municipal de Gestão, Governança e Desburocratização - INTERINA

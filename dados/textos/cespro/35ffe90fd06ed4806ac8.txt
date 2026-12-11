@@ -1,0 +1,127 @@
+DECRETO MUNICIPAL Nº 12.241, DE 18/12/2025 ABRE CRÉDITO ADICIONAL SUPLEMENTAR NAS DOTAÇÕES ORÇAMENTÁRIAS, APONTA RECURSO E DÁ OUTRAS PROVIDÊNCIAS. 
+ (vigência esgotada) 
+O PREFEITO MUNICIPAL DE NOVO HAMBURGO, no uso de suas atribuições legais e nos termos da Lei Municipal nº 3.571/2024 de 26 de dezembro de 2024, artigo 8º, inciso IV parágrafo Único.
+DECRETA:
+ Art. 1 º É aberto crédito adicional suplementar, num total de R$ 5.974.632,44 (cinco milhões, novecentos e setenta e quatro mil, seiscentos e trinta e dois reais e quarenta e quatro centavos) a(s) seguinte(s) dotação(ões) orçamentária(s):
+ 02 Gabinete do Prefeito
+02.008.0020.0606.0001.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 71.730,95
+ 03 Secretaria Municipal de Gestão, Governança e Desburocratização 
+03.004.0004.0122.0002.2006 Manutenção da Diretoria
+33190940000000000000 Indenizações e restituições trabalhistas ................ 13.957,74
+03.004.0004.0122.0002.2006 Manutenção da Diretoria
+33191130000000000000 Contribuições patronais ................ 2.513.435,32
+03.005.0004.0131.0002.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 33.686,03
+03.005.0004.0131.0002.2006 Manutenção da Diretoria
+33190130000000000000 Obrigações patronais ................ 5.719,95
+03.005.0004.0131.0002.2006 Manutenção da Diretoria
+33191130000000000000 Contribuições patronais ................ 796,04
+03.008.0004.0122.0002.2398 Manutenção da Unidade de Gestão de Projetos UGP
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 11.253,16
+03.008.0004.0122.0002.2398 Manutenção da Unidade de Gestão de Projetos UGP
+33191130000000000000 Contribuições patronais ................ 5.498,91
+03.009.0004.0122.0002.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 11.945,76
+04 Procuradoria Geral do Município
+04.001.0002.0062.0001.2004 Manutenção da Procuradoria Geral do Município
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 34.165,80
+04.001.0002.0062.0001.2004 Manutenção da Procuradoria Geral do Município
+33190130000000000000 Obrigações patronais ................ 34.165,80
+ 05 Secretaria Municipal de Educação 
+05.003.0012.0361.0019.2021 Manutenção do Ensino Fundamental MDE
+33190960000000000000 Ressarcimento de despesas de pessoal ................ 15.300,00 requisitado
+05.003.0012.0365.0019.2163 Administração dos Recursos do FUNDEB
+33191130000000000000 Contribuições patronais ................ 2.657.216,69
+05.003.0012.0365.0019.2163 Administração dos Recursos do FUNDEB
+33391080000000000000 Outros benefícios assistenciais do servidor e ................ 213.562,96 do militar
+ 06 Secretaria Municipal da Fazenda 
+06.001.0004.0122.0004.2005 Manutenção da Administração Central
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 6.758,52
+06.005.0004.0129.0004.2006 Manutenção da Diretoria
+33390360000000000000 Outros serviços de terceiros pessoa física ................ 1.443,04
+ 07 Secretaria Municipal de Desenvolvimento Econômico, Inovação e Turismo 
+07.007.0011.0333.0020.2006 Manutenção da Diretoria
+33191130000000000000 Contribuições patronais ................ 3.103,68
+07.013.0019.0572.0020.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 3.889,64
+07.013.0019.0572.0020.2006 Manutenção da Diretoria
+33190130000000000000 Obrigações patronais ................ 992,06
+ 08 Secretaria Municipal de Obras Públicas e Infraestrutura 
+08.001.0004.0122.0006.2005 Manutenção da Administração Central
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 17.323,00
+08.001.0004.0122.0006.2005 Manutenção da Administração Central
+33190130000000000000 Obrigações patronais ................ 3.527,34
+08.004.0017.0512.0021.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 111.210,05
+08.004.0017.0512.0021.2006 Manutenção da Diretoria
+33191130000000000000 Contribuições patronais ................ 14.112,81
+08.004.0017.0512.0021.2006 Manutenção da Diretoria
+33391080000000000000 Outros benefícios assistenciais do servidor e ................ 542,26 do militar
+08.005.0015.0451.0021.2006 Manutenção da Diretoria
+33391080000000000000 Outros benefícios assistenciais do servidor e ................ 970,11 do militar
+ 10 Secretaria Municipal da Saúde Fundo Municipal Saúde 
+10.005.0010.0301.0022.2732 Manutenção da Diretoria Geral de Atenção Integral à Saúde
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 25.134,31
+10.005.0010.0301.0022.2732 Manutenção da Diretoria Geral de Atenção Integral à Saúde
+33191130000000000000 Contribuições patronais ................ 3.059,15
+ 15 Secretaria Municipal de Meio Ambiente e Desenvolvimento Urbano 
+15.001.0004.0122.0010.2005 Manutenção da Administração Central
+33190130000000000000 Obrigações patronais ................ 3.893,16
+ 17 Secretaria Municipal de Desenvolvimento Social e Habitação 
+17.001.0004.0122.0011.2522 Manutenção da Administração Central
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 25.039,48
+17.001.0004.0122.0011.2522 Manutenção da Administração Central
+33190130000000000000 Obrigações patronais ................ 3.031,10
+17.003.0008.0122.0028.2523 Manutenção da Diretoria de Assistência Social
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 123.994,20
+17.003.0008.0122.0028.2523 Manutenção da Diretoria de Assistência Social
+33190130000000000000 Obrigações patronais ................ 3.420,63
+17.005.0008.0243.0028.2635 Programa Família Acolhedora
+33191130000000000000 Contribuições patronais ................ 752,79
+ TOTAL DO CRÉDITO ADICIONAL SUPLEMENTAR ................ 5.974.632,44 
+ Parágrafo único . Servirá de recurso para atender a(s) despesa(s) prevista(s) a anulação de parte da(s) seguinte(s) dotação(ões) orçamentária(s):
+ 02 Gabinete do Prefeito
+02.009.0004.0122.0001.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 71.730,95
+ 03 Secretaria Municipal de Gestão, Governança e Desburocratização 
+03.003.0004.0122.0002.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 13.957,74
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 40.202,02
+03.006.0004.0122.0002.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 28.697,83
+04 Procuradoria Geral do Município
+04.002.0002.0062.0001.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 68.331,60
+04.002.0002.0062.0001.2006 Manutenção da Diretoria
+33190160000000000000 Outras despesas variáveis pessoal civil ................ 156.238,20
+ 05 Secretaria Municipal de Educação 
+05.003.0012.0361.0019.2021 Manutenção do Ensino Fundamental MDE
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 15.300,00
+05.003.0012.0361.0019.2163 Administração dos Recursos do FUNDEB
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 2.870.779,65
+ 06 Secretaria Municipal da Fazenda 
+06.002.0004.0125.0004.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 2.513.435,32
+06.002.0004.0125.0004.2006 Manutenção da Diretoria
+33190130000000000000 Obrigações patronais ................ 8.201,56
+ 07 Secretaria Municipal de Desenvolvimento Econômico, Inovação e Turismo 
+07.002.0004.0572.0020.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 7.985,38
+ 08 Secretaria Municipal de Obras Públicas e Infraestrutura 
+08.003.0015.0451.0021.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 147.685,57
+ 10 Secretaria Municipal da Saúde Fundo Municipal Saúde 
+10.002.0010.0301.0022.2051 Manutenção Geral da SMS - ASPS
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 28.193,46
+ 15 Secretaria Municipal de Meio Ambiente e Desenvolvimento Urbano 
+15.010.0006.0182.0027.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................ 3.893,16
+ TOTAL DA ANULAÇÃO ................ 5.974.632,44 
+ Art. 2º Este(a) DECRETO entra em vigor na data de sua publicação, com efeito a partir do(s) 18 (dezoito) dias do mês de dezembro 2025, revogadas as disposições em contrário.
+ GABINETE DO PREFEITO MUNICIPAL DE NOVO HAMBURGO, aos 18 (dezoito ) dias do mês de dezembro de 2025.
+GUSTAVO DIOGO FINCK
+Prefeito
+ Registre-se e Publique-se.
+DAIANA DE LEONÇO MONZON
+Secretária Municipal de Gestão Governança e Desburocratização, Interina

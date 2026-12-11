@@ -1,0 +1,387 @@
+DECRETO MUNICIPAL Nº 11.921, DE 09/06/2025 DEFINE AS NORMAS HIGIÊNICO-SANITÁRIAS E TECNOLÓGICAS PARA OS ESTABELECIMENTOS QUE BENEFICIAM E INDUSTRIALIZAM OVOS E SEUS DERIVADOS. 
+ O PREFEITO MUNICIPAL DE NOVO HAMBURGO, no uso das atribuições que lhe confere os incisos IV e VI do art. 59, da Lei Orgânica Municipal ,
+CONSIDERANDO a Lei Federal nº 1.283 , de 18 de dezembro de 1950 e a Lei Federal nº 7.889 , de 23 de novembro de 1989, que dispõem sobre inspeção sanitária e industrial dos produtos de origem animal, e o Decreto Federal nº 9.013 , de 29 de março de 2017, que regulamenta as citadas leis;
+CONSIDERANDO a Lei Municipal Complementar nº 3.202 de 19 de agosto de 2019, que reestrutura o Serviço de Inspeção Municipal - SIM, e os procedimentos de inspeção e fiscalização sanitária dos produtos de origem animal produzidos, beneficiados e industrializados e em trânsito no Município de Novo Hamburgo, e o Decreto nº 11.816 , de 02 abril de 2025 que a regulamenta, e estabelece os Procedimentos de Inspeção e Fiscalização Sanitária dos Produtos de Origem Animal Produzidos, Beneficiados, Industrializados e em Trânsito no Município de Novo Hamburgo;
+DECRETA:
+ CAPÍTULO I - DAS DISPOSIÇÕES PRELIMINARES
+ Art. 1º Este Decreto aprova as normas higiênico-sanitárias e tecnológicas para os estabelecimentos que beneficiam e industrializam ovos e seus derivados.
+ Art. 2º Para efeitos do presente Decreto, entende-se por:
+ I - Unidade de beneficiamento de ovos e derivados: o estabelecimento destinado à produção, à recepção, à ovoscopia, à classificação, à industrialização, ao acondicionamento, à rotulagem, à armazenagem e à expedição de ovos e derivados; podendo ser processados ovos de diferentes espécies, desde que respeitados os processos tecnológicos de cada uma;
+ II - Anti-sepsia: operação que visa a redução de microrganismos presentes na pele em níveis seguros, durante a lavagem das mãos com sabonete antisséptico ou por uso de agente antisséptico após a lavagem e secagem das mãos;
+ III - Clara: produto obtido do ovo desprovido da casca e separado da gema;
+ IV - Clara desidratada: produto resultante da desidratação da clara realizada em etapa anterior ou posterior à pasteurização;
+ V - Congelamento rápido: processo de congelamento em que o produto ultrapassa rapidamente os limites de temperatura de cristalização máxima, e somente pode ser considerado concluído quando o produto atingir a temperatura de -18ºC (dezoito graus Celsius negativos);
+ VI - Conserva de ovos: produto resultante do tratamento térmico do ovo por cozimento, seguido do descasque manual ou automático, adicionado de salmoura ácida, adicionado ou não de outros ingredientes e aditivos previstos em legislação específica do órgão regulador da saúde e autorizados pelo Ministério da Agricultura e Pecuária, conforme regulamento técnico específico, envasado em recipiente hermeticamente fechado, conservado em temperatura ambiente e com pH não superior a 4,5 (quatro inteiros e cinco décimos) durante toda a vida de prateleira do produto;
+ VII - Contaminação: presença de substâncias ou agentes estranhos de origem biológica, química ou física, que se considere como nociva ou não para a saúde humana;
+ VIII - Contaminação cruzada: presença de qualquer substância, microorganismo, produto químico, alérgeno alimentar não adicionado intencionalmente ao alimento como consequência da produção, manipulação, processamento, preparação, tratamento, armazenamento, embalagem, transporte ou conservação de alimentos, ou como resultado da contaminação ambiental;
+ IX - Contaminantes: substâncias ou agentes de origem biológica, química ou física, estranhos ao alimento, que sejam considerados nocivos à saúde humana ou que comprometam a sua integridade;
+ X - Controle integrado de vetores e pragas: sistema que incorpora ações preventivas e corretivas destinadas a impedir a atração, o abrigo, o acesso e/ou a proliferação de vetores e pragas que comprometam a qualidade higiênico-sanitária do alimento;
+ XI - Cata de fabricação do ovo em natureza: refere-se a data provável da postura, para considerar as informações necessárias para fins de cálculo de tempo de prateleira e da data de validade do produto;
+ XII - Desinfecção: operação de redução, por método físico e/ou agente químico adequados, do número de microrganismos em nível que não comprometa a qualidade higiênico-sanitária do alimento;
+ XIII - Equipamentos: tudo que diz respeito ao maquinário, equipamentos e utensílios utilizados no processamento;
+ XIV - Estabelecimento: é a instalação industrial que compreende o local e a área que o circunda, na qual sejam abatidos ou industrializados animais produtores de carnes e/ou onde sejam obtidos, recebidos, manipulados, beneficiados, industrializados, fracionados, conservados, armazenados, acondicionados, embalados, rotulados ou expedidos, com finalidade industrial ou comercial, a carne e seus derivados, o pescado e seus derivados, os ovos e seus derivados, o leite e seus derivados ou os produtos de abelhas e seus derivados;
+ XV - Gema: produto obtido do ovo desprovido da casca e separado da clara ou albumina;
+ XVI - Gema desidratada: produto resultante da desidratação da gema pasteurizada;
+ XVII - Granja: unidade física de produção avícola que aloja um grupo de aves da mesma espécie, sob manejo produtivo comum, isoladas de outras atividades de produção avícola por barreiras físicas naturais ou artificiais, composto por um ou mais núcleos de produção;
+ XVIII - Higienização: procedimento que consiste na execução de duas etapas distintas, limpeza e sanitização;
+ XIX - Instalações: tudo o que diz respeito à construção civil, das dependências de recebimento, laboratório, guarda, classificação, câmaras frigoríficas ou similares, salas de manipulação/beneficiamento, acondicionamento e expedição, setor administrativo, salas anexas, sistema de tratamento de água, esgoto, geração de vapor, sanitários, vestiário, etc;
+ XX - Limpeza: é a operação que promove a remoção física de resíduos orgânicos, inorgânicos ou de outro material indesejável das superfícies das instalações, tais como terra, poeira, gordura e outras sujidades, das instalações, equipamentos e dos utensílios;
+ XXI - Manipulação de alimentos: são as operações que se efetuam sobre a matéria-prima até a obtenção do produto final, subprodutos e resíduos de valor econômico acabado em qualquer etapa do seu processamento, armazenamento e transporte;
+ XXII - Manipuladores: qualquer colaborador do estabelecimento que entre em contato direto ou indireto com matérias-primas, insumos e/ou produtos acabados;
+ XXIII - matéria-prima: toda substância que para ser utilizada como alimento necessita sofrer tratamento e/ou transformação de natureza física, química ou biológica;
+ XXIV - Mistura de ovos: ovos em natureza desprovidos de cascas, submetido ao processo de pasteurização, em que não se conservam as mesmas proporções de clara e gema de um ovo em natureza, resultando em mistura homogênea;
+ XXV - Operações: tudo que diz respeito às diversas etapas dos trabalhos executados para a obtenção dos produtos e/ou seus subprodutos;
+ XXVI - Ovo: ovo de galinha em casca;
+ XXVII - Ovo desidratado: produto resultante da desidratação do ovo integral pasteurizado;
+ XXVIII - Ovo integral pasteurizado: ovo desprovido de casca que conserva as mesmas proporções de clara e gema de um ovo em natureza, homogeneizado e submetido ao processo de pasteurização;
+ XXIX - Ovo liofilizado: ovo submetido à secagem através do emprego de frio e vácuo, no qual a água é retirada do produto por sublimação;
+ XXX - Ovo líquido: ovo desprovido de casca que conserva as mesmas proporções de clara e gema de um ovo em natureza, destinado à pasteurização;
+ XXXI - Ovo sujo: ovo com material externo aderido a superfície da casca, que possa ser removido com a etapa de lavagem, incluindo gema, clara, fezes, sangue e terra, excluindo riscos ou arranhões causados pelo material metálico de gaiolas ou esteiras;
+ XXXII - Ovo trincado: ovo com casca danificada, mas com a membrana interna intacta;
+ XXXIII - Ovo trincado sujo: ovo cuja casca apresenta sujidades ou qualquer matéria estranha aderida, além de fenda ou ruptura da casca;
+ XXXIV - Pasteurização: tratamento térmico por calor, cujo binômio tempo e temperatura seja capaz de reduzir a carga de microrganismos patogênicos a um nível aceitável de segurança, seguido de refrigeração imediata, sem alteração sensível da constituição física do ovo ou partes do ovo;
+ XXXV - Resíduos: materiais a serem descartados, oriundos da área de preparação e das demais áreas do estabelecimento;
+ XXXVI - Regulamento técnico de identidade e qualidade (RTIQ): define o conjunto de parâmetros que permite identificar um produto de origem animal quanto à sua natureza, à suas características sensoriais, à sua composição, ao seu tipo de processamento e ao seu modo de apresentação, a serem fixados por meio de legislação específica;
+ XXXVII - Sanitização: aplicação de agentes químicos aprovados pelo órgão regulador da saúde ou de métodos físicos nas superfícies das instalações, dos equipamentos e dos utensílios, posteriormente aos procedimentos de limpeza, com vistas a assegurar nível de higiene microbiologicamente aceitável;
+ XXXVIII - Sanitizantes: substâncias ou preparações destinadas à higienização, desinfecção ou desinfestação domiciliar, em ambientes coletivos e/ou públicos, em lugares de uso comum e no tratamento de água;
+ XXXIX - Seção: local destinado à realização de determinada atividade industrial, podendo constituir-se em uma sala, espaço, setor;
+ XL - Semi conserva de ovos: produto resultante do tratamento térmico do ovo por cozimento, seguido do descasque manual ou automático, adicionado de salmoura ácida com pH não superior a 3,5 (três inteiros e cinco décimos), no momento da fabricação da salmoura, adicionado ou não de outros ingredientes e aditivos previstos em legislação específica do órgão regulador da saúde e autorizados pelo Ministério da Agricultura e Pecuária, conforme regulamento técnico específico, adicionado ou não de outros ingredientes e conservado sob refrigeração, em temperatura inferior a 5ºC (cinco graus Celsius);
+ XLI - SIM-NH: Serviço de Inspeção Municipal de Novo Hamburgo.
+ CAPÍTULO II - DAS DISPOSIÇÕES GERAIS 
+Seção I - Das Considerações Iniciais
+ Art. 3º Toda a matéria-prima recebida deve ter sua procedência comprovada por documento emitido por órgão competente, e aceito pelo SIM-NH.
+ § 1º Os ovos recebidos devem ser provenientes de estabelecimentos avícolas registrados junto ao serviço oficial de saúde animal.
+ § 2º Ovos recebidos diretamente do produtor, comercializados a granel, devem ser acompanhados de documentos com indicação do produtor de origem, da quantidade e identificação do lote, para controle da rastreabilidade.
+ Art. 4º As granjas avícolas devem ser registradas junto ao serviço oficial de saúde animal.
+ Art. 5º Será facultada a classificação de ovos quando a unidade de beneficiamento de ovos e derivados receber ovos previamente classificados.
+ Art. 6º Se a unidade de beneficiamento de ovos e derivados destinar-se exclusivamente à expedição de ovos, pode ser dispensada a exigência de instalações para a industrialização de ovos.
+ Art. 7º Todo produto de origem animal industrializado no estabelecimento deve ter registro prévio no SIM-NH, devendo respeitar os processos tecnológicos, a legislação específica e o Regulamento Técnico de Identidade e Qualidade (RTIQ) do produto, quando houver, sendo permitida a fabricação de produtos que não tenham RTIQ desde que seu processo de fabricação e sua composição sejam aprovados pelo SIM-NH.
+ Art. 8º As embalagens utilizadas devem estar em condições higiênico-sanitárias adequadas e em conformidade com a legislação específica.
+ Art. 9º A área de preparação dos alimentos deve ser higienizada antes, durante e imediatamente após o término do trabalho e tantas vezes quanto forem necessárias.
+ Parágrafo único. Devem ser tomadas precauções para impedir a contaminação dos alimentos causada por produtos saneantes, pela suspensão de partículas e pela formação de aerossois, não podendo as substâncias odorizantes e ou desodorantes em quaisquer das suas formas ser utilizadas nas áreas de preparação e armazenamento dos alimentos.
+ Art. 10. Os produtos saneantes utilizados devem estar regularizados pelo Ministério da Saúde, sendo que a sua diluição, tempo de contato e modo de uso/aplicação devem obedecer às instruções recomendadas pelo fabricante.
+ Parágrafo único. Os produtos saneantes devem ser identificados e guardados em local reservado para tal finalidade.
+ Art. 11. O prazo de validade dos produtos deve ser estabelecido pela empresa, de acordo com o previsto na legislação vigente, observando-se as variáveis dos processos de obtenção, embalagem e conservação.
+ Art. 12. A data de fabricação do ovo em natureza refere-se à data provável da postura.
+ Parágrafo único. Em casos de mistura de datas de postura no lote, deverá ser considerada a data mais antiga para fins de controle de validade do produto.
+ Seção II - Das Instalações
+ Art. 13. A localização do estabelecimento deve observar o Plano Diretor do Município e o Código de Posturas, devendo ser licenciada pelo órgão administrativo competente do Município.
+ Parágrafo único. A licença ambiental ou a dispensa da licença, no caso de estabelecimento isento, deve ser apresentada ao SIM-NH.
+ Art. 14. As Unidades de Beneficiamento de Ovos e Derivados devem, conforme sua finalidade:
+ I - localizar-se em pontos distantes de fontes emissoras de mau cheiro e de potencial contaminação biológica, física e química;
+ II - localizar-se em terreno com área suficiente para a circulação e fluxo de veículos de transporte, compatível com a sua operação industrial;
+ III - dispor de área, com dimensões suficientes para construção das instalações industriais e das demais dependências, delimitada externamente por barreira física, para evitar a entrada de animais e
+pessoas não autorizadas;
+ IV - dispor de área de pátio e vias de circulação pavimentadas, para evitar o depósito de poeira, de poça, ou de lama, com perfeita drenagem;
+ V - dispor de pavimentação que permita a lavagem e a higienização nas áreas de circulação de pessoas, recepção e expedição;
+ VI - dispor de área construída compatível com a capacidade do estabelecimento, produtos produzidos e equipamentos de modo que o fluxograma seja adequado à tecnologia utilizada na industrialização dos produtos, devendo-se considerar a posição solar e demais condições climáticas;
+ VII - dispor de pé-direito com altura que viabilize a disposição adequada dos equipamentos, facilite a troca de ar e a entrada de claridade, evitando condensação, e atenda às condições higiênico-sanitárias e tecnológicas específicas para suas finalidades;
+ VIII - organizar as dependências, de forma que as instalações e os equipamentos permitam o livre fluxo operacional, evitando-se a contaminação cruzada;
+ IX - dispor de janelas, portas e demais aberturas construídas e protegidas de forma a prevenir a entrada de vetores e pragas e evitar o acúmulo de sujidades;
+ X - dispor de barreira sanitária, para o acesso de colaboradores à área de beneficiamento e a outros locais, onde se fizer necessário; e
+ XI - dispor de suportes próprios e fixos para guarda de mangueiras nas seções industriais, quando aplicável.
+ Art. 15. Quando a residência for contígua ao prédio industrial, não é permitida a comunicação, bem como o acesso direto entre os dois prédios, devendo possuir acesso independente.
+ Art. 16. As paredes que separam as salas de processamento das salas de produtos não comestíveis e demais áreas não relacionadas à produção, devem sempre ser inteiras, ou seja, fechadas até o forro, construídas em alvenaria ou outro material aprovado pelo SIM-NH, lisas, de cor clara e de fácil higienização, revestidas com material impermeável até a altura mínima de 2m (dois metros), ou totalmente, nos locais que o SIM-NH julgar necessário.
+ Parágrafo único. Acima da altura de 2m (dois metros) as paredes poderão ser rebocadas e pintadas com tinta lavável e não descamável.
+ Art. 17. Fica recomendado o uso de cantoneiras para anular os cantos "vivos" de pilares e paredes.
+ Art. 18. Todas as aberturas para o exterior devem conter obrigatoriamente telas milimétricas à prova de insetos, facilmente removíveis para sua higienização.
+ Art. 19. As portas e janelas devem ser sempre de material impermeável, de fácil abertura, de modo a ficarem livres os corredores e passagens, não se tolerando madeira.
+ Art. 20. As portas devem ter altura e largura suficientes para possibilitar a circulação de pessoal, trânsito de equipamentos e carrinhos, quando existente.
+ Parágrafo único. Todas as portas com comunicação para o exterior devem possuir dispositivos para permanecer sempre fechadas, evitando assim, a entrada de insetos.
+ Art. 21. As janelas devem ser construídas de forma a facilitar a limpeza e a ventilação, sugerindo-se peitoris chanfrados em ângulo para facilitar a limpeza.
+ Parágrafo único. A janela deve ficar, preferencialmente, mais alta nas salas de manipulação, para facilitar a limpeza e a ventilação.
+ Art. 22. Fica recomendado o uso de óculo com tampa articulada, entre as seções para evitar o trânsito de pessoas e o contrafluxo.
+ Parágrafo único. Permite-se o uso de porta holandesa como óculo.
+ Art. 23. O teto deve ser de material impermeável, liso, resistente à umidade e vapores e de fácil higienização.
+ § 1º O forro, quando presente, também deve ser de material impermeável, liso e adequado em todas as dependências onde se realizem trabalhos de recebimento, manipulação e preparo de matérias-primas e produtos comestíveis, não sendo permitido o uso de madeira ou outro material de difícil higienização.
+ § 2º Pode ser dispensado o uso do forro, quando a estrutura do telhado for metálica e de boa conservação, ou em outros casos, com a autorização do SIM-NH.
+ Art. 24. As instalações necessitam de iluminação adequada para as atividades industriais, podendo ser luz natural e/ou artificial, que possibilitem a realização das tarefas e não comprometam a visualização das operações e das condições higiênicas do ambiente de trabalho.
+ § 1º A iluminação artificial, quando necessária, deverá ser com luz fria, protegida contra rompimentos, sendo dispensável quando forem utilizadas lâmpadas do tipo LED.
+ § 2º É proibida a utilização de luz colorida que mascare ou produza falsa impressão quanto à coloração dos produtos ou que dificulte a visualização de sujidades.
+ Art. 25. Deve-se utilizar sistema de ventilação natural ou artificial que possibilite conforto térmico dos colaboradores e evite a introdução de risco às condições higiênico sanitárias do ambiente, devendo a ventilação ser suficiente em todas as dependências, respeitadas as peculiaridades de ordem tecnológica cabíveis.
+ § 1º Quando a ventilação natural não for suficiente para evitar condensações, desconforto térmico ou contaminações, devem ser instalados exaustores providos de telas milimétricas ou se a tecnologia do produto exigir, sistema para climatização do ambiente.
+ § 2º É proibida a instalação de ventiladores nas áreas de processamento.
+ Art. 26. O estabelecimento deve dispor de rede de abastecimento de água para atender suficientemente às necessidades do trabalho industrial e as dependências sanitárias e, quando for o caso, de instalações para o tratamento de água.
+ § 1º Toda água utilizada deve ser clorada.
+ § 2º Quando o estabelecimento se utilizar de água de superfícies, tais como vertentes, açudes, lagos, córregos, rios, poços rasos, entre outros para seu abastecimento, deve possuir estação de tratamento hidráulico, onde a água deve passar, obrigatoriamente, por floculação, decantação, filtração e cloração.
+ § 3º Quando a água for proveniente de poços artesianos, deve possuir clorador, preferencialmente automático, sempre instalado antes da entrada da água no reservatório.
+ § 4º Os estabelecimentos devem dispor de reservatórios de água, sendo que estes devem permanecer sempre fechados para evitar a sua contaminação, além de impedir uma maior volatilização do cloro.
+ § 5º Os reservatórios de água deverão ser higienizados na frequência exigida pela legislação vigente e sempre que for necessário.
+ § 6º O controle do teor de cloro deve ser sempre realizado imediatamente antes do início das atividades do estabelecimento.
+ Art. 27. O estabelecimento deve possuir sistema de provimento de água quente ou vapor para higienizar as dependências, equipamentos e utensílios.
+ Parágrafo único. O uso de água quente ou vapor pode ser dispensado para aqueles estabelecimentos que utilizam produtos de higienização cujas especificações técnicas não exijam utilização de água quente e vapor.
+ Art. 28. O piso deve ser de cor clara, de material resistente ao impacto e a ação de ácidos e álcalis, impermeável, de fácil higienização e antiderrapante, com declive em direção às canaletas e ralos para uma perfeita drenagem de água residual, para os efluentes sanitários e industriais.
+ Parágrafo único. Nos estabelecimentos que adotarem canaletas no piso para o escoamento das águas residuais, estas devem ser preferencialmente côncavas e cobertas com grades ou chapas metálicas perfuradas, não se permitindo pranchões de madeira.
+ Art. 29. A rede de esgotos em todas as dependências deve ter dispositivos adequados, que evite refluxo de odores e água servida e a entrada de roedores e outros insetos e animais, devendo ser ligado a tubos coletores e estes ao sistema geral de escoamento, dotado de canalização e instalações para retenção de gorduras, resíduos e corpos flutuantes, bem como de dispositivos de depuração artificial.
+ Parágrafo único. O diâmetro dos condutores deve ser estabelecido em função da superfície da sala, devendo os coletores estarem localizados em pontos convenientes, de modo a dar vazão, não sendo permitido, sob hipótese alguma, o retorno das águas servidas.
+ Art. 30. O estabelecimento deve dispor de sistema adequado de tratamento de resíduos e efluentes, compatível com a solução escolhida para destinação final, aprovado pelo órgão ambiental do Município.
+ Art. 31. Sugere-se a seguinte convenção de cores para tubulações:
+ I - Vermelha......................................................incêndio;
+ II - Preta............................................................ esgoto;
+ III - Verde............................................................água potável;
+ IV - Marrom........................................................ água hiperclorada;
+ V - Amarela........................................................ amônia;
+ VI - Branca.......................................................... vapor;
+ VII - Cinza............................................................ força;
+ VIII - Azul............................................................. ar comprimido.
+ Art. 32. A barreira sanitária deve:
+ I - estar localizada em todos os acessos para a área limpa da indústria;
+ II - ser coberta;
+ III - dispor de lavador de botas com água corrente, escova e sabão líquido;
+ IV - dispor de pia com torneira com fechamento sem contato manual;
+ V - dispor de sabão líquido inodoro e neutro;
+ VI - dispor de toalhas descartáveis de papel não reciclado ou dispositivo automático de secagem de mãos;
+ VII - dispor de cestas coletoras de papel com tampa acionada sem contato manual;
+ VIII - dispor preferencialmente de substância sanitizante.
+ Seção III - Dos Equipamentos e Utensílios
+ Art. 33. Devem ser utilizados equipamentos e utensílios resistentes à corrosão, de fácil higienização e atóxicos, e que não transmitam odores e sabores aos produtos, que evitem o acúmulo de resíduos, e que sejam instalados de forma a permitir a perfeita higienização, sendo vedado o uso de madeira e recipiente de alvenaria.
+ § 1º O material empregado nos equipamentos, tubulações, utensílios e recipientes deve ser atóxico, impermeável e de fácil higienização, preferencialmente de aço inoxidável ou outros materiais aceitos pelo SIM-NH.
+ § 2º O uso de equipamentos de material plástico atóxico fica condicionado à comprovação, pelo fabricante, de sua inocuidade, mediante apresentação de certificado de análise emitido pelo órgão competente.
+ Art. 34. A localização dos equipamentos deve obedecer a um fluxograma operacional racionalizado que evite contaminação cruzada, facilitando os trabalhos de inspeção e de higienização, recomendando-se um afastamento entre si e em relação às paredes, colunas e divisórias.
+ Art. 35. É proibido modificar as características dos equipamentos sem autorização prévia do SIM-NH, bem como utilizá-los acima de sua capacidade operacional.
+ Art. 36. Não é permitido o uso de qualquer tipo de tecido ou toalha de papel reciclado nas áreas de recepção, manipulação e armazenamento de produtos comestíveis.
+ Art. 37. Os equipamentos e utensílios devem apresentar perfeito acabamento, sugerindo-se que suas superfícies sejam lisas e planas, sem cantos vivos, frestas, juntas, poros e soldas salientes, devendo apresentar resistência frente às repetidas operações de limpeza e desinfecção.
+ Parágrafo único. Os equipamentos e utensílios devem ser desmontados com facilidade para a realização de adequada higienização.
+ Art. 38. Se o estabelecimento utilizar bombonas e outros recipientes para depositar subprodutos não-comestíveis ou resíduos, estes devem permanecer devidamente tampados, íntegros, limpos, de fácil higienização e transporte, serem de uso exclusivo, devidamente identificados e em número e capacidade suficientes para conter os resíduos.
+ Parágrafo único. Os resíduos devem ser retirados das áreas de trabalho quantas vezes forem necessárias de forma a impedir a contaminação.
+ Art. 39. Os utensílios utilizados na higienização de instalações devem ser distintos daqueles usados para higienização das partes dos equipamentos e utensílios que entrem em contato com o alimento.
+ Art. 40. Todas as mesas devem ser de aço inoxidável ou de material impermeável aprovado pelo SIM-NH, de superfície lisa, de fácil higienização e sem cantos angulares para os trabalhos de manipulação e preparo de matérias-primas e produtos comestíveis, podendo ter sua estrutura de sustentação de ferro galvanizado ou outro material impermeável.
+ Art. 41. Todas as salas nas quais se manipulam produtos de origem animal devem dispor de lavatórios de mãos com torneiras com acionamento não manual, providos de sabão líquido neutro e inodoro e toalhas descartáveis de papel não reciclado, ou dispositivo automático de secagem de mãos e, se forem utilizadas toalhas de papel, devem ter recipientes coletores, com tampa acionada a pedal.
+ Parágrafo único. Quando o SIM-NH julgar necessário, devem ser instalados higienizadores de mãos para álcool gel ou outro antisséptico autorizado pelo órgão de saúde competente.
+ Art. 42. O estabelecimento deve dispor de equipamentos e instrumentos de controle de processo de fabricação, necessários para o controle técnico e sanitário da produção, calibrados e aferidos.
+ Seção IV - Das Instalações de Frio para Estocagem de Matéria-prima e Produtos Prontos
+ Art. 43. O estabelecimento deve possuir instalações de frio com sistema compatível com a capacidade de produção e comercialização.
+ Parágrafo único. As instalações de frio industrial poderão ser supridas por balcão de resfriamento, freezer, ou outro mecanismo de frio, com termômetro externo, desde que compatíveis com os volumes de produção e particularidades dos processos produtivos.
+ Art. 44. As câmaras frias devem ser construídas em alvenaria, com paredes lisas e de fácil higienização ou totalmente construídas de painel termoisolante com tratamento anticorrosivo, sendo que o piso deve ser de concreto ou outro material de alta resistência, liso, impermeável e de fácil higienização e com declive em direção a porta, de forma a facilitar o escoamento dos resíduos, sem ralos no seu interior.
+ Parágrafo único. As portas devem ser sempre metálicas ou de material plástico resistente a impactos e a mudanças bruscas de temperatura e devem ter, preferencialmente, largura mínima de 1,20 m (um metro e vinte centímetros), não se tolerando portas e marcos de madeira.
+ Art. 45. É permitida no interior da câmara fria, o uso de prateleiras metálicas e estrados metálicos ou de plástico, não sendo permitido, sob hipótese alguma, o uso de madeira de qualquer tipo ou de equipamentos oxidados ou com descamação de pintura.
+ Art. 46. De acordo com a capacidade da câmara fria, permite-se, mediante aprovação prévia do SIM-NH, o uso da mesma câmara para matérias-primas e estocagem de produtos prontos, desde que não haja interferência de qualquer natureza que possa prejudicar a identidade e a inocuidade dos produtos, devendo, nesses casos, ser delimitadas as áreas para os respectivos fins, e claramente identificadas.
+ Art. 47. Os equipamentos de frio devem ser mantidos conservados e higienizados, ser adequados quanto ao volume armazenado e dispor de termômetro de leitura externa para o monitoramento de sua temperatura.
+ Parágrafo único. É proibido desligar os equipamentos de frio durante o armazenamento de produtos ou ingredientes.
+ Art. 48. Pode ser admitida a utilização de equipamentos de frio de uso doméstico como câmara fria, mediante autorização do SIM-NH, desde que estes sejam utilizados exclusivamente para o SIM-NH, atendam a temperatura mínima exigida pela legislação vigente e possuam sistema de controle de temperatura externo.
+ Art. 49. O armazenamento de matérias-prima deve obedecer às condições:
+ I - produtos resfriados e produtos congelados exigem câmaras frias distintas;
+ II - devem ser armazenados com afastamento que permita a circulação de frio e sem contato direto com o piso;
+ III - o uso da mesma câmara para matérias-primas e estocagem de produtos prontos deve obedecer ao disposto no art. 46.
+ Art. 50. A câmara fria de produtos prontos, quando existente, deve ser, preferencialmente, contígua à expedição e à seção de industrialização e deve obedecer às condições:
+ I - a temperatura da câmara deve manter o produto armazenado na temperatura indicada na rotulagem;
+ II - devem ser armazenados adequadamente embalados, rotulados e com afastamento das paredes e do teto que permita a circulação de frio e sem contato direto com o piso.
+ Art. 51. Todos os locais refrigerados deverão estar providos de termômetro, para assegurar a uniformidade da temperatura na conservação das matérias-primas e dos produtos e durante os processos industriais.
+ Parágrafo único. É proibido utilizar termômetros de haste de vidro para aferição de temperatura em qualquer etapa do processo produtivo e durante o transporte.
+ CAPÍTULO III - DAS PARTICULARIDADES DO BENEFICIAMENTO DE OVOS 
+Seção I - Da Recepção e da Pré-Seleção de Ovos
+ Art. 52. Recepção é a etapa destinada ao recebimento e à pré-seleção dos ovos, retirando os ovos sujos, os ovos trincados e os ovos trincados sujos.
+ Parágrafo único. Caso o estabelecimento faça a lavagem mecanizada dos ovos, os ovos sujos, se passarem pelo processo de lavagem, não necessitam ser descartados.
+ Art. 53. O estabelecimento deverá possuir área de recepção de tamanho suficiente para realizar a pré-seleção e internalização da matéria-prima para processamento, instalada em sala ou área coberta e isolada das áreas de processamento por paredes inteiras, sendo que os ovos devem ser passados para a área de processamento através de óculo.
+ Parágrafo único. A pré-seleção dos ovos, quando realizada de forma mecanizada, poderá ocorrer na área de processamento.
+ Art. 54. A seção de pré-seleção deve possuir recipiente com tampa com acionamento a pedal para coleta e armazenamento de resíduos provenientes da operação.
+ Art. 55. Os ovos trincados sujos devem ser imediatamente descartados ou, quando não for possível o descarte imediato, devem ser quebrados em recipiente devidamente identificado, de forma a garantir o destino apropriado desses, sendo vedada a sua utilização para a alimentação humana ou seu uso direto para alimentação animal.
+ Seção II - Da Lavagem dos Ovos
+ Art. 56. A lavagem e secagem dos ovos de galinha, quando realizadas, devem ser executadas em máquina lavadora e secadora específica para este fim.
+ Art. 57. Lavagem é a etapa destinada à higienização dos ovos, sendo obrigatória para os ovos sujos não trincados destinados à comercialização em natureza, aos ovos destinados à quebra manual e aos ovos destinados à industrialização.
+ § 1º É obrigatória a operação de pré-seleção dos ovos se a lavagem for feita anteriormente a ovoscopia.
+ § 2º É vedada a lavagem de ovos trincados.
+ § 3º A lavagem deve ser realizada por meios mecânicos, com procedimentos que impeçam a penetração microbiana no interior do ovo.
+ § 4º A temperatura da água de lavagem dos ovos deve ser mantida entre 35ºC (trinta e cinco graus Celsius) e 45ºC (quarenta e cinco graus Celsius), desde que esta faixa garanta temperatura superior em 10ºC (dez graus Celsius), em relação à temperatura do ovo, durante toda a operação de lavagem.
+ § 5º Quando destinados a unidade de beneficiamento de ovos e derivados, é facultada a lavagem de ovos sujos não trincados no estabelecimento de origem.
+ § 6º A lavagem é opcional para os ovos sem sujidades aderidas à casca.
+ Art. 58. A operação de lavagem deve ser contínua e completada o mais rápido possível, não se permitindo equipamentos de lavagem de ovos por imersão.
+ Parágrafo único. É facultada a lavagem por imersão de ovos destinados à fabricação de conserva e semiconservas, desde que submetidos ao cozimento, em operação contínua.
+ Art. 59. A água utilizada na operação de lavagem dos ovos deve estar de acordo com os padrões de potabilidade estabelecidos pelo órgão competente.
+ Parágrafo único. Será permitida a utilização de água hiperclorada, em até 50 ppm (cinquenta partes por milhão), durante o procedimento de lavagem.
+ Art. 60. Os ovos devem ser secados mecanicamente, em operação contínua à lavagem.
+ Parágrafo único. É dispensada a secagem de ovos a serem imediatamente quebrados em equipamentos automatizados.
+ Art. 61. É permitida a utilização de sanitizante na água de lavagem, desde que aprovado pelo órgão competente para uso em ovos e que não afete a segurança do produto.
+ Parágrafo único. No caso de uso de sanitizantes na água de lavagem, deve ser utilizado equipamento dosador.
+ Seção III - Da Classificação, da Ovoscopia e da Embalagem
+ Art. 62. A classificação, a ovoscopia e a embalagem devem ser compatíveis com a tecnologia utilizada e convenientemente aparelhada para o processamento, devendo os equipamentos mínimos necessários ser:
+ I - câmara escura dotada de foco de luz incidente sob os ovos/ovoscópio, para a operação de ovoscopia;
+ II - classificador de ovos ou classificador por peso, conforme disposto em legislação;
+ III - mesas de aço inoxidável ou outro material aprovado pelo SIM-NH;
+ IV - recipiente com tampa com acionamento a pedal para coleta e armazenamento de resíduos provenientes da operação; e
+ V - Caixas e bandejas de plástico apropriado às finalidades.
+ Parágrafo único. Não será permitido o uso de madeira, exceto o equipamento de classificação manual de ovos, sob autorização do SIM-NH.
+ Art. 63. A ovoscopia é a etapa destinada à avaliação qualitativa dos ovos.
+ § 1º A ovoscopia deve garantir a avaliação das características internas e externas do ovo, assegurando a classificação de acordo com as suas características qualitativas e a segregação dos ovos impróprios.
+ § 2º A ovoscopia deve ser realizada com os ovos em movimento de rotação, em câmara escurecida com incidência indireta de luz, de modo que todos os ovos sejam examinados.
+ § 3º Poderão ser utilizados equipamentos eletrônicos que apresentem resultados equivalentes à ovoscopia tradicional, desde que seja prevista checagem manual e monitoramento da eficiência por amostragem.
+ Art. 64. A classificação dos ovos por categoria e/ou peso observará o disposto na legislação vigente.
+ Art. 65. Para produção de ovos de codorna serão dispensadas as etapas de ovoscopia e classificação por peso, sendo obrigatória etapa de pré-seleção para a retirada de ovos trincados sujos e impróprios.
+ Art. 66. É facultada a destinação de ovos trincados, livres de sujidades na casca e com membrana testácea intacta até outra unidade de beneficiamento de ovos e derivados para industrialização, desde que armazenados e transportados resfriados, em temperatura não superior a 5ºC (cinco graus Celsius).
+ Parágrafo único. Os produtos tratados no caput poderão ser armazenados e transportados até a temperatura de 16ºC (dezesseis graus Celsius), desde que os períodos de armazenamento e de transporte, somados, não ultrapassem 72 (setenta e duas) horas.
+ Art. 67. As embalagens primárias para o acondicionamento dos ovos de galinha e ovos de codorna e seus derivados devem ser de primeiro uso, em condições higiênico-sanitárias adequadas e em conformidade com a legislação específica.
+ Art. 68. Na embalagem de ovos é proibido acondicionar, em um mesmo recipiente, ovos oriundos de espécies, de categorias ou de cores diferentes.
+ § 1º Se houver mistura de ovos de categorias diferentes, todo o conteúdo da embalagem será tratado como ovos categoria B.
+ § 2º Caso os ovos sejam originados de raças de galinhas que produzam ovos de cores variadas, poderão ser acondicionados na mesma embalagem, sem necessidade da indicação da cor, desde que:
+ I - seja colocada a explicação ao consumidor sobre a raça, atendendo ao estabelecido em norma específica; e
+ II - os ovos pertençam à mesma categoria e classificação por peso.
+ CAPÍTULO IV - DA INDUSTRIALIZAÇÃO 
+ Art. 69. A industrialização é constituída de etapas destinadas à elaboração dos derivados de ovos, incluindo a pasteurização, desidratação, elaboração de conservas e outros processos sujeitos à aprovação pelo SIM-NH.
+ Art. 70. A estrutura física deverá adequar-se à tecnologia de processamento do produto e à legislação vigente.
+ Art. 71. É proibida a utilização de ovos trincados sujos para a fabricação de derivados de ovos.
+ Seção I - Da Produção de Conservas de Ovos
+ Art. 72. Para a produção de conserva de ovos deve possuir além da Seção de Recepção/Pré-Seleção e da Seção de Classificação/Ovoscopia:
+ I - Seção de Cozimento e Descasque;
+ II - Seção de Processamento e Envase;
+ III - Seção de Tratamento Térmico e
+ IV - Seção de Lavagem e Esterilização de Embalagens Primárias.
+ § 1º A área de cozimento e demais processos que envolvem a fabricação de conservas e semiconservas de ovos devem ser isolados das áreas envolvidas nas etapas anteriores, impedindo o trânsito de pessoas.
+ § 2º A seção de cozimento e descasque dos ovos podem ficar na mesma sala, sendo que estas devem ficar separadas das demais seções.
+ Art. 73. Para produção de ovos de galinha e ovos de codorna imersos em salmoura ou outros líquidos de cobertura, são necessários equipamentos e utensílios que atendam a cada etapa do processo tecnológico do produto processado e a legislação vigente, entre outras:
+ I - lavagem;
+ II - cozimento;
+ III - descasque, preferencialmente automatizado;
+ IV - processamento;
+ V - envase;
+ VI - tratamento térmico, quando houver;
+ VII - rotulagem.
+ Art. 74. Os ovos de galinha e de codorna, destinados à fabricação de conservas em salmoura ou outros líquidos de cobertura, poderão ser lavados por imersão, desde que submetidos imediatamente ao cozimento.
+ Art. 75. Os ovos destinados à elaboração de conservas e semiconservas devem ser cozidos a uma temperatura mínima de 85ºC (oitenta e cinco graus Celsius) por, no mínimo, 10 (dez) minutos, podendo ser utilizados outros binômios aprovados pelo SIM-NH.
+ Art. 76. A seção de processamento e envase de conservas de ovos deverá ser provida de local adequado para lavagem, tomando as medidas higiênicas adequadas de forma a não trazer prejuízos à identidade e à inocuidade dos produtos.
+ Parágrafo único. Sugere-se a retirada dos ovos que apresentam exposição das gemas e daqueles que as claras não estão intactas, a fim de preservar o aspecto visual do produto.
+ Art. 77. Para o processamento de conservas de ovos submetidos a tratamento térmico, deverá ser utilizado equipamento para tratamento térmico do produto envasado, com controle de temperatura, além dos demais itens necessários para o processo.
+ Art. 78. As conservas de ovos não submetidos a tratamento térmico devem ser mantidos refrigerados.
+ Art. 79. Os produtos de conservas de ovos devem ser envasados em embalagens hermeticamente fechadas e apresentar pH máximo de 4,5 (quatro vírgula cinco) até o final do prazo de validade, devendo estes produtos ser acondicionados sob temperatura indicada na rotulagem.
+ Art. 80. Os recipientes de vidro, baldes de plástico ou similares, utilizados como embalagem primária das conservas de ovos, devem estar em condições sanitárias satisfatórias para o uso em alimentos, de acordo com a legislação específica, de forma que impeçam a contaminação dos produtos acondicionados.
+ Art. 81. A seção de lavagem e esterilização de embalagens primárias de conservas de ovos deve ser convenientemente aparelhada para a lavagem e esterilização de vidros, baldes, bandejas e/ou similares.
+ § 1º A juízo do SIM-NH, poderá ser realizada na área de processamento, desde que esta seja dotada de ponto de água corrente e local para secagem exclusivos para esta finalidade e ocorrer em momento distinto da produção.
+ § 2º A higienização das embalagens primárias deve ser realizada no dia de sua utilização.
+ Seção II - Da Produção de Produtos Líquidos de Ovos
+ Art. 82. Para a fabricação de produtos líquidos de ovos, o estabelecimento deve possuir dependência exclusiva para quebra de ovos, o qual deve seguir o disposto nesta norma técnica quanto à estrutura física.
+ § 1º A temperatura ambiente não deve ser superior a 16ºC (dezesseis graus Celsius).
+ § 2º Deve dispor de iluminação adequada, que impeça formação de áreas com sombreamentos que possam dificultar a avaliação das condições de qualidade dos ovos quebrados e a verificação das condições de higiene do ambiente e dos equipamentos.
+ § 3º Deve dispor de pia para higienização das mãos dentro da sala de quebra de ovos.
+ Art. 83. Para a produção de produtos líquidos de ovos são necessários os equipamentos e utensílios que atendam a cada etapa do processo tecnológico do produto processado e a legislação vigente acerca da quebra, filtragem, pasteurização, envase, conservação pelo frio, etc.
+ Subseção I - Da Quebra dos Ovos e da Filtragem
+ Art. 84. O sistema utilizado para quebra de ovos poderá ser manual ou mecânico, desde que não permita o contato do conteúdo interno do ovo com a casca e garanta o desvio adequado de ovos rejeitados.
+ § 1º O equipamento utilizado para quebra de ovos deve ser constituído de material de fácil higienização.
+ § 2º O equipamento utilizado para quebra mecânica deve ser operado em velocidade adequada para completo controle e segregação de ovos considerados impróprios.
+ § 3º Deverá ser utilizado filtro em linha, sob pressão, para remoção de partículas de casca, chalazas e demais materiais estranhos.
+ § 4º É vedada a quebra de ovos em centrífuga.
+ Art. 85. Quebra é a etapa destinada à cisão da casca do ovo e à separação de seus constituintes, quando aplicável, não sendo permitida a quebra de:
+ I - ovos trincados sujos;
+ II - ovos que apresentarem manchas sanguíneas grandes ou numerosas na clara e na gema;
+ III - ovos com disco embrionário desenvolvido;
+ IV - ovos trincados armazenados acima de 5ºC (cinco graus Celsius) por mais de 3 (três) dias;
+ V - ovos trincados com membrana testácea rompida (ovos vazados);
+ VI - ovos com sujidades na casca (sangue, fezes, parasitas, insetos, ácaros, fungos e outros);
+ VII - ovos com alterações da gema e da clara (gema aderente à casca, gema arrebentada, com manchas escuras, presença de sangue alcançando também a clara, presença de embrião com mancha orbitária ou em adiantado estado de desenvolvimento);
+ VIII - ovos mumificados ou secos;
+ IX - ovos podres, com coloração vermelha, negra ou branca; e
+ X - ovos com presença de fungos ou parasitas, externa ou internamente.
+ Parágrafo único. O ovo líquido que for obtido do ovo com qualquer condição elencada nos incisos de I a X é considerado não comestível, sendo vedada sua industrialização para fins comestíveis.
+ Art. 86. Sempre que ocorrer a quebra de ovo impróprio ao consumo, o produto que entrou em contato deve ser descartado e os equipamentos e os utensílios prontamente higienizados.
+ Art. 87. A remoção das cascas da sala de quebra para a instalação de armazenamento e expedição dos resíduos não comestíveis deve ser frequente e obedecer às boas práticas de higiene.
+ Art. 88. Após a quebra do ovo e filtragem, o produto obtido deve ser prontamente submetido ao processo de refrigeração, de forma que o centro geométrico do produto atinja temperatura inferior a 5ºC (cinco graus Celsius) em até 2 (duas) horas.
+ Art. 89. O ovo líquido e suas partes devem ser acondicionados em recipientes que confiram a necessária proteção, atendendo às características específicas do produto e às condições de armazenamento e de transporte.
+ Subseção II - Do Resfriamento
+ Art. 90. Resfriamento é a etapa destinada à redução da temperatura de forma a mitigar a multiplicação de microrganismos.
+ Art. 91. O produto líquido, quando não pasteurizado imediatamente após a quebra, deve:
+ I - ser imediatamente resfriado devendo atingir 5ºC (cinco graus Celsius), em até 2 (duas) horas;
+ II - ser mantidos a temperatura de 2ºC a 4ºC (dois graus Celsius a quatro graus Celsius) e submetidos à pasteurização no período máximo de 72 (setenta e duas) horas após a quebra; ou
+ III - ser congelados e atingir a temperatura de -12ºC (menos doze graus Celsius) em até 60 (sessenta) horas após a quebra e submetidos à pasteurização.
+ Subseção III - Da Pasteurização e da Embalagem
+ Art. 92. A pasteurização é etapa obrigatória na elaboração de ovo integral pasteurizado, ou suas partes, e de ovo desidratado, ou suas partes, devendo ser realizada em, no máximo, 72 (setenta e duas) horas após a quebra, desde que mantidos em temperatura de resfriamento.
+ § 1º A pasteurização de ovos líquidos congelados deve ser realizada imediatamente após seu descongelamento.
+ § 2º Os pasteurizadores devem possuir painel de controle com termo registrador automático e termômetro em perfeito estado de funcionamento.
+ § 3º A pasteurização dos produtos líquidos de ovos deve atender aos parâmetros mínimos de tempo e temperatura estabelecidos em legislação vigente ou outros binômios de tempo e temperatura, desde que comprovada a equivalência aos processos.
+ Art. 93. Os estabelecimentos que transportam produtos para outro estabelecimento sob inspeção oficial para serem pasteurizados, ficam dispensados de possuir pasteurizador, resfriador, tanque pulmão e envasadora.
+ Art. 94. Os produtos líquidos de ovos devem ser refrigerados ou congelados imediatamente após a pasteurização e assim mantidos durante todo o período de estocagem.
+ Subseção IV - Do Congelamento e do Descongelamento
+ Art. 95. Congelamento é a etapa destinada à redução da temperatura dos derivados de ovos a temperaturas de congelamento.
+ Art. 96. Deve ser utilizado o processo de congelamento rápido para o congelamento de produtos líquidos de ovos.
+ Parágrafo único. É vedado o uso de equipamentos de frio como freezer e congelador domésticos, que promovam o congelamento lento do produto líquido resultante da quebra do ovo.
+ Art. 97. O ovo congelado deve ser mantido em temperatura não superior a -12ºC (menos doze graus Celsius) no centro geométrico do produto.
+ Art. 98. O descongelamento do produto líquido resultante da quebra do ovo deve ser realizado em câmara frigorífica sob controle de temperatura, resultando em produto final com até 5ºC (cinco graus Celsius).
+ CAPÍTULO V - DA EMBALAGEM SECUNDÁRIA, ESTOCAGEM E EXPEDIÇÃO
+Seção I - Da Embalagem Secundária
+ Art. 99. A seção de embalagem secundária, quando existente, deve ser separada das demais seções através de paredes inteiras e serve para o acondicionamento secundário dos produtos que já receberam a sua embalagem primária.
+ Art. 100. A operação de embalagem secundária poderá também ser realizada na seção de expedição quando esta for totalmente fechada e possuir espaço que permita tal operação sem prejuízo das demais.
+ Art. 101. As embalagens secundárias para ovos de galinha e ovos de codorna devem ser de primeiro uso, sendo sua reutilização permitida somente quando fabricadas em material impermeável, resistente e que permita limpeza e desinfecção.
+ Parágrafo único. A higienização de embalagem secundária, quando realizada no estabelecimento, deve ocorrer em área exclusiva, dotada de ponto de água corrente e local coberto para secagem.
+ Art. 102. As embalagens secundárias não podem entrar em qualquer área que ocorra manipulação de alimentos.
+ Seção II - Da Estocagem de Produtos Prontos
+ Art. 103. A sala de estocagem de produtos que podem ser mantidos à temperatura ambiente deve seguir o disposto nesta norma técnica quanto à estrutura física.
+ § 1º Poderá ser realizada a operação de embalagem secundária nesta sala.
+ § 2º Os produtos na embalagem secundária podem ser armazenados em estrados, preferencialmente de material impermeável, ou prateleiras, longe do piso e das paredes.
+ § 3º Se o estabelecimento não dispuser de sala própria para estocagem e a sala de expedição possuir estrutura física e espaço que permita tal operação sem prejuízo das demais, a estocagem poderá ser realizada no mesmo local.
+ § 4º É vedada a estocagem simultânea de ovos com produtos que apresentem odores.
+ Art. 104. Os ovos em natureza comercializados sob refrigeração devem ser mantidos em temperatura entre 0ºC (zero graus Celsius) e 8ºC (oito graus Celsius).
+ Art. 105. A temperatura dos produtos derivados de ovos resfriados não deve ser superior a 5ºC (cinco graus Celsius).
+ Art. 106. A temperatura dos produtos derivados de ovos congelados não deve ser superior a -12ºC (menos doze graus Celsius).
+ Seção III - Da expedição
+ Art. 107. A seção de expedição deve ser preferencialmente coberta, com prolongamento suficiente para abrigar os veículos transportadores.
+ Parágrafo único. No caso de apresentar estrutura física compatível e sendo totalmente fechada, poderá abranger a seção de embalagem secundária e o depósito de produtos na mesma seção.
+ Art. 108. Os produtos acabados deverão estar devidamente acondicionados em veículos adequados para o seu transporte e, quando cabível, devidamente registrados na Vigilância Sanitária.
+ CAPÍTULO VI - DOS ANEXOS
+Seção I - Dos Depósitos
+ Art. 109. O estabelecimento deve possuir áreas de armazenagem e depósitos em número suficiente, dimensão compatível com o volume de produção e temperatura adequada, de modo a atender as particularidades dos processos produtivos.
+ § 1º O acesso aos depósitos deve preferencialmente, ser independente da indústria, podendo ter comunicação com esta através de óculo para passagem de material.
+ § 2º Produtos diferentes podem ser armazenados em uma mesma área desde que não haja interferência de qualquer natureza que possa prejudicar a identidade e a inocuidade dos produtos.
+ Art. 110. Os depósitos devem ser organizados de acordo a natureza do material:
+ I - uniformes e materiais de trabalho;
+ II - embalagens e rótulos;
+ III - condimentos e demais insumos;
+ IV - peças de reposição dos equipamentos;
+ V - materiais de limpeza;
+ VI - outros.
+ § 1º Os depósitos devem estar organizados, não se permitindo contaminações de nenhuma natureza, adequadamente protegidos de poeiras, roedores, etc., podendo ser utilizados armários de material não absorvente e de fácil limpeza.
+ § 2º Os depósitos devem ser ventilados e possuir dispositivos de proteção contra insetos em suas aberturas.
+ § 3º Nenhum material pode ser depositado diretamente sobre o piso, devendo ser utilizados estrados e/ou prateleiras para este fim.
+ § 4º Outras formas de armazenamento podem ser autorizadas pelo SIM-NH.
+ Art. 111. A armazenagem de materiais de limpeza e de produtos químicos deve ser realizada em local próprio e isolado dos produtos, matérias-primas e insumos e utensílios. 
+ Seção II - Da Higienização de Utensílios, Caixas, Bandejas e Embalagens Secundárias
+ Art. 112. A higienização das caixas de transporte de matéria-prima, deve ocorrer em área exclusiva, próxima à área de recepção, dotada de ponto de água corrente e local coberto para secagem.
+ Parágrafo único. A critério do SIM-NH, a higienização das caixas de transporte de matéria-prima poderá ser realizada na área de recepção, desde que em momento distinto do recebimento de matéria-prima e insumos.
+ Art. 113. A higienização de utensílios e das embalagens primárias para acondicionamento dos ovos de galinha e ovos de codorna imersos em salmoura ou outros líquidos de cobertura pode ser realizada na área de processamento, desde que esta seja dotada de ponto de água corrente e local para secagem, exclusivos para esta finalidade e ocorrer em momento distinto da produção.
+ Parágrafo único. A higienização das embalagens primárias deve ser realizada no dia de sua utilização.
+ Art. 114. A seção de higienização de embalagem secundária, de caixas, bandejas e utensílios quando realizada no estabelecimento, deve ocorrer em área exclusiva, dotada de ponto de água corrente e local coberto para secagem.
+ § 1º Deve dispor de estrados plásticos ou galvanizados para que o material não seja colocado diretamente no chão, sendo o uso de madeira rigorosamente proibido em seu interior.
+ § 2º Deve dispor de água quente, podendo o uso de água quente ser dispensado desde que o estabelecimento comprove a eficácia do método de higienização utilizado.
+ Art. 115. Os tanques para lavagem de utensílios devem ser de alvenaria, revestidos de azulejos, material inoxidável ou de fibra de vidro, lisos e de fácil higienização, não serão permitidos tanques de cimento amianto ou outro material poroso.
+ Art. 116. Os equipamentos e utensílios já higienizados só podem ficar depositados na seção de higienização de embalagem secundária, de caixas, bandejas e utensílios se o local dispuser de espaço físico e condições de armazenamento sem que haja risco de contaminação.
+ Parágrafo único. No caso descrito no caput, devem estar devidamente identificados, e com anuência do SIM-NH, que poderá, se julgar necessário, a qualquer momento, solicitar a guarda do material higienizado em outro local.
+ Seção III - Dos Vestiários e Sanitários
+ Art. 117. Os vestiários e sanitários devem ser sempre de alvenaria, com piso e paredes impermeáveis e de fácil higienização, e suas dimensões e instalações devem ser compatíveis com o número de trabalhadores do estabelecimento.
+ Parágrafo único. Devem dispor de 1 (uma) unidade de sanitário/vestiário para cada 10 (dez) trabalhadores do mesmo sexo, considerando os familiares e os contratados.
+ Art. 118. No caso de agroindústrias de pequeno porte, pode ser utilizado sanitário já existente na propriedade, desde que não fique a uma distância superior a 40 m (quarenta metros), sendo que o acesso deve ser pavimentado e não deve passar por áreas que ofereçam risco de contaminação de qualquer natureza.
+ § 1º Os estabelecimentos operados somente por membros da família proprietária poderão ser dispensados de instalações separadas por sexo.
+ § 2º No caso descrito no caput, o estabelecimento deve designar um local específico e de fácil acesso à fiscalização e a visitantes.
+ Art. 119. Os sanitários devem ser providos de vasos sanitários, de assento com tampa, papel higiênico e cestas coletoras de papeis com tampa acionada sem contato manual.
+ Parágrafo único. Na saída dos sanitários deve haver lavatórios para mãos com torneiras, preferencialmente, de fechamento não manual, toalhas descartáveis de papel não reciclado ou dispositivo automático de secagem de mãos, sabão líquido inodoro e neutro e cestas coletoras de papeis com tampa acionada sem contato manual.
+ Art. 120. Os vestiários para troca e guarda de roupas deverão ser preferencialmente separados fisicamente da área dos sanitários, sendo providos de armários individuais em número suficiente.
+ Art. 121. Todas as aberturas dos vestiários, banheiros e sanitários devem ser dimensionadas de maneira a permitir um adequado arejamento do ambiente, não devendo ter, em hipótese alguma, abertura para dentro da agroindústria.
+ Seção IV - Da Sala de Máquinas
+ Art. 122. A sala de máquinas, quando existente, deve dispor de área suficiente, instalações e equipamentos de acordo com a capacidade e a finalidade do estabelecimento.
+ § 1º Quando localizada no prédio industrial, deve estar separada das outras dependências, recomendando-se, para melhor arejamento, que as paredes externas, quando existentes, sejam em elemento vazado.
+ § 2º Quando houver uso de caldeira, a sua instalação e utilização não poderão comprometer as condições higiênico sanitárias e de operação do estabelecimento.
+ Seção V - Do Refeitório
+ Art. 123. Quando houver refeitório, deve ser instalado em local próprio, dimensionado em função do número de operários, proibindo-se as refeições nos locais onde se desenvolvem trabalhos industriais.
+ CAPÍTULO VII - DOS UNIFORMES E EQUIPAMENTOS DE PROTEÇÃO INDIVIDUAIS
+ Art. 124. Todo o pessoal que trabalha com produtos comestíveis, desde o recebimento até a embalagem, deve usar uniformes próprios para o desempenho das atividades e de uso exclusivo para tal finalidade.
+ Parágrafo único. O uniforme deve ser de cor clara e consistir, no mínimo, de calça, jaleco/camisa, touca e bota, sendo que outros acessórios e/ou vestimentas devem ser utilizados quando a atividade industrial exigir.
+ Art. 125. O pessoal que exerce atividades não relacionadas a produtos comestíveis, concomitantemente ao funcionamento das áreas onde ocorre manipulação de produtos comestíveis, deve usar uniforme de cor que permita a diferenciação dos demais trabalhadores, consistindo esse, no mínimo, em bota, calça e jaleco ou macacão.
+ Art. 126. Todo o pessoal que manipule alimentos deve, obrigatoriamente, permanecer perfeitamente barbeado ou fazer uso de máscara tipo balaclava ou tipo burca com máscara protetora bucal.
+ Art. 127. Fica proibida a circulação dos funcionários uniformizados entre áreas de diferentes riscos sanitários ou fora do perímetro industrial.
+ Art. 128. A lavagem de uniformes deve atender aos princípios das boas práticas de higiene, seja em lavanderia própria ou terceirizada.
+ Art. 129. Fica recomendada a instalação de lavanderia, para que sejam evitados os inconvenientes da lavagem caseira dos uniformes.
+ Parágrafo único. Quando existente, a lavanderia localizar-se-á, de preferência, próximo aos vestiários.
+ CAPÍTULO VIII - RELAÇÃO INDÚSTRIA-VAREJO
+ Art. 130. A existência de varejo na mesma área da indústria implica no seu registro no órgão competente, independente do registro da indústria no SIM-NH.
+ Art. 131. As atividades e os acessos para o varejo, quando existirem, devem ser preferencialmente independentes, recomendando-se que, quando houver comunicação interna com a indústria, seja feita através de óculo.
+ CAPÍTULO IX - DAS CONSIDERAÇÕES FINAIS
+ Art. 132. O proprietário do estabelecimento é responsável pela qualidade dos alimentos que produz e somente pode expor à venda ou distribuir produtos que:
+ I - não representem risco à saúde pública, não tenham sido fraudados, falsificados ou adulterados;
+ II - tenham assegurada a rastreabilidade nas fases de recepção, fabricação e expedição; e
+ III - estejam rotulados e apresentem informações conforme a legislação pertinente, de forma correta, clara, precisa, ostensiva e em língua portuguesa.
+ Art. 133. O proprietário do estabelecimento agroindustrial responde, nos termos legais, por infrações ou danos causados à saúde pública ou aos interesses do consumidor.
+ Art. 134. Os casos omissos ou dúvidas que surgirem na implantação e execução da presente Norma Técnica devem ser resolvidos pelo SIM-NH, ficando o Coordenador do SIM-NH autorizado recomendar a edição atos que se fizerem necessários para o cumprimento destas normas ao órgão administrativo superior competente, sendo considerados como de procedimento interno do serviço.
+ Art. 135. A inobservância dessa norma técnica constitui infração de natureza sanitária nos termos da legislação sanitária em vigor, sujeitando o infrator aos processos e penalidades previstas, sem prejuízo das responsabilidades civil e penal cabíveis.
+ Art. 136. Essa norma técnica não exime o cumprimento das demais legislações pertinentes à matéria.
+ Art. 137. Este Decreto entra em vigor na data de sua publicação.
+ GABINETE DO PREFEITO DO MUNICÍPIO DE NOVO HAMBURGO, aos 09 (nove) dias do mês de junho do ano de 2025.
+GUSTAVO DIOGO FINCK
+Prefeito
+ Registre-se e Publique-se
+ANDREA SCHNEIDER PASCOAL
+Secretária Municipal de Gestão, Governança e Desburocratização

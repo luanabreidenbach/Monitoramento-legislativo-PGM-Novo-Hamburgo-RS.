@@ -1,0 +1,134 @@
+DECRETO MUNICIPAL Nº 12.362, DE 09/03/2026 DISPÕE SOBRE A ELABORAÇÃO DO PLANO DE CONTRATAÇÕES ANUAL - PCA, DE QUE TRATA A LEI FEDERAL Nº 14.133, DE 1º DE ABRIL DE 2021, NO ÂMBITO DO PODER EXECUTIVO DO MUNICÍPIO DE NOVO HAMBURGO, E DÁ OUTRAS PROVIDÊNCIAS. 
+ O PREFEITO MUNICIPAL DE NOVO HAMBURGO, no uso das atribuições que lhe confere os incisos IV e VI do art. 59, da Lei Orgânica Municipal ,
+CONSIDERANDO a Lei Federal nº 14.133 , de 1º de abril de 2021, que institui normas gerais de licitações e contratos administrativos, e estabelece o planejamento como princípio e diretriz fundamental das contratações públicas;
+CONSIDERANDO o disposto no art. 12, inciso VII, da Lei Federal nº 14.133 , de 2021, que prevê o Plano de Contratação Anual como instrumento de governança das contratações públicas;
+CONSIDERANDO a Instrução Normativa SMGGD Nº 11/2025, que dispõe sobre os fluxos administrativos da Diretoria Geral de Compras e Licitações DGCL do Município de Novo Hamburgo.
+CONSIDERANDO o Decreto Municipal nº 10.652 , de 13 de março de 2023, que regulamenta a aplicação da Lei Federal nº 14.133 , de 2021, no âmbito do Município de Novo Hamburgo;
+CONSIDERANDO a necessidade de instituir diretrizes, competências e procedimentos para a elaboração, consolidação e acompanhamento do Plano de Contratações Anual, de forma padronizada e integrada ao planejamento orçamentário municipal; e
+CONSIDERANDO a importância do planejamento prévio das contratações para a racionalização do gasto público, o fortalecimento da governança, a mitigação de riscos e a promoção da eficiência administrativa.
+DECRETA:
+ CAPÍTULO I - DISPOSIÇÕES PRELIMINARES
+Seção I - Do Objeto e do Âmbito de Aplicação
+ Art. 1º Este Decreto regulamenta os procedimentos para a elaboração, consolidação, atualização e acompanhamento do Plano de Contratações Anual PCA, no âmbito do Poder Executivo do Município de Novo Hamburgo, nos termos do art. 12, inciso VII, da Lei Federal nº 14.133 , de 1º de abril de 2021.
+ Parágrafo único. O Plano de Contratações Anual constitui instrumento de planejamento das contratações públicas e deverá orientar a fase preparatória das contratações, especialmente a elaboração dos Estudos Técnicos Preliminares, dos Termos de Referência e dos demais documentos exigidos pela legislação.
+ Art. 2º Os órgãos e entidades da Administração Pública Municipal Direta do Poder Executivo deverão observar as disposições deste Decreto na elaboração de seus respectivos Planos de Contratações Anuais, sem prejuízo da observância das normas gerais previstas na legislação federal.
+ Seção II - Das Definições
+ Art. 3º Para os efeitos deste Decreto, adotam-se as seguintes definições:
+ I - Data desejada para a conclusão do procedimento de contratação, conforme indicada no Documento de Formalização da Demanda - DFD, compreendendo, conforme o caso, a assinatura do contrato, a emissão da nota de empenho ou a formalização da ata de registro de preços;
+ II - Documento de Formalização da Demanda - DFD: instrumento padronizado de planejamento inicial da contratação, de preenchimento obrigatório pelo setor requisitante, no qual são registradas, de forma justificada e estruturada, as informações essenciais da demanda, constituindo insumo obrigatório para a elaboração do Plano de Contratações Anual - PCA;
+ III - Plano de Contratações Anual - PCA: instrumento de planejamento que consolida, de forma sistematizada, as demandas de contratações e renovações previstas pelos
+órgãos e entidades do Poder Executivo Municipal para o exercício subsequente, elaborado a partir dos DFDs apresentados pelas unidades requisitantes e consolidado pela Diretoria-Geral de Compras e Licitações - DGCL, servindo de base para a organização da fase preparatória das contratações;
+ IV - Calendário de Contratações: instrumento de gestão derivado do PCA que organiza as contratações previstas segundo o grau de prioridade informado no DFD, a data desejada para a contratação, a disponibilidade orçamentária e a capacidade operacional da Administração, com estimativa dos prazos de início e de conclusão dos procedimentos;
+ V - Autoridade competente: o Chefe do Poder Executivo Municipal, ou quem detenha competência legal ou delegada, nos termos da legislação vigente, para decidir, autorizar, aprovar ou ratificar atos relacionados ao planejamento, à aprovação, à revisão e à execução do PCA, inclusive quanto à inclusão, exclusão ou reprogramação de demandas e à adoção de medidas corretivas;
+ VI - Diretoria-Geral de Compras e Licitações DGCL: unidade administrativa responsável por coordenar, consolidar, acompanhar e monitorar o PCA, bem como por orientar tecnicamente as unidades requisitantes quanto ao correto preenchimento do DFD e à compatibilização das demandas com o planejamento institucional;
+ VII - Setor requisitante: unidade administrativa responsável por identificar a necessidade de contratação e elaborar o DFD por meio do sistema administrativo oficial adotado pelo Município, assegurando a completude, a coerência e a veracidade das informações prestadas;
+ VIII - Setor técnico: unidade administrativa ou área especializada detentora de conhecimento técnico-operacional sobre o objeto demandado, responsável por analisar, validar e qualificar tecnicamente o DFD, especialmente quanto à descrição do objeto, às especificações técnicas, aos quantitativos e à compatibilidade com contratações correlatas ou interdependentes.
+ § 1º O DFD, constante no inciso II deste artigo, deverá conter, no mínimo:
+ I - a descrição do objeto a ser contratado;
+ II - o grau de prioridade da demanda;
+ III - a data desejada para a contratação;
+ IV - a classificação do objeto;
+ V - a forma de contratação sugerida;
+ VI - a estimativa de quantitativos e valores;
+ VII - a justificativa da necessidade;
+ VIII - o prazo e o local de execução;
+ IX - a indicação de disponibilidade orçamentária;
+ X - a identificação do responsável pela fiscalização do contrato;
+ § 2º O grau de prioridade da demanda referido no inciso II do parágrafo anterior, é a classificação do nível de importância da contratação para o órgão, definido da seguinte forma:
+ a) alto, quando a impossibilidade de contratação provoca interrupção da entrega de serviços do órgão ou entidade;
+ b) médio, quando a impossibilidade de contratação provoca atraso na entrega de serviços do órgão;
+ c) baixo, quando a impossibilidade de contratação não provoca interrupção ou atraso na entrega de serviços ou quando a continuidade do processo é possível mediante o emprego de uma solução de contorno.
+ CAPÍTULO II - DAS DIRETRIZES E DOS OBJETIVOS
+ Art. 4º O Poder Executivo Municipal elaborará, anualmente, o Plano de Contratações Anual - PCA, contendo a previsão das contratações e das renovações contratuais a serem realizadas no exercício subsequente.
+ Parágrafo único. o Plano de Contratações Anual integra o Sistema de Governança das Contratações Públicas do Município, devendo observar os princípios da gestão por resultados, da eficiência, da transparência, da integridade e do gerenciamento de riscos, nos termos da Lei Federal nº 14.133 , de 2021. 
+ Art. 5º A elaboração do Plano de Contratações Anual pelos órgãos e entidades do Poder Executivo Municipal tem como objetivos:
+ I - racionalizar e planejar as contratações das unidades administrativas de sua competência, evitando aquisições fragmentadas ou emergenciais;
+ II - assegurar o alinhamento das contratações com o planejamento estratégico institucional, com o Plano Plurianual PPA, a Lei de Diretrizes Orçamentárias LDO e demais instrumentos de governança existentes; e
+ III - subsidiar a elaboração da proposta orçamentária anual, contribuindo para a adequada previsão e alocação dos recursos públicos.
+ Art. 6º O Plano de Contratações Anual - PCA deverá conter, no mínimo:
+ I - a previsão das contratações de bens, serviços, obras e soluções de tecnologia da informação e comunicação a serem realizadas no exercício subsequente, incluindo novas contratações, renovações, prorrogações, substituições e demais hipóteses juridicamente admitidas, inclusive aquelas decorrentes de atas de registro de preços ou de instrumentos congêneres; e
+ II - a estimativa dos recursos financeiros necessários às contratações previstas no inciso I, com caráter meramente referencial e destinada exclusivamente ao planejamento, sem prejuízo da verificação da disponibilidade orçamentária e financeira no momento da formalização da contratação.
+ CAPÍTULO III - PROCEDIMENTOS PARA ELABORAÇÃO DO PLANO DE CONTRATAÇÕES ANUAL
+Seção I - Do Documento de Formalização de Demanda
+ Art. 7º O procedimento para elaboração do Plano de Contratações Anual inicia-se com o preenchimento do Documento de Formalização da Demanda - DFD, pelo setor requisitante, por meio do sistema administrativo oficial adotado pelo Município, devendo conter, no mínimo, as seguintes informações:
+ I - informações gerais, incluindo:
+ a) data prevista para a conclusão do processo de contratação;
+ b) descrição sucinta e objetiva do objeto;
+ c) grau de prioridade da contratação;
+ d) local de entrega do bem ou de execução do serviço;
+ II - justificativa da necessidade da contratação, devendo:
+ a) descrever o problema a ser solucionado ou a demanda administrativa existente;
+ b) indicar os resultados pretendidos com a contratação;
+ c) informar e justificar os quantitativos estimados;
+ III - informações acerca da disponibilidade orçamentária, quando existentes, ou indicação da unidade responsável pela alocação dos recursos;
+ IV - indicação de contratações interdependentes, correlatas ou vinculadas, quando houver;
+ V - indicação da forma de contratação pretendida, em caráter preliminar e não vinculante, para fins de planejamento;
+ VI - informação sobre eventual vinculação ou dependência com outra contratação necessária à execução do objeto, com vistas à definição da sequência lógica das contratações; e
+ VII - classificação orçamentária da despesa, até o nível de elemento e respectivos desdobramentos, quando disponível.
+ § 1º As demandas relativas a contratações de soluções de tecnologia da informação e comunicações deverão observar, adicionalmente, as diretrizes e normas específicas estabelecidas pelo órgão municipal competente pela área de tecnologia da informação.
+ § 2º As demandas cujo quantitativo não possa ser previamente definido de forma precisa deverão ser estimadas com base em critérios estatísticos, preferencialmente a partir do histórico de consumo de exercícios anteriores, quando disponível, devendo o critério adotado ser devidamente justificado no Documento de Formalização da Demanda - DFD.
+ Seção II - Do Cronograma de Elaboração
+ Art. 8º As Secretarias Municipais deverão encaminhar à Diretoria-Geral de Compras e Licitações - DGCL os seus respectivos Documentos de Formalização da Demanda e a proposta setorial do Plano de Contratações Anual até o dia 31 de maio do exercício anterior ao ano de referência do PCA, observados os modelos e formulários padronizados definidos pela Administração.
+ Parágrafo único. Compete à Diretoria-Geral de Compras e Licitações - DGCL orientar e apoiar tecnicamente as Secretarias Municipais quanto à elaboração do Plano de Contratações Anual.
+ Seção III - Da Consolidação de Demandas
+ Art. 9º Compete à Diretoria-Geral de Compras e Licitações - DGCL analisar e consolidar as demandas encaminhadas pelos setores requisitantes, podendo promover diligências e ajustes necessários, com vistas a:
+ I - promover, sempre que possível, a agregação de Documentos de Formalização da Demanda com objetos de mesma natureza ou correlatos, priorizando a realização de contratações centralizadas ou compartilhadas entre órgãos e entidades, com vistas à racionalização dos procedimentos e à obtenção de ganhos de escala;
+ II - adequar e consolidar o Plano de Contratações Anual do Município;
+ III - elaborar o Calendário de Contratações, priorizando as demandas conforme o grau de prioridade informado, a data desejada para a contratação e a capacidade operacional da Administração;
+ IV - definir a data estimada para início dos procedimentos de contratação, considerando o tempo necessário à instrução processual e a disponibilidade da força de trabalho; e
+ V - encaminhar o Plano de Contratações Anual consolidado à Secretaria da Fazenda, até o dia 31 de julho de cada exercício, para subsidiar a elaboração da Lei de Diretrizes Orçamentárias referente ao exercício seguinte.
+ Seção IV - Da Aprovação do Plano de Contratação Anual
+ Art. 10. O Plano de Contratações Anual será submetido à aprovação do ordenador de despesas competente, que poderá aprová-lo integralmente ou devolvê-lo à Diretoria-Geral de Compras e Licitações - DGCL para ajustes e adequações, devidamente justificados.
+ Parágrafo único. A deliberação de que trata o caput deverá ocorrer em prazo compatível com o cronograma de elaboração da proposta orçamentária do exercício a que se refere o Plano de Contratações Anual.
+ Seção V - Da Divulgação
+ Art. 11. O Plano de Contratações Anual - PCA, após aprovado, será disponibilizado em sítio eletrônico oficial do Município e deverá ser observado pelos órgãos e entidades do Poder Executivo Municipal na realização das contratações e na execução dos contratos administrativos.
+ Seção VI - Da Revisão e do Redimensionamento
+ Art. 12. O Plano de Contratações Anual poderá ser revisto, atualizado ou redimensionado, de forma motivada, para inclusão, exclusão ou ajuste de demandas, em decorrência de fatos supervenientes, alterações orçamentárias ou mudanças de prioridade administrativa, observados os procedimentos e competências definidos neste Decreto.
+ CAPÍTULO IV - DA EXECUÇÃO DO PLANO DE CONTRATAÇÃO ANUAL
+Seção I - Da Alteração do Plano
+ Art. 13. Durante a sua execução, o Plano de Contratações Anual somente poderá ser alterado mediante justificativa formal dos fatos supervenientes que ensejaram a modificação da necessidade da contratação, devidamente instruída e aprovada pela autoridade competente, observadas as disposições deste Decreto.
+ Seção II - Da Compatibilização da Demanda
+ Art. 14. Na execução do Plano de Contratações Anual, a Diretoria-Geral de Compras e Licitações - DGCL deverá verificar se as demandas encaminhadas para processamento constam da listagem vigente do Plano.
+ Art. 15. A continuidade do processo de contratação ficará condicionada à previsão do respectivo objeto no Plano de Contratações Anual do Município, ressalvadas as hipóteses previstas neste Decreto.
+ § 1º Caso o objeto pretendido não esteja previsto no Plano de Contratações Anual, o setor requisitante deverá justificar formalmente a urgência e a necessidade da contratação, requerendo sua inclusão no Plano à Diretoria-Geral de Compras e Licitações - DGCL, por meio de abertura de processo digital adotado pelo Município.
+ § 2º A inclusão de nova demanda no Plano de Contratações Anual ficará condicionada à avaliação quanto à compatibilidade com a proposta orçamentária, sem prejuízo da posterior verificação da disponibilidade de créditos no momento da contratação.
+ § 3º Os casos supervenientes de contratação previstos neste artigo poderão, quando autorizados pela autoridade competente, ser incluídos no Plano de Contratações Anual de forma posterior, para fins de registro e controle.
+ § 4º A ausência de previsão da aquisição ou contratação no Plano Anual de Contratações deverá ser devidamente justificada no Estudo Técnico Preliminar, especialmente quanto à sua essencialidade.
+ § 5º Excepcionalmente, não será exigida a prévia inclusão no Plano de Contratações Anual nas seguintes hipóteses supervenientes, sem prejuízo do dever de planejamento sempre que possível:
+ I - contratações de pequeno valor, entendidas como aquelas destinadas a serviços de pronto atendimento ou a pequenas compras, cujo valor não seja superior ao limite estabelecido no § 2º do art. 95 da Lei Federal nº 14.133 , de 2021, as quais poderão ser processadas com fundamento nos incisos I e II do art. 75 da referida Lei .
+ II - contratações emergenciais ou de urgência, quando caracterizada situação que possa ocasionar prejuízo ou comprometer a continuidade dos serviços públicos ou a segurança de pessoas, obras, serviços, equipamentos ou outros bens, públicos ou particulares, nos termos do inciso VIII do art. 75 da Lei Federal nº 14.133 , de 2021; e
+ III - contratações relativas à manutenção de veículos automotores de propriedade do órgão ou entidade, incluído o fornecimento de peças, nos limites previstos no § 7º do art. 75 da Lei nº 14.133/2021 .
+ Seção III - Do Encaminhamento das Demandas
+ Art. 16. As demandas constantes do Plano de Contratações Anual deverão ser encaminhadas ao setor responsável pela instrução dos procedimentos de contratação, mediante processo digital, com a antecedência necessária ao adequado planejamento, observados os prazos e critérios estabelecidos na Instrução Normativa nº 11/2025.
+ Seção IV - Do Monitoramento e da Gestão de Riscos
+ Art. 17. A execução do Plano de Contratações Anual será acompanhada pela Diretoria-Geral de Compras e Licitações - DGCL, em conjunto com os setores requisitantes, com a finalidade de identificar eventuais dificuldades na implementação das contratações previstas e propor ajustes necessários ao longo do exercício.
+ § 1º O acompanhamento de que trata o caput deverá contemplar, no mínimo, a apuração dos seguintes indicadores:
+ I - percentual de contratações realizadas em conformidade com o planejamento estabelecido no PCA;
+ II - percentual de contratações realizadas em caráter emergencial ou não previstas originalmente no PCA;
+ III - taxa de reprogramação das contratações, consideradas as inclusões, exclusões e alterações promovidas no exercício.
+ § 2º O monitoramento do PCA deverá considerar a identificação e o tratamento prévio de riscos que possam comprometer a tempestividade ou a efetividade das contratações previstas.
+ § 3º Os resultados do monitoramento poderão subsidiar a revisão de prioridades, o aperfeiçoamento dos procedimentos internos e a adoção de medidas de melhoria da governança das contratações.
+ Art. 18. O acompanhamento periódico quanto ao andamento das contratações é responsabilidade da autoridade máxima de cada órgão e entidade, ou a quem ela formalmente delegar a atribuição, cabendo-lhe determinar a adoção das medidas de correção quanto aos riscos de não efetivação da contratação de itens constantes do PCA até o término do respectivo exercício.
+ § 1º Ao final do ano de vigência do PCA, as contratações planejadas e não realizadas serão justificadas por cada órgão e entidade quanto aos motivos de sua não consecução, e, se permanecerem necessárias, serão incorporadas ao Plano de Contratações do ano subsequente.
+ § 2º O acompanhamento de que trata o caput poderá resultar na revisão, no redimensionamento ou na reprogramação de contratações constantes do Plano, mediante justificativa devidamente registrada e aprovação da autoridade competente.
+ Art. 19. Ao final de cada exercício, a Diretoria-Geral de Compras e Licitações elaborará Relatório Anual de Desempenho do Plano de Contratações Anual, contendo, no mínimo:
+ I - índice de execução do PCA;
+ II - percentual de contratações emergenciais;
+ III - taxa de reprogramação;
+ IV - economia estimada decorrente de contratações centralizadas;
+ V - principais riscos identificados e medidas adotadas.
+ § 1º O relatório será disponibilizado no sítio eletrônico oficial do Município.
+ § 2º O órgão central de controle interno poderá acompanhar a execução do PCA, emitindo recomendações para o aperfeiçoamento do planejamento das contratações.
+ CAPÍTULO V - DAS DISPOSIÇÕES FINAIS
+ Art. 20. Ficam dispensados de registro no Plano de Contratações Anual - PCA os itens classificados como sigilosos, nos termos da Lei Federal nº 12.527 , de 18 de novembro de 2011, bem como aqueles abrangidos por outras hipóteses legais de sigilo.
+ Parágrafo único. Na hipótese de classificação parcial de informações, as partes não abrangidas pelo sigilo deverão ser registradas no Plano de Contratações Anual, quando couber, de forma compatível com a legislação aplicável.
+ Art. 21. Sempre que possível, o planejamento das contratações deverá considerar critérios de sustentabilidade ambiental, responsabilidade social e eficiência energética, observadas as diretrizes da legislação vigente.
+ Art. 22. Os casos omissos e as dúvidas decorrentes da aplicação deste Decreto serão dirimidos pela Secretaria Municipal de Gestão, Governança e Desburocratização, que poderá expedir orientações complementares e disponibilizar, em meio eletrônico, informações adicionais necessárias à adequada execução do Plano de Contratações Anual.
+ Art. 23. Este Decreto entra em vigor na data de sua publicação.
+ GABINETE DO PREFEITO DO MUNICÍPIO DE NOVO HAMBURGO, aos 09
+(nove) dias do mês de março do ano de 2026.
+GUSTAVO DIOGO FINCK
+Prefeito
+ Registre-se e publique-se.
+THAUANY SANTAREM BRANGEL
+Secretária Municipal de Gestão, Governança e Desburocratização - INTERINA

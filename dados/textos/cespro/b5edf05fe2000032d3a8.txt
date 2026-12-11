@@ -1,0 +1,306 @@
+DECRETO MUNICIPAL Nº 11.901, DE 03/06/2025 DEFINE AS NORMAS HIGIÊNICO-SANITÁRIAS E TECNOLÓGICAS PARA OS ESTABELECIMENTOS QUE ELABORAM PRODUTOS DE ABELHAS E SEUS DERIVADOS. 
+ O PREFEITO MUNICIPAL DE NOVO HAMBURGO, no uso das atribuições que lhe confere os incisos IV e VI do art. 59, da Lei Orgânica Municipal ,
+CONSIDERANDO a Lei Federal nº 7.889 , de 23 de novembro de 1989, que dispõe sobre inspeção sanitária e industrial dos produtos de origem animal;
+CONSIDERANDO a Lei Municipal Complementar nº 3.202 de 19 de agosto de 2019, que reestrutura o Serviço de Inspeção Municipal - SIM, e os procedimentos de inspeção e fiscalização sanitária dos produtos de origem animal produzidos, beneficiados e industrializados e em trânsito no Município de Novo Hamburgo, e o Decreto nº 11.816 , de 02 abril de 2025 que a regulamenta, e estabelece os Procedimentos de Inspeção e Fiscalização Sanitária dos Produtos de Origem Animal Produzidos, Beneficiados, Industrializados e em Trânsito no Município de Novo Hamburgo;
+DECRETA:
+ CAPÍTULO I - DAS DISPOSIÇÕES PRELIMINARES
+ Art. 1º Este Decreto aprova as normas higiênico-sanitárias e tecnológicas para os estabelecimentos que elaboram produtos de abelhas e seus derivados.
+ Art. 2º Para efeitos do presente Decreto, entende-se por:
+ I - Apiário: local destinado à criação de abelhas do gênero Apis, composto por um conjunto de colônias alojadas em colmeias, nas condições adequadas de produção e infraestrutura, pertencente a um mesmo apicultor;
+ II - Centrifugação: aplicação de força centrífuga, para a retirada do mel dos alvéolos, com o uso de equipamento sanitariamente aceito e tecnologicamente adequado;
+ III - Decantação: etapa obrigatória do beneficiamento, para a retirada de impurezas leves ou pesadas e de gases diluídos no mel; sendo opcional na obtenção do extrato de própolis, ou outros produtos apícolas;
+ IV - Descristalização: etapa facultativa do beneficiamento, para transformação do mel cristalizado, para o estado líquido, em equipamento ou instalação sanitariamente aceita e tecnologicamente adequada, por meio de aquecimento controlado;
+ V - Desidratação: é o processo de redução da umidade, por meio de ventilação e aquecimento controlado, estabelecido em regulamento técnico específico, utilizando equipamento sanitariamente aceito e tecnologicamente adequado;
+ VI - Desoperculação: retirada dos opérculos que recobrem cada alvéolo do favo, permitindo a extração do mel;
+ VII - Desumidificação: etapa facultativa do beneficiamento, por meio de aquecimento controlado, com binômio de tempo e temperatura, para reduzir o teor de umidade do mel, ou de outro produto apícola, recebido dentro dos padrões estabelecidos nos regulamentos técnicos específicos, ou no caso dos produtos das abelhas sem ferrão, quando recebido nos limites do padrão indicado em seu registro;
+ VIII - Envase: etapa do beneficiamento, para o acondicionamento do mel e outros produtos, em recipiente sanitariamente aceito;
+ IX - Extração do mel: retirada do mel dos favos, ou potes, por processo sanitariamente aceito e tecnologicamente adequado, podendo ocorrer na propriedade rural, em local apropriado, em unidades móveis, ou na unidade de beneficiamento de produtos de abelha, compreendendo as etapas de desoperculação e de centrifugação, para o mel de abelhas do gênero Apis, e de sucção para o mel de abelhas da tribo Meliponini, conforme os requisitos estabelecidos neste Decreto;
+ X - Filtração: etapa obrigatória do beneficiamento, para a retirada de fragmentos ou pedaços de ceras, abelhas, e demais partículas estranhas à composição do mel, também aplicada em demais produtos apícolas, quando necessário, realizada em equipamento sanitariamente aceito e tecnologicamente adequado;
+ XI - Fusão: processo de beneficiamento da cera, por meio de aquecimento controlado, até a obtenção do produto em estado líquido;
+ XII - Homogeneização: etapa facultativa do beneficiamento, para uniformizar a composição dos méis, do extrato de própolis, ou dos outros produtos apícolas, realizada em equipamento sanitariamente aceito e tecnologicamente adequado;
+ XIII - Liofilização: processo de desidratação realizado em baixas temperaturas, que envolve a remoção de água dos produtos, por meio de equipamento sanitariamente aceito e tecnologicamente adequado;
+ XIV - Maceração do extrato de própolis: etapa do beneficiamento, para extração dos componentes solúveis da própolis em álcool neutro, de grau alimentício, por processo sanitariamente aceito e tecnologicamente adequado;
+ XV - Mel para uso industrial: o mel que se apresente fora das especificações para o índice de diastase, de hidroximetilfurfural, de acidez, em estágio de início de fermentação, ou com alteração nos aspectos sensoriais;
+ XVI - Meliponário: local destinado à criação de abelhas-nativas-sem-ferrão da tribo Meliponini, composto de um conjunto de colônias alojadas em colmeias, nas condições adequadas de manejo e produção, pertencente a um mesmo meliponicultor;
+ XVII - Pasteurização: etapa facultativa do beneficiamento, para redução da carga microbiana, por meio de aquecimento controlado, cujo binômio de tempo e temperatura sejam capazes de reduzir a carga de microorganismos patogênicos a um nível aceitável de segurança, sem alteração da constituição física e química do produto;
+ XVIII - Sucção: método utilizado para a coleta do mel de abelhas sem ferrão, feita diretamente de dentro dos potes, realizada por meio de bombas de sucção manual ou elétrica, elaborada com material sanitariamente aceito e tecnologicamente adequado.
+ CAPÍTULO II - DAS DISPOSIÇÕES GERAIS
+Seção I - Das Considerações Iniciais
+ Art. 3º Todo produto de origem animal industrializado no estabelecimento deve ter registro prévio no SIM-NH, devendo respeitar os processos tecnológicos, a legislação específica e o Regulamento Técnico de Identidade e Qualidade (RTIQ) do produto, quando houver, sendo permitida a fabricação de produtos que não tenham RTIQ, desde que seu processo de fabricação e sua composição sejam aprovados pelo SIM-NH.
+ Art. 4º Todos os produtos processados no estabelecimento que estiverem acabados e prontos para venda devem ser, obrigatoriamente, embalados e rotulados com rótulo registrado pelo SIM-NH e com a data de fabricação visível.
+ Parágrafo único. O mel acondicionado em bombonas ou toneis para posterior fracionamento e rotulagem deve ser lacrado e devidamente identificado com os dados do produtor, garantindo a rastreabilidade do produto.
+ Art. 5º Os estabelecimentos devem adotar sistema de controle de identificação de origem e rastreabilidade até o produto final e procedimentos operacionais padrão.
+ Parágrafo único. O estabelecimento deve ter cadastro atualizado dos apicultores que fornecem a matéria-prima para garantir a rastreabilidade do produto.
+ Art. 6º O apicultor e/ou meliponicultor é obrigado a manter o cadastro atualizado, junto aos órgãos executores de defesa e sanidade agropecuária, conforme a legislação específica.
+ Parágrafo único. Os produtos de abelhas sem ferrão devem ser procedentes de criadouros, na forma de meliponários, autorizados pelo órgão ambiental competente.
+ Art. 7º O prazo de validade dos produtos deve ser estabelecido pela empresa, de acordo com o previsto na legislação vigente, observando-se as variáveis dos processos de obtenção, embalagem e conservação.
+ Art. 8º As matérias-primas, os ingredientes e as embalagens utilizados para preparação do alimento devem estar em condições higiênico-sanitárias adequadas e em conformidade com a legislação específica.
+ Art. 9º Somente é permitido o recebimento de mel previamente extraído , quando for procedente de estabelecimento registrado em órgão competente de inspeção, devidamente lacrado e claramente identificado.
+ Art. 10. A área de preparação dos alimentos deve ser higienizada antes, durante e imediatamente após o término do trabalho e tantas vezes quanto forem necessárias.
+ Parágrafo único. Devem ser tomadas precauções para impedir a contaminação dos alimentos causada por produtos saneantes, pela suspensão de partículas e pela formação de aerossois, substâncias odorizantes e ou desodorantes em quaisquer das suas formas não podem ser utilizadas nas áreas de preparação e armazenamento dos alimentos.
+ Art. 11. Os produtos saneantes utilizados devem estar regularizados pelo Ministério da Saúde, sendo que a sua diluição, tempo de contato e modo de uso/aplicação devem obedecer às instruções recomendadas pelo fabricante.
+ Parágrafo único. Os produtos saneantes devem ser identificados e guardados em local reservado para essa finalidade.
+ Art. 12. É proibida a entrada de embalagens secundárias em qualquer seção que ocorra manipulação de alimentos. 
+ Seção II - Das Instalações 
+ Art. 13. A localização do estabelecimento deve observar o Plano Diretor do Município e o Código de Posturas, devendo ser licenciada pelo órgão ambiental do Município.
+ Parágrafo único. A licença ambiental ou a dispensa da licença, no caso de estabelecimento isento, deve ser apresentada ao SIM-NH.
+ Art. 14. As unidades de beneficiamento de produtos de abelhas e derivados devem, conforme sua finalidade:
+ I - localizar-se em pontos distantes de fontes emissoras de mau cheiro e de potencial contaminação biológica, física e química;
+ II - localizar-se em terreno com área suficiente para a circulação e fluxo de veículos de transporte, compatível com a sua operação industrial;
+ III - dispor de área, com dimensões suficientes para construção das instalações industriais e das demais dependências, delimitada externamente por barreira física, para evitar a entrada de animais e pessoas não autorizadas;
+ IV - dispor de área de pátio e vias de circulação pavimentadas, para evitar o depósito de poeira, de poça, ou de lama, com perfeita drenagem;
+ V - dispor de pavimentação que permita a lavagem e a higienização nas áreas de circulação de pessoas, recepção e expedição;
+ VI - dispor de área construída compatível com a capacidade do estabelecimento, produtos produzidos e equipamentos de modo que o fluxograma seja adequado à tecnologia utilizada na industrialização dos produtos, devendo-se considerar a posição solar e demais condições climáticas;
+ VII - dispor de pé-direito com altura que viabilize a disposição adequada dos equipamentos, facilite a troca de ar e a entrada de claridade, evitando condensação, e atenda às condições higiênico-sanitárias e tecnológicas específicas para suas finalidades;
+ VIII - organizar as dependências, de forma que as instalações e os equipamentos permitam o livre fluxo operacional, evitando-se a contaminação cruzada;
+ IX - dispor de janelas, portas e demais aberturas construídas e protegidas de forma a prevenir a entrada de vetores e pragas e evitar o acúmulo de sujidades;
+ X - dispor de barreira sanitária, para o acesso de colaboradores à área de beneficiamento e a outros locais, onde se fizer necessário;
+ XI - utilizar equipamentos e utensílios resistentes à corrosão, de fácil higienização e atóxicos, e que não transmitam odores e sabores aos produtos, que evitem o acúmulo de resíduos, e que sejam instalados de forma a permitir a perfeita higienização, sendo vedado o uso de madeira e recipiente de alvenaria;
+ XII - dispor de suportes próprios e fixos para guarda de mangueiras nas seções industriais, quando aplicável;
+ XIII - dispor de vestiários e sanitários, em número proporcional ao quantitativo de funcionários, com fluxo interno adequado.
+ Art. 15. Quando a residência for contígua ao prédio industrial, não é permitida a comunicação, bem como o acesso direto entre os dois prédios, devendo possuir acesso independente.
+ Art. 16. As paredes que separam as salas de processamento das salas de produtos não comestíveis e demais áreas não relacionadas à produção, devem sempre ser inteiras, ou seja, fechadas até o forro, construídas em alvenaria ou outro material aprovado pelo SIM-NH, lisas, de cor clara e de fácil higienização, revestidas com material impermeável até a altura mínima de 2m (dois metros), ou totalmente, nos locais que o SIM-NH julgar necessário.
+ Parágrafo único. Acima da altura de 2m (dois metros) as paredes poderão ser rebocadas e pintadas com tinta lavável e não descamável.
+ Art. 17. Recomenda-se o uso de cantoneiras para anular os cantos "vivos" de pilares e paredes.
+ Art. 18. Todas as aberturas para o exterior devem conter obrigatoriamente telas milimétricas à prova de insetos , facilmente removíveis para sua higienização.
+ Art. 19. As portas e janelas devem ser sempre de material impermeável, de fácil abertura, de modo a ficarem livres os corredores e passagens, não se tolerando madeira.
+ Art. 20. As portas devem ter altura e largura suficientes para possibilitar a circulação de pessoal, trânsito de equipamentos e carrinhos, quando existente.
+ Parágrafo único. Todas as portas com comunicação para o exterior devem possuir dispositivos para permanecer sempre fechadas, evitando assim, a entrada de insetos.
+ Art. 21. As janelas devem ser construídas de forma a facilitar a limpeza e a ventilação, sugerindo-se peitoris chanfrados em ângulo para facilitar a limpeza.
+ Parágrafo único. A janela deve ficar, preferencialmente, mais alta nas salas de manipulação, para facilitar a limpeza e a ventilação.
+ Art. 22. Recomenda-se o uso de óculo com tampa articulada entre as seções para evitar o trânsito de pessoas e o contrafluxo.
+ Parágrafo único. Permite-se o uso de porta holandesa como óculo.
+ Art. 23. O teto deve ser de material impermeável, liso, resistente à umidade e vapores e de fácil higienização.
+ § 1º O forro, quando presente, também deve ser de material impermeável, liso e adequado em todas as dependências onde se realizem trabalhos de recebimento, manipulação e preparo de matérias-primas e produtos comestíveis, não sendo permitido o uso de madeira ou outro material de difícil higienização.
+ § 2º Pode ser dispensado o uso do forro, quando a estrutura do telhado for metálica e de boa conservação, ou em outros casos, com a autorização do SIM-NH.
+ Art. 24. As instalações necessitam de iluminação adequada para as atividades industriais, podendo ser luz natural e/ou artificial, que possibilitem a realização das tarefas e não comprometam a visualização das operações e das condições higiênicas do ambiente de trabalho.
+ § 1º A iluminação artificial, quando necessária, deverá ser com luz fria, protegida contra rompimentos, sendo a proteção dispensável quando forem utilizadas lâmpadas do tipo LED.
+ § 2º É proibida a utilização de luz colorida que mascare ou produza falsa impressão quanto à coloração dos produtos ou que dificulte a visualização de sujidades.
+ Art. 25. Deve-se utilizar sistema de ventilação natural ou artificial, que possibilite conforto térmico dos colaboradores e evite a introdução de risco às condições higiênico sanitárias do ambiente; a ventilação deve ser suficiente em todas as dependências, respeitadas as peculiaridades de ordem tecnológica cabíveis.
+ § 1º Quando a ventilação natural não for suficiente para evitar condensações, desconforto térmico ou contaminações, devem ser instalados exaustores providos de telas milimétricas ou se a tecnologia do produto exigir, sistema para climatização do ambiente.
+ § 2º É proibida a instalação de ventiladores nas áreas de processamento.
+ Art. 26. O estabelecimento deve dispor de rede de abastecimento de água para atender suficientemente às necessidades do trabalho industrial e as dependências sanitárias e, quando for o caso, de instalações para o tratamento de água.
+ § 1º Toda água utilizada deve ser clorada.
+ § 2º Quando o estabelecimento se utilizar de água de superfícies, tais como vertentes, açudes, lagos, córregos, rios, poços rasos, entre outros para seu abastecimento, deve possuir estação de tratamento hidráulico, onde a água deve passar, obrigatoriamente, por floculação, decantação, filtração e cloração.
+ § 3º Quando a água for proveniente de poços artesianos, deve possuir clorador, preferencialmente automático, sempre instalado antes da entrada da água no reservatório.
+ § 4º Os estabelecimentos devem dispor de reservatórios de água, sendo que estes devem permanecer sempre fechados para evitar a sua contaminação, além de impedir uma maior volatilização do cloro.
+ § 5º Os reservatórios de água deverão ser higienizados na frequência exigida pela legislação vigente e sempre que for necessário.
+ § 6º O controle do teor de cloro deve ser sempre realizado imediatamente antes do início das atividades do estabelecimento.
+ Art. 27. O piso deve ser de cor clara, de material resistente ao impacto e a ação de ácidos e álcalis, impermeável, de fácil higienização e antiderrapante, com declive em direção às canaletas e ralos para uma perfeita drenagem de água residual para os efluentes sanitários e industriais.
+ Parágrafo único. Nos estabelecimentos que adotarem canaletas no piso para o escoamento das águas residuais, estas devem ser preferencialmente côncavas e cobertas com grades ou chapas metálicas perfuradas, não se permitindo pranchões de madeira.
+ Art. 28. A rede de esgotos em todas as dependências deve ter dispositivos adequados, que evitem refluxo de odores e água servida e a entrada de roedores e outros insetos e animais, devendo ser ligados a tubos coletores e estes ao sistema geral de escoamento, dotados de canalização e instalações para retenção de gorduras, resíduos e corpos flutuantes, bem como de dispositivos de depuração artificial.
+ Parágrafo único. O diâmetro dos condutores deve ser estabelecido em função da superfície da sala, devendo os coletores estarem localizados em pontos convenientes, de modo a dar vazão, não sendo permitido, sob hipótese alguma, o retorno das águas servidas.
+ Art. 29. O estabelecimento deve dispor de sistema adequado de tratamento de resíduos e efluentes, compatível com a solução escolhida para destinação final, aprovado pelo órgão ambiental do Município.
+ Art. 30. Sugere-se a seguinte convenção de cores para tubulações:
+ I - Vermelha......................................................incêndio;
+ II - Preta............................................................ esgoto;
+ III - Verde............................................................água potável;
+ IV - Marrom........................................................ água hiperclorada;
+ V - Amarela........................................................ amônia;
+ VI - Branca.......................................................... vapor;
+ VII - Cinza............................................................ força;
+ VIII - Azul............................................................. ar comprimido.
+ Art. 31. A barreira sanitária deve:
+ I - estar localizada em todos os acessos para a área limpa da indústria;
+ II - ser coberta;
+ III - dispor de lavador de botas com água corrente, escova e sabão líquido;
+ IV - dispor de pia com torneira com fechamento sem contato manual;
+ V - dispor de sabão líquido inodoro e neutro;
+ VI - dispor de toalhas descartáveis de papel não reciclado ou dispositivo automático de secagem de mãos;
+ VII - dispor de cestas coletoras de papel com tampa acionada sem contato manual;
+ VIII - dispor preferencialmente de substância sanitizante.
+ Parágrafo único. As barreiras sanitárias podem ser secas, estruturadas para troca de calçados, ou uso de sapatilhas descartáveis, em detrimento do uso de lava-botas e de tapete sanitário, ou ainda de outra opção sanitariamente aceitável, validada tecnicamente pelo estabelecimento.
+ Seção III - Dos Equipamentos e Utensílios
+ Art. 32. Devem ser utilizados equipamentos e utensílios resistentes à corrosão, de fácil higienização e atóxicos, e que não transmitam odores e sabores aos produtos, que evitem o acúmulo de resíduos, e que sejam instalados de forma a permitir a perfeita higienização, sendo vedado o uso de madeira e recipientes de alvenaria.
+ § 1º O material empregado nos equipamentos, tubulações, utensílios e recipientes deve ser atóxico, impermeável e de fácil higienização, preferencialmente de aço inoxidável ou outros materiais aceitos pelo SIM-NH.
+ § 2º O uso de equipamentos de material plástico atóxico fica condicionado à comprovação, pelo fabricante, de sua inocuidade, mediante apresentação de certificado de análise emitido pelo órgão competente.
+ Art. 33. A localização dos equipamentos deve obedecer a um fluxograma operacional racionalizado que evite contaminação cruzada, facilitando os trabalhos de inspeção e de higienização, recomendando-se um afastamento entre si e em relação às paredes, colunas e divisórias.
+ Art. 34. É proibido modificar as características dos equipamentos sem autorização prévia do SIM-NH, bem como utilizá-los acima de sua capacidade operacional.
+ Art. 35. Não é permitido o uso de qualquer tipo de tecido ou toalha de papel reciclado nas áreas de recepção, manipulação e armazenamento de produtos comestíveis.
+ Art. 36. Os equipamentos e utensílios devem apresentar perfeito acabamento, sugerindo-se que suas superfícies sejam lisas e planas, sem cantos vivos, frestas, juntas, poros e soldas salientes, devendo apresentar resistência frente às repetidas operações de limpeza e desinfecção.
+ Parágrafo único. Os equipamentos e utensílios devem ser desmontados com facilidade para a realização de adequada higienização.
+ Art. 37. Se o estabelecimento utilizar bombonas e outros recipientes para depositar subprodutos não-comestíveis ou resíduos, estes devem permanecer devidamente tampados, íntegros, limpos, de fácil higienização e transporte, serem de uso exclusivo, devidamente identificados e em número e capacidade suficientes para conter os resíduos.
+ Parágrafo único. Os resíduos devem ser retirados das áreas de trabalho quantas vezes forem necessárias de forma a impedir a contaminação.
+ Art. 38. Os utensílios utilizados na higienização de instalações devem ser distintos daqueles usados para higienização das partes dos equipamentos e utensílios que entrem em contato com o alimento.
+ Art. 39. Os carrinhos para produtos comestíveis, quando houver, devem ser construídos em material inoxidável ou plástico adequado.
+ Art. 40. Todas as mesas devem ser de aço inoxidável ou de material impermeável aprovado pelo SIM-NH, de superfície lisa, de fácil higienização e sem cantos angulares para os trabalhos de manipulação e preparo de matérias-primas e produtos comestíveis, podendo ter sua estrutura de sustentação de ferro galvanizado ou outro material impermeável.
+ Art. 41. Todas as salas nas quais se manipulam produtos de origem animal devem dispor de lavatórios de mãos com torneiras com acionamento não manual, providos de sabão líquido neutro e inodoro e toalhas descartáveis de papel não reciclado, ou dispositivo automático de secagem de mãos; se forem utilizadas toalhas de papel, devem ter recipientes coletores, com tampa acionada a pedal.
+ CAPÍTULO III - DAS PARTICULARIDADES DA PRODUÇÃO 
+Seção I - Das Instalações
+ Art. 42. As unidades de beneficiamento de produtos de abelhas devem abranger as seguintes instalações:
+ I - barreiras sanitárias;
+ II - dependência para recepção;
+ III - depósito de matéria-prima;
+ IV - dependência para beneficiamento;
+ V - dependência para higienização de recipientes e utensílios;
+ VI - depósito para embalagens;
+ VII - depósito para produtos acabados; e
+ VIII - dependência para expedição de produtos.
+ Art. 43. Os estabelecimentos, de acordo com as atividades desenvolvidas, devem dispor, ainda, das seguintes instalações:
+ I - dependência para extração de mel, para o recebimento dos favos, dotada de barreira sanitária, para o acesso de colaboradores;
+ II - dependência para realização das atividades de limpeza, seleção e secagem do pólen;
+ III - dependência para a realização das atividades de fracionamento ou liofilização, para o beneficiamento de geleia real; e
+ IV - dependência isolada dos demais setores, para o beneficiamento de cera de abelhas.
+ Parágrafo único. As operações para o beneficiamento de produtos de abelhas e seus derivados podem ser realizadas nas mesmas instalações, desde que em horários não sobrepostos.
+ Art. 44. O estabelecimento produtor de extrato de própolis deve possuir setor de maceração e filtração, isolado das outras áreas de produção.
+ Parágrafo único. Para o caso de processamento de extrato de própolis em circuito fechado, admite-se realizá-lo em área comum de beneficiamento de outros produtos apícolas, desde que os processos sejam realizados em horários alternados. 
+ Seção II - Da Recepção, Seleção e Depósito de Matéria Prima
+ Art. 45. A área da recepção deve ser compatível com o volume de recepção de matéria-prima do estabelecimento, devendo ser coberta com estrutura metálica e/ou de alumínio ou outro material aceito pelo SIM-NH, dispondo preferencialmente de prolongamento suficiente para abrigar os veículos transportadores.
+ Parágrafo único. Sugere-se a instalação de uma plataforma com uma altura mínima de 80 cm (oitenta centímetros), a fim de facilitar o descarregamento.
+ Art. 46. O depósito de matéria-prima e seleção deverá estar isolado do exterior, com estruturas que impeçam a entrada de pragas e vetores.
+ Parágrafo único. O depósito de matéria-prima e seleção deve possuir área suficiente para proporcionar a separação física entre as melgueiras e caixilhos, o mel recebido centrifugado e demais matérias- primas, situando-se de forma a atender o fluxograma operacional.
+ Art. 47. O estabelecimento que recebe matéria-prima a granel deve possuir seção de lavagem e higienização de recipientes anexa à recepção, de modo que não haja interferência na qualidade e na inocuidade do mel. 
+ Seção III - Do Beneficiamento do Mel
+ Art. 48. A sala de beneficiamento deve apresentar dimensões compatíveis com o volume de produção e ser separada das demais áreas, por paredes inteiras.
+ § 1º No caso do estabelecimento realizar o recebimento de caixilhos, deve possuir a Seção de Extração com equipamento necessário para desopercular e centrifugar, em aço inoxidável ou outro material autorizado pelo SIM-NH.
+ § 2º É permitida a entrada de caixas de melgueiras na área de beneficiamento, durante o processo de extração do mel, desde que em momento distinto da etapa de beneficiamento.
+ Art. 49. Para a extração de mel, são necessários, pelo menos:
+ I - mesa ou tanque desoperculador, em aço inoxidável e/ou desoperculadores, em aço inoxidável e aço cromado ou outro material aprovado pelo SIM-NH, permitindo-se cabos de material plástico;
+ II - centrífuga, em aço inoxidável, material plástico atóxico ou outro material aprovado pelo SIM-NH;
+ III - contentores adequados como baldes, tambores e toneis, vedado o reaproveitamento de embalagens utilizadas em processamento de outros tipos de produtos, de qualquer natureza.
+ Parágrafo único. Para a extração do mel de abelha sem ferrão será aceito equipamento tecnologicamente e sanitariamente adequado, que promova a retirada do mel dos potes, por pressão negativa, ou por outra metodologia, podendo ser de forma manual ou elétrica.
+ Art. 50. Para realizar o beneficiamento de mel são necessários os seguintes equipamentos:
+ I - contentores adequados como baldes, tambores e toneis, vedado o reaproveitamento de embalagens utilizados em processamento de outros tipos de produtos, de qualquer natureza;
+ II - filtro ou peneira de material tecnologicamente e sanitariamente adequado: quando sob pressão, deverá ser em aço inoxidável, com os elementos filtrantes constituídos em malhas de aço inoxidável, náilon, poliéster, ou papel filtro de 40 (quarenta) a 80 (oitenta) mesh, sendo que quando a filtração for realizada por gravidade admitem-se filtros constituídos em fibra de vidro, plástico atóxico ou material similar aprovado pelo SIM-NH, à exceção do papel filtro; em hipótese alguma é permitido o uso de material filtrante de tecido de algodão;
+ III - tanque de decantação, em aço inoxidável, plástico atóxico ou outro material aprovado pela SIM-NH;
+ IV - torneira ou válvula de direcionamento de fluxo.
+ § 1º Quando forem utilizados equipamentos de beneficiamento, em circuito fechado, as tubulações devem ser de aço inoxidável, à exceção das tubulações flexíveis de bomba de sucção, as quais devem ser de material atóxico.
+ § 2º Não serão admitidos equipamentos constituídos ou revestidos com epoxi, tinta de alumínio ou outros materiais tóxicos, de baixa resistência a choques e à ação de ácidos e álcalis, que apresentem dificuldades à higienização ou que descamem ou soltem partículas.
+ § 3º O uso de equipamentos de material plástico atóxico fica condicionado à comprovação, pelo fabricante, de sua inocuidade, mediante apresentação de certificado de análise emitido pelo órgão competente.
+Art. 51. Quando o estabelecimento realizar mistura de méis de diferentes características e/ou mistura de produtos para fabricação de compostos de produtos das abelhas, além dos equipamentos para beneficiamento, deve possuir equipamentos e/ou utensílios para homogeneização, em aço inoxidável.
+ Art. 52. Para o envase em sachês, o estabelecimento deve possuir, além dos equipamentos para beneficiamento, dosadora para sachê, calha e tanque pressurizado, sendo que a forma de higienização deverá constar no programa de autocontrole, de forma a garantir a segurança e qualidade do produto.
+ Art. 53. Quando for necessária a descristalização do mel, o estabelecimento deve possuir estufa, banho-maria ou outro tipo de equipamento adequado para esta etapa, com controle de temperatura de forma a garantir o processamento que resulte em um mel que atenda aos requisitos técnicos de identidade e qualidade.
+ § 1º Se necessário, é permitida a utilização de outros equipamentos complementares e auxiliares como mesa de viragem, tanques de dupla camisa, agitadores ou outros equipamentos e dispositivos tecnologicamente viáveis.
+ § 2º A descristalização do mel, quando por meio de equipamento de banho-maria, deve ser realizada em área própria e separada das demais dependências por paredes inteiras ou, quando na mesma sala, esta operação deve ser realizada em momentos distintos ao beneficiamento.
+ Art. 54. Para o processamento de produtos de abelhas sem ferrão, podem ser utilizadas as mesmas dependências industriais e equipamentos utilizados para produtos de abelhas Apis mellifera no que couber a tecnologia de fabricação.
+ Art. 55. Para o beneficiamento de mel de abelha sem ferrão, além dos equipamentos descritos nesta norma, é facultado o uso de tanque homogeneizador, com dupla camisa, dotado de agitador e controle de temperatura, para pasteurização lenta.
+ Art. 56. Para o beneficiamento de mel de abelhas sem ferrão, além das etapas de filtração e decantação, devem ser adotados outros métodos tecnologicamente comprovados, que garantam ao produto a estabilidade necessária para manutenção de suas características físico-químicas e sensoriais durante sua vida de prateleira. 
+ Seção IV - Da Industrialização de Produtos de Abelhas
+ Art. 57. A seção de industrialização deve comportar diferentes equipamentos em função da tecnologia empregada e do produto pretendido, respeitando a legislação vigente.
+ Art. 58. A industrialização da cera de abelhas, do própolis, da geleia real e do pólen devem, preferencialmente, ser realizados em dependência específica, localizada no corpo do prédio industrial, obedecendo aos mesmos requisitos da seção de beneficiamento e industrialização.
+ Parágrafo único. Mediante autorização do SIM-NH, podem ser realizados na mesma sala de processamento, devendo ocorrer em momento distinto da manipulação dos demais produtos, e em seção própria, executando-se a perfeita higienização entre as duas atividades.
+ Art. 59. Para produção de pólen apícola, são necessários os equipamentos:
+ I - bandejas e pinças;
+ II - mesa e equipamento para seleção e limpeza ou soprador; e
+ III - mesa ou bancada.
+ Parágrafo único. Para produção de pólen apícola desidratado é necessário ainda a estufa de secagem dotada de controle de temperatura.
+ Art. 60. O pólen, como matéria-prima ou produto final, desde que não desidratado, deve ser conservado sob refrigeração, podendo ser comercializado desidratado ou adicionado ao mel de abelhas, in natura .
+ Art. 61. As etapas de produção do extrato de própolis compreende:
+ I - recepção e seleção;
+ II - maceração;
+ III - filtração; e
+ IV - embalagem e expedição.
+ Art. 62. Para a produção do extrato de própolis são necessários, no mínimo, os seguintes equipamentos:
+ I - equipamento de frio, com dispositivo de controle externo de temperatura, ou câmara fria com subdivisões para própolis bruta e própolis selecionada ou classificada;
+ II - mesa de seleção da própolis;
+ III - recipiente, tanque ou equipamento para extração de própolis, sanitariamente adequado;
+ IV - equipamento de filtração;
+ V - recipiente para transferência do produto, sanitariamente adequado;
+ VI - tanques ou recipientes para transferência e armazenagem, ou tanques de armazenamento e envase, no caso de equipamento automático de extração; e
+ VII - envasadora, ou equipamento equivalente.
+ § 1º Para a produção de própolis, são necessários os equipamentos dispostos nos incisos I e II, do caput, exceto nos casos em que o estabelecimento já adquira produto registrado.
+ § 2º O equipamento automático para extração de própolis deve ser construído em aço inox polido, ou outro material tecnológico e sanitariamente adequado e provido de agitadores, filtro contínuo e controle de temperatura, se aplicável.
+ Art. 63. A produção de geleia real deve obedecer à tecnologia específica e à legislação vigente e para o seu beneficiamento são necessários, no mínimo, os seguintes equipamentos:
+ I - cureta, ou outro utensílio equivalente, que atenda aos requisitos sanitários;
+ II - mesa ou bancada para fracionamento e pesagem; e
+ III - equipamento de frio com dispositivo externo de controle de temperatura, ou câmara fria, a fim de manter a qualidade dos produtos durante seu armazenamento.
+ Parágrafo único. Para a produção de geleia real liofilizada, é necessário o equipamento para liofilização.
+ Art. 64. O pólen apícola, o própolis, a geleia real e a apitoxina devem ser armazenados em equipamentos de frio providos de termômetro com leitura externa para assegurar a uniformidade da temperatura na conservação das matérias-primas dos produtos e durante os processos industriais.
+ Parágrafo único. É proibido utilizar termômetros de haste de vidro para aferição de temperatura em qualquer etapa do processo produtivo e durante o transporte.
+ Art. 65. As etapas de produção de cera de abelhas compreende:
+ I - recepção e seleção;
+ II - derretimento;
+ III - filtração;
+ IV - enformagem; ou
+ V - uso de laminadora e cilindro alveolador, para a produção de cera alveolada;
+ VI - solidificação;
+ VII - embalagem e expedição.
+ Art. 66. Para o beneficiamento de cera de abelhas, são necessários os equipamentos:
+ I - tanque de fusão para eliminação de impurezas e clareamento;
+ II - equipamento de filtração;
+ III - tanques ou formas de solidificação; e
+ IV - Mesa ou bancada para solidificação e corte.
+ Parágrafo único. Para a produção de cera de abelha alveolada, o estabelecimento deve possuir laminadora e cilindro alveolador.
+ Art. 67. A fabricação de bebidas fermentadas e vinagres deverá ser efetuada em dependências específicas e separadas da área onde se beneficia o mel, podendo, entretanto, ser contígua a esta, tolerando-se a utilização comum apenas do depósito de produtos embalados e da expedição.
+ Art. 68. A produção de mel em favos, ou com favos, deverá obedecer a higiene rigorosa, ser realizada em local adequado, na sala de elaboração para seleção, manipulação e corte dos favos, que deverá ser feito utilizando materiais próprios.
+ Parágrafo único. Os favos deverão ser limpos, claros, sem larvas, operculados e de primeiro uso.
+ CAPÍTULO IV - DOS ANEXOS
+Seção I - Dos Depósitos
+ Art. 69. O estabelecimento deve possuir áreas de armazenagem e depósitos em número suficiente, dimensão compatível com o volume de produção e temperatura adequada, de modo a atender as particularidades dos processos produtivos.
+ § 1º O acesso aos depósitos deve preferencialmente, ser independente da indústria, podendo ter comunicação com esta através de óculo para passagem de material.
+ § 2º Os depósitos devem ser adequadamente ventilados e devem possuir dispositivos de proteção que impeçam a entrada de insetos em suas aberturas.
+ Art. 70. Os produtos que necessitam de refrigeração devem ser armazenados com afastamento que permita a circulação de frio.
+ Parágrafo único. Produtos diferentes podem ser armazenados em uma mesma área desde que não haja interferência de qualquer natureza que possa prejudicar a identidade e a inocuidade dos produtos.
+ Art. 71. Os depósitos devem estar dispostos de acordo com a natureza do material:
+ I - uniformes e materiais de trabalho;
+ II - embalagens e rótulos;
+ III - peças de reposição dos equipamentos;
+ IV - materiais de limpeza; e
+ V - outros.
+ § 1º Os depósitos devem estar organizados, não se permitindo contaminações de nenhuma natureza, adequadamente protegidos de poeiras, roedores, entre outros, podendo ser utilizados armários de material não absorvente e de fácil limpeza.
+ § 2º Nenhum material pode ser depositado diretamente sobre o piso, devendo ser utilizados estrados e/ou prateleiras para este fim.
+ § 3º Outras formas de armazenamento podem ser autorizadas pelo SIM-NH.
+ Art. 72. A armazenagem de materiais de limpeza e de produtos químicos deve ser realizada em local próprio e isolado das demais dependências.
+ Art. 73. O depósito de embalagem deve dispor de área compatível com o volume da operação do estabelecimento e situar-se de forma a atender adequadamente ao fluxo de produção.
+ § 1º É permitido o compartilhamento das instalações destinadas à operações de armazenagem de embalagens e de rotulagem, desde que estas estejam devidamente separadas e identificadas.
+ § 2º O acesso das embalagens primárias ao setor de beneficiamento, no caso de produtos embalados a granel, se dará de modo a prevenir a entrada de pragas e a não contaminar a área de produção.
+ § 3º É vedado o acesso das embalagens secundárias ao setor de beneficiamento.
+ Art. 74. O depósito de produtos acabados deve dispor de área compatível com o volume de produção, e situar-se de forma a atender o fluxo operacional para a expedição.
+ Parágrafo único. É permitida a realização da etapa de embalagem secundária no depósito de produtos acabados, desde que haja local específico para essa finalidade.
+ Seção II - Da Expedição
+ Art. 75. A expedição deve obedecer a um fluxograma operacional racionalizado em relação à estocagem e a saída do produto do estabelecimento, a qual pode ser feita através de óculo, porta holandesa ou outra aprovada pelo SIM-NH.
+ Art. 76. É permitida a rotulagem e embalagem secundária nesta seção quando possuir espaço que permita tal operação sem prejuízo das demais.
+ Art. 77. Poderá ser permitida a estocagem de produto pronto nesta seção, desde que a rotulagem desses produtos permita o seu armazenamento em temperatura ambiente, sendo que este ambiente deverá ser fresco, limpo e tenha área suficiente sem interferir nas operações da expedição.
+ Art. 78. A expedição deve ter estrados e/ou prateleiras, sendo vedada a utilização da madeira.
+ Art. 79. Os produtos armazenados não devem ficar em contato com o piso, mantendo-se espaçamento adequado entre eles e as paredes. 
+ Seção III - Do Transporte dos Produtos
+ Art. 80. Os produtos acabados devem estar devidamente acondicionados, respeitando a temperatura da rotulagem e o tipo e tecnologia exigida para cada um, devendo ser transportados em veículos adequados, e, quando cabível, registrados na Vigilância Sanitária.
+ Art. 81. Os produtos resfriados podem ser transportados em veículo sem unidade frigorífica, desde que sejam acondicionados em recipiente isotérmico e que a temperatura de conservação indicada no rótulo do produto seja mantida em todo o percurso até o local de entrega.
+ Art. 82. No transporte de produtos, os recipientes isotérmicos e os veículos com unidade frigorífica devem ser equipados com aparelhos para mensuração de temperatura, sendo obrigatório o monitoramento e o registro das temperaturas entre a expedição na agroindústria e o local da entrega.
+ Seção IV - Da Higienização de Utensílios
+ Art. 83. Os tanques devem ser de material inoxidável ou de fibra de vidro ou de alvenaria revestidos de azulejos, lisos e de fácil higienização, não sendo permitidos tanques de cimento amianto ou outro material poroso.
+ Art. 84. A seção de higienização deve dispor de água quente sob pressão para higienização, podendo o uso de água quente ser dispensado desde que o estabelecimento comprove a eficácia do método de higienização utilizado.
+ Parágrafo único. deve dispor de estrados plásticos ou galvanizados para que o material não seja colocado diretamente no chão, sendo o uso de madeira rigorosamente proibido em seu interior.
+ Art. 85. A lavagem de vasilhames pode ser feita na sala de industrialização desde que os produtos utilizados para tal não fiquem ali depositados e esta operação não seja executada durante a industrialização.
+ Art. 86. Os equipamentos e utensílios já higienizados só poderão ficar depositados nesta seção se o local dispuser de espaço físico e condições de armazenamento sem que haja risco de contaminação.
+ Parágrafo único. No caso descrito no caput, devem estar devidamente identificados, e com anuência do SIM-NH, que poderá, se julgar necessário, a qualquer momento, solicitar a guarda do material higienizado em outro local. 
+ Seção V - Dos Vestiários e Sanitários
+ Art. 87. Os vestiários e sanitários devem ser sempre de alvenaria, com piso e paredes impermeáveis e de fácil higienização, e suas dimensões e instalações devem ser compatíveis com o número de trabalhadores do estabelecimento.
+ Parágrafo único. Devem dispor de 1 (uma) unidade de sanitário/vestiário para cada 10 (dez) trabalhadores do mesmo sexo, considerando os familiares e os contratados.
+ Art. 88. É proibido o acesso direto entre as instalações sanitárias e as demais dependências do estabelecimento.
+ Art. 89. No caso de agroindústrias de pequeno porte, pode ser utilizado sanitário já existente na propriedade, desde que não fique a uma distância superior a 40 m (quarenta metros), sendo que o acesso deve ser pavimentado e não deve passar por áreas que ofereçam risco de contaminação de qualquer natureza.
+ Art. 90. Os sanitários devem ser providos de vasos sanitários de assento com tampa, papel higiênico e cestas coletoras de papeis com tampa acionada sem contato manual.
+ Parágrafo único. Na saída dos sanitários deve haver lavatórios para mãos com torneiras, preferencialmente, de fechamento não manual, toalhas descartáveis de papel não reciclado ou dispositivo automático de secagem de mãos, sabão líquido inodoro e neutro e cestas coletoras de papeis com tampa acionada sem contato manual.
+ Art. 91. Os vestiários para troca e guarda de roupas deverão ser preferencialmente separados fisicamente da área dos sanitários, sendo providos de armários individuais em número suficiente.
+ Art. 92. Todas as aberturas dos vestiários, banheiros e sanitários devem ser dimensionadas de maneira a permitir um adequado arejamento do ambiente e devendo ser providas de telas à prova de insetos, não devendo ter, em hipótese alguma, abertura para dentro da agroindústria.
+ Art. 93. Quando a indústria for contígua à residência e a mão de obra da indústria for familiar pode ser dispensada a construção de vestiários e sanitários, podendo ser utilizado o banheiro/vestiário da própria residência, devendo o estabelecimento designar um local específico e de fácil acesso à fiscalização e a visitantes.
+ Parágrafo único. Os estabelecimentos operados somente por membros da família proprietária poderão ser dispensados de instalações separadas por sexo. 
+ Seção VI - Do Laboratório
+ Art. 94. O laboratório deve possuir equipamentos e materiais para realização das análises necessárias para o controle da matéria-prima e produto final.
+ Art. 95. É dispensada a instalação de laboratório desde que as análises sejam realizadas em laboratórios externos.
+ Parágrafo único. A dispensa de laboratório não desobriga o estabelecimento da realização das análises de umidade no mel. 
+ Seção VII - Do Refeitório
+ Art. 96. Quando houver refeitório, deve ser instalado em local próprio, dimensionado em função do número de operários, proibindo-se as refeições nos locais onde se desenvolvem trabalhos industriais.
+ CAPÍTULO V - DOS UNIFORMES E EQUIPAMENTOS DE PROTEÇÃO INDIVIDUAL
+ Art. 97. Todo o pessoal que trabalha com produtos comestíveis, desde o recebimento até a embalagem, deve usar uniformes próprios para o desempenho das atividades e de uso exclusivo para tal finalidade.
+ Parágrafo único. O uniforme deve ser de cor clara e consistir, no mínimo, de calça, jaleco/camisa, touca e bota, sendo que outros acessórios e/ou vestimentas devem ser utilizados quando a atividade industrial exigir.
+ Art. 98. Todo o pessoal que manipule alimentos deve, obrigatoriamente, permanecer perfeitamente barbeado ou fazer uso de máscara tipo balaclava ou tipo burca com máscara protetora bucal.
+ Art. 99. É proibida a circulação dos funcionários uniformizados entre áreas fora do perímetro industrial.
+ Art. 100. A lavagem de uniformes deve atender aos princípios das boas práticas de higiene, seja em lavanderia própria ou terceirizada.
+ Art. 101. Recomenda-se a instalação de lavanderia, para que sejam evitados os inconvenientes da lavagem caseira dos uniformes.
+ Parágrafo único. Quando existente, a lavanderia localizar-se-á, de preferência, próximo aos vestiários.
+ CAPÍTULO VI - DA RELAÇÃO INDÚSTRIA-VAREJO
+ Art. 102. A existência de varejo na mesma área da indústria implica no seu registro no órgão competente, independente do registro da indústria no SIM-NH.
+ Art. 103. As atividades e os acessos para o varejo, quando existirem, devem ser preferencialmente independentes, recomendando-se que, quando houver comunicação interna com a indústria, seja feita através de óculo.
+ CAPÍTULO VII - DAS DISPOSIÇÕES FINAIS
+ Art. 104. Não será permitida a elaboração de mel de abelhas adicionado de edulcorantes naturais ou artificiais, essências aromatizantes, amido, gelatinas ou quaisquer outros espessantes, conservadores e corantes de qualquer natureza, além de redutores de acidez.
+ Art. 105. Os casos omissos ou dúvidas que surgirem na implantação e execução da presente Norma Técnica devem ser resolvidos pelo SIM-NH, ficando o Coordenador do SIM-NH autorizado recomendar a edição atos que se fizerem necessários para o cumprimento destas normas ao órgão administrativo superior competente, sendo considerados como de procedimento interno do serviço.
+ Art. 106. A inobservância dessa norma técnica constitui infração de natureza sanitária nos termos da legislação sanitária em vigor, sujeitando o infrator aos processos e penalidades previstas, sem prejuízo das responsabilidades civil e penal cabíveis.
+ Art. 107. Esta norma técnica não exime o cumprimento das demais legislações pertinentes à matéria.
+ Art. 108. Este Decreto entra em vigor na data de sua publicação.
+ GABINETE DO PREFEITO DO MUNICÍPIO DE NOVO HAMBURGO, aos 03 (três) dias do mês de junho do ano de 2025.
+GUSTAVO DIOGO FINCK
+Prefeito
+ Registre-se e Publique-se
+ANDREA SCHNEIDER PASCOAL
+Secretária Municipal de Gestão, Governança e Desburocratização

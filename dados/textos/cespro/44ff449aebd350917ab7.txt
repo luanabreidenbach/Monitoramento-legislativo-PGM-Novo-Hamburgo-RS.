@@ -1,0 +1,359 @@
+DECRETO MUNICIPAL Nº 11.967, DE 07/07/2025 DEFINE AS NORMAS HIGIÊNICO-SANITÁRIAS E TECNOLÓGICAS PARA OS ESTABELECIMENTOS QUE BENEFICIAM E ELABORAM PRODUTOS DE PESCADO. 
+ O PREFEITO MUNICIPAL DE NOVO HAMBURGO, no uso das atribuições que lhe confere os incisos IV e VI do art. 59, da Lei Orgânica Municipal ,
+CONSIDERANDO a Lei Federal nº 1.283 , de 18 de dezembro de 1950 e a Lei Federal nº 7.889 , de 23 de novembro de 1989, que dispõem sobre inspeção sanitária e industrial dos produtos de origem animal, e o Decreto Federal nº 9.013 , de 29 de março de 2017, que regulamenta as citadas leis;
+CONSIDERANDO a Lei Municipal Complementar nº 3.202 de 19 de agosto de 2019, que reestrutura o Serviço de Inspeção Municipal - SIM, e os procedimentos de inspeção e fiscalização sanitária dos produtos de origem animal produzidos, beneficiados e industrializados e em trânsito no Município de Novo Hamburgo, e o Decreto nº 11.816 , de 02 abril de 2025 que a regulamenta, e estabelece os Procedimentos de Inspeção e Fiscalização Sanitária dos Produtos de Origem Animal Produzidos, Beneficiados, Industrializados e em Trânsito no Município de Novo Hamburgo;
+DECRETA:
+ CAPÍTULO I - DAS DISPOSIÇÕES PRELIMINARES
+ Art. 1º Este Decreto aprova as normas higiênico-sanitárias e tecnológicas para os estabelecimentos que beneficiam e elaboram produtos de pescado.
+ Art. 2º Para efeitos do presente Decreto, entende-se por:
+ I - Unidade de Beneficiamento de Pescado e Produtos de Pescado: o estabelecimento destinado à recepção, à lavagem do pescado recebido da produção primária, à manipulação, ao acondicionamento, à rotulagem, à armazenagem e à expedição de pescado e de produtos de pescado, que pode realizar também sua industrialização;
+ II - Alérgeno Alimentar: qualquer proteína, incluindo proteínas modificadas e frações proteicas, derivada dos principais alimentos que causam alergias alimentares;
+ III - Alergias Alimentares: reações adversas reprodutíveis, mediadas por mecanismos imunológicos específicos que ocorrem em indivíduos sensíveis após o consumo de determinado alimento;
+ IV - Anti-sepsia: operação que visa a redução de microrganismos presentes na pele em níveis seguros, durante a lavagem das mãos com sabonete antisséptico ou por uso de agente antisséptico após a lavagem e secagem das mãos;
+ V - Boas Práticas de Fabricação (BPF): condições e procedimentos higiênico-sanitários e operacionais sistematizados, aplicados em todo o fluxo de produção, com o objetivo de garantir a inocuidade, a identidade, a qualidade e a integridade dos produtos de origem animal;
+ VI - Congelamento Rápido: processo de congelamento em que o produto ultrapassa rapidamente os limites de temperatura de cristalização máxima, e somente pode ser considerado concluído quando o produto atingir a temperatura de -18ºC (dezoito graus Celsius negativos);
+ VII - Contaminação: presença de substâncias ou agentes estranhos de origem biológica, química ou física, que se considere como nociva ou não para a saúde humana;
+ VIII - Contaminação Cruzada: presença de qualquer substância, microorganismo, produto químico, alérgeno alimentar não adicionado intencionalmente ao alimento como consequência da produção, manipulação, processamento, preparação, tratamento, armazenamento, embalagem, transporte ou conservação de alimentos, ou como resultado da contaminação ambiental;
+ IX - Contaminantes: substâncias ou agentes de origem biológica, química ou física, estranhos ao alimento, que sejam considerados nocivos à saúde humana ou que comprometam a sua integridade;
+ X - Controle Integrado de vetores e pragas: sistema que incorpora ações preventivas e corretivas destinadas a impedir a atração, o abrigo, o acesso e/ou a proliferação de vetores e pragas que comprometam a qualidade higiênico-sanitária do alimento;
+ XI - Desinfecção: operação de redução, por método físico e/ou agente químico adequados, do número de microrganismos em nível que não comprometa a qualidade higiênico-sanitária do alimento;
+ XII - Estabelecimento: é a instalação industrial que compreende o local e a área que o circunda, na qual sejam abatidos ou industrializados animais produtores de carnes e/ou onde sejam obtidos, recebidos, manipulados, beneficiados, industrializados, fracionados, conservados, armazenados, acondicionados, embalados, rotulados ou expedidos, com finalidade industrial ou comercial, a carne e seus derivados, o pescado e seus derivados, os ovos e seus derivados, o leite e seus derivados ou os produtos de abelhas e seus derivados;
+ XIII - Fatiamento: ato de cortar, dividir ou reduzir a fatias;
+ XIV - Fracionamento de Alimento: operação pela qual o alimento é fracionado sem modificar sua composição original e acondicionado para atender a sua distribuição e comercialização;
+ XV - Glaciamento: a aplicação de água, acrescida ou não de aditivos, sobre a superfície do produto congelado, formando uma camada de gelo que o protege de desidratação e de oxidação lipídica durante a estocagem;
+ XVI - Higienização: procedimento que consiste na execução de duas etapas distintas, limpeza e sanitização;
+ XVII - Instalações: tudo o que diz respeito à construção civil, das dependências de recebimento, laboratório, guarda, classificação, câmaras frigoríficas ou similares, salas de manipulação/beneficiamento, acondicionamento e expedição, setor administrativo, salas anexas, sistema de tratamento de água, esgoto, geração de vapor, sanitários, vestiário, etc.;
+ XVIII - Limpeza: é a operação que promove a remoção física de resíduos orgânicos, inorgânicos ou de outro material indesejável das superfícies das instalações, tais como terra, poeira, gordura e outras sujidades, das instalações, equipamentos e dos utensílios;
+ XIX - Manipulação de Alimentos: são as operações que se efetuam sobre a matéria-prima até a obtenção do produto final, subprodutos e resíduos de valor econômico acabado em qualquer etapa do seu processamento, armazenamento e transporte;
+ XX - Manipuladores: qualquer colaborador do estabelecimento que entre em contato direto ou indireto com matérias-primas, insumos e/ou produtos acabados;
+ XXI - Manual de Boas Práticas: documento que descreve as operações realizadas pelo estabelecimento, incluindo, no mínimo, os requisitos higiênico-sanitários dos edifícios, a manutenção e higienização das instalações, dos equipamentos e dos utensílios, o controle da água de abastecimento, o controle integrado de vetores e pragas, a capacitação profissional, o controle da higiene e saúde dos manipuladores, o manejo de resíduos e o controle e garantia de qualidade do alimento preparado;
+ XXII - Matéria-prima: toda substância que para ser utilizada como alimento necessita sofrer tratamento e/ou transformação de natureza física, química ou biológica;
+ XXIII - Medida de Controle: procedimento adotado com o objetivo de prevenir, reduzir a um nível aceitável ou eliminar um agente físico, químico ou biológico que comprometa a qualidade higiênico-sanitária do alimento;
+ XXIV - Operações: tudo que diz respeito às diversas etapas dos trabalhos executados para a obtenção dos produtos e/ou seus subprodutos;
+ XXV - Pescados: os peixes, os crustáceos, os moluscos, os anfíbios, os répteis, os equinodermos e outros animais aquáticos usados na alimentação humana;
+ XXVI - Produto ou Derivado: o produto ou a matéria-prima de origem animal;
+ XXVII - Programas de Autocontrole (PAC) - programas desenvolvidos, procedimentos descritos, desenvolvidos, implantados, monitorados e verificados pelo estabelecimento, com vistas a assegurar a inocuidade, a identidade, a qualidade e a integridade dos seus produtos, que incluem, mas que não se limitem aos programas de pré-requisitos, BPF, PPHO e APPCC ou a programas equivalentes reconhecidos pelo SIM-NH;
+ XXVIII - Resíduos: materiais a serem descartados, oriundos da área de preparação e das demais áreas do estabelecimento;
+ XXIX - Regulamento Técnico de Identidade e Qualidade (RTIQ): define o conjunto de parâmetros que permite identificar um produto de origem animal quanto à sua natureza, à suas características sensoriais, à sua composição, ao seu tipo de processamento e ao seu modo de apresentação, a serem fixados por meio de Regulamento Técnico de Identidade e Qualidade;
+ XXX - Sanitização: aplicação de agentes químicos aprovados pelo órgão regulador da saúde ou de métodos físicos nas superfícies das instalações, dos equipamentos e dos utensílios, posteriormente aos procedimentos de limpeza, com vistas a assegurar nível de higiene microbiologicamente aceitável;
+ XXXI - Sanitizantes: substâncias ou preparações destinadas à higienização, desinfecção ou desinfestação domiciliar, em ambientes coletivos e/ou públicos, em lugares de uso comum e no tratamento de água;
+ XXXII - Seção: local destinado à realização de determinada atividade industrial, podendo constituir-se em uma sala, espaço, setor;
+ XXXIII - SIM-NH: Serviço de Inspeção Municipal de Novo Hamburgo.
+ CAPÍTULO II - DAS DISPOSIÇÕES GERAIS
+Seção I - Das Considerações Iniciais
+ Art. 3º Todo produto de origem animal industrializado no estabelecimento deve ter registro prévio no SIM-NH, devendo respeitar os processos tecnológicos, a legislação específica e o Regulamento Técnico de Identidade e Qualidade (RTIQ) do produto, quando houver, sendo permitida a fabricação de produtos que não tenham RTIQ, desde que seu processo de fabricação e sua composição sejam aprovados pelo SIM-NH.
+ Art. 4º Todos os produtos processados no estabelecimento que estiverem acabados e prontos para venda devem ser, obrigatoriamente, embalados e rotulados com rótulo registrado pelo SIM-NH e com a data de fabricação visível.
+ Art. 5º O prazo de validade dos produtos deve ser estabelecido pela empresa, de acordo com o previsto na legislação vigente, observando-se as variáveis dos processos de obtenção, embalagem e conservação.
+ § 1º Para os produtos reembalados, o prazo de validade deve ser igual ou inferior ao da peça original como garantia da segurança dos alimentos; e
+ § 2º Para produtos congelados submetidos ao descongelamento, o prazo de validade deve obedecer o indicado na rotulagem original para o produto após o descongelamento, ou estabelecer um prazo inferior ao da rotulagem.
+ Art. 6º A área de preparação dos alimentos deve ser higienizada antes, durante e imediatamente após o término do trabalho e tantas vezes quanto forem necessárias.
+ Parágrafo único. Devem ser tomadas precauções para impedir a contaminação dos alimentos causada por produtos saneantes, pela suspensão de partículas e pela formação de aerossois, não podendo as substâncias odorizantes e ou desodorantes, em quaisquer das suas formas, ser utilizadas nas áreas de preparação e armazenamento dos alimentos.
+ Art. 7º Os produtos saneantes utilizados devem estar regularizados pelo Ministério da Saúde, sendo que a sua diluição, tempo de contato e modo de uso/aplicação devem obedecer às instruções recomendadas pelo fabricante.
+ Parágrafo único. Os produtos saneantes devem ser identificados e guardados em local reservado para essa finalidade.
+ Art. 8º É proibida a entrada de embalagens secundárias em qualquer seção que ocorra manipulação de alimentos. 
+ Seção II - Das Instalações 
+ Art. 9º A localização do estabelecimento deve observar o Plano Diretor do Município e o Código de Posturas, devendo ser licenciada pelo órgão administrativo competente do Município.
+ Parágrafo único. A licença ambiental ou a dispensa da licença, no caso de estabelecimento isento, deve ser apresentada ao SIM-NH.
+ Art. 10. As Unidades de beneficiamento de pescado e produtos de pescado devem, conforme sua finalidade:
+ I - localizar-se em pontos distantes de fontes emissoras de mau cheiro e de potencial contaminação biológica, física e química;
+ II - localizar-se em terreno com área suficiente para a circulação e fluxo de veículos de transporte, compatível com a sua operação industrial;
+ III - dispor de área com dimensões suficientes para construção das instalações industriais e das demais dependências, delimitada externamente por barreira física, para evitar a entrada de animais e pessoas não autorizadas;
+ IV - dispor de área de pátio e vias de circulação pavimentadas, para evitar o depósito de poeira, de poça, ou de lama, com perfeita drenagem;
+ V - dispor de pavimentação que permita a lavagem e a higienização nas áreas de circulação de pessoas, recepção e expedição;
+ VI - dispor de área construída compatível com a capacidade do estabelecimento, produtos produzidos e equipamentos de modo que o fluxograma seja adequado à tecnologia utilizada na industrialização dos produtos, devendo-se considerar a posição solar e demais condições climáticas;
+ VII - dispor de pé-direito com altura que viabilize a disposição adequada dos equipamentos, facilite a troca de ar e a entrada de claridade, evitando condensação, e atenda às condições higiênico-sanitárias e tecnológicas específicas para suas finalidades;
+ VIII - organizar as dependências, de forma que as instalações e os equipamentos permitam o livre fluxo operacional, evitando-se a contaminação cruzada;
+ IX - dispor de janelas, portas e demais aberturas construídas e protegidas de forma a prevenir a entrada de vetores e pragas e evitar o acúmulo de sujidades;
+ X - dispor de barreira sanitária, para o acesso de colaboradores à área de beneficiamento e a outros locais, onde se fizer necessário;
+ XI - dispor de suportes próprios e fixos para guarda de mangueiras nas seções industriais, quando aplicável.
+ Art. 11. Quando a residência for contígua ao prédio industrial, não é permitida a comunicação, bem como o acesso direto entre os dois prédios, devendo possuir acesso independente.
+ Art. 12. As paredes que separam as salas de processamento das salas de produtos não comestíveis e demais áreas não relacionadas à produção, devem sempre ser inteiras, ou seja, fechadas até o forro, construídas em alvenaria ou outro material aprovado pelo SIM-NH, lisas, de cor clara e de fácil higienização, revestidas com material impermeável até a altura mínima de 2m (dois metros), ou totalmente, nos locais que o SIM-NH julgar necessário.
+ Parágrafo único. Acima da altura de 2m (dois metros) as paredes poderão ser rebocadas e pintadas com tinta lavável e não descamável.
+ Art. 13. Fica recomendado o uso de cantoneiras para anular os cantos "vivos" de pilares e paredes.
+ Art. 14. Todas as aberturas para o exterior devem conter obrigatoriamente telas milimétricas à prova de insetos, facilmente removíveis para sua higienização.
+ Art. 15. As portas e janelas devem ser sempre de material impermeável, de fácil abertura, de modo a ficarem livres os corredores e passagens, não se tolerando madeira.
+ Art. 16. As portas devem ter altura e largura suficientes para possibilitar a circulação de pessoal, trânsito de equipamentos e carrinhos, quando existente.
+ Parágrafo único. Todas as portas com comunicação para o exterior devem possuir dispositivos para permanecer sempre fechadas, evitando assim, a entrada de insetos.
+ Art. 17. As janelas devem ser construídas de forma a facilitar a limpeza e a ventilação, sugerindo-se peitoris chanfrados em ângulo para facilitar a limpeza.
+ Parágrafo único. A janela deve ficar, preferencialmente, mais alta nas salas de manipulação, para facilitar a limpeza e a ventilação.
+ Art. 18. Fica recomendado o uso de óculo com tampa articulada, entre as seções para evitar o trânsito de pessoas e o contrafluxo.
+ Parágrafo único. Permite-se o uso de porta holandesa como óculo.
+ Art. 19. O teto deve ser de material impermeável, liso, resistente à umidade e vapores e de fácil higienização.
+ § 1º O forro, quando presente, também deve ser de material impermeável, liso e adequado em todas as dependências onde se realizem trabalhos de recebimento, manipulação e preparo de matérias-primas e produtos comestíveis, não sendo permitido o uso de madeira ou outro material de difícil higienização.
+ § 2º Pode ser dispensado o uso do forro, quando a estrutura do telhado for metálica e de boa conservação, ou em outros casos, com a autorização do SIM-NH.
+ Art. 20. As instalações necessitam de iluminação adequada para as atividades industriais, podendo ser luz natural e/ou artificial, que possibilitem a realização das tarefas e não comprometam a visualização das operações e das condições higiênicas do ambiente de trabalho.
+ § 1º A iluminação artificial, quando necessária, deverá ser com luz fria, protegida contra rompimentos, sendo dispensável quando forem utilizadas lâmpadas do tipo LED.
+ § 2º É proibida a utilização de luz colorida que mascare ou produza falsa impressão quanto à coloração dos produtos ou que dificulte a visualização de sujidades.
+ Art. 21. Deve-se utilizar sistema de ventilação natural ou artificial, que possibilite conforto térmico dos colaboradores e evite a introdução de risco às condições higiênico-sanitárias do ambiente, devendo a ventilação ser suficiente em todas as dependências, respeitadas as peculiaridades de ordem tecnológica cabíveis.
+ § 1º Quando a ventilação natural não for suficiente para evitar condensações, desconforto térmico ou contaminações, devem ser instalados exaustores providos de telas milimétricas ou se a tecnologia do produto exigir, sistema para climatização do ambiente.
+ § 2º É proibida a instalação de ventiladores nas áreas de processamento.
+ Art. 22. O estabelecimento deve dispor de rede de abastecimento de água para atender suficientemente às necessidades do trabalho industrial e as dependências sanitárias e, quando for o caso, de instalações para o tratamento de água.
+ § 1º Toda água utilizada deve ser clorada.
+ § 2º Quando o estabelecimento se utilizar de água de superfícies, tais como vertentes, açudes, lagos, córregos, rios, poços rasos, entre outros para seu abastecimento, deve possuir estação de tratamento hidráulico, onde a água deve passar, obrigatoriamente, por floculação, decantação, filtração e cloração.
+ § 3º Quando a água for proveniente de poços artesianos, deve possuir clorador, preferencialmente automático, sempre instalado antes da entrada da água no reservatório.
+ § 4º Os estabelecimentos devem dispor de reservatórios de água, sendo que estes devem permanecer sempre fechados para evitar a sua contaminação, além de impedir uma maior volatilização do cloro.
+ § 5º Os reservatórios de água deverão ser higienizados na frequência exigida pela legislação vigente e sempre que for necessário.
+ § 6º O controle do teor de cloro deve ser sempre realizado imediatamente antes do início das atividades do estabelecimento.
+ Art. 23. O piso deve ser de cor clara, de material resistente ao impacto e a ação de ácidos e álcalis, impermeável, de fácil higienização e antiderrapante, com declive em direção às canaletas e ralos para uma perfeita drenagem de água residual, para os efluentes sanitários e industriais.
+ Parágrafo único. Nos estabelecimentos que adotarem canaletas no piso para o escoamento das águas residuais, estas devem ser preferencialmente côncavas e cobertas com grades ou chapas metálicas perfuradas, não se permitindo pranchões de madeira.
+ Art. 24. A rede de esgotos em todas as dependências deve ter dispositivos adequados, que evite refluxo de odores e água servida e a entrada de roedores e outros insetos e animais, devendo ser ligado a tubos coletores e estes ao sistema geral de escoamento, dotado de canalização e instalações para retenção de gorduras, resíduos e corpos flutuantes, bem como de dispositivos de depuração artificial.
+ Parágrafo único. O diâmetro dos condutores deve ser estabelecido em função da superfície da sala, devendo os coletores estarem localizados em pontos convenientes, de modo a dar vazão, não sendo permitido, sob hipótese alguma, o retorno das águas servidas.
+ Art. 25. O estabelecimento deve dispor de sistema adequado de tratamento de resíduos e efluentes, compatível com a solução escolhida para destinação final, aprovado pelo órgão ambiental do Município.
+ Art. 26. Sugere-se a seguinte convenção de cores para tubulações:
+ I - Vermelha......................................................incêndio;
+ II - Preta............................................................ esgoto;
+ III - Verde............................................................água potável;
+ IV - Marrom........................................................ água hiperclorada;
+ V - Amarela........................................................ amônia;
+ VI - Branca.......................................................... vapor;
+ VII - Cinza............................................................ força;
+ VIII - Azul............................................................. ar comprimido.
+ Art. 27. A barreira sanitária deve:
+ I - estar localizada em todos os acessos para a área limpa da indústria;
+ II - ser coberta;
+ III - dispor de lavador de botas com água corrente, escova e sabão líquido;
+ IV - dispor de pia com torneira com fechamento sem contato manual;
+ V - dispor de sabão líquido inodoro e neutro;
+ VI - dispor de toalhas descartáveis de papel não reciclado ou dispositivo automático de secagem de mãos;
+ VII - dispor de cestas coletoras de papel com tampa acionada sem contato manual;
+ VIII - dispor preferencialmente de substância sanitizante. 
+ Seção III - Dos Equipamentos e Utensílios
+ Art. 28. Devem ser utilizados equipamentos e utensílios resistentes à corrosão, de fácil higienização e atóxicos, e que não transmitam odores e sabores aos produtos, que evitem o acúmulo de resíduos, e que sejam instalados de forma a permitir a perfeita higienização, sendo vedado o uso de madeira e recipiente de alvenaria.
+ § 1º O material empregado nos equipamentos, tubulações, utensílios e recipientes deve ser atóxico, impermeável e de fácil higienização, preferencialmente de aço inoxidável ou outros materiais aceitos pelo SIM-NH.
+ § 2º O uso de equipamentos de material plástico atóxico fica condicionado à comprovação, pelo fabricante, de sua inocuidade, mediante apresentação de certificado de análise emitido pelo órgão competente.
+ Art. 29. A localização dos equipamentos deve obedecer a um fluxograma operacional racionalizado que evite contaminação cruzada, facilitando os trabalhos de inspeção e de higienização, recomendando-se um afastamento entre si e em relação às paredes, colunas e divisórias.
+ Art. 30. É proibido modificar as características dos equipamentos sem autorização prévia do SIM-NH, bem como utilizá-los acima de sua capacidade operacional.
+ Art. 31. Não é permitido o uso de qualquer tipo de tecido ou toalha de papel reciclado nas áreas de recepção, manipulação e armazenamento de produtos comestíveis.
+ Art. 32. Os equipamentos e utensílios devem apresentar perfeito acabamento, sugerindo-se que suas superfícies sejam lisas e planas, sem cantos vivos, frestas, juntas, poros e soldas salientes, devendo apresentar resistência frente às repetidas operações de limpeza e desinfecção.
+ Parágrafo único. Os equipamentos e utensílios devem ser desmontados com facilidade para a realização de adequada higienização.
+ Art. 33. Se o estabelecimento utilizar bombonas e outros recipientes para depositar subprodutos não-comestíveis ou resíduos, estes devem permanecer devidamente tampados, íntegros, limpos, de fácil higienização e transporte, serem de uso exclusivo, devidamente identificados e em número e capacidade suficientes para conter os resíduos.
+ Parágrafo único. Os resíduos devem ser retirados das áreas de trabalho quantas vezes forem necessárias de forma a impedir a contaminação.
+ Art. 34. Os utensílios utilizados na higienização de instalações devem ser distintos daqueles usados para higienização das partes dos equipamentos e utensílios que entrem em contato com o alimento.
+ Art. 35. Os carrinhos para produtos comestíveis, quando houver, devem ser construídos em material inoxidável ou plástico adequado, sendo que os carrinhos para produtos não comestíveis podem ser construídos em outros materiais impermeáveis e pintados na cor vermelha com a inscrição "NÃO COMESTÍVEIS".
+ Art. 36. Todas as mesas devem ser de aço inoxidável ou de material impermeável aprovado pelo SIM-NH, de superfície lisa, de fácil higienização e sem cantos angulares para os trabalhos de manipulação e preparo de matérias-primas e produtos comestíveis, podendo ter sua estrutura de sustentação de ferro galvanizado ou outro material impermeável.
+ Art. 37. Todas as salas nas quais se manipulam produtos de origem animal devem dispor de lavatórios de mãos com torneiras com acionamento não manual, providos de sabão líquido neutro e inodoro e toalhas descartáveis de papel não reciclado, ou dispositivo automático de secagem de mãos, devendo, se forem utilizadas toalhas de papel, ter recipientes coletores, com tampa acionada a pedal.
+ Parágrafo único. Quando o SIM-NH julgar necessário, devem ser instalados higienizadores de mãos para álcool gel ou outro antisséptico autorizado pelo órgão de saúde competente.
+ Art. 38. O estabelecimento deve dispor de equipamentos e instrumentos de controle de processo de fabricação, necessários para o controle técnico e sanitário da produção, calibrados e aferidos. 
+ Seção IV - Das Instalações de Frio para Estocagem de Matéria-prima e Produtos Prontos
+ Art. 39. O estabelecimento deve possuir instalações de frio com sistema compatível com a capacidade de produção e comercialização.
+ Art. 40. As câmaras frias devem ser construídas em alvenaria, com paredes lisas e de fácil higienização ou totalmente construídas de painel termoisolante com tratamento anticorrosivo, sendo que o piso deve ser de concreto ou outro material de alta resistência, liso, impermeável e de fácil higienização e com declive em direção a porta, de forma a facilitar o escoamento dos resíduos, sem ralos no seu interior.
+ Parágrafo único. As portas das câmaras frias devem ser sempre metálicas ou de material plástico resistente a impactos e a mudanças bruscas de temperatura e devem ter, preferencialmente, largura mínima de 1,20 m (um metro e vinte centímetros), não se tolerando portas e marcos de madeira.
+ Art. 41. É permitida no interior da câmara fria, o uso de prateleiras metálicas e estrados metálicos ou de plástico, não sendo permitido, sob hipótese alguma, o uso de madeira de qualquer tipo ou de equipamentos oxidados ou com descamação de pintura.
+ Art. 42. De acordo com a capacidade da câmara, permite-se, mediante aprovação prévia do SIM-NH, o uso da mesma câmara para matérias-primas e estocagem de produtos prontos, desde que não haja interferência de qualquer natureza que possa prejudicar a identidade e a inocuidade dos produtos, devendo, nesses casos, ser delimitadas as áreas para os respectivos fins, e claramente identificadas.
+ Art. 43. É proibido desligar os equipamentos de frio durante o armazenamento de produtos ou ingredientes.
+ Art. 44. As instalações de frio industrial poderão ser supridas por balcão de resfriamento, freezer, ou outro mecanismo de frio, com termômetro externo, desde que compatíveis com os volumes de produção e particularidades dos processos produtivos.
+ Parágrafo único. Pode ser admitida a utilização de equipamentos de frio de uso doméstico como câmara, mediante autorização do SIM-NH, desde que estes sejam utilizados exclusivamente para o SIM-NH, atendam a temperatura mínima exigida pela legislação vigente e possuam sistema de controle de temperatura externo.
+ Art. 45. O armazenamento de matérias-prima deve obedecer às condições:
+ § 1º Devem ser armazenados com afastamento que permita a circulação de frio e sem contato direto com o piso.
+ § 2º A temperatura da câmara deve manter a matéria-prima armazenada na temperatura indicada na rotulagem.
+ § 3º O uso da mesma câmara para matérias-primas e estocagem de produtos prontos deve obedecer ao disposto no art.42.
+ Art. 46. Pescados frescos, resfriados e congelados exigem câmaras frias distintas.
+ § 1º No caso de pescado fresco serão usadas as câmaras isotérmicas
+ § 2º Para o pescado resfriado serão usadas as câmaras de resfriamento que mantenham o pescado com temperatura entre -0,5ºC e - 2ºC (meio graus Celsius negativo a dois graus Celsius negativos).
+ § 3º Para pescado congelado serão usadas as câmaras de congelamento que mantenham o pescado com temperatura inferior a -18ºC (dezoito graus Celsius negativos).
+ Art. 47. A câmara fria de produtos prontos, quando existente, deve ser, preferencialmente, contígua à expedição e à seção de processamento e deve obedecer às condições:
+ § 1º A temperatura da câmara deve manter o produto armazenado na temperatura indicada na rotulagem.
+ § 2º Devem ser armazenados adequadamente embalados, rotulados e com afastamento das paredes e do teto que permita a circulação de frio e sem contato direto com o piso.
+ Art. 48. Todos os locais refrigerados deverão estar providos de termômetro, para assegurar a uniformidade da temperatura na conservação das matérias-primas e dos produtos e durante os processos industriais.
+ Parágrafo único. É proibido utilizar termômetros de haste de vidro para aferição de temperatura em qualquer etapa do processo produtivo e durante o transporte. 
+ CAPÍTULO III - DAS PARTICULARIDADES DAS INSTALAÇÕES, EQUIPAMENTOS, UTENSÍLIOS E PRODUÇÃO
+ Art. 49. A zona suja é composta pelo tanque de depuração, recepção de matéria-prima e insensibilização de peixes vivos, este quando for o caso.
+ Art. 50. A zona limpa é composta pelos setores industriais ou de manipulação da matéria-prima já livres de impurezas e das partes não comestíveis, sendo composta pela seção de evisceração, filetagem, espostejamento e embalagem. 
+ Seção I - Do Tanque de Depuração
+ Art. 51. O tanque de depuração deverá ser revestido com material impermeável com o objetivo de proporcionar o esvaziamento do trato digestivo dos peixes de cultivo e eliminação de resíduos terapêuticos.
+ Parágrafo único. O tanque de depuração poderá ser dispensado caso o lote venha acompanhado de Atestado emitido pelo Responsável Técnico do criatório informando a depuração realizada na propriedade. 
+ Seção II - Da Recepção de Matérias-Primas, Insumos e Embalagens
+Subseção I - Da Recepção do Pescado Proveniente da Produção Primária
+ Art. 52. A descarga do pescado deve ocorrer em local com cobertura adequada, cujas áreas deverão ser devidamente protegidas contra a entrada de animais.
+ Art. 53. A recepção do pescado deverá ser separada fisicamente da área interna por parede inteira e sem possibilidade de trânsito de pessoal entre esta e a seção de evisceração e filetagem.
+ Parágrafo único. A área de recepção poderá dispor de câmara de espera (isotérmica) para armazenamento do excesso de pescado fresco, que não possa ser manipulado de imediato.
+ Art. 54. É proibida a recepção e o processamento de pescado capturado ou colhido em desacordo com o disposto nas legislações ambientais e pesqueiras vigentes.
+ Art. 55. O pescado proveniente da produção primária não pode ser destinado à venda direta ao consumidor sem que haja prévia fiscalização, sob o ponto de vista industrial e sanitário.
+ Art. 56. Os estabelecimentos registrados no SIM-NH devem manter registro atualizado dos fornecedores de matéria-prima, informando a quantidade média dos fornecimentos e o nome do estabelecimento ou da propriedade de origem.
+ § 1º Além dos registros citados no caput deste artigo, os estabelecimentos que recebem matéria-prima da produção primária devem manter atualizado o número de cadastro do produtor junto ao órgão oficial de defesa sanitária animal.
+ § 2º A documentação de que trata o caput deste artigo deverá ser apresentada sempre que solicitada pelo SIM-NH.
+ Art. 57. Os estabelecimentos devem receber matérias-primas de origem animal oriundas de estabelecimentos sob inspeção sanitária oficial municipal, federal, estadual ou equivalente, quando não forem de produção primária ou captura.
+ Art. 58. Os estabelecimentos devem realizar a lavagem prévia da matéria-prima, de forma a promover a remoção de sujidades e da microbiota superficial.
+ § 1º A lavagem do pescado deve ocorrer preferencialmente por meio de cilindro, esteira de lavagem ou equipamento equivalente, constituído de material impermeável e de fácil higienização, com renovação constante de água e sob pressão, a fim de remover adequadamente o muco superficial do pescado.
+ § 2º A água utilizada para a lavagem do pescado deve ser hiperclorada a 5 ppm (cinco partes por milhão) mg/L (cinco miligramas por litro) de cloro residual livre.
+ Art. 59. A comunicação da seção de recepção e de evisceração pode ocorrer através do cilindro, esteira de lavagem do pescado ou óculo.
+ Art. 60. Nos estabelecimentos que recebem peixes vivos, deve-se fazer a insensibilização na seção de recepção, cujas técnicas devem obedecer à legislação vigente.
+ Art. 61. A descamação pode ocorrer na área de recepção imediatamente antes da entrada na zona limpa, devendo haver, neste caso, espaço suficiente para garantir a inocuidade da matéria-prima. 
+ Subseção II - Da Recepção da Matéria-prima, Insumos, Ingredientes e Embalagens
+ Art. 62. Toda matéria-prima recebida, à exceção da procedente da produção primária, deve:
+ I - ser procedente de estabelecimento sob inspeção oficial e ter sua procedência comprovada por documento emitido pelo órgão competente;
+ II - estar identificada por meio de rótulo;
+ III - apresentar-se na temperatura indicada na rotulagem;
+ IV - apresentar-se com a embalagem intacta;
+ V - estar no prazo de validade.
+ Parágrafo único. Os lotes das matérias-primas, dos ingredientes ou das embalagens reprovadas ou com prazos de validade vencidos, devem ser imediatamente devolvidos ao fornecedor e, na impossibilidade, devem ser devidamente identificados e armazenados separadamente, sendo que sua destinação final deve ser determinada pela empresa.
+ Art. 63. A recepção de matérias-primas deve ser obrigatoriamente coberta e localizada contígua à câmara fria, ou à sala de processamento, de maneira que a matéria-prima não transite pelo interior de nenhuma outra seção até chegar a uma das três dependências relacionadas, podendo ainda dispor de trilhagem aérea para o transporte de carcaças e carnes com osso.
+ Parágrafo único. O armazenamento das matérias-primas deve respeitar a temperatura indicada em sua rotulagem: matérias-primas resfriadas devem ser mantidas resfriadas, enquanto que as matérias-primas congeladas devem ser mantidas congeladas.
+ Art. 64. Os insumos, os ingredientes e as embalagens utilizados para preparação dos alimentos devem estar em conformidade com a legislação específica e:
+ I - em condições higiênico-sanitárias adequadas;
+ II - na temperatura indicada na rotulagem, se aplicável;
+ III - dentro do prazo de validade;
+ IV - com identificação de origem e/ou rotulados.
+ Art. 65. Antes de iniciar a preparação dos alimentos, deve-se proceder à adequada limpeza das embalagens primárias das matérias-primas e dos ingredientes, minimizando o risco de contaminação.
+ Art. 66. Quando as matérias-primas e os ingredientes não forem utilizados em sua totalidade, devem ser adequadamente acondicionados e identificados com, no mínimo, as seguintes informações: designação do produto, data de fracionamento e prazo de validade após a abertura ou retirada da embalagem original. 
+ Seção III - Da Evisceração e Filetagem
+ Art. 67. A área de processamento deve ser climatizada, com o objetivo de assegurar a temperatura adequada na elaboração dos produtos.
+ Parágrafo único. O pescado manipulado deve ser mantido na temperatura preconizada pelos regulamentos técnicos específicos durante todo o processamento. 
+ Art. 68. A sala de evisceração e filetagem deve dispor de:
+ I - mesas para evisceração e descabeçamento;
+ II - mesa para coureamento; e
+ III - mesas para cortes como a postagem ou a filetagem.
+ § 1º A descamação também poderá ocorrer nesta sala, desde que em local distinto.
+ § 2º As etapas de evisceração, descabeçamento e retirada das brânquias e nadadeiras devem ser realizadas em salas ou mesas separadas das utilizadas para as demais etapas do processamento.
+ § 3º A disposição das mesas deverá viabilizar a produção de tal maneira que não haja contrafluxo para que não interfira na qualidade e na inocuidade do produto.
+ Art. 69. O pescado deve ser eviscerado e lavado antes das etapas de filetagem ou espostejamento.
+ Art. 70. A seção de evisceração e filetagem deve dispor de utensílios e/ou equipamentos adequados à coleta e transporte de resíduos de pescado, resultantes do processamento, para o exterior das áreas de manipulação de produtos comestíveis, de forma que os resíduos não fiquem acumulados dentro da área de manipulação.
+ Art. 71. As mesas de evisceração poderão ser fixas ou rolantes, devendo, no caso de mesas rolantes, possuir sistema de condução de resíduos no sentido contrário ao fluxo de produção, isto é, os resíduos deverão ser conduzidos em direção à entrada do pescado na mesa, enquanto que o pescado já eviscerado se encaminhará às seções de resfriamento ou industrialização.
+ Art. 72. A seção de evisceração e filetagem deve dispor também de higienizadores de utensílios tais como facas, chairas, ganchos e serras, com temperatura mínima de 85ºC (oitenta e cinco graus Celsius).
+ Parágrafo único. A critério do SIM-NH, poderão ser aprovados outros métodos de higienização de utensílios.
+ Art. 73. A embalagem primária poderá ser realizada na seção de evisceração e filetagem quando houver espaço suficiente e mesa exclusiva para essa operação, sem prejuízo das demais. 
+ Seção IV - Do Congelamento do Produto Final
+ Art. 74. O estabelecimento que fabricar produtos congelados, deve possuir equipamento para congelamento rápido, para que a temperatura no centro dos produtos chegue a -18ºC (dezoito graus Celsius negativos) no período inferior a 24 (vinte e quatro) horas.
+ Parágrafo único. A seção de congelamento não pode ser usada para estocagem.
+ Art. 75. Para estabelecimentos de pequeno porte é admitido o congelamento em equipamentos de frio de uso doméstico com as seguintes ressalvas:
+ I - os produtos a serem congelados devem ser dispostos em prateleiras ou de maneira que permita o espaçamento entre eles a fim de acelerar o processo;
+ II - garantir que a temperatura no centro dos produtos chegue a -18ºC (dezoito graus Celsius negativos) no período inferior a 24 (vinte e quatro) horas;
+ III - o freezer usado para congelamento não poderá ser usado também para estocagem.
+ Art. 76. Só devem ser transferidos dos equipamento para congelamento rápido para a câmara de estocagem os produtos que já tenham atingido -18ºC (dezoito graus Celsius negativos) no seu interior e/ou a temperatura específica para cada espécie.
+ Parágrafo único. O peixe congelado deve ser mantido sob temperatura não superior a -18ºC (dezoito graus Celsius negativos).
+ Art. 77. Para o glaciamento do pescado congelado deve ser observado o limite máximo de 12% (doze por cento) do peso líquido declarado.
+ Parágrafo único. A água incorporada no processo de glaciamento não compõe o peso líquido declarado do produto. 
+ Seção V - Do Fracionamento de Produtos Congelados
+ Art. 78. Deve haver sala de fracionamento de produtos congelados, nos estabelecimentos que realizarem fracionamento de embalagens master de produtos previamente congelados, que deve possuir sistema de climatização que mantenha a temperatura ambiente até 16ºC (dezesseis graus Celsius) durante os trabalhos.
+ § 1º Nos estabelecimentos que não possuírem sala específica, poderá o fracionamento ocorrer na sala de processamento, desde que seja em momento distinto das demais operações e mantenha a temperatura exigida no caput, devendo ter um cronograma de manipulação estabelecido pela agroindústria.
+ § 2º O pescado congelado deve ser mantido na temperatura preconizada pelos regulamentos técnicos específicos durante todo o processamento. 
+ Seção VI - Da Despolpadeira
+ Art. 79. Para produção de carne mecanicamente separada (CMS) o estabelecimento deve possuir, além das características estruturais dispostas nesta norma técnica, uma sala com sistema de climatização que permita que a temperatura da sala mantenha-se em até 10ºC (dez graus Celsius) durante os trabalhos. 
+ Seção VII - Da Produção de Outros Produtos de Pescado - (Temperados, Empanados, Defumados, Salgados, etc.)
+ Art. 80. Além das dependências já solicitadas na presente norma técnica, serão exigidas outras seções conforme o processo tecnológico e de conservação utilizado, respeitando as mesmas exigências quanto à natureza das instalações e equipamentos, e mantendo fluxo contínuo de produção. 
+ Subseção I - Do Processamento
+ Art. 81. A seção de processamento para a produção de pescado deve ser contígua à sala de evisceração e filetagem ou à câmara de matéria-prima.
+ Art. 82. Nos estabelecimentos que não possuem sala específica de processamento, a produção pode ocorrer na sala de evisceração e filetagem ou de fracionamento de produtos congelados, desde que seja em momento distinto das demais operações, devendo ter um cronograma de manipulação estabelecido pela agroindústria e mantenha a temperatura preconizada pelos regulamentos técnicos específicos durante todo o processamento . 
+ Art. 83. A seção de processamento deve ser dimensionada de acordo com os equipamentos instalados em seu interior e com volume de produção/hora e produção/dia, além da diversificação de produtos processados, dispondo dos equipamentos mínimos para a elaboração dos produtos fabricados. 
+ Subseção II - Da Preparação dos Condimentos
+ Art. 84. Se o processo exigir o emprego de condimentos, deve ter uma seção de condimentos contígua à sala de processamento de produtos, comunicando-se diretamente com esta através de porta.
+ § 1º Se a sala possuir área suficiente, pode servir como depósito de condimentos e ingredientes, devendo o acesso, no entanto, ser independente da sala de processamento.
+ § 2º Os condimentos e ingredientes podem ser armazenados em local específico dentro da sala de processamento, em armário específico de material impermeável e de fácil higienização, desde que aprovado pelo SIM-NH.
+ § 3º Deve possuir equipamentos tais como balanças, mesas, prateleiras, recipientes com tampa, bandejas ou caixas plásticas.
+ Art. 85. Os condimentos e ingredientes devem estar adequadamente protegidos de poeira, umidade, insetos e roedores, devendo ficar sempre afastados do piso e paredes, sendo que todos os recipientes com condimentos devem estar claramente identificados.
+ Art. 86. Não é permitida a reutilização de embalagens.
+ Art. 87. Os ingredientes e insumos, tais como salmoura, farinha, entre outros, não podem ser reaproveitados. 
+ Subseção III - Do Cozimento
+ Art. 88. O estabelecimento que pretende fabricar produtos cozidos, deve ter sala específica para tal finalidade, devendo ser independente das demais seções e ter portas com fechamento automático.
+ Parágrafo único. A seção de cozimento deve possuir tanques de aço inoxidável com circulação de vapor para aquecimento de água, estufas a vapor, mesas inox, exaustores, entre outros. 
+ Subseção IV - Da Defumação
+ Art. 89. Quando se tratar de fabricação de produtos defumados, o defumador deve estar instalado de forma a não acarretar prejuízos à identidade e à inocuidade dos produtos, nas demais áreas de processamento.
+ Art. 90. Para a fabricação de produtos defumados o estabelecimento deve possuir estufas ou fumeiros construídos para essa finalidade, devendo a defumação ser realizada com a queima de madeiras não resinosas, secas e duras.
+ § 1º Deve ser construído inteiramente em alvenaria, ou outro material autorizado pelo SIM-NH, não se permitindo pisos e portas em madeira, devendo possuir preferencialmente ante-fumeiro, que permita circulação indireta.
+ § 2º As aberturas para acesso da lenha e para a limpeza, devem estar localizadas na parte inferior e externamente à agroindústria.
+ § 3º No caso de uso de equipamentos e processos alternativos, ficará a autorização a critério do SIM-NH.
+ § 4º É permitida a defumação a quente ou a frio.
+ Art. 91. O defumador pode estar localizado em dependência separada do prédio industrial desde que o trajeto entre os dois seja pavimentado, as operações de carga e descarga dos produtos no ambiente de defumação ocorram em dependência fechada e os produtos sejam transportados em recipientes fechados.
+ Parágrafo único. Nos casos de defumador em dependência separada, deve possuir, na entrada da antessala, barreira sanitária com bancada para apoio dos recipientes citados no caput, de forma a permitir que o colaborador realize a lavagem de botas e mãos antes de entrar na antessala do fumeiro, devendo possuir a mesma estrutura no retorno à área de processamento. 
+ Seção VIII - Da Embalagem Secundária
+ Art. 92. A seção de embalagem secundária, quando existente, deve ser anexa à seção de processamento, separada desta através de parede e serve para o acondicionamento secundário dos produtos que já receberam a sua embalagem primária na seção de processamento.
+ Art. 93. A operação de embalagem secundária pode também ser realizada na seção de expedição quando esta for totalmente fechada e possuir espaços que permitam tal operação sem prejuízo das demais. 
+ Seção IX - Da Expedição
+ Art. 94. A seção de expedição deve ter comunicação com a parte externa através de porta com fechamento automático e com tela milimétrica para evitar a entrada de insetos.
+ Art. 95. É permitida a rotulagem e a embalagem secundária na seção de expedição quando possuir espaço que permita tal operação sem prejuízo das demais. 
+ Seção X - Do Transporte dos Produtos
+ Art. 96. Os produtos acabados devem permanecer devidamente acondicionados conforme o tipo e tecnologia exigida para cada um e devem ser transportados em veículos adequados e quando cabível, devidamente registrados na Vigilância Sanitária.
+ Art. 97. Os produtos frescos, resfriados e/ou congelados podem ser transportados em veículo sem unidade frigorífica, desde que sejam acondicionados em recipiente isotérmico e que a temperatura de conservação indicada no rótulo do produto seja mantida em todo o percurso até o local de entrega.
+ Art. 98. No transporte de produtos, os recipientes isotérmicos e os veículos com unidade frigorífica devem ser equipados com aparelhos para mensuração de temperatura, sendo obrigatório o monitoramento e o registro das temperaturas entre a expedição na agroindústria e o local da entrega. 
+ CAPÍTULO IV - DOS ANEXOS
+Seção I - Da Fábrica e/ou Silo de Gelo
+ Art. 99. A fábrica de gelo deve localizar-se anexa ao estabelecimento agroindustrial, em local adequado, que permita a utilização do gelo produzido com segurança higiênico-sanitária.
+ § 1º A água utilizada para a fabricação de gelo deve ser potável.
+ § 2º A fabricação própria de gelo pode ser dispensada quando existir facilidade para aquisição na região, com comprovada qualidade higiênico-sanitária. 
+ Seção II - Da Graxaria
+ Art. 100. A graxaria constitui-se das instalações para desnaturação ou processamento de produtos não comestíveis.
+ Art. 101. As instalações para desnaturação ou processamento de produtos não comestíveis na agroindústria devem:
+ I - possuir afastamento mínimo de 5 m (cinco metros) do prédio onde são manipulados produtos comestíveis;
+ II - ser a construção completamente em alvenaria, com paredes lisas para facilidade de higienização e piso de concreto armado ou similar com declive suficiente para escoamento das águas em direção às canaletas ou ralos sifonados;
+ III - possuir janelas com esquadrias metálicas, protegidas com tela milimétrica à prova de insetos e portas com dispositivo de fechamento automático;
+ IV- os equipamentos mínimos necessários serão:
+ a) tanque para cozimento do sangue que será canalizado diretamente da canaleta de sangria, quando este não for empregado na fabricação de farinha;
+ b) digestor com aquecimento a vapor indireto (parede dupla) e que alcance temperatura mínima de 120ºC (cento e vinte graus Celsius), sob pressão;
+ c) autoclave com aquecimento a vapor direto e que atinja a temperatura mínima de 120ºC (cento e vinte graus Celsius) sob pressão;
+ d) percoladores;
+ e) tanques para decantação e depósito de óleo.
+ Parágrafo único. Quando houver fabricação de farinha, este setor disporá ainda de prensa, moinho e local próprio para o depósito da farinha, sem o risco de sua contaminação.
+ Art. 102. É proibido o simples cozimento dos produtos não comestíveis em tachos abertos e sem pressão com temperatura não superior a 100ºC (cem graus Celsius).
+ Art. 103. Permite-se a terceirização das operações de processamento dos produtos não comestíveis, desde que realizadas por estabelecimento registrado nos órgãos competentes, devendo haver um contrato entre as partes com cronograma de coleta definido, caso o estabelecimento não possua Graxaria própria.
+ Parágrafo único. Em caso de alteração do estabelecimento que receberá estes produtos, esta deverá ser imediatamente comunicada ao SIM-NH e encaminhado o contrato com o novo estabelecimento.
+ Art. 104. Quando a coleta de produtos não comestíveis não for diária, estes devem ficar armazenados em local próprio, afastado do corpo da indústria, devendo ser composto de piso, teto e cerca de tela.
+ Art. 105. Quando o estabelecimento não possuir graxaria e não realizar a terceirização das operações de processamento dos produtos não comestíveis, deverá dispor de forno crematório eficiente para a completa destruição desses produtos, não sendo permitido, sob hipótese alguma, o seu enterramento.
+ Parágrafo único. O sangue, quando não aproveitado para a fabricação de farinhas, deve ser cozido, pois é proibido seu lançamento in natura nos efluentes da agroindústria. 
+ Seção III - Dos Depósitos
+ Art. 106. O estabelecimento deve possuir áreas de armazenagem e depósitos em número suficiente, dimensão compatível com o volume de produção e temperatura adequada, de modo a atender as particularidades dos processos produtivos.
+ § 1º O acesso aos depósitos deve preferencialmente, ser independente da indústria, podendo ter comunicação com esta através de óculo para passagem de material.
+ § 2º Produtos diferentes podem ser armazenados em uma mesma área desde que não haja interferência de qualquer natureza que possa prejudicar a identidade e a inocuidade dos produtos.
+ Art. 107. Os depósitos devem ser organizados de acordo a natureza do material:
+ I - uniformes e materiais de trabalho;
+ II - embalagens e rótulos;
+ III - condimentos e demais insumos;
+ IV - peças de reposição dos equipamentos;
+ V - materiais de limpeza;
+ VI - outros.
+ § 1º Os depósitos devem estar organizados, não se permitindo contaminações de nenhuma natureza, adequadamente protegidos de poeiras, roedores, etc., podendo ser utilizados armários de material não absorvente e de fácil limpeza.
+ § 2º Os depósitos devem ser ventilados e possuir dispositivos de proteção contra insetos em suas aberturas.
+ § 3º Nenhum material pode ser depositado diretamente sobre o piso, devendo ser utilizados estrados e/ou prateleiras para este fim.
+ § 4º Outras formas de armazenamento podem ser autorizadas pelo SIM-NH.
+ Art. 108. A armazenagem de materiais de limpeza e de produtos químicos deve ser realizada em local próprio e isolado dos produtos, matérias-primas e insumos e utensílios. 
+ Seção IV - Da Seção de Higienização de Utensílios
+ Art. 109. Os tanques utilizados para higienização de utensílios devem ser de alvenaria, revestidos de azulejos, material inoxidável ou de fibra de vidro, lisos e de fácil higienização, não sendo permitidos tanques de cimento amianto ou outro material poroso.
+ Art. 110. A seção de higienização de formas, caixas, bandejas e carrinhos deve dispor de água quente sob pressão para higienização, podendo o uso de água quente ser dispensado desde que o estabelecimento comprove a eficácia do método de higienização utilizado.
+ Parágrafo único. Deve dispor de estrados plásticos ou galvanizados para que o material não seja colocado diretamente no chão, sendo o uso de madeira rigorosamente proibido em seu interior.
+ Art. 111. A lavagem de formas, caixas, bandejas e carrinhos pode ser feita na sala de manipulação desde que os produtos utilizados para tal não fiquem ali depositados e esta operação não seja executada durante os trabalhos de manipulação.
+ Art. 112. Os equipamentos e utensílios já higienizados só poderão ficar depositados nesta seção se o local dispuser de espaço físico e condições de armazenamento sem que haja risco de contaminação.
+ Parágrafo único. No caso descrito no caput, devem estar devidamente identificados, e com anuência do SIM-NH, que poderá, se julgar necessário, a qualquer momento, solicitar a guarda do material higienizado em outro local.
+ Art. 113. As caixas utilizadas na recepção do pescado íntegro (sem lavagem prévia) devem ser higienizadas numa seção própria, localizada contígua à seção de recepção do pescado.
+ Parágrafo único. Estas caixas, mesmo após a higienização, ficam proibidas de entrar na agroindústria. 
+ Seção V - Dos Vestiários e Sanitários
+ Art. 114. Os vestiários e sanitários devem ser sempre de alvenaria, com piso e paredes impermeáveis e de fácil higienização, e suas dimensões e instalações devem ser compatíveis com o número de trabalhadores do estabelecimento.
+ Parágrafo único. Devem dispor de 1 (uma) unidade de sanitário/vestiário para cada 10 (dez) trabalhadores do mesmo sexo, considerando os familiares e os contratados.
+ Art. 115. No caso de agroindústrias de pequeno porte, pode ser utilizado sanitário já existente na propriedade, desde que não fique a uma distância superior a 40 m (quarenta metros), sendo que o acesso deve ser pavimentado e não deve passar por áreas que ofereçam risco de contaminação de qualquer natureza.
+ § 1º Os estabelecimentos operados somente por membros da família proprietária poderão ser dispensados de instalações separadas por sexo.
+ § 2º No caso descrito no caput, o estabelecimento deve designar um local específico e de fácil acesso à fiscalização e a visitantes.
+ Art. 116. Os sanitários devem ser providos de vasos sanitários, de assento com tampa, papel higiênico e cestas coletoras de papeis com tampa acionada sem contato manual.
+ Parágrafo único. Na saída dos sanitários deve haver lavatórios para mãos com torneiras, preferencialmente, de fechamento não manual, toalhas descartáveis de papel não reciclado ou dispositivo automático de secagem de mãos, sabão líquido inodoro e neutro e cestas coletoras de papeis com tampa acionada sem contato manual.
+ Art. 117. Os vestiários para troca e guarda de roupas deverão ser preferencialmente separados fisicamente da área dos sanitários, sendo providos de armários individuais em número suficiente.
+ Art. 118. Todas as aberturas dos vestiários, banheiros e sanitários devem ser dimensionadas de maneira a permitir um adequado arejamento do ambiente, não devendo ter, em hipótese alguma, abertura para dentro da agroindústria. 
+ Seção VI - Da Sala de Máquinas
+ Art. 119. A sala de máquinas, quando existente, deve dispor de área suficiente, instalações e equipamentos de acordo com a capacidade e a finalidade do estabelecimento.
+ Parágrafo único. Quando localizada no prédio industrial, deve estar separada das outras dependências, recomendando-se, para melhor arejamento, que as paredes externas, quando existentes, sejam em elemento vazado. 
+ Seção VII - Do Refeitório
+ Art. 120. Quando houver refeitório, deve ser instalado em local próprio, dimensionado em função do número de operários, proibindo-se as refeições nos locais onde se desenvolvem trabalhos industriais. 
+ CAPÍTULO V - DOS UNIFORMES E EQUIPAMENTOS DE PROTEÇÃO INDIVIDUAIS
+ Art. 121. Todo o pessoal que trabalha com produtos comestíveis, desde o recebimento até a embalagem, deve usar uniformes próprios para o desempenho das atividades e de uso exclusivo para tal finalidade.
+ Parágrafo único. O uniforme deve ser de cor clara e consistir, no mínimo, de calça, jaleco/camisa, touca e bota, sendo que outros acessórios e/ou vestimentas devem ser utilizados quando a atividade industrial exigir.
+ Art. 122. O pessoal que exerce atividades não relacionadas a produtos comestíveis, concomitantemente ao funcionamento das áreas onde ocorre manipulação de produtos comestíveis, deve usar uniforme de cor que permita a diferenciação dos demais trabalhadores, consistindo esse, no mínimo, em bota, calça e jaleco ou macacão.
+ Art. 123. Todo o pessoal que manipule alimentos deve, obrigatoriamente, permanecer perfeitamente barbeado ou fazer uso de máscara tipo balaclava ou tipo burca com máscara protetora bucal.
+ Art. 124. Fica proibida a circulação dos funcionários uniformizados entre áreas de diferentes riscos sanitários ou fora do perímetro industrial.
+ Art. 125. A lavagem de uniformes deve atender aos princípios das boas práticas de higiene, seja em lavanderia própria ou terceirizada.
+ Art. 126. Fica recomendada a instalação de lavanderia, para que sejam evitados os inconvenientes da lavagem caseira dos uniformes.
+ Parágrafo único. Quando existente, a lavanderia localizar-se-á, de preferência, próximo aos vestiários.
+ CAPÍTULO VI - DA RELAÇÃO INDÚSTRIA-VAREJO
+ Art. 127. A existência de varejo na mesma área da indústria implica no seu registro no órgão competente, independente do registro da indústria no SIM-NH.
+ Art. 128. As atividades e os acessos para o varejo, quando existirem, devem ser preferencialmente independentes, recomendando-se que, quando houver comunicação interna com a indústria, seja feita através de óculo.
+ CAPÍTULO VII - DAS CONSIDERAÇÕES FINAIS
+ Art. 129. O proprietário do estabelecimento é responsável pela qualidade dos alimentos que produz e somente pode expor à venda ou distribuir produtos que:
+ I - não representem risco à saúde pública, não tenham sido fraudados, falsificados ou adulterados;
+ II - tenham assegurada a rastreabilidade nas fases de recepção, fabricação e expedição; e
+ III - estejam rotulados e apresentem informações conforme a legislação pertinente, de forma correta, clara, precisa, ostensiva e em língua portuguesa.
+ Art. 130. O proprietário do estabelecimento agroindustrial responde, nos termos legais, por infrações ou danos causados à saúde pública ou aos interesses do consumidor.
+ Art. 131. Os casos omissos ou dúvidas que surgirem na implantação e execução da presente Norma Técnica devem ser resolvidos pelo SIM-NH, ficando o Coordenador do SIM-NH autorizado recomendar a edição atos que se fizerem necessários para o cumprimento destas normas ao órgão administrativo superior competente, sendo considerados como de procedimento interno do serviço.
+ Art. 132. A inobservância dessa norma técnica constitui infração de natureza sanitária nos termos da legislação sanitária em vigor, sujeitando o infrator aos processos e penalidades previstas, sem prejuízo das responsabilidades civil e penal cabíveis.
+ Art. 133. Essa norma técnica não exime o cumprimento das demais legislações pertinentes à matéria.
+ Art. 134. Este Decreto entra em vigor na data de sua publicação.
+ GABINETE DO PREFEITO DO MUNICÍPIO DE NOVO HAMBURGO, aos 07 (sete) dias do mês de julho do ano de 2025.
+GUSTAVO DIOGO FINCK
+Prefeito
+ Registre-se e Publique-se
+ANDREA SCHNEIDER PASCOAL
+Secretária Municipal de Gestão, Governança e Desburocratização

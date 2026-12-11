@@ -1,0 +1,172 @@
+DECRETO MUNICIPAL Nº 12.575, DE 11/08/2026 DISPÕE SOBRE O RECEBIMENTO, PROTOCOLO, TRAMITAÇÃO E EXPEDIÇÃO DE OFÍCIOS EXTERNOS NO ÂMBITO DA ADMINISTRAÇÃO MUNICIPAL DE NOVO HAMBURGO, E DÁ OUTRAS PROVIDÊNCIAS. 
+ O PREFEITO MUNICIPAL DE NOVO HAMBURGO, no uso das atribuições que lhe confere os incisos IV e VI do art. 59, da Lei Orgânica Municipal ,
+CONSIDERANDO a necessidade de padronizar os procedimentos de recebimento, protocolo, tramitação, controle e resposta dos ofícios externos no âmbito da Administração Municipal;
+CONSIDERANDO a implantação do processo administrativo eletrônico e a necessidade de fortalecimento dos mecanismos de controle documental e monitoramento de prazos;
+CONSIDERANDO a utilização de sistema eletrônico oficial como ferramenta atualmente adotada para a gestão e tramitação eletrônica de documentos e processos administrativos; e
+CONSIDERANDO a necessidade de assegurar a rastreabilidade dos expedientes administrativos, a preservação da informação pública e a observância da Lei Federal nº 13.709 , de 14 de agosto de 2018 Lei Geral de Proteção de Dados Pessoais (LGPD),
+DECRETA:
+ CAPÍTULO I - DISPOSIÇÕES GERAIS
+Art. 1º Este Decreto disciplina o recebimento, protocolo, tramitação, controle, resposta e arquivamento dos ofícios externos recebidos pela Administração Municipal.
+ Art. 2º As disposições deste Decreto aplicam-se aos órgãos da Administração Direta do Município.
+ Parágrafo único. Não se aplicam as disposições deste Decreto aos expedientes oriundos do Tribunal de Contas, os quais observarão os fluxos e procedimentos específicos estabelecidos pelo Sistema de Controle Interno e pelas normas próprias de controle e fiscalização.
+ Art. 3º Para fins deste Decreto considera-se:
+ I - oficio externo: toda comunicação formal encaminhada ao Município por órgãos públicos, entidades públicas ou privadas, instituições e demais interessados;
+ II - expediente: a demanda, solicitação, comunicação ou documento recebido pela Administração Municipal, independentemente de sua natureza ou conteúdo;
+ III - processo administrativo digital: o conjunto organizado de documentos, manifestações, despachos e demais atos administrativos registrados e tramitados no sistema eletrônico oficial, destinado à análise e ao atendimento de determinado expediente;
+ IV - procedimento administrativo: o fluxo de atos e etapas observados na tramitação do processo administrativo digital até sua conclusão;
+ V - protocolo digital: o registro eletrônico do expediente no sistema oficial de tramitação processual do Município;
+ VI - sistema eletrônico oficial: a plataforma de gestão documental e tramitação processual adotada pela Administração Municipal, atualmente operacionalizada por meio do Sistema Atende. Net ou outra que venha a substituí-lo;
+ VII - expediente reiterado: novo expediente que trate de matéria já objeto de protocolo anteriormente aberto;
+ VIII - processo sigiloso: processo administrativo digital cujo acesso seja restrito em razão de previsão legal, proteção de dados pessoais ou interesse público devidamente justificado.
+ Art. 4º Todos os ofícios externos deverão ser protocolados e tramitados por meio do sistema eletrônico oficial.
+ § 1º É vedada a tramitação paralela por meios informais que impeçam o controle administrativo do expediente.
+ § 2º A eventual recepção física de documentos não afasta a obrigatoriedade de sua inserção no sistema eletrônico oficial.
+ Art. 5º Os documentos físicos recebidos deverão ser digitalizados e incorporados ao respectivo processo administrativo digital, conforme disposto em ato normativo próprio.
+ Parágrafo único. Após a digitalização, a guarda da documentação física observará as normas municipais de gestão documental.
+ CAPÍTULO II - DAS COMPETÊNCIAS
+Seção I - Da Diretoria de Expediente
+ Art. 6º Compete à Diretoria de Expediente DEXP:
+ I - receber os ofícios externos;
+ II - promover a abertura do respectivo processo administrativo digital;
+ III - controlar os prazos dos processos administrativos digitais;
+ IV - verificar a existência de assinatura da(s) autoridade(s) competente(s) nos documentos de resposta;
+ V - encaminhar os processos administrativos digitais às unidades competentes;
+ VI - promover a expedição das respostas;
+ VII - manter o controle e o registro das expedições no sistema eletrônico oficial adotado pelo Município; e
+ VIII - promover o encerramento ou arquivamento dos processos administrativos digitais.
+ Parágrafo único. Na hipótese de recebimento direto de ofício por qualquer Secretaria, o documento deverá ser encaminhado imediatamente ao endereço eletrônico oficial da DEXP, para fins de abertura do respectivo protocolo no sistema eletrônico oficial.
+ Art. 7º A DEXP poderá devolver o processo à unidade responsável quando verificar a ausência de documentos indispensáveis, informações necessárias, assinatura da autoridade competente ou qualquer irregularidade formal que impeça sua regular tramitação ou expedição.
+ § 1º A devolução deverá indicar expressamente a pendência identificada.
+ § 2º A devolução para saneamento não afasta a responsabilidade da unidade competente pelo cumprimento dos prazos legais e administrativos aplicáveis.
+ § 3º Sanadas as pendências, o processo retornará à DEXP para prosseguimento da tramitação.
+ Seção II - Das Secretarias Municipais
+ Art. 8º Compete às Secretarias Municipais:
+ I - analisar a matéria submetida à sua apreciação;
+ II - elaborar as informações técnicas necessárias;
+ III - providenciar a resposta dentro do prazo estabelecido;
+ IV - zelar pela correção e completude das informações prestadas; e
+ V - acompanhar a tramitação dos processos administrativos sob sua responsabilidade e adotar as providências necessárias ao cumprimento dos prazos estabelecidos.
+ § 1º Cada Secretaria deverá manter controle interno dos processos administrativos recebidos, contendo, no mínimo, informações sobre recebimento, distribuição, responsável pela análise e prazo para manifestação.
+ § 2º Compete à Secretaria designar servidor ou unidade responsável pelo acompanhamento dos processos administrativos e pela interlocução com a Diretoria de Expediente para fins de controle e monitoramento dos prazos.
+ § 3º Quando a matéria envolver mais de uma unidade administrativa da mesma Secretaria, caberá ao titular da pasta ou à autoridade por ele designada definir a unidade responsável pela coordenação da resposta para a DEXP.
+ Seção III - Da Atuação da Procuradoria-Geral do Município
+ Art. 9º A atuação da Procuradoria-Geral do Município restringe-se à análise dos aspectos jurídicos das matérias submetidas à sua apreciação.
+ § 1º A responsabilidade pelas informações técnicas, administrativas, financeiras, orçamentárias, operacionais ou relacionadas à execução de políticas públicas permanece com a Secretaria ou órgão competente.
+ § 2º A manifestação da Procuradoria-Geral do Município constitui orientação jurídica destinada a subsidiar a tomada de decisão administrativa, não afastando a responsabilidade da autoridade competente pela prática dos atos administrativos e pela adoção das providências necessárias ao atendimento da demanda.
+ Art. 10. Os processos administrativos submetidos à análise da Procuradoria-Geral do Município serão processados administrativamente pelo setor próprio da Procuradoria para fins de triagem, controle e distribuição interna entre as Subprocuradorias competentes.
+ Art. 11. Compete à Secretaria responsável realizar a análise preliminar dos expedientes recebidos e adotar as providências administrativas cabíveis no âmbito de sua competência.
+ Subseção I - Das Hipóteses de Encaminhamento à Procuradoria-Geral do Município
+ Art. 12. O expediente deverá ser obrigatoriamente submetido à análise da Procuradoria-Geral do Município quando:
+ I - envolver processo judicial em curso;
+ II - decorrer de decisão judicial;
+ III - envolver cumprimento de liminar, sentença, acórdão ou outra determinação judicial;
+ IV - houver questionamento acerca da constitucionalidade, legalidade ou validade de ato administrativo;
+ V - apresentar controvérsia jurídica relevante relacionada à interpretação ou aplicação de norma legal ou regulamentar, cuja análise seja necessária para subsidiar a atuação administrativa;
+ VI - envolver celebração, alteração, execução ou descumprimento de Termo de Ajustamento de Conduta TAC; e
+ VII - envolver solicitação de manifestação oriunda do Ministério Público, Poder Judiciário ou Defensoria Pública que contenha questionamento expresso acerca da legalidade da atuação administrativa municipal.
+ Art. 13. Não dependem de manifestação prévia da Procuradoria-Geral do Município os expedientes que envolvam exclusivamente:
+ I - prestação de informações técnicas;
+ II - encaminhamento de dados administrativos;
+ III - informações estatísticas;
+ IV - informações operacionais;
+ V - matérias de competência técnica exclusiva da unidade responsável; e
+ VI - demais providências administrativas que não envolvam controvérsia jurídica.
+ Art. 14. Quando houver dúvida razoável acerca da necessidade de manifestação jurídica, a Secretaria competente poderá encaminhar consulta preliminar à Procuradoria-Geral do Município.
+ Parágrafo único. A consulta deverá indicar objetivamente a questão jurídica a ser apreciada.
+ Art. 15. A Procuradoria-Geral do Município poderá devolver o processo sem emissão de parecer jurídico quando verificar que a matéria possui natureza exclusivamente técnica ou administrativa.
+ Parágrafo único. Na hipótese prevista no caput , a Secretaria dará prosseguimento à tramitação e permanecerá responsável pela elaboração da resposta.
+ Art. 16. O encaminhamento do processo à Procuradoria-Geral do Município não suspende automaticamente os prazos administrativos, salvo determinação expressa da autoridade competente.
+ Art. 17. Os processos submetidos à Procuradoria-Geral do Município deverão estar devidamente instruídos com os documentos e informações necessários à análise jurídica.
+ Parágrafo único. A ausência de instrução mínima poderá ensejar a devolução do processo para complementação.
+ Seção IV - Do Gabinete do Prefeito
+ Art. 18. Compete ao Gabinete do Prefeito:
+ I - coordenar a tramitação dos processos submetidos à apreciação do Prefeito Municipal;
+ II - instruir os processos que dependam de decisão, manifestação ou assinatura do Chefe do Poder Executivo;
+ III - solicitar informações complementares às Secretarias e demais órgãos da Administração quando necessárias à tomada de decisão;
+ IV - promover o encaminhamento dos processos para a Diretoria de Expediente, após a deliberação do Prefeito Municipal;
+ V - manter controle atualizado dos processos em análise no Gabinete do Prefeito; e
+ VI - adotar as providências necessárias para o cumprimento dos prazos legais e administrativos aplicáveis.
+ Art. 19. Serão obrigatoriamente submetidos ao Gabinete do Prefeito, sem prejuízo de outras hipóteses previstas em lei:
+ I - projetos de lei aprovados pela Câmara Municipal para fins de sanção ou veto;
+ II - mensagens de veto;
+ III - atos normativos de competência do Prefeito Municipal;
+ IV - expedientes que exijam assinatura do Chefe do Poder Executivo;
+ V - matérias expressamente submetidas à apreciação do Prefeito Municipal por disposição legal ou regulamentar;
+ VI - expedientes cuja relevância institucional justifique a manifestação do Chefe do Poder Executivo.
+ Art. 20. A atuação do Gabinete do Prefeito não afasta a competência técnica das Secretarias nem a competência jurídica da Procuradoria-Geral do Município.
+ Parágrafo único. As manifestações emitidas pelas Secretarias e pela Procuradoria-Geral do Município integrarão a instrução do processo e subsidiarão a decisão da autoridade competente.
+ CAPÍTULO III - DO PROCESSO ADMINISTRATIVO DIGITAL
+ Art. 21. Todo processo administrativo digital deverá conter o registro dos dados de identificação do remetente, data, número do documento recebido, resumo da matéria e prazo de resposta, acompanhado da anexação eletrônica integral dos documentos originais recebidos.
+ Parágrafo único. Os fluxos e roteiros específicos de tramitação interna de cada expediente constarão de Instrução Normativa expedida pela Secretaria Municipal de Gestão, Governança e Desburocratização.
+ Art. 22. Os despachos e manifestações deverão ser redigidos de forma clara, objetiva e suficiente para a compreensão integral da matéria.
+ Art. 23. É vedada a exclusão de documentos regularmente inseridos no sistema eletrônico oficial, salvo por determinação fundamentada da autoridade competente ou em razão de erro material devidamente justificado, mantendo-se a rastreabilidade do histórico de exclusão no sistema.
+ Art. 24. Os expedientes reiterados deverão ser vinculados ou apensados ao processo administrativo digital originário, sempre que tratarem da mesma matéria, fazendo-se referência expressa ao protocolo de origem.
+ Art. 25. Os processos administrativos que contenham dados pessoais ou dados pessoais sensíveis deverão observar integralmente a legislação de proteção de dados (LGPD), aplicando-se restrição de acesso e sigilo estrito aos agentes que necessitem atuar diretamente no feito.
+ § 1º É vedado o compartilhamento externo, a impressão ou cópia de informações sigilosas sem autorização legal ou administrativa competente.
+ § 2º O servidor que, em razão de suas atribuições, tiver acesso a dados pessoais tratados no âmbito dos processos administrativos deverá observar o dever de sigilo e adotar as medidas necessárias à proteção dessas informações, respondendo administrativa, civil e penalmente, na forma da legislação vigente, por sua utilização, divulgação ou compartilhamento indevido.
+ § 3º As unidades administrativas deverão adotar medidas adequadas para evitar o acesso, divulgação, alteração ou utilização indevida das informações sob sua guarda.
+ CAPÍTULO IV - DOS EXPEDIENTES EM MEIO FÍSICO E TRANSIÇÃO
+ Art. 26. Os documentos recebidos em meio físico constituem modalidade excepcional de ingresso de expedientes na Administração Municipal e deverão ser convertidos para meio eletrônico de forma prioritária, conforme regramento operacional estabelecido em Instrução Normativa.
+ Art. 27. A partir da vigência deste Decreto, fica vedada a autuação de novos processos administrativos externos em suporte físico.
+ Parágrafo único. Os processos físicos já existentes e em andamento tramitarão em seu suporte originário até a conclusão de seus respectivos procedimentos, aplicando-se-lhes as regras de zelo documental estipuladas pelo órgão de gestão documental do Município.
+ Art. 28. Excepcionalmente, poderão continuar tramitando em meio físico os documentos que, em razão de exigência legal, determinação judicial ou impossibilidade técnica devidamente comprovada, não possam ser convertidos para o meio digital.
+ CAPÍTULO V - DOS EXPEDIENTES ORIUNDOS DA CÂMARA MUNICIPAL
+Seção I - Das Diretrizes Gerais e Tipologia
+ Art. 29. Os expedientes encaminhados pela Câmara Municipal serão recebidos e protocolados pela Diretoria de Expediente e distribuídos eletronicamente às unidades competentes para análise e manifestação.
+ § 1º As informações prestadas pelos órgãos municipais em resposta ao Poder Legislativo deverão ser objetivas, completas e compatíveis com a matéria submetida à apreciação.
+ § 2º As assinaturas nos expedientes destinados à Câmara Municipal deverão ser colhidas em formato estritamente eletrônico, observando-se as competências e responsabilidades previstas na Lei Orgânica do Município de Novo Hamburgo.
+ Art. 30. Constituem expedientes oriundos da Câmara Municipal:
+ I - Requerimentos de Informação;
+ II - Indicações;
+ III - Pedidos de Providências;
+ IV - Projetos de Sugestão;
+ V - Projetos de Lei;
+ VI - Moções;
+ VII - Oficios diversos.
+ Seção II - Dos Projetos de Lei: Sanção, Veto e Promulgação
+ Art. 31. Os Projetos de Lei aprovados pela Câmara Municipal e recebidos pelo Poder Executivo serão submetidos ao Prefeito Municipal para deliberação quanto à sanção ou veto, em estrita observância à Lei Orgânica do Município .
+ Art. 32. O Prefeito Municipal terá o prazo de 15 (quinze) dias úteis, contados da data de recebimento do autógrafo legislativo, para sancionar ou vetar o projeto de lei.
+ § 1º Durante o transcurso do prazo de que trata o caput , poderão ser solicitadas manifestações de impacto administrativo e financeiro às Secretarias finalísticas, bem como parecer de constitucionalidade e legalidade à Procuradoria-Geral do Município.
+ § 2º Decorrido o prazo legal sem manifestação do Prefeito Municipal, o silêncio importará em sanção tácita da proposição, cabendo à Diretoria de Expediente providenciar as anotações administrativas de controle necessárias para que o Poder Legislativo proceda à promulgação oficial.
+ Art. 33. O veto, total ou parcial, será formalizado por mensagem fundamentada do Prefeito Municipal dirigida ao Poder Legislativo, indicando expressamente os motivos de inconstitucionalidade, ilegalidade ou de contrariedade ao interesse público.
+ Art. 34. Rejeitado o veto pela Câmara Municipal, o projeto de lei será encaminhado ao Prefeito Municipal para promulgação no prazo legal de 48 (quarenta e oito) horas.
+ § 1º Considera-se promulgação o ato formal que atesta a existência da lei e determina a sua execução.
+ § 2º Decorrido o prazo sem a promulgação pelo Chefe do Executivo, caberá ao Presidente da Câmara Municipal promovê-la em igual prazo, nos termos da Lei Orgânica Municipal .
+ Art. 35. As rotinas operacionais de arquivamento eletrônico e físico de leis, vetos e sanções tácitas, bem como os checklists de documentos obrigatórios a serem encartados nos respectivos feitos, serão detalhados em Instrução Normativa.
+ CAPÍTULO VI - DOS OFÍCIOS DO PODER JUDICIÁRIO, MINISTÉRIO PÚBLICO E DEFENSORIA PÚBLICA
+ Art. 36. Os oficio oriundos do Ministério Público, Poder Judiciário e Defensoria Pública receberão tramitação prioritária no âmbito da Administração Direta.
+ Art. 37. Compete às Secretarias finalísticas o fornecimento de todos os subsídios fáticos, documentos técnicos e elementos fáticos necessários para a instrução da resposta do Município.
+ § 1º As demandas que possuam reflexo judicial ou impliquem em análise de legalidade de atos administrativos serão encaminhadas à Procuradoria-Geral do Município para manifestação jurídica, cabendo à pasta de origem a prévia elaboração da manifestação de cunho técnico.
+ § 2º Os expedientes destinados às Secretarias Municipais finalísticas de saúde, habitação e assistência social que versem sobre direitos individuais de assistência e tratamentos médicos tramitarão com restrição automática de acesso, em conformidade com as regras de proteção a dados pessoais sensíveis.
+ Art. 38. O recebimento de convocações oficiais para audiências de servidores públicos municipais será processado prioritariamente, cabendo à unidade de gestão de pessoas do Município a identificação da lotação, a respectiva cientificação do agente e as anotações funcionais pertinentes.
+ CAPÍTULO VII - DA EXPEDIÇÃO E CONTROLE DAS RESPOSTAS
+ Art. 39. As respostas oficiais do Poder Executivo serão assinadas eletronicamente pela autoridade competente, observados os níveis de delegação e competência definidos na legislação aplicável.
+ § 1º Os ofícios em geral deverão ser assinados eletronicamente pelo Secretário da pasta competente pela matéria fática.
+ § 2º Os ofícios de resposta oficial encaminhados à Câmara Municipal de Vereadores deverão, obrigatoriamente, ser submetidos à assinatura conjunta do Secretário Municipal da pasta de origem e do Prefeito Municipal.
+ Art. 40. A expedição oficial de toda e qualquer manifestação a órgãos externos será realizada de forma centralizada pela Diretoria de Expediente, por meio eletrônico institucional, sistema integrado ou, em caráter de exceção, por via física postada.
+ § 1º A DEXP manterá registro das respostas expedidas, incluindo a data do envio, destinatário, forma de encaminhamento e identificação do protocolo correspondente.
+ § 2º A DEXP encaminhará, a cada 30 (trinta) dias, às Secretarias competentes, a relação dos protocolos pendentes de resposta, para fins de acompanhamento e adoção das providências necessárias.
+ CAPÍTULO VIII - DOS PRAZOS
+ Art. 41. Os prazos legais e administrativos estabelecidos deverão ser rigorosamente observados por todas as unidades administrativas e servidores responsáveis.
+ § 1º Nos expedientes recebidos sem estipulação de prazo expresso pela autoridade remetente, será adotado o prazo padrão de 30 (trinta) dias corridos para a apresentação de manifestação conclusiva ou arquivamento administrativo.
+ § 2º O prazo de que trata o § 1º poderá ser reduzido motivadamente pela Diretoria de Expediente em situações de urgência e interesse público justificados.
+ § 3º Quando a matéria envolver a competência de mais de uma Secretaria ou órgão da Administração Pública Municipal, a Diretoria de Expediente promoverá a tramitação sucessiva do expediente às unidades competentes, podendo distribuir e fracionar o prazo disponível entre as unidades envolvidas, observado, em qualquer hipótese, o prazo final fixado para a resposta ao expediente.
+ Art. 42. Tramitarão em regime de urgência, com prioridade de processamento sobre os demais feitos, os ofícios oriundos do Poder Judiciário, do Ministério Público, da Defensoria Pública, os classificados como urgentes pelo remetente ou assim declarados pelo Chefe do Executivo e Secretários Municipais.
+ Art. 43. Os prazos internos para análise e manifestação das Secretarias Municipais e demais unidades administrativas contar-se-ão da data do recebimento oficial da demanda no sistema eletrônico oficial pela unidade competente para sua instrução.
+ § 1º O prazo de que trata o caput possui natureza exclusivamente interna, destinando-se à organização da tramitação administrativa, não se confundindo com o prazo oficial de resposta ao órgão ou entidade demandante, cuja observância será aferida em relação à atuação da DEXP, responsável pela expedição da resposta institucional.
+ § 2º Os prazos administrativos internos vencidos em dias não úteis, sábados, domingos, feriados ou pontos facultativos serão antecipados para o último dia útil imediatamente anterior, ressalvada disposição legal ou determinação expressa em sentido diverso.
+ § 3º O descumprimento injustificado dos prazos internos estabelecidos neste Decreto, bem como dos prazos legais ou judiciais aplicáveis, poderá ensejar a apuração de responsabilidade funcional, sem prejuízo das demais medidas administrativas cabíveis.
+ Art. 44. Na impossibilidade técnica ou material de atendimento do prazo original fixado pelo órgão solicitante, a unidade responsável deverá formular justificativa fundamentada contendo o andamento das providências adotadas e o prazo adicional pretendido, encaminhando- a à Diretoria de Expediente antes do vencimento do prazo original para que esta providencie o pedido de dilação junto ao solicitante.
+ CAPÍTULO IX - DISPOSIÇÕES FINAIS
+ Art. 45. Os fluxos operacionais detalhados, os procedimentos internos de protocolo, as parametrizações de sistemas, telas, centros de custo, subassuntos e respectivos modelos de expedientes e de respostas padronizadas serão integralmente normatizados e disciplinados em Instrução Normativa própria a ser expedida pela Secretaria Municipal de Gestão, Governança e Desburocratização.
+ Art. 46. Os casos omissos ou de conflito de competência técnica na aplicação deste Decreto serão decididos pela Secretaria Municipal de Gestão, Governança e Desburocratização, ouvida a Procuradoria-Geral do Município quando presente controvérsia jurídica.
+ Art. 47. Enquanto não implantada solução tecnológica diversa pela Administração Municipal, os procedimentos operacionais previstos neste Decreto serão executados por meio do Sistema Atende.Net.
+ Parágrafo único. A substituição da plataforma tecnológica não implicará alteração das competências, responsabilidades, fluxos administrativos, controles de prazo ou demais disposições deste Decreto, devendo ser promovida a atualização dos procedimentos operacionais constantes nos demais atos normativos relacionados.
+ Art. 48. Este Decreto entra em vigor na data de sua publicação.
+ Art. 49. Revogam-se as Ordens de Serviço nº 03/2013, nº 04/2015 e nº 09/2018, bem como as demais disposições em contrário.
+ GABINETE DO PREFEITO DO MUNICÍPIO DE NOVO HAMBURGO, aos 11 (onze) dias do mês de agosto do ano de 2026.
+GUSTAVO DIOGO FINCK
+Prefeito
+ Registre-se e Publique-se.
+DAIANA DE LEONÇO MONZON
+Secretária Municipal de Gestão, Governança e Desburocratização INTERINA

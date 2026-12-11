@@ -1,0 +1,266 @@
+INSTRUÇÃO NORMATIVA SMS Nº 002, DE 01/10/2025 DISPÕE SOBRE O REGIMENTO INTERNO DO COMPONENTE MUNICIPAL DE AUDITORIA DO SISTEMA ÚNICO DE SAÚDE (CMA/SUS) NO ÂMBITO DA SECRETARIA MUNICIPAL DE SAÚDE DE NOVO HAMBURGO E ESTABELECE OUTRAS PROVIDÊNCIAS. 
+ A SECRETÁRIA MUNICIPAL DE SAÚDE DE NOVO HAMBURGO, no uso das atribuições que lhe são conferidas pela legislação, em atenção ao contido no expediente em referência tombado sob memorando nº 4050/2025 e com fulcro no art. 15, inciso I ; art. 16, inciso XIX e art. 18, incisos I e XII da Lei Federal nº 8.080 , de 19 de setembro de 1990 e nos termos do disposto no art. 6º, § 1º e § 2º, da Lei Federal nº 8.689 , de 27 de julho de 1993 c/c o disposto no artigo 42 da Lei Complementar nº 141 , de 13 de janeiro de 2012 c/c art. 4º, § 3º Decreto Federal nº 1.651 , de 28 de setembro de 1995 c/c o art. 41 do Decreto Federal nº 7.508 , de 28 de junho de 2011 c/c art. 12, inciso III e art. 15 da Portaria GM/MS nº 3.629, de 27 de setembro de 2022, bem como com o Decreto Municipal nº 11.856 , de 05 de maio de 2025.
+CONSIDERANDO a auditoria das ações e serviços, e da aplicação dos recursos como área indispensável para apoiar a qualificação da gestão, disponibilizando informações técnicas de modo a orientar, colaborar, corrigir impropriedades, coibir irregularidades, e avaliar o impacto das ações, visando a tomada de decisão para melhor aplicação dos recursos, repercutindo na melhoria da assistência e na qualidade de vida da população.
+CONSIDERANDO o necessário aperfeiçoamento da organização interna e funcionamento das atividades de auditoria do SUS no âmbito da Secretaria de Municipal da Saúde, definindo melhor o seu campo de atuação, responsabilidades e conferindo-lhe maior eficiência, eficácia e efetividade.
+RESOLVE:
+ Art. 1º Aprovar o Regimento Interno do Componente Municipal de Auditoria do Sistema Único de Saúde (CMA/SUS) no âmbito da Secretaria Municipal de Saúde, na forma do Anexo.
+ Art. 2º Esta Instrução Normativa entra em vigor na data de sua publicação.
+ SECRETARIA DA SAÚDE, ao 1º (primeiro) dia do mês de outubro de 2025.
+ BETINA ESPINDULA
+Secretária Municipal da Saúde
+ ANEXO
+ CAPÍTULO I - DAS DISPOSIÇÕES GERAIS
+ Art. 1º O Componente Municipal de Auditoria do SUS (CMA/SUS) integrante do Sistema Nacional de Auditoria (SNA) obedecerá às normas estabelecidas pela Legislação Federal, Estadual e ao disposto neste Regimento Interno.
+ Art. 2º O CMA/SUS por meio do Departamento de Auditoria do SUS, realizará auditoria de forma contínua e permanente no âmbito do SUS, sem prejuízo da fiscalização exercida pelos Tribunais de Contas do Estado, da União, pelos Componentes Estadual e Federal de Auditoria no âmbito do Sistema Único de Saúde e pelos órgãos de Controle Interno do Estado e do Município.
+ CAPÍTULO II - DA JURISDIÇÃO
+ Art. 3º O CMA/SUS tem sua jurisdição no Município de Novo Hamburgo, sobre todos os atos, despesas, investimentos e obrigações verificados no âmbito do SUS ou alcançados pelos recursos a ele vinculados, abrangendo:
+ I - pessoas físicas ou jurídicas, de direito público ou privado, que atuem na área hospitalar, ambulatorial, de apoio diagnóstico e terapêutico, sujeitos ao controle e fiscalização do SUS;
+ II - aqueles que derem causa, perda ou outra irregularidade de que resulte dano ao usuário, quebra de fluxos regulatórios e de processos de gestão;
+ III - todos aqueles que estejam sujeitos às regras e legislação do SUS cujos atos estejam sujeitos à sua fiscalização por expressa disposição da lei.
+ CAPÍTULO III - DAS DEFINIÇÕES
+ Art. 4º Para os efeitos deste Regimento Interno, considera-se:
+ I - Auditoria: a atividade consubstanciada na sucessão lógica e encadeada de providências tomadas pelos auditores através de procedimentos e técnicas de investigação que têm por finalidade a constatação de situações, falhas e desvios na gestão ou na execução de serviços públicos de saúde, mediante a confrontação entre uma situação encontrada com um determinado critério técnico, operacional ou legal, que permitam a formação fundamentada da opinião do órgão de auditoria e que resulta em um relatório final de conteúdo enunciativo;
+ II - Visita Técnica: consiste na atividade de averiguação in loco realizada pela Auditoria SUS em unidades de saúde próprias ou estabelecimentos contratados ou conveniados no âmbito do SUS, para os fins de detectar situações pontuais quanto à conformidade dos serviços prestados, resultando em relatório circunstanciado;
+ III - Parecer Técnico: documento de caráter opinativo expedido pelo CMA/SUS sobre situações abstratas de interesse da saúde pública municipal para os fins de esclarecer aos órgãos e entidades interessadas quanto aos padrões, às normas e diretrizes do Sistema Único de Saúde, subsidiando os gestores com informações técnicas para tomada de decisão;
+ IV - Orientação Técnica: documento de caráter opinativo expedido pelo CMA/SUS sobre situações concretas para os fins de esclarecer aos órgãos municipais eventuais dúvidas quanto aos padrões, às normas e diretrizes do Sistema Único de Saúde, orientando os órgãos e entidades interessados sobre as medidas cabíveis para conformar as condutas aos critérios de legalidade, eficiência e economicidade;
+ V - Relatório Preliminar de Auditoria: documento expedido pela Auditoria SUS que descreve as constatações dos auditores, sendo enviado à unidade auditada, para que apresente suas justificativas/defesa quanto às constatações da auditoria;
+ VI - Relatório de Auditoria: instrumento formal e técnico que contém as conformidades e/ou não conformidades encontradas; a justificativa/defesa do auditado; a comprovação de que a ação corretiva foi realizada pelo auditado; a especificação das contas com proposição de devolução; as recomendações de valores a serem devolvidos e outras recomendações com fins de orientação ou aplicação de sanções, quando necessário, e a conclusão dos trabalhos;
+ VII - Carta de Apresentação: documento expedido pela Auditoria SUS, assinado pela respectiva chefia imediata, para comunicar, antecipadamente, a realização da auditoria, informar seu objetivo, a deliberação que a originou e a data provável de apresentação da equipe.
+ VIII - Notificação: documento expedido pelo CMA/SUS, que objetiva dar conhecimento da instauração do processo de auditoria, encaminhamento do Relatório Preliminar de Auditoria ou Relatório de Auditoria ao auditado/responsável, informar sobre as irregularidades apontadas, solicitar a prestação de informações, apresentação de documentos e justificativas/defesa,necessários à execução da atividade, a qual pode ser emitida antes, durante e/ou após o desenvolvimento dos trabalhos de auditoria.
+ IX - Auditor do CMA: servidor municipal designado pela autoridade competente, entre servidores efetivos dos quadros permanentes da Administração Pública, para auxiliar na execução das finalidades inerentes ao CMA/SUS.
+ CAPÍTULO IV - DAS FINALIDADES
+ Art. 5º São finalidades específicas do CMA/SUS:
+ I - garantir a observância e cumprimento das normas inerentes à organização e funcionamento do SUS;
+ II - contribuir para a fiscalização sobre a aplicação das verbas destinadas ao financiamento do SUS;
+ III - contribuir com a implementação de programas, projetos, atividades, visando a qualidade, eficiência, eficácia e economicidade na utilização de recursos destinados às ações e serviços de saúde do SUS;
+ IV - acompanhar as ações regulatórias, fiscalizando todos os entes envolvidos na prestação dos serviços de saúde;
+ V - assegurar o monitoramento da execução e desempenho das unidades prestadoras de serviços junto ao SUS;
+ VI - promover a apuração das irregularidades cometidas no âmbito de sua circunscrição;
+ VII - auxiliar os gestores do SUS a implementar de maneira eficaz, suas atribuições;
+ VIII - evitar o cometimento de erros, abusos, práticas antieconômicas e fraudes;
+ IX - facilitar o intercâmbio com os órgãos e instituições de controle externo.
+ CAPÍTULO V - DA COMPOSIÇÃO
+ Art. 6º O Componente Municipal do Sistema Nacional de Auditoria - SNA será constituído por no mínimo 03 (três) servidores municipais efetivos, no âmbito da Secretaria Municipal de Saúde do Município de Novo Hamburgo, sendo recomendado que sua composição seja multiprofissional, e ainda:
+ I - que os servidores tenham ingressado por concurso público e tenham concluído o período de estágio probatório;
+ II - sejam profissionais de nível superior com comprovada experiência na área de saúde;
+ III - sejam designados pelo Secretário Municipal de Saúde.
+ § 1º As áreas de formação dos membros do Componente Municipal de Auditoria do Sistema Único de Saúde devem incluir, obrigatoriamente um profissional da saúde.
+ § 2º A função de coordenação será exercida por um dos membros nomeados, preferencialmente profissional da saúde, ou de outra área de formação, com experiência em serviços de saúde.
+ § 3º O Componente Municipal do Sistema Nacional de Auditoria - SNA poderá ser assessorado tecnicamente por um servidor público municipal efetivo detentor do cargo de médico e designado pelo Secretário Municipal de Saúde.
+ CAPÍTULO VI - DA ATUAÇÃO
+ Art. 7º Para o cumprimento de suas atribuições, o CMA/SUS procederá:
+ I - à análise:
+ a) do contexto normativo referente ao SUS;
+ b) do plano municipal de saúde, de programações e de relatórios de gestão;
+ c) dos sistemas de controle, avaliação e auditoria;
+ d) de sistemas de informação ambulatorial, hospitalar e de regulação;
+ e) de indicadores de morbimortalidade;
+ f) de indicadores epidemiológicos e de produção;
+ g) de instrumentos e critérios de avaliação, acreditação, credenciamento e cadastramento de serviços assistenciais de saúde;
+ h) da conformidade das informações cadastrais e das centrais de assistência ambulatorial e hospitalar- SUS;
+ i) do desempenho da rede de serviços de saúde;
+ j) dos relatórios de assistência de saúde/SUS;
+ k) dos relatórios financeiros e contábeis do Fundo Municipal de Saúde;
+ l) dos relatórios emitidos pelos prestadores de serviço ao SUS;
+ m) dos mecanismos de regulação, hierarquização, referência, contrarreferência e regionalização da rede de serviços de saúde em que esteja inserido o município de Novo Hamburgo;
+ n) dos serviços de saúde prestados no âmbito de sua circunscrição na rede pública, inclusive por instituições privadas, conveniadas ou contratadas;
+ o) de prontuários de atendimento individual e demais instrumentos produzidos pelos sistemas de informações ambulatoriais e hospitalares;
+ II - à verificação:
+ a) de autorizações de internações e de atendimentos ambulatoriais;
+ b) de tetos financeiros e de procedimentos de alto custo - APACS;
+ c) de revisão das contas hospitalares e/ou ambulatoriais apresentadas;
+ d) de fatos ocorridos e apresentados;
+ e) da regularidade na utilização de recursos financeiros no âmbito do SUS;
+ f) da avaliação da eficácia e eficiência da assistência e dos serviços;
+ g) de processos de regulação, nos níveis de atenção primária, ambulatorial e hospitalar;
+ h) do uso dos recursos disponibilizados na rede pública em sua totalidade.
+ III - ao encaminhamento de relatórios específicos:
+ a) aos demais órgãos de controle interno e às instâncias de controle externo, em caso de constatação de irregularidade sujeita a tal apreciação;
+ b) ao Ministério Público, se verificada a prática de crime, improbidade ou afronta aos interesses sociais e individuais indisponíveis no âmbito do SUS;
+ c) ao chefe do órgão em que tiver ocorrido infração disciplinar, praticada por servidor público, que afete as ações e serviços de saúde.
+ CAPÍTULO VII - DO FUNCIONAMENTO DA AUDITORIA
+ Art. 8º As auditorias processar-se-ão por meio de exames técnicos e analíticos e classificar-se-ão segundo o que segue:
+ I - quanto ao objeto:
+ a) auditoria sobre sistema de saúde - Gestão;
+ b) auditoria sobre serviços de saúde;
+ c) auditoria sobre ações de saúde.
+ II - quanto à execução:
+ a) auditoria analítica: consistente na análise de banco de dados, laudos, relatórios, pesquisas, estatísticas, notícias, documentos e legislação pertinente aos trabalhos, sendo atividade básica da preparação das auditorias operativas;
+ b) auditoria operativa: consistente nas medidas e diligências desencadeadas para a avaliação do grau de aderência do auditado aos padrões estabelecidos, normas e diretrizes do SUS, realizada junto aos gestores, prestadores e usuários, mediante testes e técnicas de auditoria in loco , tais como a circularização, a análise documental, a inspeção física, a indagação escrita ou oral, o exame de registros, a observação de atividades e condições e o rastreamento.
+ III - quanto à natureza:
+ a) auditoria programada ou ordinária: resultante de programação com plano de ação e cronograma aprovados periodicamente;
+ b) auditoria especial ou extraordinária: desencadeada a partir de denúncias formalizadas por pessoas físicas ou jurídicas, órgãos públicos e/ou privados, imprensa, Ouvidoria do SUS entre outros, que requeiram maiores aprofundamentos ou a partir de demandas oriundas da própria Secretaria Municipal de Saúde e demais instâncias de controle interno e externo.
+ IV - quanto à forma:
+ a) auditoria direta: realizada exclusivamente por auditores do CMA/SUS;
+ b) auditoria integrada: realizada com a participação de auditores dos Componentes Estadual e/ou Federal de Auditoria do SUS;
+ c) auditoria compartilhada: realizada por auditores de outras instâncias de controle externo diversas do Sistema Nacional de Auditoria do SUS com a cooperação de Auditores Municipais do SUS.
+ V - quanto à consequência da ação:
+ a) orientadora/preventiva: destinada a evitar descumprimento de normas, com objetivo de orientar e esclarecer, bem como reconhecer e avaliar a relevância e significação dos desvios em relação às boas práticas na assistência, na prestação dos serviços e nos procedimentos técnicos e administrativos para obter soluções viáveis;
+ b) corretiva: destinada a corrigir infrações e/ou distorções de faturamento e, principalmente, da execução das ações e serviços de saúde;
+ c) validativa: destinada a validar as ações e serviços auditados, reconhecendo sua regularidade;
+ § 1º As ações de auditorias especiais ou extraordinárias têm tramitação preferencial em relação às programadas ou ordinárias.
+ § 2º As auditorias especiais ou extraordinárias serão objeto de relatório de natureza sigilosa quando se tratar de situação que imponha perícia especial e pronta interveniência de autoridade competente para salvaguarda de interesse do SUS. Os auditores podem emitir relatório parcial, sem prejuízo do relatório final a ser apresentado, quando concluídos os trabalhos.
+ § 3º A apresentação dos relatórios de auditoria far-se-á nos termos deste parágrafo:
+ I - o relatório depois de elaborado será examinado pela chefia imediata que encaminhará ao Departamento de Auditoria do SUS;
+ II - será encaminhada uma cópia do Relatório Preliminar de Auditoria ao órgão ou à instituição auditada.
+ § 4º O relatório conterá, em títulos específicos, análise e avaliação relativas aos seguintes aspectos:
+ I - falhas, irregularidades ou ilegalidades constatadas, indicando as providências necessárias para sua correção;
+ II - irregularidades ou ilegalidades que resultaram em prejuízo, indicando as medidas a serem implementadas com vistas ao pronto ressarcimento ao SUS;
+ III - recomendações relativas ao cumprimento das determinações e princípios do SUS pelo ente envolvido no processo;
+ IV - legislações.
+ CAPÍTULO VIII - DOS PROCESSOS DE TRABALHO DA AUDITORIA
+ Art. 9º As atividades próprias de auditoria são desenvolvidas em equipe, não cabendo a qualquer auditor realizar diligências ou finalizar atividades de maneira individual.
+ Parágrafo único. A composição mínima da equipe prevista no caput é de no mínimo 02 (dois) auditores, com devida apresentação de identidade funcional, designados pelo Departamento de Auditoria do SUS.
+ Art. 10. O processo de auditoria será desencadeado de ofício ou por requisição de órgão ou instituição legitimada.
+ § 1º O processo de auditoria será iniciado de ofício quando envolver atividades de rotina devidamente programadas no planejamento anual de auditoria, ou determinadas pela chefia imediata ou quando necessário para apuração aprofundada de demandas registradas perante o Sistema de Ouvidoria do SUS.
+ § 2º O processo de auditoria será deflagrado por requisição sempre que o CMA/SUS for formalmente provocado mediante requerimento devidamente justificado expedido pelos seguintes órgãos e instituições legitimadas:
+ I - Gabinete do Prefeito Municipal de Novo Hamburgo;
+ II - Gabinete do Secretário Municipal de Saúde;
+ III - Plenário do Conselho Municipal de Saúde;
+ IV - Ministério Público Federal ou Estadual;
+ V - Representantes do Poder Legislativo Municipal.
+ Art. 11. Na apresentação dos relatórios resultantes do processo de auditoria, observar-se-á o seguinte:
+ § 1º O Relatório Preliminar de Auditoria será encaminhado ao auditado, que poderá apresentar justificativas no prazo de até 05 (dias) dias úteis, improrrogável.
+ § 2º Transcorrido o prazo para oferecimento de justificativas, com ou sem manifestação do auditado, lavrar-se-á o Relatório de Auditoria no prazo de até 15 (quinze) dias úteis, o qual poderá ser prorrogado com a anuência do Departamento de Auditoria do SUS dependendo da natureza e da complexidade da atividade.
+ Art. 12. O processo de Visita Técnica será deflagrado em virtude de atividades de rotina previstas para o acompanhamento de serviços de saúde assim programado e sempre que, a critério do Departamento de Auditoria do SUS, a apuração da demanda exigir verificações pontuais e instantâneas, sem necessidade da realização de uma auditoria.
+ Art. 13. O processo de Parecer Técnico será iniciado mediante requerimento escrito do órgão interessado, que contenha a descrição da situação abstrata a ser abordada e a justificativa do encaminhamento, devendo ser endereçado ao Departamento de Auditoria do SUS, que designará a equipe responsável pela análise do caso e elaboração do Parecer.
+ Art. 14. O processo de Orientação Técnica será iniciado mediante requerimento escrito do órgão interessado, que deverá expor os fatos que ensejaram a medida com a descrição minuciosa de todos os acontecimentos pertinentes ao caso e acompanhado de toda a documentação necessária para elucidação dos fatos, devendo ser endereçado ao Departamento de Auditoria do SUS, que designará a equipe responsável pela análise do caso e elaboração da Orientação.
+ CAPÍTULO IX - DAS ATRIBUIÇÕES
+ Art. 15. Enquanto dirigente máximo do CMA/SUS, o Secretário Municipal de Saúde fica incumbido de:
+ I - estabelecer diretrizes e normas sobre os procedimentos, ações e atividades do CMA/SUS e garantir os recursos necessários para o seu desenvolvimento;
+ II - aprovar e acompanhar a programação das atividades do CMA/SUS;
+ III - dar encaminhamento e exigir a conclusão dos processos do CMA/SUS;
+ IV - proferir a decisão sobre o objeto de processo administrativo, quando couber;
+ V - rever suas próprias decisões em despacho fundamentado;
+ VI - suspender ou reduzir, quando for o caso, a prestação de serviços ao SUS, de prestador contratado ou conveniado, até a correção da irregularidade apontada pela auditoria;
+ VII - aplicar a penalidade de rescisão de credenciamento/habilitação, contrato ou convênio e outros ajustes, conforme apontamentos no processo de auditoria, respeitadas as disposições legais;
+ VIII - designar servidores para a da função de Auditor do CMA;
+ IX - prover a formação, qualificação, aperfeiçoamento e treinamento específico dos servidores do CMA/SUS, fomentando a realização de cursos de capacitação para os auditores;
+ X - aplicar a suspensão ou redução temporária do direito da pessoa física ou jurídica de realizar contratos ou convênio com a administração pública municipal, até a correção da irregularidade apontada pela auditoria.
+ XI - declarar inidoneidade de pessoa física ou jurídica que tiver praticado procedimentos que causem prejuízos ao erário público e/ou dano à saúde do usuário do SUS, conforme termos da Lei Federal nº 14.133 , de 1º de abril de 2021.
+ XII - analisar recursos hierárquicos ou de revisão, decorrentes de conclusões de processos relativos ao CMA/SUS.
+ Art. 16. Aos Auditores do CMA, cabe:
+ I - contribuir para o acompanhamento dos serviços e da assistência prestada visando à melhoria e o cumprimento dos critérios estabelecidos pela legislação do SUS;
+ II - orientar as entidades integrantes ou que participem do SUS por convênio, contrato ou outro ajuste, sobre a legislação específica do SUS, bem como examinar o cumprimento das orientações;
+ III - sugerir providências ao Departamento de Auditoria do SUS, quanto à sustação de contrato, convênio ou outro instrumento congênere, no caso de não se efetivarem, no prazo previsto, as medidas determinadas pela supervisão ou aquelas expressas no processo;
+ IV - fundamentar as irregularidades apontadas no processo de auditoria de acordo com a legislação vigente;
+ V - sugerir e fundamentar imposição de penalidade prevista à pessoa física ou jurídica credenciada, contratada ou conveniada, quando for cabível;
+ VI - velar pela estrita observância dos princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência no trato dos assuntos que lhe são afetos;
+ VII - preencher com clareza e fidelidade, os roteiros de auditoria, bem como os demais documentos próprios de seu trabalho;
+ VIII - avaliar, mediante atividades específicas, o desempenho quantitativo e qualitativo dos serviços assistenciais de saúde/SUS, quando solicitado;
+ IX - supervisionar a qualidade e o padrão da rede hospitalar e ambulatorial vinculadas ao SUS, visando o bom nível de assistência a ser prestado;
+ X - zelar pelo aperfeiçoamento das atividades de Auditoria;
+ XI - propor, quando necessário, medidas que objetivem promover a integração do CMA/SUS com outros sistemas de Controle;
+ XII - recomendar a instauração de processo administrativo, quando detectada em suas atividades a existência de irregularidade de que resulte dano ao erário, provocado por entidades contratadas ou conveniadas, ou por servidores ou pessoa que, agindo nessa qualidade, tenham causado ou contribuído para o dano;
+ XIII - realizar auditorias, visitas técnicas, pareceres e orientações técnicas e elaborar relatórios de auditoria, segundo a distribuição de trabalhos feita pela chefia imediata e de acordo com o previsto neste Regimento Interno e demais normas específicas;
+ XIV - realizar auditoria nas unidades de saúde próprias, credenciadas, contratadas e instituições conveniadas vinculadas ao SUS.
+ XV - participar de cursos, treinamentos e capacitações promovidos pelo CMA/SUS e/ou Sistema Nacional de Auditoria e outros de interesse à atividade de auditoria;
+ XVI - manter a chefia imediata informada sobre o andamento dos processos de auditoria sob sua responsabilidade;
+ XVII - preencher com clareza e fidelidade, os roteiros de auditoria, bem como os demais documentos próprios de seu trabalho;
+ XVIII - manter uma postura discreta junto aos gestores e prestadores de serviços do SUS;
+ XIX - organizar e manter os arquivos dos processos de auditoria do SUS;
+ XX - realizar as funções de coordenador de equipe quando assim designado pela chefia imediata.
+ Parágrafo único. Ao coordenador de equipe, compete à organização dos processos sob sua responsabilidade, a distribuição de tarefas e os encaminhamentos devidos durante o curso dos processos.
+ CAPÍTULO X - DAS VEDAÇÕES
+ Art. 17. Sem prejuízo das proibições aplicáveis a todos os servidores públicos municipais, é vedado servidor na designado para a função de Auditor do CMA:
+ I - auditar qualquer procedimento assistencial autorizado por si mesmo ou para a qual tenha conflito de interesse;
+ II - auditar ou fiscalizar entidades onde preste serviços na qualidade de autônomo ou empregado;
+ III - ser proprietário, dirigente, acionista, sócio quotista ou participar sob qualquer forma de órgão ou de entidade que preste serviços no âmbito do SUS ou com estes ter relação de parentesco na condição cônjuge, ascendentes, descendentes e colaterais até 3º (terceiro) grau de parentesco por consanguinidade ou afinidade, em qualquer das esferas de governo ou exercer cumulativamente mandato de representação sindical ou em Conselho Profissional;
+ IV - participar de auditoria para satisfazer interesse pessoal ou recusar-se, sem justa causa, a executar ordem de serviço para a qual foi designado ou integrar comissão de Tomada de Contas em matéria que tenha auditado.
+ CAPÍTULO XI - DOS PRINCÍPIOS, PRERROGATIVAS E GARANTIAS
+ Art. 18. São princípios a orientar o exercício da função de Auditor do CMA:
+ I - responsabilidade, independência, imparcialidade e objetividade;
+ II - prudência, zelo profissional e atualização dos conhecimentos técnicos;
+ III - proteção das informações obtidas nas atividades de auditoria e o dever de sigilo quanto aos dados pessoais e de saúde dos usuários do SUS.
+ Art. 19. Sem prejuízo do poder hierárquico da Administração Pública Municipal, é assegurado aos Auditores do CMA, independência e autonomia no exercício de suas atribuições, não estando sujeito a interferências técnicas ou políticas em seus relatórios, pareceres e conclusões, devendo manter comportamento ilibado, ético e imparcial.
+ Art. 20. No exercício de suas atribuições, os Auditores do CMA têm direito ao livre acesso às pessoas, instalações, documentos, arquivos, registros, bancos de dados e quaisquer outras fontes de informações, físicas ou virtuais, independentemente de autorização prévia ou superior, que por qualquer motivo, sejam de interesse do Sistema Único de Saúde, ressalvados os casos de sigilo assim qualificados segundo previsão legal.
+ Parágrafo único. Os documentos previstos no caput deste artigo, quando expressamente solicitados mediante notificação, deverão ser disponibilizados aos Auditores do CMA no prazo máximo de 15 (quinze) dias úteis, sob pena de aplicação das sanções cabíveis pelo descumprimento.
+ Art. 21. Aos Auditores do CMA é assegurado a inamovibilidade de função, salvo nos seguintes casos:
+ I - a pedido do próprio auditor;
+ II - em razão de sanção administrativa disciplinar, que não caiba recurso, nos termos da Lei Municipal nº 333/2000 (Estatuto dos Servidores Públicos Municipais de Novo Hamburgo);
+ III - por insuficiência de desempenho que acarrete o descumprimento injustificado de prazo de conclusão de Relatório de Auditoria.
+ CAPÍTULO XII - DO PROCESSO DE AUDITORIA E SEU REGISTRO
+ Art. 22. Todo e qualquer expediente recebido pelo CMA/SUS será registrado de acordo com a data do recebimento.
+ § 1º A Departamento de Auditoria do SUS após receber o expediente, deverá encaminhá-lo para formalização do processo de auditoria se couber.
+ § 2º Na formalização do processo observar-se-ão as seguintes rotinas:
+ I - abertura do processo com o respectivo registro no Sistema de Informação da Secretaria Municipal de Saúde;
+ II - instrução do processo de auditoria;
+ III - execução da auditoria.
+ § 3º O fornecimento de cópia de processo, após conclusão, deverá ser formalmente autorizado pelo Departamento de Auditoria do SUS, devendo ser mantida no processo e em arquivo próprio cópia da solicitação com a respectiva autorização.
+ CAPÍTULO XIII - DA NOTIFICAÇÃO
+ Art. 23. A notificação, sob a competência do CMA/SUS, objetiva dar conhecimento da instauração do processo de auditoria, encaminhamento do Relatório Preliminar de Auditoria ou Relatório de Auditoria ao auditado/responsável, informar sobre as irregularidades apontadas, solicitar a prestação de informações, apresentação de documentos e manifestações, na forma prevista deste Regimento Interno, obedecida a seguinte ordem:
+ I - por correio eletrônico devidamente cadastrado no banco de dados dos prestadores assistenciais de saúde da Secretaria Municipal de Saúde;
+ II - ciência direta ao auditado, mandatário, empregado ou preposto;
+ III - por via postal, com Aviso de Recebimento - AR;
+ IV - edital publicado na imprensa oficial.
+ § 1º Na impossibilidade de ser dado o conhecimento por correio eletrônico ou diretamente ao interessado, e frustrado o seu conhecimento por carta registrada, este deverá ser cientificado por meio de edital, publicado uma única vez na imprensa oficial, considerando-se efetiva a ciência após 05 (cinco) dias corridos da sua publicação.
+ § 2º Será concedido prazo de até 15 (quinze) dias úteis, a contar do primeiro dia útil posterior ao recebimento da notificação, para defesa ou correção das irregularidades informadas, de acordo com a gravidade do fato notificado, podendo ser prorrogado o prazo, mediante solicitação por escrito fundamentada pelo órgão ou auditado endereçada ao respectivo setor do CMA/SUS antes do prazo finalizar, sendo a prorrogação não superior ao período máximo de 15 (quinze) dias úteis, uma única vez.
+ § 3º Decorrido o prazo estipulado para as manifestações/justificativas, havendo manifestação do auditado, esta deve ser analisada, podendo ser acatada, parcialmente ou não acatadas, o processo será encerrado, sendo o auditado comunicado do encerramento e seus desdobramentos caso houver.
+ § 4º Decorrido o prazo estipulado para a manifestação/justificativas, não havendo manifestação do auditado, será o relatório considerado concluído. As medidas a serem adotadas serão recomendadas ao auditado, com os respectivos prazos para correção.
+ § 5º O não cumprimento nos prazos estabelecidos implicar nas sanções previstas neste Regimento Interno.
+ § 6º Os demais setores ou órgãos envolvidos serão comunicados e o processo será encerrado.
+ CAPÍTULO XIV - DAS SANÇÕES
+ Art. 24. O Departamento de Auditoria do SUS poderá recomendar ao Secretário de Saúde, a possível aplicação de sanções aos prestadores de serviços de saúde ao SUS, conforme apontamentos elencados nos Relatórios de Auditoria, na forma estabelecida neste Regimento Interno:
+ I - advertência escrita;
+ II - suspensão temporária da prestação de serviços ao SUS;
+ III - extinção do contrato, convênio ou outro ajuste;
+ IV - suspensão temporária de contratar com o SUS;
+ V - ressarcimento aos cofres públicos.
+ § 1º Os responsáveis pela supervisão dos serviços credenciados, contratados ou conveniados que, comprovadamente, tomarem conhecimento de irregularidade ou ilegalidade, e delas deixarem de dar ciência à Diretoria Especial de Auditoria e do Complexo Regulador, ficarão sujeitos, por responsabilidade solidária, às sanções previstas na Municipal nº 333/2000 (Estatuto dos Servidores Públicos Municipais de Novo Hamburgo).
+ § 2º Na aplicação de sanções serão consideradas a natureza e a gravidade da infração cometida, os danos que dela provierem para o SUS, às circunstâncias agravantes ou atenuantes e os antecedentes.
+ § 3º O cometimento reiterado de faltas elevará o nível de gravidade, devendo ser observada a proporcionalidade entre a falta cometida e a pena a ser aplicada.
+ Art. 25. Verificada a ocorrência de fraude, distorção ou ilegalidade comprovada no processo, o Secretário Municipal de Saúde solicitará ao Ministério Público sua interveniência para o cumprimento do disposto na legislação vigente, se couber.
+ Art. 26. Sempre que apurado débito, será determinado ao responsável a Ordem de Ressarcimento do valor atualizado, do dano causado ao Fundo Municipal de Saúde.
+ § 1º O valor correspondente quando relacionado ao SIH/SUS e SIA/SUS será deduzido nas próximas faturas a serem pagas ao prestador, correspondente ao valor dos serviços hospitalares ou ambulatoriais mais SADT, podendo ser parcelado de acordo com autorização do Departamento de Auditoria do SUS.
+ § 2º Quando houver suspensão da prestação de serviços e o prestador ficar impossibilitado de sofrer descontos nas próximas faturas, a cobrança será via administrativa e/ou judicial.
+ Seção I - Da Advertência Escrita
+ Art. 27. Cabe advertência em faltas que não constituírem dolo ou que não implicarem em prejuízo direto ao usuário, nem em ato lesivo ao SUS, apenas caracterizando negligência gerencial.
+ Parágrafo único. A advertência poderá ser sugerida pela Auditoria, e deverá ser informada ao Departamento de Auditoria do SUS, para as providências cabíveis.
+ Seção II - Das Suspensões
+ Art. 28. Cabe suspensão temporária do credenciamento do SUS, da prestação de serviços ou da habilitação, naquelas ações que resultem em danos pecuniários, ou que infringirem as normas reguladoras do SUS, de natureza operacional, administrativa ou contratual ou ainda que levarem prejuízos à assistência do usuário.
+ § 1º A suspensão temporária, de que trata este artigo, é da competência do Secretário Municipal de Saúde e estará condicionada até que o prestador corrija a irregularidade específica ou omissão à norma reguladora do SUS.
+ § 2º Cabe ainda, suspensão temporária do direito de contratar com a Administração Municipal, quando a infração for decorrente de violação culposa do ajuste pelo prestador de serviços ao SUS.
+ Seção III - Da Extinção
+ Art. 29. Constituem motivos para extinção do contrato ou do ajuste:
+ I - o não cumprimento de cláusulas contratuais;
+ II - o atraso injustificado no início do serviço;
+ III - a paralisação do serviço sem justa causa e prévia comunicação à Administração;
+ IV - o desatendimento das determinações regulares dos auditores designados para acompanhar e fiscalizar, bem como o cometimento reiterado de faltas na sua execução;
+ V - razões de interesse público, de alta relevância e amplo conhecimento, justificadas e determinadas pelo Gestor do SUS;
+ VI - nos casos enumerados no art. 137 da Lei Federal nº 14.133 , de 01 de abril de 2021.
+ Parágrafo único. A extinção do contrato, convênio ou outro ajuste será determinada pelo Secretário Municipal de Saúde e exarada no processo administrativo competente, assegurado o contraditório e a ampla defesa, tudo com vista ao disposto na Lei Federal nº 14.133/21 , em especial ao seu artigo 138.
+ Seção IV - Do Ressarcimento aos Cofres Públicos
+ Art. 30. Do Ressarcimento:
+ I - ao usuário: quando devidamente comprovada a cobrança por prestador de serviço a usuários do SUS, a título de complementaridade, deverá ser feita recomendação ao gestor para providências junto ao prestador, visando à restituição em dobro dos valores cobrados de acordo com o parágrafo único do art. 42 da Lei Federal nº 8.078/90 (Código de Defesa do Consumidor), e fundamentado no art. 197 da Constituição Federal de 1988 c/c art. 33, § 4º e artigos 43 e 52 da Lei Federal nº 8.080/90 (Lei Orgânica da Saúde), sendo encaminhada cópia do processo ao Ministério Público para adoção de medidas da sua competência;
+ II - fundo a fundo: quando devidamente comprovada a irregularidade na aplicação dos recursos financeiros transferidos pelo Ministério da Saúde ao Fundo Municipal de Saúde, deverá ser elaborada planilha de Glosas e Qualificação dos responsáveis, sendo encaminhada, após a defesa do auditado, ao Fundo Nacional de Saúde para as providências necessárias;
+ III - ao SIH/SUS: a prática de atos ilegais ou ilegítimos ocasionará ressarcimento ao erário, devendo os valores glosados da AIH ser calculados com base na tabela de procedimentos vigentes no mês de competência da auditoria. Para efeito da aplicação das glosas, serão examinados: a consistência da documentação, a veracidade das informações colhidas e os motivos de conformidade, de acordo com a legislação aplicada à época do período de abrangência da auditoria.
+ CAPÍTULO XV - DA DENÚNCIA
+ Art. 31. A denúncia poderá ser feita por qualquer pessoa física ou jurídica junto à Secretaria Municipal de Saúde, através de ofício, memorando ou reclamação oriunda da Ouvidoria do SUS, sobre irregularidades ou ilegalidades nos atos praticados por prestadores participantes ou integrantes do SUS, inclusive autônomos sujeitos a sua jurisdição.
+ Art. 32. A denúncia sobre irregularidade ou ilegalidade será objeto de apuração, desde que seja formulada por escrito.
+ Art. 33. A denúncia será protocolada e encaminhada à Auditoria, para promover a diligência ou verificação in loco , e concluir os trabalhos.
+ § 1º Reunidas as provas que indiquem a existência de irregularidade ou ilegalidade, os demais atos serão públicos, assegurada aos acusados ampla defesa e o contraditório.
+ § 2º Quando o fato narrado não for considerado procedente, a denúncia deverá ser arquivada, por falta de objeto a perseguir, devendo ser informado o denunciante.
+ § 3º A apuração da denúncia poderá resultar em:
+ I - arquivamento do processo;
+ II - aplicação de encaminhamentos administrativos cabíveis, após julgamento da autoridade competente.
+ Art. 34. A denúncia será apurada, em caráter sigiloso, até que se comprove a sua procedência e só poderá ser arquivado depois de percorrido todo o trâmite, mediante despacho fundamentado da autoridade competente, que concluiu não existir ato passível de penalização.
+ Art. 35. O denunciante, o denunciado ou autoridade competente poderão, por escrito, solicitar informações do processo e/ou ser informados do resultado da apuração da denúncia, não cabendo emissão de cópia antes da conclusão do processo.
+ CAPÍTULO XVI - DO DIREITO DE VISTAS OU OBTENÇÃO DE CÓPIA DO PROCESSO
+ Art. 36. Ao interessado no processo é assegurado o direito de vista dos autos ou cópia do processo após conclusão deste, mediante expediente dirigido ao Departamento de Auditoria do SUS.
+ CAPÍTULO XVII - DOS RECURSOS ADMINISTRATIVOS
+ Art. 37. Os atos administrativos estarão sujeitos aos seguintes recursos:
+ I - reconsideração: é o pedido de reexame do ato à autoridade que o emitiu, e será formalizada uma única vez, sendo apreciado por quem houver proferido o Relatório Final ou a Decisão Administrativa recorrida, observando o prazo de 15 (quinze) dias úteis para formalizar a solicitação.
+ II - recurso hierárquico: é o pedido de reexame do ato dirigido à autoridade superior à que proferiu o ato, observando o prazo de 15 (quinze) dias úteis para formalizar solicitação.
+ III - revisão: é o recurso onde o interessado punido pede reexame da decisão em caso de fatos novos demonstrarem a improcedência da denúncia, observando o prazo de 15 (quinze) dias úteis para formalizar solicitação.
+ Parágrafo único. Julgado procedente, qualquer um dos recursos previstos nos incisos I, II, e III do art. 37, será declarada sem efeito a penalidade aplicada, restabelecendo-se todos os direitos do interessado.
+ Art. 38. As petições de recursos serão apresentadas ao Departamento de Auditoria do SUS, que fará os encaminhamentos necessários.
+ Parágrafo único. A petição do recurso poderá ser liminarmente indeferida em despacho fundamentado, se:
+ I - não se encontrar devidamente formalizada;
+ II - firmada por parte ilegítima, considerando-se que são competentes para interpor recursos os responsáveis pelos atos impugnados e aqueles alcançados pela Decisão Administrativa;
+ III - fora do prazo estabelecido na Notificação e/ou Relatórios.
+ CAPÍTULO XVIII - DAS DISPOSIÇÕES FINAIS
+ Art. 39. Quando forem detectadas irregularidades ou distorções em unidades assistenciais próprias, o Departamento de Auditoria do SUS promoverá as medidas saneadoras, em consonância com a legislação vigente, buscando a apuração da responsabilidade.
+ Art. 40. Poderá o CMA/SUS, a pedido de qualquer das partes, corrigir as inexatidões materiais devidas a lapso manifesto ou a erros evidentes de escrita ou cálculo.
+ Art. 41. Os fatos detectados em auditoria e que tiverem natureza ética, podendo caracterizar imperícia, imprudência ou negligência, deverão ser encaminhados por meio do Relatório de Auditoria ao Departamento de Auditoria do SUS com cópias ao Secretário Municipal de Saúde com sugestão de serem comunicados às respectivas entidades de classes.
+ Art. 42. O CMA/SUS funcionará em sintonia com os demais componentes do Sistema Nacional de Auditoria, observando, naquilo que for cabível, as normas aplicáveis à auditoria do SUS no âmbito estadual e federal.
+ Art. 43. Os casos omissos e eventuais dúvidas surgidas na aplicação deste Regimento Interno serão dirimidos pelo Secretário Municipal de Saúde.

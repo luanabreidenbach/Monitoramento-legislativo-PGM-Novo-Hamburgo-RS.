@@ -1,0 +1,62 @@
+DECRETO MUNICIPAL Nº 11.815, DE 01/04/2025 REGULAMENTA O DOMICÍLIO TRIBUTÁRIO (DTE) ELETRÔNICO, NO MUNICÍPIO DE NOVO HAMBURGO, NOS TERMOS DO CÓDIGO TRIBUTÁRIO MUNICIPAL, INSTITUÍDO PELA LEI ORDINÁRIA Nº 1.031, DE 24 DE DEZEMBRO DE 2003. 
+ . 
+ O PREFEITO MUNICIPAL DE NOVO HAMBURGO, no uso de suas atribuições legais conferidas pelos incisos IV e VI do artigo 59 da Lei Orgânica do Município ,
+CONSIDERANDO a necessidade de acompanhar a evolução tecnológica, facilitando e agilizando os processos administrativos e procedimentos fiscais, tanto para a Administração quanto para os contribuintes, a fim de avançar no processo de desburocratização, proporcionando maior celeridade e eficiência aos atos administrativos, transmitindo-os em formato digital;
+CONSIDERANDO que a comunicação eletrônica reduz o tempo de trâmite dos processos e atos administrativos fiscais, proporcionando economia ao passo que reduz custos operacionais da Administração Tributária;
+CONSIDERANDO que as comunicações eletrônicas asseguram o sigilo fiscal e transparência, bem como a integridade e a confidencialidade das informações, proporcionando maior segurança jurídica;
+CONSIDERANDO que na comunicação por meio eletrônico ficam assegurados os princípios da ampla defesa e do contraditório, aos contribuintes, nos atos e processos administrativos fiscais;
+DECRETA:
+ Art. 1º Este Decreto regulamenta a operacionalização do Domicílio Tributário Eletrônico no Município de Novo Hamburgo, previsto na Lei Municipal nº 1.031 , de 24 de dezembro de 2003, aplicável aos sujeitos passivos que possuam relações com o Fisco Municipal, obrigados ao pagamento dos tributos municipais na forma da legislação ou à prestação de informações econômico-fiscais relativas a esses, ainda que na condição de responsáveis por substituição tributária.
+ § 1º O Domicílio Tributário Eletrônico serve para a comunicação eletrônica entre a Secretaria Municipal da Fazenda - SMF e o sujeito passivo das obrigações tributárias relacionadas aos tributos municipais, bem como, para a ciência dos atos administrativos, intimações, notificações preliminares, notificações de lançamento, notificações de protesto e notificações de auto de infração, dentre outros.
+ § 2º Para os fins deste Decreto, considera-se:
+ I - Domicílio Tributário Eletrônico: portal de serviços e comunicações eletrônicas da SMF, disponível na rede mundial de computadores;
+ II - Meio Eletrônico: qualquer forma de armazenamento ou tráfego de documentos e arquivos digitais;
+ III - Transmissão Eletrônica: toda forma de comunicação à distância com a utilização da rede mundial de computadores;
+ IV - Plataforma GOV.BR: portal de serviços e informações para o cidadão que oferece credenciamento, autenticação e assinatura eletrônica avançada para os usuários de serviços digitais;
+ V - Assinatura Eletrônica: aquela que possibilite a identificação inequívoca do signatário junto ao Portal de Serviços disponibilizado pelo Município e utilize, alternativamente:
+ a) certificado digital emitido por uma Autoridade Certificadora (AC) credenciada na Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil), na forma da legislação vigente;
+ b) conta junto à Plataforma GOV.BR.
+ V - sujeito passivo: o sujeito eleito pela legislação para o cumprimento das obrigações tributárias, podendo ser o próprio contribuinte ou terceiro responsável pelo cumprimento das mesmas.
+ Art. 2º A Secretaria Municipal da Fazenda - SMF poderá utilizar a comunicação eletrônica para, entre outras finalidades:
+ I - cientificar o sujeito passivo de quaisquer tipos de atos administrativos;
+ II - encaminhar solicitações, notificações e intimações;
+ III - expedir avisos em geral;
+ IV - cientificar o sujeito passivo quanto aos lançamentos de tributos e autos de infração;
+ V - cientificar o sujeito passivo quanto ao início e término do procedimento de fiscalização;
+ VI - cientificar o sujeito passivo quanto às Decisões Administrativas de Primeira e Segunda Instâncias.
+ Parágrafo único. Em se tratando de aviso para autorregularização tributária, a expedição da comunicação não exclui a espontaneidade da denúncia nos termos do art. 138 do Código Tributário Nacional , reproduzido no Código Tributário Municipal.
+ Art. 3º A comunicação eletrônica entre sujeito passivo ou representante legal, a quem tenha sido outorgados poderes, e a SMF, dar-se-á após o credenciamento destes na forma e prazos estabelecidos neste Decreto.
+ Art. 4º O credenciamento ao Domicílio Tributário Eletrônico é facultado às pessoas físicas e obrigatório para os seguintes contribuintes:
+ I - pessoas jurídicas contribuintes do Imposto Sobre Serviços de Qualquer Natureza - ISSQN;
+ II - contribuintes do Imposto Sobre Transmissão Inter Vivos de Bens Imóveis ou Direitos a eles Relativos - ITBI, que incorporarem bens ou direitos ao patrimônio de pessoa jurídica em realização de capital ou transmitirem bens ou direitos decorrentes de fusão, incorporação, cisão ou extinção de pessoa jurídica;
+ III - contribuintes do Imposto sobre a Propriedade Predial e Territorial Urbana - IPTU e/ou da Taxa de Coleta de Lixo de Imóveis - TCLI que sejam pessoa jurídica.
+ Art. 5º O prazo para credenciamento dos obrigados é até 30 de abril de 2025.
+ § 1º Após a data prevista neste artigo, o credenciamento de todos os contribuintes obrigados dar-se-á de forma automática, sendo opcional aos demais.
+ § 2º A SMF poderá, a seu critério, credenciar de ofício outras pessoas para recebimento da comunicação eletrônica por meio do DTE.
+ § 3º O DTE do município poderá ser utilizado para comunicação entre a SMF e contribuintes optantes pelo Simples Nacional, desde que observados os regramentos da legislação específica.
+Art. 6º O credenciamento será efetuado pelo responsável legal no sistema disponibilizado pelo Município.
+ § 1º Ao credenciado será atribuído registro e acesso ao Sistema Eletrônico da SMF, com tecnologia que preserve o sigilo, a identificação, a autenticidade e a integridade de suas comunicações.
+ § 2º Uma vez credenciado, nos termos do art. 5º deste Decreto, as comunicações e entrega de documentos realizados pela SMF, ao sujeito passivo, serão efetuadas em portal próprio e/ou demais meios de comunicação eletrônica disponíveis na rede mundial de computadores.
+ § 3º O credenciamento será irrevogável e terá prazo de validade indeterminado.
+ § 4º Os contribuintes credenciados ficam obrigados a realizarem o cadastramento e atualização de e-mail.
+Art. 7º O acesso pelo sujeito passivo ou seu representante legal (usuários por ele cadastrados e autorizados) é recebido como acesso do próprio contribuinte, sendo a comunicação ou entrega de documento efetuada na forma prevista neste Decreto considerada pessoal para todos os efeitos legais.
+ § 1º Considera-se válida a ciência do contribuinte lançada por quem estiver acessando seus dados, servindo como prova suficiente, para todos os fins de direito, do recebimento do ato administrativo nele referido.
+ § 2º A Administração Tributária Municipal deverá ser comunicada do término da relação entre o contribuinte e seu procurador ou representante legal.
+ § 3º Enquanto não for procedida a comunicação referida no § 2º, continuarão válidas as comunicações na forma do caput deste artigo.
+Art. 8º As comunicações feitas por meio eletrônico dispensam o envio por via postal ou outro tipo de ciência aos contribuintes.
+Art. 9º O DTE não exclui outras formas de notificação e intimação previstas na legislação municipal e será utilizado a critério da Administração Tributária Municipal.
+ Art. 10. Nas hipóteses em que haja fluência de mais de um prazo, em virtude do encaminhamento de notificações ou intimações via DTE em conjunto com outra forma de comunicação, adotar-se-á o prazo mais benéfico ao sujeito passivo.
+ Art. 11. Considera-se realizada a comunicação no momento em que o sujeito passivo efetuar o acesso/consulta ao sistema eletrônico, com a concomitante confirmação de recebimento pela Administração Tributária Municipal.
+ § 1º A consulta referida neste artigo, deverá ser feita em até 15 (quinze) dias contados da data do envio da comunicação, sendo considerada automaticamente realizada na data do término desse prazo.
+ § 2º Nos casos em que o acesso/consulta se dê em dia não útil, a comunicação será considerada como realizada no primeiro dia útil seguinte.
+ § 3º Nos casos em que a comunicação eletrônica tratar de intimação para recolhimento do débito total ou para apresentação de defesa, o prazo começa a contar no dia útil posterior à data de ciência/aceite.
+ Art. 12. Sempre que for utilizada a comunicação na forma eletrônica, o sistema expedirá aviso eletrônico de sua edição, que será postado sob a forma de janela a ser obrigatoriamente visualizada no primeiro acesso do interessado ao sistema e exigirá sua leitura como condição para seu acesso.
+ Art. 13. O documento eletrônico transmitido na forma estabelecida neste Decreto é considerado original para todos os efeitos legais, e válido para todos os fins de direito na forma da legislação municipal.
+ Art. 14. A Secretaria Municipal da Fazenda poderá expedir normas complementares a este decreto.
+ Art. 15. Este Decreto entra em vigor na data da sua publicação.
+ GABINETE DO PREFEITO DO MUNICÍPIO DE NOVO HAMBURGO, ao 1º (primeiro) dia do mês de abril de 2025.
+GUSTAVO DIOGO FINCK
+Prefeito
+ Registre-se e Publique-se
+ANDREA SCHNEIDER PASCOAL
+Secretária Municipal de Gestão, Governança e Desburocratização

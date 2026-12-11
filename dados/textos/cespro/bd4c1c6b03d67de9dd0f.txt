@@ -1,0 +1,23 @@
+DECRETO MUNICIPAL Nº 11.509, DE 02/10/2024 ALTERA O DECRETO Nº 1.751 , DE 29 DE JUNHO DE 2004, QUE REGULAMENTA O CÓDIGO TRIBUTÁRIO MUNICIPAL CONSOLIDADO, LEI Nº 1.031/2003, DE 24 DE DEZEMBRO DE 2003. 
+ . 
+ A PREFEITA MUNICIPAL DE NOVO HAMBURGO, no uso das atribuições que lhe confere o inciso IV, do artigo 59, da Lei Orgânica do Município , bem como a Lei Municipal nº 3.269 , der 20 de outubro de 2020,
+Considerando a necessidade da Administração Tributária, em acompanhar a evolução dos procedimentos, harmonizando-os com as regras estabelecidas pela Receita Federal, a fim de uniformizar os regramentos fiscais e contábeis;
+Considerando que a emissão de NFS-e, sem identificação do tomador de serviços já é um instrumento previsto na legislação Municipal, para casos específicos;
+Considerando, ainda, o princípio da razoabilidade que deve nortear o agir da Administração;
+DECRETA
+ Art. 1º O art. 83 do Decreto nº 1.751 , de 29 de junho de 2004, passa a vigorar com a seguinte redação:
+ "Art. 83 .....................
+...................................
+XV - Na NFS-e relativa aos Honorários de Sucumbência poderão ser dispensadas as informações contidas no inciso V deste artigo (tomador de serviços), sendo opcional o preenchimento daqueles dados, devendo, neste caso, atender aos seguintes critérios:
+a) No campo "Descrição dos Serviços", deverá constar a identificação "Honorários de Sucumbência", o número do processo judicial e o número das notas relativas aos respectivos honorários contratuais;
+b) No campo "Valor Total dos Serviços" deve ser informado o valor bruto relativo aos honorários sucumbenciais, os quais serão tributados integralmente;
+c) A emissão Nota Fiscal de Serviços Eletrônica - NFS-e deverá se dar no momento do recebimento dos honorários sucumbenciais;
+d) O prestador dos serviços deverá manter à disposição da Administração Tributária registros contábeis auxiliares que possibilitem a perfeita identificação das receitas eventualmente sujeitas à tributação do ISS, bem como demais informações solicitadas pelo Fisco;
+e) Caso os tomadores venham a exigir a NFS-e relativa aos honorários de sucumbência, deverá ela ser fornecida nos termos da legislação pertinente." (AC)
+ Art. 2º Este Decreto entra em vigor na data de sua publicação. 
+ GABINETE DA PREFEITA DO MUNICÍPIO DE NOVO HAMBURGO, aos 28 (vinte e oito) dias do mês de outubro do ano de 2024.
+FÁTIMA DAUDT
+Prefeita
+ Registre-se e Publique-se.
+NEI LUIS SARMENTO
+Secretário Municipal de Administração

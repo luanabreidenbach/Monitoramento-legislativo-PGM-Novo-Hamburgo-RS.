@@ -1,0 +1,59 @@
+PORTARIA NORMATIVA PGM Nº 021, DE 29/01/2026 ESTABELECE NORMAS, DIRETRIZES E PROCEDIMENTOS OBRIGATÓRIOS PARA O SALVAMENTO, ORGANIZAÇÃO, NOMENCLATURA, VERSIONAMENTO E GESTÃO DE ARQUIVOS E DIRETÓRIOS DIGITAIS NO ÂMBITO DA PROCURADORIA-GERAL DO MUNICÍPIO. 
+ O PROCURADOR-GERAL DO MUNICÍPIO DE NOVO HAMBURGO, no uso das atribuições que lhe conferem os incisos I e VI do art. 5º da Lei Complementar Municipal nº 2.257 , de 12 de janeiro de 2011, e o inciso I do art. 3º do Decreto nº 9.751 , de 28 de maio de 2021,
+CONSIDERANDO a necessidade de padronizar a gestão de documentos digitais, garantindo eficiência administrativa, segurança da informação, rastreabilidade, transparência e preservação da memória institucional;
+CONSIDERANDO os princípios da eficiência, da economicidade, da publicidade e da segurança jurídica; e
+CONSIDERANDO o Manual de Nomenclatura de Arquivos e Diretórios Digitais da Procuradoria-Geral do Município, que passa a integrar esta Portaria Normativa como Anexo I , com força normativa obrigatória.
+RESOLVE:
+ CAPÍTULO I - DAS DISPOSIÇÕES GERAIS
+ Art. 1º Esta Portaria Normativa estabelece normas obrigatórias para o salvamento, a organização, a nomenclatura, o versionamento e a gestão de arquivos e diretórios digitais produzidos no âmbito da Procuradoria-Geral do Município PGM. 
+ Art. 2º As disposições desta Portaria Normativa aplicam-se a todos os servidores públicos e colaboradores lotados na PGM, bem como aos usuários dos sistemas e pastas digitais desta Procuradoria.
+ Art. 3º Para os fins desta Portaria Normativa, ficam estabelecidas as seguintes definições:
+ I - documentos digitais: todos os arquivos nato-digitais ou digitalizados, independentemente do formato, relacionados às atividades finalísticas ou administrativas da PGM;
+ II - diretórios: conjuntos estruturados de pastas digitais organizadas em ambiente eletrônico, destinados ao armazenamento, à classificação, à localização e à recuperação dos documentos digitais, conforme critérios previamente definidos nesta Portaria Normativa e em seu Anexo I;
+ III - estrutura hierárquica funcional e temática: organização lógica e escalonada dos diretórios digitais, definida a partir das competências institucionais, das unidades administrativas, dos fluxos de trabalho e dos temas jurídicos ou administrativos; e
+ IV - versionamento: procedimento de identificação, controle e gerenciamento das diferentes versões de um mesmo documento digital, mediante a utilização de marcação sequencial padronizada na nomenclatura do arquivo, conforme definido nesta Portaria Normativa e em seu Anexo I.
+ CAPÍTULO II - DOS DIRETÓRIOS DE SALVAMENTO
+ Art. 4º Todo documento digital produzido no exercício das atividades institucionais deverá ser salvo nos diretórios da rede da PGM, com a correta aplicação da nomenclatura padronizada e o direcionamento ao diretório correspondente descrito no Anexo I desta Portaria.
+ § 1º Quando necessário, para maior funcionalidade e adequação à forma de trabalho, o gestor de cada unidade institucional da PGM poderá solicitar o ajuste da respectiva estrutura hierárquica funcional e temática do diretório prevista no Anexo I desta Portaria.
+ § 2º A solicitação de ajuste previsto no parágrafo anterior deverá ser submetida à apreciação do Subprocurador-Geral do Município, contendo, no mínimo:
+ I - a indicação precisa e objetiva da alteração proposta, nos moldes estabelecidos no Manual (Anexo I);
+ II - a justificativa da pretensão;
+ III - a demonstração de que será preservada a lógica de organização e de rastreabilidade dos documentos.
+ Art. 5º É vedada a criação de diretórios paralelos, duplicados ou fora dos padrões oficiais, definidos no Anexo I desta Portaria, salvo necessidade de alguma unidade da PGM, em caso de criação de nova pasta institucional para catalogar trabalhos produzidos no exercício de suas atribuições.
+ Parágrafo único. A exceção prevista no caput deste artigo deverá ser submetida à apreciação do Subprocurador-Geral do Município mediante justificativa formal.
+ CAPÍTULO III - DA NOMENCLATURA DE ARQUIVOS
+ Art. 6º A nomenclatura de arquivos digitais deverá observar, de forma obrigatória, as regras, as estruturas, os blocos de identificação, as siglas, os exemplos e as exceções previstas no Manual de Nomenclatura de Arquivos e Diretórios Digitais da PGM, que integra esta Portaria Normativa como Anexo I, possuindo natureza normativa e aplicação vinculante.
+ Art. 7º A nomeação dos arquivos observará estrutura lógica, clara e padronizada, de modo a permitir a identificação do conteúdo sem necessidade de abertura do documento.
+ Art. 8º São vedados na nomenclatura:
+ I - caracteres especiais, acentuação, sinais gráficos e pontuação incompatíveis com sistemas digitais;
+ II - artigos, preposições, conjunções e palavras irrelevantes;
+ III - expressões genéricas como "final", "atualizado", "corrigido" ou similares.
+ CAPÍTULO IV - DO VERSIONAMENTO E DA GESTÃO DE CÓPIAS
+ Art. 9º Os documentos em elaboração poderão conter identificação de versão sequencial, inserida ao final da nomenclatura do arquivo.
+ Art. 10. Concluída a versão definitiva do documento, as versões intermediárias deverão ser excluídas.
+ Parágrafo único. Excepcionalmente, quando houver justificativa técnica ou jurídica para a preservação de versões intermediárias, esta deverá ser devidamente registrada, mediante indicação expressa no nome do arquivo.
+ Art. 11. É vedada a manutenção de múltiplas versões de um mesmo documento sem identificação clara e padronizada.
+ Art. 12. As manifestações, administrativas ou judiciais, de impulsionamento, de meio ou de conteúdo repetitivo e padronizado poderão ser produzidas a partir de modelos institucionais, admitindo-se o salvamento exclusivo do modelo-base, observadas as regras desta Portaria Normativa.
+ Parágrafo único. A manifestação deverá ser salva individualmente apenas quando houver modificação substancial, inovação jurídica ou peculiaridade do caso concreto.
+ CAPÍTULO V - DAS RESPONSABILIDADES
+ Art. 13. Cada usuário é responsável pela correta nomeação, salvamento e armazenamento dos documentos que produzir.
+ Art. 14. As Subprocuradorias, Coordenadorias e chefias imediatas deverão orientar, fiscalizar e promover o cumprimento desta Portaria Normativa no âmbito de suas unidades.
+ Art. 15. Os servidores e colaboradores, bem como os usuários dos sistemas e pastas digitais indicados no artigo 2º desta Portaria Normativa deverão, obrigatoriamente, assistir aos vídeos explicativos e materiais audiovisuais indicados no Manual de Nomenclatura de Arquivos e Diretórios Digitais da PGM, como forma de capacitação inicial e contínua sobre as regras de organização, nomenclatura, versionamento e gestão documental digital.
+ CAPÍTULO VI - DA COMISSÃO DE AUDITORIA INTERNA
+ Art. 16. Fica instituída Comissão de Auditoria Interna (CAI), destinada a realizar auditorias periódicas para a verificação da conformidade da estrutura de diretórios, da nomenclatura dos documentos e dos respectivos metadados.
+ § 1º Além das auditorias, compete à CAI:
+ I - dirimir dúvidas técnicas e operacionais relativas à aplicação desta Portaria Normativa e do Manual de Nomenclatura de Arquivos e Diretórios Digitais da PGM;
+ II - orientar os usuários, unidades, Subprocuradorias e setores administrativos quanto à correta organização, nomenclatura, versionamento e armazenamento dos documentos digitais;
+ III - propor ao Subprocurador-Geral do Município atualizações, revisões e aprimoramentos do Manual de Nomenclatura de Arquivos e Diretórios Digitais da PGM, sempre que constatada a necessidade de adequação técnica, tecnológica ou organizacional;
+ IV - sugerir medidas de melhoria contínua dos fluxos de gestão documental digital, inclusive quanto à automação, padronização e racionalização do acervo eletrônico institucional.
+ § 2º Os integrantes da CAI serão formalmente nomeados através de Portaria.
+ § 3º As auditorias deverão ser realizadas semanalmente.
+ § 4º As auditorias poderão contar com o apoio de profissionais de outras áreas da Administração.
+ Art. 17. A Comissão de Auditoria Interna poderá utilizar ferramentas automatizadas (scripts) para identificar, renomear e padronizar arquivos em desconformidade com esta Portaria Normativa.
+ CAPÍTULO VII - DAS DISPOSIÇÕES FINAIS
+ Art. 18. O descumprimento das disposições desta Portaria Normativa poderá ensejar a adoção de medidas administrativas cabíveis, sem prejuízo de outras responsabilidades.
+ Art. 19. Os casos omissos serão dirimidos pelo Subprocurador-Geral e, quando necessário, pelo Procurador-Geral do Município.
+ Art. 20. Esta Portaria Normativa entra em vigor na data de sua publicação.
+ PROCURADORIA-GERAL DO MUNICIPIO, aos 29 (vinte e nove) dias do mês de janeiro do ano de 2026.
+VANIR DE MATTOS
+Procurador Geral do Município

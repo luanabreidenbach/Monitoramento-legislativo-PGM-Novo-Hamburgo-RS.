@@ -1,0 +1,1191 @@
+DECRETO MUNICIPAL Nº 11.755, DE 17/02/2025 REGULAMENTA A LEI COMPLEMENTAR Nº 3.202, DE 19 DE AGOSTO DE 2019, ESTABELECE OS PROCEDIMENTOS DE INSPEÇÃO E FISCALIZAÇÃO SANITÁRIA DOS PRODUTOS DE ORIGEM ANIMAL PRODUZIDOS, BENEFICIADOS, INDUSTRIALIZADOS E EM TRÂNSITO NO MUNICÍPIO DE NOVO HAMBURGO E APROVA AS NORMAS TÉCNICAS DO SERVIÇO DE INSPEÇÃO MUNICIPAL - SIM-NH. 
+ (Revogado pelo Decreto Municipal nº 11.816 , de 02.04.2025) 
+ CONSIDERANDO a criação do Serviço de Inspeção Municipal SIM-NH, pela Lei Complementar nº 3.202 , de 19 de agosto de 2019, e alterações subsequentes;
+CONSIDERANDO a necessidade de adequada regulamentação de todos os procedimentos envolvidos; 
+O PREFEITO DO MUNICÍPIO DE NOVO HAMBURGO, no uso das atribuições legais que lhe conferem o inciso IV do artigo 59, da Lei Orgânica do Município ;
+DECRETA:
+ Art. 1º A inspeção industrial e sanitária de produtos de origem animal, de competência do Município de Novo Hamburgo, nos termos da Lei Municipal Complementar nº 3.202 , de 19 de agosto de 2019, e observados os termos do Decreto Federal nº 9.013/2017 , das Leis Federais nº 1.283/1950 e nº 7.889/1989, da Lei Estadual nº 10.691/1996 , e do Decreto Estadual nº 53.848/2017 , e decorrentes alterações, bem assim, das regulamentações correlatas expedidas pelos órgãos federais e estaduais competentes, será executada pelo Serviço de Inspeção de Novo Hamburgo SIM-NH, vinculado à Diretoria de Fomento ao Desenvolvimento Rural da Secretaria Municipal de Desenvolvimento Econômico ou órgão da agricultura que venha a substituí-lo.
+ Parágrafo único. A inspeção e fiscalização industrial e sanitária de produtos de origem animal será exercida estritamente em todo o território do Município de Novo Hamburgo, em relação às condições higiênico-sanitárias a serem atendidas pelas indústrias e estabelecimentos comerciais, que se dediquem ao abate e/ou a industrialização de produtos de origem animal destinados ao comércio municipal, mas não restrito a este, sob regime de equivalência com o Sistema Unificado Estadual de Sanidade Agroindustrial Familiar, Artesanal e de Pequeno Porte SUSAF-RS ou com o Sistema Brasileiro de Inspeção de Produtos de Origem Animal SISBI-POA, este integrante do Sistema Unificado de Atenção à Sanidade Agropecuária SUASA.
+ Art. 2º Ficam sujeitos à inspeção e à fiscalização previstas neste Decreto, os produtos comestíveis, com adição ou não de produtos vegetais, provenientes de:
+ I - animais destinados ao abate;
+ II - carne e seus derivados;
+ III - pescado e seus derivados;
+ IV - ovos e seus derivados;
+ V - leite e seus derivados;
+ VI - produtos de abelhas e seus derivados.
+ Parágrafo único. A inspeção e a fiscalização a que se refere este artigo abrange, sob o ponto de vista industrial e sanitário, a inspeção ante-mortem e post-mortem dos animais, a recepção, a manipulação, o beneficiamento, a industrialização, o fracionamento, a conservação, o acondicionamento, a embalagem, a rotulagem, o armazenamento, a expedição e o trânsito de quaisquer matérias-primas e produtos de origem animal.
+ Art. 3º Os estabelecimentos registrados no SIM-NH ficam obrigados, a observar e fazer observar todas as exigências contidas nos regulamentos federais, estaduais e municipais de inspeção industrial e sanitárias dos produtos de origem animal, bem como recolher as taxas de inspeção sanitária previstas na legislação vigente.
+ Art. 4º Para os fins deste Decreto, são adotados os seguintes conceitos:
+ I - alérgeno alimentar: qualquer proteína, incluindo proteínas modificadas e frações proteicas, derivada dos principais alimentos que causam alergias alimentares;
+ II - alergias alimentares: reações adversas reprodutíveis, mediadas por mecanismos imunológicos específicos que ocorrem em indivíduos sensíveis após o consumo de determinado alimento;
+ III - anti-sepsia: operação que visa a redução de microrganismos presentes na pele em níveis seguros, durante a lavagem das mãos com sabonete antisséptico ou por uso de agente antisséptico após a lavagem e secagem das mãos;
+ IV - apitoxina: produto de secreção das glândulas abdominais ou das glândulas do veneno de abelhas-operárias, armazenado no interior da bolsa de veneno;
+ V - beneficiamento de leite: tratamento tecnológico desde o recebimento a seleção, por ocasião da entrada no estabelecimento, até o acondicionamento final, compreendendo as seguintes operações:
+ a) seleção, filtração, pré-resfriamento, pré-aquecimento, pasteurização, refrigeração, envase e acondicionamento do leite fluido;
+ b) qualquer prática tecnicamente aceitável de transformação do leite em subprodutos.
+ VI - boas práticas de fabricação (BPF): condições e procedimentos higiênico-sanitários e operacionais sistematizados, aplicados em todo o fluxo de produção, com o objetivo de garantir a inocuidade, a identidade, a qualidade e a integridade dos produtos de origem animal;
+ VII - boas práticas agropecuárias: conjunto de atividades, procedimentos e ações adotadas na propriedade rural com a finalidade de obter leite de qualidade e seguro ao consumidor, que englobam desde a organização da propriedade, suas instalações e equipamentos, bem como formação e capacitação dos responsáveis pelas tarefas cotidianas realizadas;
+ VIII - carne: são as massas musculares e os demais tecidos que as acompanham, incluída ou não a base óssea correspondente, procedentes das diferentes espécies animais, julgadas aptas para o consumo pela Inspeção Veterinária Oficial;
+ IX - carne temperada: produto cárneo obtido dos cortes ou de carnes das diferentes espécies animais, condimentado, com adição ou não de ingredientes;
+ X - cera de abelhas: produto secretado pelas abelhas, para formação dos favos nas colmeias, de consistência plástica, de cor amarelada e muito fusível;
+ XI - clarificação do leite: retirada das impurezas do leite por processo mecânico, mediante centrifugação;
+ XII - congelamento rápido: processo de congelamento em que o produto ultrapassa rapidamente os limites de temperatura de cristalização máxima, e somente pode ser considerado concluído quando o produto atingir a temperatura de -18ºC (dezoito graus centígrados negativos);
+ XIII - contaminação: presença de substâncias ou agentes estranhos de origem biológica, química ou física, que se considere como nociva ou não para a saúde humana;
+ XIV - contaminação cruzada: presença de qualquer substância, microorganismo, produto químico, alérgeno alimentar não adicionado intencionalmente ao alimento como consequência da produção, manipulação, processamento, preparação, tratamento, armazenamento, embalagem, transporte ou conservação de alimentos, ou como resultado da contaminação ambiental;
+ XV - contaminantes: substâncias ou agentes de origem biológica, química ou física, estranhos ao alimento, que sejam considerados nocivos à saúde humana ou que comprometam a sua integridade;
+ XVI - controle integrado de vetores e pragas urbanas: sistema que incorpora ações preventivas e corretivas destinadas a impedir a atração, o abrigo, o acesso e ou a proliferação de vetores e pragas urbanas que comprometam a qualidade higiênico-sanitária do alimento;
+ XVII - derivados de produto de abelhas: são aqueles elaborados com produtos de abelhas, com adição ou não de ingredientes permitidos, classificados como: composto de produtos de abelhas sem adição de ingredientes ou composto de produtos de abelhas com adição de ingredientes;
+ XVIII - desinfecção: operação de redução, por método físico e ou agente químico adequados, do número de microrganismos em nível que não comprometa a qualidade higiênico-sanitária do alimento;
+ XIX - embutidos: produtos cárneos elaborados com carne ou miúdos, curados ou não, condimentados, cozidos ou não, defumados e dessecados ou não, tendo como envoltório a tripa, a bexiga ou outra membrana animal, sendo permitido o emprego de envoltórios artificiais;
+ XX - envoltórios naturais: tripas, bexigas, esôfagos, peritônio, etc;
+ XXI - equipamentos: tudo que diz respeito ao maquinário, equipamentos e utensílios utilizados no processamento;
+ XXII - espécies de açougue: bovídeos, bovinos, búfalos, equídeos, suídeos, ovinos, caprinos, lagomorfos e aves domésticas, bem como os animais silvestres criados em cativeiro, abatidos em estabelecimentos sob inspeção veterinária;
+ XXIII - estabelecimento: é a instalação industrial que compreende o local e a área que o circunda, na qual sejam abatidos ou industrializados animais produtores de carnes e/ou onde sejam obtidos, recebidos, manipulados, beneficiados, industrializados, fracionados, conservados, armazenados, acondicionados, embalados, rotulados ou expedidos, com finalidade industrial ou comercial, a carne e seus derivados, o pescado e seus derivados, os ovos e seus derivados, o leite e seus derivados ou os produtos de abelhas e seus derivados;
+ XXIV - fatiamento: ato de cortar, dividir ou reduzir a fatias;
+ XXV - filtração do leite: retirada das impurezas do leite por processo mecânico mediante passagem sob pressão por material filtrante apropriado;
+ XXVI - fracionamento de alimento: operação pela qual o alimento é fracionado sem modificar sua composição original e acondicionado para atender a sua distribuição e comercialização;
+ XXVII - geleia real: produto da secreção do sistema glandular cefálico das abelhas, formado pelas glândulas hipofaringeanas e mandibulares de abelhas operárias, colhida em até setenta e duas horas;
+ XXVIII - higienização: procedimento que consiste na execução de duas etapas distintas, limpeza e sanitização;
+ XXIX - instalações: tudo o que diz respeito à construção civil, das dependências de recebimento, laboratório, guarda, classificação, câmaras frigoríficas ou similares, salas de manipulação/beneficiamento, acondicionamento e expedição, setor administrativo, salas anexas, sistema de tratamento de água, esgoto, geração de vapor, sanitários, vestiário, etc;
+ XXX - leite tipo A: é o leite fluido, produzido, beneficiado e envasado exclusivamente em Granja Leiteira, conforme estabelecido no Regulamento Técnico de Identidade e Qualidade;
+ XXXI - limpeza: é a operação que promove a remoção física de resíduos orgânicos, inorgânicos ou de outro material indesejável das superfícies das instalações, tais como terra, poeira, gordura e outras sujidades, das instalações, equipamentos e dos utensílios;
+ XXXII - manipulação de alimentos: são as operações que se efetuam sobre a matéria- prima até a obtenção do produto final, subprodutos e resíduos de valor econômico acabado em qualquer etapa do seu processamento, armazenamento e transporte;
+ XXXIII - manipuladores: qualquer colaborador do estabelecimento que entre em contato direto ou indireto com matérias-primas, insumos e/ou produtos acabados;
+ XXXIV - manual de boas práticas: documento que descreve as operações realizadas pelo estabelecimento, incluindo, no mínimo, os requisitos higiênico-sanitários dos edifícios, a manutenção e higienização das instalações, dos equipamentos e dos utensílios, o controle da água de abastecimento, o controle integrado de vetores e pragas urbanas, a capacitação profissional, o controle da higiene e saúde dos manipuladores, o manejo de resíduos e o controle e garantia de qualidade do alimento preparado;
+ XXXV - matéria prima: toda substância que para ser utilizada como alimento necessita sofrer tratamento e ou transformação de natureza física, química ou biológica;
+ XXXVI - medida de controle: procedimento adotado com o objetivo de prevenir, reduzir a um nível aceitável ou eliminar um agente físico, químico ou biológico que comprometa a qualidade higiênico sanitária do alimento;
+ XXXVII - mel: produto alimentício produzido pelas abelhas melíferas a partir do néctar das flores ou das secreções procedentes de partes vivas das plantas ou de excreções de insetos sugadores de plantas que ficam sobre as partes vivas de plantas que as abelhas recolhem, transformam, combinam com substâncias específicas próprias, armazenam e deixam maturar nos favos da colmeia;
+ XXXVIII - miúdos: são os órgãos e as partes de animais de abate julgados aptos para o consumo humano pela Inspeção Veterinária Oficial;
+ a) ruminantes: encéfalo, língua, coração, fígado, rins, rúmen, retículo, omaso, rabo e mocotó;
+ b) suídeos: língua, figado, coração, encéfalo, estômago, rins, pés, orelhas, máscara e rabo;
+ c) aves: figado, coração e moela sem o revestimento interno.
+ XXXIX - operações: tudo que diz respeito às diversas etapas dos trabalhos executados para a obtenção dos produtos e/ou seus subprodutos;
+ XL - pasteurização: tratamento térmico aplicado no leite com o objetivo de evitar perigos à saúde pública decorrentes de microrganismos patogênicos eventualmente presentes, e que promove mínimas modificações químicas, físicas, sensoriais e nutricionais, classificada em pasteurização lenta e pasteurização rápida;
+ XLI - pasteurização lenta: processo que consiste no aquecimento indireto do leite de
+62ºC a 65ºC (sessenta e dois graus centígrados a sessenta e cinco graus centígrados,) durante
+30 (trinta) minutos, mantendo o leite sob agitação mecânica, lenta em aparelhagem própria;
+ XLII - pasteurização rápida: processo que consiste no aquecimento do leite em placas entre 72ºC a 75ºC (setenta e dois graus centígrados a setenta e cinco graus centígrados), durante 15 (quinze) a 20 (vinte) segundos, em aparelhagem própria, provida de dispositivos de controle automático de temperatura, termo registradores, termômetros e válvula para o desvio de fluxo do leite;
+ XLIII - pólen: produto resultante da aglutinação do pólen das flores, efetuada pelas abelhas-operárias, mediante néctar e suas substâncias salivares, o qual é recolhido no ingresso da colmeia;
+ XLIV - produto ou derivado: o produto ou a matéria-prima de origem animal;
+ XLV - produtos de abelha: são aqueles elaborados pelas abelhas, delas extraídos ou extraídos das colmeias, sem qualquer estímulo de alimentação artificial capaz de alterar sua composição original;
+ XLVI - própolis: produto oriundo de substâncias resinosas, gomosas e balsâmicas, colhidas pelas abelhas de brotos, de flores e de exsudatos de plantas, nas quais as abelhas acrescentam secreções salivares, cera e pólen para a elaboração final do produto;
+ XLVII - programas de autocontrole (PAC) programas desenvolvidos, procedimentos descritos, desenvolvidos, implantados, monitorados e verificados pelo estabelecimento, com vistas a assegurar a inocuidade, a identidade, a qualidade e a integridade dos seus produtos, que incluem, mas que não se limitem aos programas de pré-requisitos, BPF, PPHO e APPCC ou a programas equivalentes reconhecidos pelo SIM-NH.
+ Art. 5º Todos os estabelecimentos, urbanos ou rurais, cujas atividades de abate, e/ou industrialização e/ou preparo para qualquer forma de consumo, ficam sujeitos à legislação de Inspeção Industrial e Sanitária, das esferas federal, estadual e municipal.
+ Art. 6º A inspeção industrial e sanitária de produtos de origem animal será realizada em relação às condições higiênico-sanitárias e técnicas a serem preenchidas pelos matadouros, indústrias e estabelecimentos comerciais que se dediquem ao abate, e/ou industrialização, e/ou comércio de carnes e demais produtos de origem animal, no território municipal.
+ Art. 7º Todos os produtos de origem animal devem atender aos padrões legais vigentes, estabelecidos pela Portaria GM/MS nº 888 de 04 de maio de 2021, Instrução Normativa nº 161, de 1 de julho de 2022 da Agência Nacional de Vigilância Sanitária, Regulamentos Técnicos de Identidade e Qualidade de Produtos (RTIQ), Instrução Normativa nº 76 e 77 de 26 de novembro de 2018 do Ministério da Agricultura, Pecuária e Abastecimento, Instrução Normativa 211, de 1 de março de 2023, da Agência Nacional de Vigilância Sanitária, Decreto Federal nº 9.013 , de 29 de março de 2017 que regulamenta a Inspeção Industrial e Sanitária de Produtos de Origem Animal do Ministério da Agricultura, Pecuária e Abastecimento MAPA, ao disposto na Lei Federal nº 8.078/1990 (Código de Defesa do Consumidor) e outras legislações que venham a surgir, substituí-las e/ou alterá-las.
+ Seção II - Da Organização e Estrutura do Serviço de Inspeção Municipal de Novo Hamburgo
+ Art. 8º O Serviço de Inspeção Municipal de Novo Hamburgo SIM-NH terá poderes de realizar exames, inspeções, vistorias, recolher amostras para análises, fazer apreensão de produtos, livre acesso a locais, requisitar força policial, lavrar autos de infração e demais documentos pertinentes à fiscalização, bem como o exercício de atividades fiscalizatórias, fundamentadas no poder de polícia administrativa municipal e será dotado de:
+ I - quadro técnico de servidores de provimento efetivo, auxiliares de inspeção, fiscais municipais, devidamente capacitados, com o auxílio de assistentes administrativos, sendo coordenado por médico veterinário efetivo;
+ II - meios de registro dos abates, dados nosográficos, mapas de produção, e ferramentas de controle e acompanhamento da situação dos estabelecimentos;
+ III - veículo, espaço físico, e equipamentos que permitam o adequado desenvolvimento e atendimento das respectivas atribuições.
+ Art. 9º A atuação do SIM-NH observará, estritamente, os normativos legais aplicáveis, em consonância com as prioridades da Saúde Pública e do abastecimento da população, destinando-se a preservar a inocuidade, a identidade, a qualidade e a integridade dos produtos, a saúde e os interesses do consumidor.
+ Art. 10. Estabelecimentos flagrados exercendo atividades contempladas por este regulamento de forma clandestina estão sujeitos às sanções descritas na legislação vigente.
+ CAPÍTULO II - REGISTRO E IMPLANTAÇÃO DE ESTABELECIMENTOS NO SERVIÇO DE INSPEÇÃO MUNICIPAL SIM-NH
+ Art. 11. Para o funcionamento de qualquer estabelecimento que abata ou industrialize produtos de origem animal, será imprescindível a prévia aprovação e registro pelo SIM-NH, além de possuir responsável técnico na condução dos trabalhos de natureza higiênico- sanitária e tecnológica, cuja formação profissional deverá atender ao disposto em legislação específica, registrado nos órgãos competentes, e plenamente apto ao exercício da profissão.
+ Art. 12. As agroindústrias de pequeno porte terão tratamento simplificado e diferenciado, sendo condicionada ao risco mínimo de disseminação de doenças para saúde animal, de pragas e de agentes microbiológicos, físicos e químicos prejudiciais à saúde pública e aos interesses dos consumidores.
+ § 1º Os estabelecimentos devem dispor de área útil construída não superior a 250m² (duzentos e cinquenta metros quadrados) excetuando-se da metragem os anexos: vestiários, sanitários, escritórios, almoxarifados, depósitos, área de convivência, área de circulação externa, área de projeção de cobertura da recepção e expedição, área de descanso dos animais, área de lavagem externa (veículos e recipientes), caldeira, sala de máquinas, estação de tratamento de água de abastecimento e esgoto, quando existentes.
+ § 2º Os estabelecimentos agroindustriais de pequeno porte podem ser multifuncionais, contanto que respeitem o escopo do estabelecimento, com o cronograma de processamento aprovado pelo SIM, inclusive numa mesma sala, a critério do SIM-NH, considerando a peculiaridade de cada processo tecnológico e a higienização das instalações e equipamentos.
+ § 3º Ao estabelecimento que realize atividades distintas na mesma área industrial, em dependências diferentes e pertencente ou não à mesma razão social, será concedido a classificação que couber a cada atividade, podendo ser dispensada a construção isolada de dependências que possam ser comuns.
+ § 4º A planta baixa das instalações na escala 1:100 pode ser elaborada por profissionais habilitados, inclusive de órgãos governamentais ou privados; a planta baixa poderá incluir o layout de equipamentos em documento único.
+ Seção I - Da Implantação do Estabelecimento
+ Art. 13. A área do terreno onde se localiza o estabelecimento deve ter tamanho suficiente para construção de todas as dependências necessárias para a atividade pretendida.
+ § 1º A pavimentação das áreas destinadas à circulação de veículos transportadores deve ser realizada com material que evite formação de poeira e empoçamentos.
+ § 2º Nas áreas de circulação de pessoas, recepção e expedição o material utilizado para pavimentação deve permitir lavagem e higienização.
+ § 3º A área do estabelecimento deve ser delimitada de modo a não permitir a entrada de pessoas não autorizadas e animais.
+ Art. 14. Na avaliação do Terreno/Edificação serão observados os seguintes critérios:
+ I - terreno seco, preferencialmente sem acidentes, de fácil escoamento das águas pluviais, não passíveis de inundações;
+ II - afastadas de fontes poluidoras de qualquer natureza, que por sua natureza possam prejudicar a identidade, qualidade e inocuidade dos produtos;
+ III - facilidade de acesso;
+ IV - facilidade de fornecimento de água potável, energia elétrica e meios de comunicação;
+ V - facilidade no tratamento e escoamento das águas residuais;
+ VI - facilidade na delimitação da área.
+ Art. 15. Quando o estabelecimento estiver instalado em anexo à residência e/ou piso inferior a ela, deve possuir acesso independente, e ser aprovado pelo SIM-NH.
+ Seção II - Da Análise e Aprovação de Projetos
+ Art. 16. Para a primeira etapa do Registro de Estabelecimentos junto ao SIM-NH, devem ser protocolados e aprovados o Projeto do Estabelecimento contendo os seguintes documentos, no sistema de Protocolo da Prefeitura Municipal de Novo Hamburgo:
+ I - requerimento assinado pelo representante legal da empresa ao Serviço de Inspeção Municipal, solicitando registro junto ao SIM- NH, indicando Razão Social, CNPJ ou Inscrição Estadual, endereço completo, telefone;
+ II - documentação do(s) responsável(is) legal(is) pelo estabelecimento (RG e CPF);
+ III - protocolo de Licença Ambiental ou dispensa de Licença Ambiental, encaminhado junto a Secretaria do Meio Ambiente do Município;
+ IV - protocolo de Anotação de Responsabilidade Técnica- ART, devidamente registrada no órgão competente;
+ V - registro prévio de produtos, conforme formulário específico fornecido pelo SIM-NH para conhecimento dos produtos que pretende produzir, matéria prima, embalagens, processo de produção, fluxograma e outros dados relevantes, descritos detalhadamente;
+ VI - memorial Econômico Sanitário, conforme modelo fornecido pelo SIM-NH, assinado pelo responsável técnico e pelo proprietário do estabelecimento;
+ VII - Alvará de Funcionamento e Localização;
+ VIII - memorial descritivo da construção, devidamente assinado pelo responsável técnico da obra (arquiteto ou engenheiro) e pelo representante legal da empresa, constando informações sobre a obra, especialmente com referência ao sistema de abastecimento de água, fonte de captação, volume, tratamento e distribuição, rede de esgoto, pés-direitos das dependências, largura das portas, câmaras frias e material utilizado no revestimento de paredes;
+ IX - apresentação de planta de situação e localização (plantas do terreno, detalhando, conforme o caso, toda a área), datadas e assinadas pelo representante legal da empresa ou proprietário das instalações;
+ X - apresentação da planta baixa de cada pavimento, inclusive anexos, as plantas da edificação, em escala entre 1/50 e 1/100, datadas e assinadas pelo representante legal da empresa ou proprietário das instalações;
+ XI - apresentação das plantas de fachada e cortes longitudinais e transversais, as plantas da edificação, em escala definida, datadas e assinadas pelo representante legal da empresa ou proprietário das instalações;
+ XII - apresentação da planta baixa com layout dos equipamentos e o fluxograma da agroindústria;
+ XIII - Contrato Social devidamente registrado nos órgãos legais ou IE, se Produtor Rural;
+ XIV - comprovante de recolhimento das taxas pertinentes.
+ Parágrafo único. A área de instalação da agroindústria poderá receber inspeção prévia para aprovação do local e do terreno.
+ Art. 17. Os projetos poderão ser encaminhados digitalmente para análise prévia do SIM-NH. 
+ Parágrafo único. Após a aprovação prévia, o responsável legal deverá encaminhar a via física, cuja versão digital permanecerá arquivada no SIM-NH.
+ Art. 18. A análise do projeto realizada pelo SIM-NH considera a conformidade do projeto com a legislação Sanitária e as Normas Técnicas Municipais de instalações e equipamentos de estabelecimentos de origem animal, sendo que os demais itens relativos à construção devem possuir aprovação dos órgãos competentes.
+ Art. 19. No caso de o estabelecimento não apresentar toda a documentação, ou se o SIM-NH solicitar complementação ou correção de alguma documentação, o prazo máximo para atendimento será de 180 (cento e oitenta) dias.
+ Art. 20. Em caso de necessidade devidamente comprovada, o Requerente poderá reivindicar, por escrito, com regular protocolo, prorrogação do prazo a que se refere o art. 19, por até 120 (cento e vinte) dias.
+ Parágrafo único. O requerimento de prorrogação do prazo de que trata o caput deste artigo, deverá estar acompanhado da documentação comprobatória da justificativa alegada, e ser protocolado até o último dia do prazo originalmente concedido ao Requerente.
+ Seção III - Do Título de Registro
+ Art. 21. Após a aprovação do projeto, o estabelecimento deverá encaminhar ao SIM-NH os seguintes documentos, complementares ao processo de registro do estabelecimento:
+ I - Termo de Responsabilidade, dando ciência e aceite das normas e regulamentos do Serviço de Inspeção, bem como compromisso na veracidade das informações prestadas;
+ II - Termo de Livre Acesso;
+ III - Licença Ambiental ou isenção desta;
+ IV - Anotação de Responsabilidade Técnica (ART) ou documento equivalente comprovando a responsabilidade técnica pela atividade do estabelecimento, devendo o profissional responsável possuir ensino superior e atribuições que lhe permitam exercer tal atividade, devidamente homologado pelo órgão competente;
+ V - laudo de potabilidade da água, de acordo com a Portaria GM/MS 888/2021, ou legislação que vier a alterá-la ou substituí-la, para o início das atividades com até 90 dias a partir da emissão;
+ VI - cópia do Certificado de Capacitação em Boas Práticas de Fabricação para Indústria de Alimentos realizado pelo responsável pela operação e de ao menos um funcionário do estabelecimento, quando possuir.
+ VII - comprovante de registro no Cadastro Nacional de Pessoas Jurídicas (CNPJ) com CNAES compatíveis com as atividades a serem executadas, ou Comprovante de Inscrição Estadual ou cópia do Talão do Produtor, quando couber;
+ VIII - contrato com a empresa recolhedora de resíduos e cópia do certificado da empresa coletora de resíduos, quando cabível;
+ IX - manual de Boas Práticas de Fabricação, que deverá ser implantado em até 6 meses;
+ X - requerimento ao Serviço de Inspeção Municipal, solicitando vistoria;
+ XI - comprovante de recolhimento dos emolumentos pertinentes.
+ Parágrafo único. A agroindústria deve apresentar, quando do início das atividades, se ainda não tiver o Manual de Boas Práticas de Fabricação implantado, pelo menos as seguintes planilhas de controle:
+ a) água de abastecimento;
+ b) controle de temperaturas;
+ c) procedimentos Padrões de Higiene Operacional (PPHO);
+ d) controle de matérias-primas, insumos, embalagens e produtos fabricados;
+ e) controle integrado pragas;
+ f) controle de produção diária;
+ g) abate humanitário (para abatedouro frigorífico).
+ Art. 22. Após a aprovação do Projeto pelo SIM-NH e apresentada toda a documentação elencada no art. 21, o local será vistoriado, e as eventuais complementações, alterações, e/ou substituições necessárias serão solicitadas ao Requerente, por escrito, que deverá adequar-se, no prazo máximo de 180 (cento e oitenta) dias.
+ § 1º O requerente deverá solicitar nova vistoria, após realizar as complementações, alterações, e/ou substituições necessárias, dentro do prazo de 180 (cento e oitenta) dias, sob pena de caducidade da pretensão de registro.
+ § 2º Em caso de necessidade devidamente comprovada, o Requerente poderá reivindicar, por escrito, com regular protocolo, prorrogação do prazo a que se refere o caput deste artigo, por até 120 (cento e vinte) dias.
+ § 3º O requerimento de prorrogação do prazo, de que trata o § 2º deste artigo, deverá estar acompanhado da documentação comprobatória da justificativa alegada, e deve ser protocolado até o último dia do prazo originalmente concedido ao Requerente.
+ Art. 23. Atendidas as exigências do SIM-NH, será deferido o pedido de registro, lançado o estabelecimento Requerente no Inventário dos Estabelecimentos Produtores/Beneficiadores/Industrializadores de produtos de origem animal no Município de Novo Hamburgo, e concedido ao mesmo um número de registro.
+ § 1º Estes números obedecerão à seriação própria e independente, um para cada registro, fornecidos pelo SIM-NH.
+ § 2º O número de registro constará obrigatoriamente nos rótulos, certificados, carimbos de inspeção dos produtos e demais documentos.
+ § 3º O inventário de registro do estabelecimento no SIM-NH deverá constar de toda a documentação relativa ao Registrado, especialmente a respectiva documentação de registro, dados do estabelecimento e do responsável legal, anotação de responsabilidade técnica, Manual de Boas Práticas de Fabricação, Memorial Econômico Sanitário, plantas arquitetônicas, resultados das análises fiscais, processos administrativos, documentos produzidos pelo próprio SIM-NH relativos ao estabelecimento, entre outros.
+ § 4º Além do número de registro, 0 Requerente receberá um Certificado de Registro, do qual constará, no mínimo, a respectiva denominação, razão social, CNPJ, endereço, classificação, data de validade do certificado.
+ Art. 24. Não será autorizado o funcionamento de estabelecimento que não esteja completamente instalado e equipado para a finalidade a que se destina, conforme o projeto aprovado pelo SIM-NH.
+ Art. 25. Para a indicação a algum Sistema de Inspeção, tais como SUSAF/RS ou SISBI/POA, a empresa deverá atender os seguintes critérios mínimos:
+ I - devidamente registrado no SIM-NH, com todos os procedimentos e documentação atualizada e em conformidade com legislação vigente, especialmente a do SIM-NH;
+ II - atender às exigências estruturais, higiênico-sanitárias e de funcionamento do estabelecimento, atendendo ao disposto neste regulamento e normas complementares;
+ III - não ter violações dos padrões de identidade e qualidade, microbiológicos, físico-químicos ou de limites de resíduos e contaminantes em produtos detectadas em análises oficiais ou em notificações de outros órgãos por no mínimo 6 meses;
+ IV - não ter identificação de risco iminente à saúde pública, indícios de fraude, falsificação ou adulteração de produtos, questões higiênico-sanitárias e descumprimentos de solicitações do SIM-NH por no mínimo 12 meses;
+ V - não ter sofrido ações fiscais decorrentes da detecção de não conformidades durante a fiscalização local por no mínimo 6 meses;
+ VI - possuir o Manual de Boas Práticas de Fabricação e Autocontroles, completo, revisado, implantado há pelo menos três meses, assinado pelo responsável legal e pelo responsável técnico do estabelecimento;
+ VII - possuir os registros de produtos atualizados no e-SISBI;
+ VIII - atender os critérios individuais previstos em cada regulamento dos sistemas de equivalência;
+ IX - Atingir resultado satisfatório em pelo menos 90% dos itens avaliados do checklist de boas práticas de fabricação; x Apresentar laudo técnico do responsável técnico com levantamento fotográfico que comprove a capacidade técnica instalada do estabelecimento;
+ XI - Apresentar lista de produtos, com os devidos croquis de rótulos com o selo do sistema requerido para registro. "(NR)
+ Art. 26. O estabelecimento que não realizar atividades dentro do período de um ano e não solicitar o início das atividades terá seu registro cancelado.
+ CAPÍTULO III - DAS ALTERAÇÕES
+Seção I - Das Reformas, Ampliações e Alterações
+ Art. 27. As reformas, ampliações e/ou alterações devem ser previamente autorizadas pelo SIM-NH, devendo acompanhar a solicitação, no mínimo, os documentos abaixo indicados:
+ I - quando modificar a estrutura do estabelecimento, deverá apresentar:
+ a) requerimento da agroindústria, dirigido ao o SIM-NH, solicitando Análise do Projeto;
+ b) memorial descritivo da construção;
+ c) aprovação dos órgãos competentes dentro da Prefeitura Municipal ou documento emitido pelo órgão competente isentando da necessidade;
+ d) cronograma de execução das obras;
+ e) planta baixa com a disposição dos equipamentos e/ou utensílios com a respectiva legenda e/ou denominação e identificação do propósito da área com escala mínima de 1/100, caso seja alterado pela modificação solicitada;
+ f) planta com cortes das salas de abate e/ou produção e câmaras com escala mínima de 1/100, caso este seja alterado pela modificação solicitada;
+ g) fluxograma de produção, caso este seja alterado pela modificação solicitada.
+ II - quando não modificar a estrutura do estabelecimento:
+ a) requerimento da agroindústria, dirigido ao SIM-NH, solicitando Análise do Projeto;
+ b) memorial descritivo da construção;
+ c) cronograma de execução das obras;
+ d) planta baixa com a disposição dos equipamentos e/ou utensílios com a respectiva legenda e/ou denominação e identificação do propósito da área com escala mínima de 1/100, caso este seja alterado pela modificação solicitada;
+ e) fluxograma de produção, caso este seja alterado pela modificação solicitada. Após aprovada pelo SIM-NH e, quando couber, pelos demais setores da Prefeitura Municipal, poderá o requerente dar início às reformas.
+ Seção II - Da Alteração de Razão Social, do Cancelamento Voluntário de Registro, da Transferência e da Suspensão Temporária de Atividades
+ Art. 28. O pedido de cancelamento voluntário do Registro devem ser instruídos com os seguintes documentos, assinado pelo (s) representante legal da empresa:
+ I - requerimento ao SIM-NH;
+ II - Termo de Encerramento de Atividades, no qual o responsável pelo estabelecimento se compromete a encerrar a fabricação de qualquer produto ou derivado de origem animal nas instalações do referido estabelecimento e inutilizar a rotulagem remanescente. 
+ Parágrafo único. Cancelado o registro, o material pertencente ao SIM-NH inclusive de natureza científica, o arquivo e os carimbos oficiais de Inspeção Municipal, serão recolhidos, bem como serão inutilizados os rótulos remanescentes.
+ Art. 29. Os processos de solicitação de alteração de razão social devem ser instruídos com os seguintes documentos:
+ I - requerimento ao SIM-NH;
+ II - Termo de Compromisso obrigando-se a acatar todas as exigências formuladas à firma antecessora, sem prejuízo de outras que venham a ser determinadas;
+ III - contrato Social da nova empresa, registrado na Junta Comercial.
+ Art. 30. Faculta-se a utilização da rotulagem da firma antecessora, desde que sob autorização do cessionário e devidamente autorizado pelo SIM-NH, sob estrito controle e fiscalização local.
+ Art. 31. Nenhum estabelecimento previsto neste Decreto poderá ser alienado, alugado ou arrendado, sem que, concomitantemente, seja feita a comunicação e a transferência do registro junto ao SIM-NH.
+ § 1º Enquanto a transferência não se efetuar, o empresário ou sociedade empresária em nome dos quais esteja registrado o estabelecimento continuarão responsáveis pelas irregularidades que se verifiquem no estabelecimento.
+ § 2º No caso do alienante, locador ou arrendante ter feito a comunicação ao SIM-NH, não apresentar, dentro do prazo máximo de trinta dias, os documentos necessários à transferência, será cassado o registro do estabelecimento.
+ § 3º Assim que o estabelecimento for adquirido, locado ou arrendado, e for realizada a transferência do registro, o novo empresário ou sociedade empresária, será obrigado a cumprir todas as exigências formuladas ao anterior responsável, sem prejuízo de outras que venham a ser determinadas.
+ § 4º As exigências de que trata o § 1º incluem aquelas:
+ I - relativas ao cumprimento de prazos de:
+ a) planos de ação;
+ b) notificações;
+ c) determinações sanitárias de qualquer natureza.
+ II - de natureza pecuniária, que venham a ser estabelecidas em decorrência da apuração administrativa de infrações cometidas pela antecessora em processos pendentes de julgamento.
+ Art. 32. No processo de transferência deverá ser apresentado, no que for aplicável, o mesmo critério estabelecido para o registro, conforme art. 21.
+ Art. 33. No caso de transferência de registro, por alteração contratual ou da razão social, paralelamente e em separado, deverão ser encaminhados os registros de rótulo com o novo rótulo a ser registrado, tendo em vista o cancelamento automático da rotulagem da firma antecessora.
+ Art. 34. Os estabelecimentos registrados no SIM-NH poderão solicitar a suspensão temporária das atividades.
+ Parágrafo único. Toda e qualquer interrupção de atividade, independentemente do período, deverá ser comunicada ao SIM-NH de forma documental, bem como a sua retomada.
+ Art. 35. A suspensão temporária será concedida pelo período máximo de um ano, prorrogável por igual período.
+ § 1º O estabelecimento deverá solicitar formalmente o retorno às atividades, o cancelamento do registro ou novo período de prorrogação dentro da vigência da suspensão concedida.
+ § 2º Caso não haja a comunicação formal conforme descrito no parágrafo anterior o estabelecimento terá seu registro cancelado automaticamente.
+ § 3º No caso de cancelamento do registro, deverá ser inutilizada a rotulagem e serão recolhidos os materiais pertencentes ao SIM-NH além de documentos, lacres e carimbos oficiais.
+ CAPÍTULO IV - DA CLASSIFICAÇÃO DOS ESTABELECIMENTOS
+ Art. 36. A classificação dos estabelecimentos de produtos de origem animal abrange os de:
+ I - carnes e derivados;
+ II - pescado e derivados;
+ III - ovos e derivados;
+ IV - leite e derivados;
+ V - produtos de abelhas e derivados;
+ VI - armazenagem, fracionamento e/ou processamento de produtos de origem animal.
+ § 1º A simples designação "estabelecimento" abrange todos os tipos e modalidades de estabelecimentos previstos na classificação do presente Regulamento.
+ § 2º Os estabelecimentos que recebem produtos oriundos da produção primária devem possuir cadastro atualizado de produtores.
+ § 3º Os estabelecimentos que recebem produtos da produção primária são responsáveis pela implementação de programas de melhoria da qualidade da matéria-prima e de educação continuada dos produtores.
+ Seção I - Dos Estabelecimentos de Carnes e Derivados
+ Art. 37. Os estabelecimentos de carnes e derivados são classificados em:
+ I - micro abatedouro frigorífico o estabelecimento de até 250m² estabelecimento destinado ao abate dos animais produtores de carne, à recepção, à manipulação, ao acondicionamento, à rotulagem, à armazenagem e à expedição dos produtos oriundos do abate, dotado de instalações de frio industrial, que pode realizar o recebimento, a manipulação, a industrialização, o acondicionamento, a rotulagem, a armazenagem e a expedição de produtos comestíveis, respeitadas as particularidades de cada espécie, inclusive quanto à higienização das instalações e equipamentos.
+ II - unidade de beneficiamento de carne e produtos cárneos o estabelecimento destinado à recepção, à manipulação, ao acondicionamento, embalagem, à rotulagem, à armazenagem e à expedição de carne e produtos cárneos, dispondo ou não de dependências anexas para a industrialização de produtos comestíveis, dotado de aparelhagem e instalações adequadas ao seu funcionamento, atendendo as exigências legais.
+ III - unidade de beneficiamento de carne e produtos cárneos em supermercados, açougues, casas de carnes e similares o estabelecimento destinado ao recebimento, guarda, conservação, acondicionamento, manipulação, espostejamento, fatiamento, moagem, porcionamento, reembalagem, rotulagem, estocagem, comercialização e distribuição de produtos de origem animal, localizados em setores específicos de supermercados, açougues, casa de carnes e similares.
+ Seção II - Do Estabelecimentos de Pescados e Derivados
+ Art. 38. Os estabelecimentos de pescado e derivados são classificados em:
+ I - abatedouro Frigorífico de Pescado o estabelecimento destinado ao abate de anfíbios e répteis, à recepção, à lavagem, à manipulação, ao acondicionamento, à rotulagem, à armazenagem e à expedição dos produtos oriundos do abate, que podem realizar o recebimento, a manipulação, a industrialização, o acondicionamento, a rotulagem, a armazenagem e a expedição de produtos comestíveis.
+ II - unidade de beneficiamento de pescado e produtos de pescado o estabelecimento destinado à recepção, à lavagem do pescado recebido da produção primária, à manipulação, ao acondicionamento, à rotulagem, à armazenagem e à expedição de pescado e de produtos de pescado, que pode realizar também sua industrialização.
+ Seção III - Dos Estabelecimentos de Ovos e Derivados
+ Art. 39. Os estabelecimentos de ovos são classificados em:
+ I - granja avícola o estabelecimento destinado à produção, à ovoscopia, à classificação, ao acondicionamento, à rotulagem, à armazenagem e à expedição de ovos oriundos, exclusivamente, de produção própria; podendo ser processados ovos de diferentes espécies, desde que respeitados os processos tecnológicos de cada uma.
+ II - unidade de beneficiamento de ovos e derivados o estabelecimento destinado à produção, à recepção, à ovoscopia, à classificação, à industrialização, ao acondicionamento, à rotulagem, à armazenagem e à expedição de ovos e derivados; podendo ser processados ovos de diferentes espécies, desde que respeitados os processos tecnológicos de cada uma.
+ § 1º É facultada a classificação de ovos quando a unidade de beneficiamento de ovos e derivados receber ovos já classificados.
+ § 2º Se a unidade de beneficiamento de ovos e derivados destinar-se, exclusivamente, à expedição de ovos, poderá ser dispensada a exigência de instalações para a industrialização de ovos.
+ Seção IV - Dos Estabelecimentos de Leite e Derivados
+ Art. 40. Os estabelecimentos de leite e derivados são classificados em:
+ I - granja leiteira o estabelecimento destinado à produção, ao pré-beneficiamento, ao beneficiamento, ao envase, ao acondicionamento, à rotulagem, à armazenagem e à expedição de leite para o consumo humano direto, podendo também elaborar derivados lácteos a partir de leite exclusivo de sua produção, envolvendo as etapas de pré-beneficiamento, beneficiamento, manipulação, fabricação, maturação, ralação, fracionamento, acondicionamento, rotulagem, armazenagem e expedição.
+ II - unidade de beneficiamento de leite e derivados o estabelecimento de até 250m², destinado à recepção, ao pré-beneficiamento, ao beneficiamento, ao envase, ao acondicionamento, à rotulagem, à armazenagem e à expedição de leite para o consumo humano direto, bem como a industrialização, acondicionamento, rotulagem, armazenagem e expedição de quaisquer produtos lácteos, permitida também a expedição de leite fluido a granel de uso industrial.
+ III - micro queijaria - o estabelecimento de pequeno porte com funcionamento exclusivo para a industrialização beneficiamento do leite obtido na sua propriedade, exclusivamente para a produção de queijo, não se admitindo o recebimento de leite de propriedades de terceiros, com volume máximo de beneficiamento de 250 litros por dia.
+ Seção V - Dos Estabelecimentos de Produtos de Abelhas e Derivados
+ Art. 41. Os estabelecimentos de produtos de abelhas e derivados são classificados como:
+ I - Unidade de Extração e Beneficiamento de Produtos de Abelhas o estabelecimento destinado à recepção, à classificação, ao beneficiamento, à industrialização, ao acondicionamento, à rotulagem, à armazenagem e à expedição de produtos e matérias-primas pré-beneficiadas provenientes de outros estabelecimentos de produtos de abelhas e derivados, facultada a extração de matérias-primas recebidas de produtores rurais.
+ Parágrafo único. As Unidades de Extração e Beneficiamento de Produtos de Abelhas são responsáveis por garantir a identidade, a qualidade e a rastreabilidade dos produtos, desde sua obtenção na produção primária até a recepção no estabelecimento, incluído o transporte.
+ Seção VI - Dos Estabelecimentos de Armazenagem, Fracionamento e/ou Processamento
+ Art. 42. Os estabelecimentos de armazenagem e fracionamento são classificados como:
+ I - Unidade de Fracionamento e Armazenagem de produtos de origem animal o estabelecimento destinado ao recebimento, guarda, conservação, acondicionamento, manipulação, industrialização, espostejamento, fatiamento, reembalagem, rotulagem, estocagem, comercialização e distribuição de produtos de origem animal de diferentes classificações.
+ CAPÍTULO V - DAS CONDIÇÕES GERAIS DOS ESTABELECIMENTOS
+Seção I - Das Instalações e Equipamentos
+ Art. 43. A área útil construída deve ser compatível com a capacidade, processo de produção e tipos de equipamentos.
+ Art. 44. É permitida a multifuncionalidade do estabelecimento para utilização das dependências e equipamentos destinados à fabricação de diversos tipos de produtos, desde que respeitadas as implicações tecnológicas, sanitárias e classificação do estabelecimento e apresentado um cronograma de manipulação.
+ Art. 45. As dependências devem ser construídas de maneira a oferecer um fluxograma operacional racionalizado em relação à recepção da matéria-prima, produção, embalagem, acondicionamento, armazenagem e expedição, além de atender aos seguintes requisitos:
+ I - apresentar condições que permitam os trabalhos de inspeção sanitária, manipulação de matérias primas, elaboração de produtos e subprodutos, limpeza e desinfecção;
+ II - dependências e instalações industriais de produtos comestíveis separadas por paredes inteiras daquelas que se destinem ao preparo de produtos não comestíveis e daquelas não relacionadas com a produção;
+ III - dependências e instalações para armazenagem, rótulos, ingredientes e demais insumos a serem utilizados deve ser feita em local que não permita contaminações de nenhuma natureza, separados uns dos outros de forma a não permitir contaminação cruzada, podendo ser realizada em armários de material não absorvente e de fácil limpeza;
+ IV - ordenamento das dependências, das instalações e dos equipamentos, para evitar estrangulamentos no fluxo operacional e prevenir a contaminação cruzada;
+ V - paredes e separações revestidas ou impermeabilizadas e construídas para facilitar a higienização;
+ VI - pé-direito com altura suficiente para permitir a disposição adequada dos equipamentos e atender às condições higiênico-sanitárias e tecnológicas específicas para suas finalidades;
+ VII - forro impermeável e claro nas dependências onde se realizem trabalhos de recepção, manipulação e preparo de matérias-primas e produtos comestíveis;
+ VIII - pisos impermeabilizados com material resistente e de fácil higienização, construídos de forma a facilitar a coleta das águas residuais e a sua drenagem para seus efluentes sanitários e industriais;
+ IX - ralos de fácil higienização e sifonados;
+ X - barreiras sanitárias que possuam equipamentos e utensílios específicos nos acessos à área de produção e pias para a higienização de mãos nas áreas de produção;
+ XI - pias com torneiras com fechamento sem contato manual, sabão líquido inodoro e neutro, toalhas descartáveis de papel não reciclado ou dispositivo automático de secagem de mãos, cestas coletoras de papel com tampa acionada sem contato manual e substância sanitizante em todas as salas de processamento;
+ XII - janelas, portas e demais aberturas construídas e protegidas de forma a prevenir a entrada de vetores e pragas e evitar o acúmulo de sujidades;
+ XIII - luz natural ou artificial e ventilação adequadas em todas as dependências;
+ XIV - equipamentos e utensílios resistentes à corrosão, de fácil higienização e atóxicos que não permitam o acúmulo de resíduos;
+ XV - equipamentos ou instrumentos de controle de processo de fabricação calibrados e aferidos e considerados necessários para o controle técnico e sanitário da produção;
+ XVI - dependência para higienização de recipientes utilizados no transporte de matérias-primas e produtos;
+ XVII - equipamentos e utensílios exclusivos para produtos não comestíveis e devidamente identificados;
+ XVIII - rede de abastecimento de água com instalações para armazenamento e distribuição, em volume suficiente para atender às necessidades industriais e sociais e, quando for o caso, instalações para tratamento de água;
+XIX água potável nas áreas de produção industrial;
+ XX - rede de esgoto projetada e construída de forma a permitir a higienização dos pontos de coleta de resíduos, dotada de dispositivos e equipamentos destinados a prevenir a contaminação das áreas industriais;
+ XXI - vestiários e sanitários, quando presentes, em número proporcional ao quantitativo de funcionários, com fluxo interno adequado;
+ XXII - água fria e quente nas dependências de manipulação e preparo de produtos;
+ XXIII - instalações de frio industrial e dispositivos de controle de temperatura nos equipamentos resfriadores e congeladores, nos túneis, nas câmaras, nas antecâmaras e nas dependências de trabalho industrial;
+ § 1º É proibida a utilização de materiais do tipo elemento vazado ou cobogós na construção total ou parcial de paredes, exceto na sala de máquinas e depósito de produtos químicos, bem como a comunicação direta entre dependências industriais e residenciais.
+ § 2º O piso das câmaras será construído de material resistente, impermeável e de fácil higienização, com caimento em direção às portas, não sendo permitida a existência de ralos no seu interior.
+ § 3º A barreira sanitária deve possuir cobertura, lavador de botas, pias com torneiras com fechamento sem contato manual, sabão líquido inodoro e neutro, toalhas descartáveis de papel não reciclado ou dispositivo automático de secagem de mãos, cestas coletoras de papel com tampa acionada sem contato manual e substância sanitizante.
+ Art. 46. Nos estabelecimentos que adotarem canaletas no piso com a finalidade de facilitar o escoamento das águas residuais, estas deverão ser côncavas e cobertas com grades ou chapas metálicas perfuradas, não se permitindo pranchões de madeira.
+ Art. 47. Devem ser instalados exaustores ou sistema para climatização do ambiente quando a ventilação natural não for suficiente para evitar condensações, desconforto térmico ou contaminações.
+ Art. 48. A iluminação artificial, quando necessária, deve ser realizada com uso de luz fria.
+ § 1º As lâmpadas localizadas sobre a área de manipulação de matéria-prima, de produtos e de armazenamento de embalagens, rótulos e ingredientes devem estar protegidas contra rompimentos.
+ § 2º É proibida a utilização de luz colorida que mascare ou produza falsa impressão quanto a coloração dos produtos ou que dificulte a visualização de sujidades.
+ Art. 49. A armazenagem das embalagens, rótulos, ingredientes e demais insumos a serem utilizados deve ser feita em local que não permita contaminações de nenhuma natureza, separados uns dos outros de forma a não permitir contaminação cruzada, podendo ser realizada em armários de material não absorvente e de fácil limpeza.
+ Parágrafo único. A guarda para uso diário das embalagens, rótulos, ingredientes e materiais de limpeza poderá ser realizada nas áreas de produção, dentro de armários de material não absorvente e de fácil limpeza, isolados uns dos outros e adequadamente identificados.
+ Art. 50. A armazenagem de materiais de limpeza e de produtos químicos deve ser realizada em local próprio e isolado das demais dependências.
+ Art. 51. O estabelecimento deve possuir áreas de armazenagem em número suficiente, dimensão compatível com o volume de produção e temperatura adequada, de modo a atender as particularidades dos processos produtivos.
+ § 1º Os produtos que necessitam de refrigeração devem ser armazenados com afastamento que permita a circulação de frio.
+ § 2º Será permitida a armazenagem de produtos de origem animal comestíveis de natureza distinta em uma mesma câmara, desde que seja feita com a devida identificação, que não ofereça prejuízos à inocuidade e à qualidade dos produtos e que haja compatibilidade em relação à temperatura de conservação, ao tipo de embalagem ou ao acondicionamento.
+ Art. 52. Será permitido o armazenamento de produtos de origem animal com produtos que não estejam sujeitos à incidência de fiscalização de que trata a Lei Federal nº 1.283/1950 , desde que não haja prejuízo das condições higiênico-sanitárias e da segurança dos produtos sob inspeção municipal, ficando a permissão condicionada à avaliação dos perigos associados a cada produto, e mediante autorização do SIM-NH.
+ Parágrafo único. Os produtos mencionados no caput deste artigo devem estar separados fisicamente e mantidos em embalagens lacradas.
+ Art. 53. O estabelecimento deve dispor de sanitários e vestiários em número estabelecido em legislação específica.
+ § 1º Quando os sanitários e vestiários não forem contíguos ao estabelecimento, o acesso deverá ser pavimentado e não deve passar por áreas que ofereçam risco de contaminação de qualquer natureza.
+ § 2º Quando a indústria for contígua à residência e a mão de obra da indústria for familiar pode ser dispensada a construção de vestiários e sanitários, podendo ser utilizado o banheiro/vestiário da própria residência, devendo o estabelecimento designar um local específico e de fácil acesso à fiscalização e visitantes.
+ § 3º Os vestiários devem ser equipados com dispositivos para guarda individual de pertences que permitam separação da roupa comum dos uniformes de trabalho.
+ § 4º Os sanitários devem ser providos de vasos sanitários com tampa, papel higiênico, pias, toalhas descartáveis de papel não reciclado ou dispositivo automático de secagem de mãos, sabão líquido inodoro e neutro, cestas coletoras de papéis com tampa acionada sem contato manual.
+ § 5º É proibido o acesso direto entre as instalações sanitárias e as demais dependências do estabelecimento.
+ Art. 54. Os estabelecimentos de carnes e derivados, respeitadas as particularidades tecnológicas cabíveis, também devem dispor de:
+ I - instalações e equipamentos para recepção e acomodação dos animais, com vistas ao atendimento dos preceitos de bem-estar animal, localizados a uma distância que não comprometa a inocuidade dos produtos;
+ II - instalações específicas para exame e isolamento de animais doentes ou com suspeita de doença;
+ III - instalação específica para necropsia com forno crematório anexo, autoclave ou outro equipamento equivalente, destinado à destruição dos animais mortos e de seus resíduos;
+ IV - instalações e equipamentos para higienização e desinfecção de veículos transportadores de animais.
+ Parágrafo único. No caso de estabelecimentos que abatem mais de uma espécie, as dependências devem ser construídas de modo a atender às exigências técnicas específicas para cada espécie, sem prejuízo dos diferentes fluxos operacionais, evidenciando a completa segregação entre as diferentes espécies e seus respectivos produtos durante todas as etapas do processo, respeitadas as particularidades de cada espécie, inclusive quanto à higienização das instalações e equipamentos.
+ Art. 55. Os estabelecimentos de pescado e derivados, respeitadas as particularidades tecnológicas descritas em normas técnicas, também devem dispor de:
+ I - cobertura que permita a proteção do pescado durante as operações de descarga nos estabelecimentos;
+ II - tanque de espera e equipamento de lavagem do pescado nos estabelecimentos que o recebam diretamente da produção primária.
+ Art. 56. Os estabelecimentos de ovos e derivados, respeitadas as particularidades tecnológicas cabíveis de cada estabelecimento, também devem dispor de instalações e equipamentos para a ovoscopia e para a classificação dos ovos.
+ Art. 57. Os estabelecimentos de leite e derivados, respeitadas as particularidades tecnológicas cabíveis, também devem dispor de instalações e equipamentos para a ordenha, separados fisicamente das dependências industriais.
+ Parágrafo único. A recepção dos vasilhames é considerada área suja, havendo necessidade de ser separada das seções de industrialização, sendo que os latões não podem entrar na área limpa da agroindústria.
+ Art. 58. Os estabelecimentos de produtos de abelhas e derivados classificados como unidade de extração e beneficiamento de produtos de abelhas poderão ser instalados em veículos providos de equipamentos e instalações que atendam às condições higiênico- sanitárias e tecnológicas, constituindo-se em uma unidade móvel.
+ Art. 59. O SIM-NH poderá exigir alterações na planta industrial, nos processos produtivos e no fluxograma de operações, com o objetivo de assegurar a execução das atividades de inspeção e garantir a inocuidade do produto e a saúde do consumidor.
+ Seção II - Da Higiene dos Estabelecimentos
+ Art. 60. Os responsáveis pelos estabelecimentos deverão assegurar que todas as etapas de fabricação dos produtos de origem animal sejam realizadas de forma higiênica, a fim de se obter produtos que atendam aos padrões de qualidade, que não apresentem risco à saúde, à segurança e ao interesse do consumidor.
+ Art. 61. As instalações, os equipamentos e os utensílios dos estabelecimentos devem ser mantidos em condições de higiene antes, durante e após a realização das atividades industriais.
+ Parágrafo único. Os procedimentos de higienização devem ser realizados regularmente e sempre que necessário, respeitando-se as particularidades de cada setor industrial, de forma a evitar a contaminação dos produtos de origem animal.
+ Art. 62. Durante os procedimentos de higienização, nenhuma matéria-prima ou produto deve permanecer nos locais onde está sendo realizada a operação de higienização.
+ Art. 63. Os produtos utilizados na higienização deverão ser aprovados pelo órgão competente e devem ser permitidos para uso em indústria de alimentos.
+ Parágrafo único. Todos os produtos de limpeza deverão estar devidamente rotulados e quando fracionados deverão manter a identificação, a validade e a recomendação de uso, quando aplicável, sendo que as embalagens originais devem ser mantidas no estabelecimento, a fim de possibilitar a verificação das informações do fabricante.
+ Art. 64. Os estabelecimentos devem possuir programa eficaz e contínuo de controle integrado de pragas e vetores.
+ § 1º Não é permitido o emprego de substâncias não aprovadas pelo órgão regulador da saúde para o controle de pragas nas dependências destinadas à manipulação e nos depósitos de matérias-primas, produtos e insumos.
+ § 2º Quando utilizado, o controle químico deve ser executado por empresa especializada e por pessoal capacitado, conforme legislação específica, e com produtos aprovados pelo
+órgão regulador da saúde.
+ § 3º Os estabelecimentos poderão realizar o controle de pragas de maneira autônoma, sem a necessidade de contratação de empresa habilitada, desde que comprovem a eficácia do controle e apresentem laudo/certificado de controle de pragas assinado pelo Responsável Técnico do estabelecimento.
+ Art. 65. É proibida a presença de qualquer animal alheio ao processo industrial nos estabelecimentos elaboradores de produtos de origem animal.
+ Art. 66. Para o desenvolvimento das atividades industriais, todos os funcionários devem usar uniformes apropriados e higienizados.
+ § 1º Os funcionários que trabalhem na manipulação e, diretamente, no processamento de produtos comestíveis devem utilizar uniforme na cor branca ou outra cor clara que possibilite a fácil visualização de possíveis contaminações, touca ou outro equipamento que impeça a queda de cabelos durante as atividades e, botas ou outro calçado apropriado em perfeito estado de higiene e conservação
+ § 2º O uniforme deve cobrir todas as partes das roupas utilizadas por baixo, não sendo permitido que fiquem mangas, capuz e outras partes das roupas aparentes.
+ § 3º O pessoal que manipular alimentos deverá, obrigatoriamente, permanecer perfeitamente barbeado ou fazer uso de máscara tipo balaclava ou tipo burca com máscara protetora bucal.
+ § 4º É proibida a circulação dos funcionários uniformizados entre áreas de diferentes riscos sanitários ou fora do perímetro industrial.
+ § 5º Os funcionários que trabalhem nas demais atividades industriais ou que executem funções que possam acarretar contaminação cruzada ao produto devem usar uniformes diferenciados por cores.
+ § 6º A lavagem dos uniformes deve atender aos princípios das boas práticas de higiene.
+ Art. 67. Os funcionários envolvidos de forma direta ou indireta em todas as atividades industriais devem cumprir práticas de higiene pessoal e operacional que preservem a inocuidade dos produtos.
+ § 1º Sempre que observada a existência de quaisquer manifestações clínicas no manipulador que ponham em risco a inocuidade do produto este deverá ser imediatamente afastado de suas atividades laborais.
+ § 2º O SIM-NH poderá solicitar comprovação médica atualizada, sempre que algum funcionário apresente doença ou sintoma que possa sugerir incompatibilidade com a fabricação de alimentos.
+ Art. 68. São proibidos o consumo, a guarda de alimentos e o depósito de produtos, roupas, objetos e materiais estranhos às finalidades do setor onde se realizem as atividades industriais.
+ Art. 69. É proibido fumar nas dependências destinadas à manipulação ou ao depósito de matérias-primas, de produtos de origem animal e de seus insumos.
+ Art. 70. Os reservatórios de água devem ser protegidos de contaminação externa e higienizados regularmente e sempre que necessário, devendo ser registrado em planilha específica.
+ Art. 71. O Estabelecimento deve possuir tanques, bandejas e demais recipientes utilizados na atividade, devidamente identificado, em material impermeável, de superfície lisa, que permita uma fácil lavagem e desinfecção.
+ Art. 72. É proibido o uso de utensílios que, pela sua forma ou composição, possam comprometer a inocuidade da matéria-prima ou do produto durante todas as etapas de elaboração, desde a recepção até a expedição, incluído o transporte.
+ Art. 73. As fábricas de gelo e os silos utilizados para seu armazenamento devem ser regularmente higienizados e protegidos contra contaminação.
+ Parágrafo único. O gelo utilizado na conservação do pescado deve ser produzido a partir de água potável.
+ Art. 74. Será obrigatória a higienização dos recipientes, dos veículos transportadores de matérias-primas e produtos e dos vasilhames antes da sua devolução.
+ Art. 75. Os equipamentos, carrinhos, tanques, caixas e demais recipientes, devem ser identificados de modo a evitar qualquer confusão entre os destinados a produtos comestíveis e os usados no transporte ou depósito de resíduos ou produtos não comestíveis, devendo ser higienizados adequadamente.
+ Art. 76. Os depósitos de resíduos industriais devem ser higienizados regularmente e sempre que necessário.
+ Art. 77. As câmaras frigoríficas, antecâmaras, túneis de congelamento e equipamentos resfriadores e congeladores devem ser regularmente higienizados.
+ Art. 78. Todos os estabelecimentos sob inspeção municipal deverão implementar, monitorar, verificar e manter planilhas de autocontrole, contendo registros sistematizados e auditáveis que comprovem o atendimento aos requisitos higiênico-sanitários e tecnológicos estabelecidos neste Decreto e na legislação vigente, com vistas a assegurar a inocuidade, a identidade, a qualidade e a integridade dos seus produtos, desde a obtenção e a recepção da matéria-prima, dos ingredientes e dos insumos, até a expedição destes, sob pena de inviabilizar-se o respectivo funcionamento, conforme o previsto na Lei nº 14.515 de 29 de dezembro de 2022 e o Decreto que o Regulamenta.
+ § 1º Deverão apresentar à apreciação do SIM-NH, o Manual de Boas Práticas de Fabricação, acompanhado das planilhas de autocontrole conforme a legislação vigente, toda vez que é feita alguma alteração.
+ § 2º Na hipótese de utilização de sistemas informatizados para o registro de dados referentes ao monitoramento e verificação dos programas de autocontrole, a segurança, integridade e a disponibilidade da informação ao SIM devem ser garantidas pelos estabelecimentos.
+ Art. 79. O Manual de Boas Práticas de Fabricação previsto no artigo anterior, deve conter inicialmente as seguintes Planilhas de Autocontrole:
+ I - água de abastecimento;
+ II - controle de temperaturas;
+ III - procedimentos Padrões de Higiene Operacional (PPHO);
+ IV - saúde, Higiene e Treinamento dos colaboradores;
+ V - controle de matérias-primas, insumos, embalagens e produtos fabricados;
+ VI - controle integrado de vetores e pragas;
+ VII - manutenção de Instalações e equipamentos, calibração e aferição de instrumentos;
+ VIII - manejo de Resíduos e águas residuais;
+ IX - programa de recolhimento de alimentos (RECALL);
+ X - abate humanitário (para abatedouro frigorífico).
+ § 1º No caso das Agroindústrias de pequeno porte com Classificação 1 no Risco Associado ao Volume de Produção, conforme o ANEXO X e com mão de obra exclusivamente familiar, o SIM-NH poderá determinar autocontroles mínimos, que serão definidos em normas complementares.
+ § 2º Os estabelecimentos não precisam se restringir aos autocontroles exigidos.
+ § 3º O Manual de Boas Práticas de Fabricação e os autocontroles deverão ser datados e assinados pelo Responsável Técnico e pelo Responsável Legal (proprietário) do estabelecimento.
+ § 4º Os funcionários devem ser capacitados para implantação do Manual de Boas Práticas de Fabricação para a execução dos autocontroles, pelo Responsável Técnico do estabelecimento.
+ § 5º Todos os documentos devem estar acessíveis aos funcionários responsáveis pela execução e aos responsáveis pelo monitoramento, verificação e para fiscalização do SIM-NH.
+ § 6º Todos os documentos deverão permanecer na empresa, atualizados, e à disposição do SIM-NH.
+ Art. 80. Ficam os proprietários de estabelecimentos sob inspeção municipal obrigados
+ I - atender ao disposto neste Decreto e em normas complementares;
+ II - pagar as taxas e emolumentos necessários ao funcionamento do estabelecimento;
+ III - apresentar até o dia cinco do mês subsequente, o controle de produção e comprovação de origem da matéria prima utilizada na produção, além de qualquer dado estatístico de interesse do SIM-NH; agroindústrias com SUSAF ou outro sistema de equivalência deverão apresentar o controle de produção até o dia dois do mês subsequente;
+ IV - manter atualizado os dados cadastrais de interesse do SIM-NH;
+ V - Informar a escala de trabalho do estabelecimento, que conterá a natureza das atividades a serem realizadas e os horários de início e de provável conclusão;
+ VI - comunicar ao SIM-NH com antecedência mínima de 72 (setenta e duas) horas:
+ a) a pretensão de realizar atividades, em dias adicionais à sua regularidade operacional, mencionando sua natureza, hora de início e de sua provável conclusão;
+ b) a paralisação e reinício, parcial ou total, das atividades industriais, troca ou instalação de equipamentos e expedição de produtos que requeiram certificação sanitária.
+ VII - fornecer material, utensílios e substâncias específicos para os trabalhos de coleta, acondicionamento, inviolabilidade e remessa das amostras fiscais aos laboratórios;
+ VIII - arcar com o custo das análises fiscais, quando determinado pelo SIM-NH;
+ IX - manter locais apropriados, para recepção e guarda de matérias-primas e de produtos sujeitos à reinspeção e para sequestro de matérias-primas e de produtos suspeitos ou destinados ao aproveitamento condicional;
+ X - fornecer substâncias para desnaturação e descaracterização visual permanente de produtos condenados, quando não houver instalações para sua transformação imediata;
+ XI - dispor de controle de temperaturas das matérias-primas, dos produtos, do ambiente e do processo tecnológico empregado;
+ XII - manter registros auditáveis da recepção de animais, matérias-primas e insumos, especificando procedência, quantidade e qualidade, controles do processo de fabricação, produtos fabricados, estoque, expedição e destino;
+ XIII - manter equipe regularmente treinada e habilitada para execução das atividades do estabelecimento;
+ XIV - garantir o acesso de representantes do SIM-NH a todas as instalações do estabelecimento para a realização dos trabalhos de inspeção, fiscalização, supervisão, auditoria, coleta de amostras, verificação de documentos e outros procedimentos inerentes a inspeção e a fiscalização industrial e sanitária previstos neste Decreto e em normas complementares;
+ XV - exigir que a mão de obra envolvida nas atividades em geral, higienize as mãos antes de adentrar no ambiente de trabalho, e use uniforme completo de cor preferencialmente branca ou de cor clara, limpo e íntegro, com protetor de cabeça aceito pelo SIM-NH;
+ XVI - exigir que não sejam confeccionadas e/ou ingeridas refeições no local de trabalho, em qualquer das respectivas dependências destinadas ao desenvolvimento das atividades licenciadas;
+ XVII - exigir que não sejam depositados produtos, objetos, roupas e/ou qualquer material estranho às atividades do estabelecimento, em qualquer das respectivas dependências destinadas ao desenvolvimento das atividades licenciadas;
+ XVIII - exigir que ninguém fume, cuspa ou escarre nas dependências do estabelecimento destinadas ao desenvolvimento das atividades licenciadas;
+ XIX - imediatamente substituir, raspar, pintar e/ou reformar os pisos, paredes, tetos, equipamentos, maquinário, veículos e/ou utensílios do estabelecimento, sempre que o SIM-NH o determinar;
+ XX - lavar e desinfetar com desinfetante aprovado pelo órgão competente para uso neste fim, tantas vezes quantas forem necessárias, pisos e paredes de currais, bretes, mangueiras e outras instalações próprias para guarda, pouso e contenção de animais vivos ou depósito de resíduos industriais;
+ XXI - inspecionar frequentemente, e limpar, rotineiramente as caixas de sedimentação de substâncias residuais;
+ XXII - conservar a matéria-prima e os produtos, durante a fabricação, embarque e transporte, ao abrigo de contaminações de qualquer natureza, e sob a temperatura apropriada;
+ XXIII - treinar a mão de obra utilizada, em Boas Práticas de Fabricação, anualmente;
+ XXIV - atender os padrões de potabilidade e cloração a água de abastecimento;
+ XXV - manter limpos todos os instrumentos de trabalho, diariamente, e mantê-los convenientemente desinfetados;
+ XXVI - não permitir a entrada de pessoas estranhas às atividades em qualquer das dependências do estabelecimento quando estiver em qualquer tipo de atividade, salvo quando devidamente uniformizadas e especificamente autorizadas pelo SIM-NH;
+ XXVII - manter sempre em estoque, devidamente armazenados, desinfetantes aprovado pelo órgão competente para uso neste fim, para uso nos trabalhos de higienização;
+ XXVIII - afastar imediatamente do estabelecimento, qualquer pessoa que nele exerça alguma atividade, e que apresente dermatose ou qualquer doença infecto-contagiosa ou repugnante;
+ XXIX - exigir o afastamento ou o uso de luvas no caso de pequenas lesões não infecciosas nas mãos, não eximindo o manipulador de lavar as mãos cuidadosamente;
+ XXX - comunicar imediatamente o SIM-NH sempre que houver substituição do Responsável Técnico.
+ Art. 81. No caso de cancelamento de registro, o estabelecimento ficará obrigado a inutilizar a rotulagem existente em estoque sob supervisão do SIM-NH.
+ Art. 82. Os estabelecimentos sob SIM-NH não podem receber a matéria prima ou produto de origem animal que não esteja claramente identificado como oriundo de outro estabelecimento devidamente inspecionado.
+ Parágrafo único. As matérias-primas dos estabelecimentos que estiverem indicados para os sistemas do SUSAF-RS ou SISBI-POA obrigatoriamente deverão ser oriundas do mesmo nível hierárquico ou maior da equivalência estabelecida.
+ Art. 83. As matérias primas só poderão ser recebidas pelo estabelecimento beneficiador na temperatura prevista em legislação específica.
+ Art. 84. É proibido o armazenamento e/ou o uso de produtos, matérias-primas, insumos, condimentos e outros cujos prazos de validade estejam vencidos ou não tenham a identificação de origem.
+ Art. 85. Todos os insumos e aditivos deverão ser mantidos em suas embalagens originais ou, quando fracionados, deverão estar devidamente identificados, mantida a rastreabilidade e validade de origem.
+ Art. 86. Os estabelecimentos devem dispor de mecanismos de controle para assegurar a rastreabilidade das matérias-primas e dos produtos, com disponibilidade de informações de toda a cadeia produtiva, em consonância com este Decreto e com as normas complementares. 
+ Parágrafo único. Para fins de rastreabilidade da origem do leite, fica proibida a recepção de leite cru refrigerado, transportado em veículo de propriedade de pessoas físicas ou jurídicas não vinculadas formal e comprovadamente, ao programa de qualificação de fornecedores de leite.
+ Art. 87. Os estabelecimentos só podem expor à venda e distribuir produtos que:
+ I - não representem risco à saúde pública;
+ II - não tenham sido adulterados;
+ III - tenham assegurada a rastreabilidade nas fases de obtenção, recepção, fabricação e de expedição;
+ IV - atendam às especificações aplicáveis estabelecidas neste Decreto ou em normas complementares.
+ Parágrafo único. Os estabelecimentos adotarão as providências necessárias para o recolhimento de lotes de produtos que representem risco à saúde pública ou que tenham sido adulterados.
+ CAPÍTULO VI - DA INSPEÇÃO INDUSTRIAL E SANITÁRIA
+Seção I - Da Inspeção Industrial e Sanitária e sua Periodicidade
+ Art. 88. A inspeção municipal de produtos de origem animal abrangerá:
+ I - a averiguação conforme a classificação do estabelecimento;
+ II - as características construtivas e funcionais do estabelecimento, e o cumprimento das exigências para registro no SIM-NH;
+ III - a verificação das condições higiênico-sanitárias das instalações, dos equipamentos e do funcionamento dos estabelecimentos;
+ IV - a verificação da prática de higiene e dos hábitos higiênicos pelos manipuladores de alimentos;
+ V - a verificação dos Manuais de Boas Práticas e/ou programas de autocontrole dos estabelecimentos;
+ VI - a verificação permanente, ante-mortem e post-mortem , dos animais destinados ao abate;
+ VII - a avaliação do bem-estar dos animais destinados ao abate;
+ VIII - a verificação e revisão de todos os produtos, subprodutos e matérias-primas de origem animal, durante as diferentes fases da industrialização;
+ IX - a verificação da rotulagem e dos processos tecnológicos dos produtos de origem animal quanto ao atendimento da legislação específica;
+ X - a classificação de produtos e derivados, de acordo com os tipos e os padrões fixados em legislação específica ou em fórmulas registradas;
+ XI - a coleta de amostras para análises fiscais e avaliação dos resultados de análises físicas, microbiológicas, físico-químicas, de biologia molecular, histológicas e demais que se fizerem necessárias à verificação da conformidade dos processos produtivos ou dos produtos de origem animal, podendo abranger também aqueles existentes nos mercados de consumo;
+ XII - a avaliação das informações inerentes à produção primária com implicações na saúde animal e na saúde pública;
+ XIII - a verificação da água de abastecimento;
+ XIV - a verificação das fases de obtenção, recebimento, manipulação, beneficiamento, industrialização, fracionamento, conservação, armazenagem, acondicionamento, embalagem, rotulagem, expedição e transporte de todos os produtos de origem animal, comestíveis, e suas matérias-primas, com adição ou não de vegetais;
+ XV - a verificação dos meios de transporte de produtos de origem animal e suas matérias-primas destinados à alimentação humana;
+ XVI - a carimbagem, com o símbolo do SIM-NH, de carcaças e cortes de carnes, bem como a identificação e os demais dizeres a serem impressos nas embalagens e rótulos dos produtos de origem animal;
+ XVII - o controle de resíduos e contaminantes em produtos de origem animal;
+ XVIII - a verificação dos controles de rastreabilidade dos animais, das matérias-primas, dos insumos, dos ingredientes e dos produtos ao longo da cadeia produtiva, a partir de seu recebimento nos estabelecimentos;
+ XIX - quaisquer outros detalhes que se tornem necessários para maior eficiência da inspeção industrial e sanitária dos produtos de origem animal.
+ Art. 89. A inspeção industrial e sanitária realizada pelo SIM-NH deverá ser instalada de forma permanente ou periódica.
+ § 1º A inspeção municipal em caráter permanente consiste na presença do serviço oficial de inspeção para a realização dos procedimentos de inspeção e fiscalização ante-mortem e post-mortem, durante as operações de abate das diferentes espécies de açougue.
+ § 2º A inspeção municipal em caráter periódico consiste na presença do serviço oficial de inspeção para a realização dos procedimentos de inspeção e fiscalização nos demais estabelecimentos registrados nas outras instalações industriais dos estabelecimentos.
+ Art. 90. A frequência mínima das inspeções periódicas serão executadas segundo a Estimativa de Risco do Estabelecimento, obtida através do Cálculo do Risco Estimado Associado ao Estabelecimento, conforme ANEXO X.
+ § 1º A Estimativa de Risco do Estabelecimento será calculada anualmente, no mês de junho.
+ § 2º No caso de novas empresas o cálculo será baseado nas informações constantes nos documentos apresentados para registro.
+ § 3º No caso de empresas interditadas, parcialmente interditadas ou com identificação de risco iminente à saúde pública, indícios de fraude, falsificação ou adulteração de produtos, a classificação de risco deve ser alterada imediatamente.
+ § 4º Caso o estabelecimento sofra alguma ação fiscal, aumente o volume produzido ou realize acréscimo de produtos com maior risco, o Cálculo de Risco será revisto e a frequência alterada.
+ Art. 91. O Serviço de Inspeção Municipal de Novo Hamburgo realizará fiscalizações periódicas com a seguinte frequência mínima:
+ I - estimativa de risco muito baixa: frequência trimestral;
+ II - estimativa de baixa: frequência bimestral;
+ III - estimativa de risco regular: frequência mensal;
+ IV - estimativa de risco alto: frequência quinzenal.
+ Parágrafo único. O SIM-NH, poderá realizar fiscalizações com uma frequência maior que a estipulada, quando assim julgar necessário.
+ Art. 92. O SIM-NH utilizará um Relatório de Inspeção próprio, baseado na Portaria nº 368/1997 do MAPA, e na RDC 216/2004 da ANVISA, como documento de notificação das não conformidades encontradas durante as inspeções periódicas.
+ § 1º O Relatório pode ser feito na forma escrita ou digital, devendo ser assinado pelo fiscal e pela agroindústria, ou no caso de impossibilidade de esta assinar, será assinada por uma testemunha.
+ § 2º Será disponibilizada uma via para agroindústria física ou digital caso seja detectada alguma não conformidade, a empresa deverá apresentar por escrito seu plano de ação, no SIM-NH, contendo as medidas corretivas e preventivas propostas e suas respectivas datas de realização, no prazo de 72 (setenta e duas) horas.
+ § 3º Será lavrado auto de infração quando idêntica não conformidade for apontada por 3 (três) vezes, consecutivas ou não, no período de 12 (doze) meses, ou quando a irregularidade não for sanada no prazo determinado no plano de ação.
+ Art. 93. Para as não conformidades que podem afetar diretamente o produto serão adotadas as ações fiscais e administrativas pertinentes.
+ Seção II - Das Análises Fiscais 
+ Art. 94. As matérias-primas, os produtos de origem animal e toda e qualquer substância que entre em suas elaborações estão sujeitos a análises físicas, microbiológicas, físico-químicas, de biologia molecular, histológicas e demais análises que se fizerem necessárias para a avaliação da conformidade.
+ Parágrafo único. Sempre que o SIM-NH julgar necessário realizará a coleta de amostras para análises laboratoriais.
+ Art. 95. Para efeito deste Decreto, considera-se "Análise Fiscal" a amostra ou item de ensaio, lacrado e coletado pelo fiscal do SIM-NH, com o preenchimento da requisição de análise pelo SIM-NH.
+ § 1º Para realização das análises fiscais, deve ser coletada amostra em triplicata da matéria-prima, do produto ou de qualquer substância que entre em sua elaboração, asseguradas a sua inviolabilidade e a sua conservação.
+ § 2º O envio das amostras para as análises oficiais poderá ficar a cargo do serviço de coleta do laboratório, da agroindústria, ou do SIM-NH, sempre acompanhadas da requisição de análise devidamente preenchida.
+ Art. 95-A. A coleta de amostra de matéria-prima, de produto ou de qualquer substância que entre em sua elaboração e de água de abastecimento para análise fiscal deve ser efetuada por servidores do SIM-NH.
+ § 1º A amostra deve ser coletada em triplicata e, sempre que possível, na presença do detentor do produto ou de seu representante, conforme o caso.
+ § 2º Não deve ser coletada amostra de produto cuja identidade, composição, integridade ou conservação esteja comprometida.
+ § 3º Se aplicável a coleta de contraprova, o SIM-NH coletará as análises em triplicata, sendo uma amostra e 2 contraprovas.
+ § 4º As amostras de contraprova ficam sob responsabilidade da agroindústria, devidamente acondicionadas, lacradas e identificadas, de modo a garantir a manutenção de sua integridade física e a permitir conservação adequada e manutenção da temperatura indicada no rótulo, até o resultado da análise laboratorial.
+ § 5º Não serão coletadas amostras fiscais em triplicata quando:
+ I - a quantidade do lote for pequena ou a natureza do produto não permitirem;
+ II - o produto apresentar prazo de validade exíguo, sem que haja tempo hábil para a realização da análise de contraprova;
+ III - forem destinadas à realização de análises microbiológicas, por ser considerada impertinente a análise de contraprova nestes casos;
+ IV - se tratar de análises fiscais realizadas durante os procedimentos de rotina de inspeção oficial.
+ § 6º Para os fins do inciso II do § 5º, considera-se que o produto apresenta prazo de validade exíguo quando possuir prazo de validade remanescente igual ou inferior a sessenta dias, contado da data da coleta.
+ Art. 96. A frequência mínima das análises fiscais de produto serão executadas segundo a Estimativa de Risco estimado do estabelecimento associado ao produto, obtida através do Cálculo do Risco Estimado Associado ao Estabelecimento, conforme ANEXO X.
+ § 1º A estimativa de risco estimado do estabelecimento associado ao produto será calculada anualmente, no mês de junho.
+ § 2º Caberá exclusivamente ao SIM-NH, a organização do cronograma de coletas oficiais, assim como a sua execução.
+ Art. 97. O SIM-NH realizará análise fiscal microbiológica com a frequência mínima:
+ I - estimativa de risco muito baixa: frequência semestral;
+ II - estimativa de baixa: frequência semestral;
+ III - estimativa de risco regular: frequência quadrimestral;
+ IV - estimativa de risco alto: frequência trimestral.
+ Parágrafo único. Estabelecimentos que realizam atividade de fracionamento de congelados, será classificado como risco muito baixo, automaticamente.
+ Art. 98. O SIM-NH realizará análise fiscal físico química com a frequência mínima:
+ I - estimativa de risco muito baixa: frequência anual;
+ II - estimativa de baixa: frequência anual;
+ III - estimativa de risco regular: frequência semestral;
+ IV - estimativa de risco alto: frequência quadrimestral.
+ Parágrafo único. Estabelecimentos que realizam atividade de fracionamento de congelados, será classificado como risco muito baixo, automaticamente.
+ Art. 99. Os produtos amostrados nas coletas oficiais deverão priorizar a análise do produto com maior volume de produção e/ou do com maior risco associado.
+ Parágrafo único. Estabelecimentos que realizam atividade de fracionamento e produção (industrialização) o SIM-NH dará preferência aos produtos produzidos pela agroindústria.
+ Art. 100. Os produtos a serem coletados são aqueles determinados pelo SIM-NH, devendo ser preferencialmente coletados de forma intercalada, devendo ser evitada a coleta subsequente de produto da mesma linha de produção.
+ Art. 101. As amostras oficiais para análises microbiológicas e físico-químicas de produto devem ser coletadas proporcionalmente ao número de produtos que o estabelecimento industrializa, exceto os estabelecimentos que realizarem apenas o fracionamento.
+ I - estabelecimento que industrializa de um a vinte produtos: deverá ser coletado no mínimo um produto;
+ II - estabelecimento que industrializa acima de vinte produtos: deverá ser coletado no mínimo dois produtos;
+ III - estabelecimentos que realizarem apenas o fracionamento de produtos, sem nenhum processo de fabricação e/ou industrialização: será analisado no mínimo um produto.
+ Art. 102. As amostras para análises devem ser coletadas, manuseadas, acondicionadas, identificadas e transportadas de modo a garantir a manutenção de sua integridade física e a conferir conservação adequada ao produto.
+ Art. 103. Nos casos de resultados de análises fiscais que não atendam ao disposto na legislação, o SIM-NH notificará o interessado dos resultados analíticos obtidos e adotará as ações fiscais e administrativas pertinentes.
+ Art. 104. O estabelecimento poderá realizar seu controle de qualidade, independente das análises fiscais, por meio de análises físicas, microbiológicas, físico-químicas, de biologia molecular, histológicas e demais que se fizerem necessárias para a avaliação da conformidade de matérias-primas e de produtos de origem animal prevista em seus programas de autocontrole, de acordo com métodos com reconhecimento técnico e científico comprovados, e dispondo de evidências auditáveis que comprovem a efetiva realização do referido controle.
+ Art. 105. As análises laboratoriais oficiais devem ser realizadas obrigatoriamente em laboratórios designados pelo SIM-NH.
+ Art. 106. Considerando os padrões legais, com o aparecimento de uma análise não conforme microbiológica ou físico-química de produto, o estabelecimento será autuado e será suspensa provisoriamente a fabricação do produto não conforme, bem como sua comercialização, sendo que o lote em questão deverá ser recolhido pelo estabelecimento e apresentado ao servidor do SIM-NH para acompanhamento da inutilização, ficando ainda o estabelecimento, obrigado a apresentar ao SIM-NH documento assinado pelo Responsável Técnico do estabelecimento informando as ações corretivas adotadas em até dez dias da ciência do resultado da análise não conforme.
+ § 1º O estabelecimento poderá solicitar a análise da contraprova, se existente, em até 48 horas da ciência do resultado da análise.
+ § 2º As duas amostras de contraprova serão enviadas ao laboratório, e, no caso da análise da primeira amostra de contraprova ter seu resultado divergente quanto ao resultado da análise fiscal, deve-se realizar novo exame sobre a segunda amostra de contraprova em poder do laboratório.
+ § 3º No caso da análise da segunda contraprova estar dentro dos padrões aceitáveis, o lote será liberado.
+ § 4º No caso da não existência da amostra de contraprova ou no caso de esta também estar em desacordo com a legislação vigente, o estabelecimento deverá solicitar produção de um novo lote destinado à nova análise do parâmetro em desconformidade.
+ § 5º Caso haja no estabelecimento lotes subsequentes do produto em desconformidade, o estabelecimento poderá solicitar a utilização destes lotes para realização de novas análises.
+ § 6º Caso o estabelecimento opte por produzir novo lote para análise, os produtos referidos dos lotes anteriores deverão ser inutilizados pelo próprio estabelecimento com acompanhamento do SIM-NH.
+ § 7º O restante do novo lote a ser analisado ficará apreendido no estabelecimento até a liberação do mesmo mediante recebimento de resultado indicando conformidade com os padrões legais vigentes.
+ Art. 107. Em caso de nova não conformidade, o lote analisado será inutilizado, permanecendo a produção e comercialização do referido produto suspensa.
+ § 1º Para a fabricação de novo lote, o estabelecimento passará pelas mesmas obrigações descritas no art. 106, acrescidas da obrigatoriedade de informar a(s) data(s) e horário(s) de produção do novo lote ao SIM-NH, que procederá com nova coleta para análise fiscal.
+ § 2º A liberação da produção e da comercialização do produto somente serão autorizadas mediante recebimento de resultado laboratorial indicando conformidade com os padrões legais do lote analisado.
+ Art. 108. No caso da análise do novo lote não estar em conformidade, esses produtos deverão ser inutilizados pelo próprio estabelecimento com acompanhamento do SIM-NH e o estabelecimento terá suas atividades suspensas, ficando impossibilitado de realizar a produção e comercialização de qualquer produto caso apresente a terceira amostra fiscal consecutiva em desconformidade com a legislação.
+ § 1º Para o retorno das atividades nos casos de suspensão por terceira amostra fiscal consecutiva não conforme o estabelecimento deverá solicitar nova análise fiscal em novo lote produzido.
+ § 2º Para a fabricação de novo lote, o estabelecimento passará pelas mesmas obrigações descritas no art. 106, acrescidas da obrigatoriedade de informar a(s) data(s) e horário(s) de produção do novo lote ao SIM-NH, que procederá com nova coleta para análise fiscal.
+ § 3º A liberação das atividades do estabelecimento se dará somente após a produção de um novo lote em conformidade com todos os padrões microbiológicos e/ou físico-químicos exigidos pela legislação vigente e mediante autorização formal do SIM-NH.
+ § 4º A não apresentação de laudos laboratoriais de análises microbiológicas e/ou físico- químicas consecutivas, de acordo com os padrões vigentes, visando à liberação da produção dentro do prazo de 12 (doze) meses, gerará o cancelamento automático do registro do estabelecimento junto ao SIM-NH.
+ Art. 109. A análise da água de abastecimento de Cor, Turbidez, pH, Coliformes Totais e E. Coli será mínimo anualmente.
+ Art. 110. Em se tratando de análise de água de abastecimento interno, com o aparecimento de uma análise microbiológica e/ou físico química não conforme e que não afete diretamente o produto, o estabelecimento será notificado e deverá apresentar ao SIM-NH documento assinado pelo Responsável Técnico informando as ações corretivas adotadas em até dez dias da ciência da análise não conforme, e será realizada nova coleta oficial de
+água.
+ § 1º Se o resultado desta análise permanecer em desacordo com os padrões legais, serão adotadas as ações fiscais e administrativas pertinentes e a produção do estabelecimento será suspensa provisoriamente, até que o mesmo apresente uma análise em conformidade com todos os padrões microbiológicos e/ou físico- químicos exigidos pela legislação vigente.
+ § 2º Se o resultado da análise afetar diretamente o produto, o estabelecimento será autuado e a produção será suspensa até a apresentação de uma análise em conformidade com os padrões legais.
+ § 3º A não apresentação de laudos laboratoriais de análises microbiológicas e/ou físico- químicas consecutivas, de acordo com os padrões vigentes, visando à liberação da produção dentro do prazo de 12 (doze) meses, gerará o cancelamento automático do registro do estabelecimento junto ao SIM-NH.
+ Art. 111. O estabelecimento que deixar de cumprir o cronograma de análises microbiológicas e/ou fisico-químicas do produto pronto, matéria-prima ou água, quando o SIM-NH realizar a coleta, dentro dos prazos padrão para a análise solicitada, sem justificativa apresentada ao SIM-NH e devidamente deferida, será autuado.
+ Parágrafo único. No caso de reincidência do disposto no caput deste artigo, terá sua produção suspensa até a apresentação das análises, conforme art. 198 inciso II deste Decreto em consonância com o inciso VII do art. 56 da Lei Federal nº 8.078 , de 11 de setembro de 1990.
+ Seção III - Dos Produtos Comestíveis de Origem Animal
+ Art. 112. As matérias primas de origem animal, que derem entrada em estabelecimento local atingido pelo disposto neste Decreto, terão que proceder de estabelecimento sob inspeção industrial e sanitária de órgão Federal, Estadual e equivalentes ou do Município de Novo Hamburgo, e estarem devidamente carimbadas e rotuladas, e portar documentos sanitários e fiscais pertinentes.
+ Art. 113. Quaisquer produtos elaborados a partir das matérias primas de origem animal recebidas pelo estabelecimento, deverão ter prévia aprovação do SIM-NH, no que refere à totalidade dos ingredientes, aditivos, e o que mais for compô-los.
+ Art. 114. Os produtos de origem animal devem atender aos parâmetros e aos limites microbiológicos, físico-químicos, de resíduos de produtos de uso veterinário, contaminantes e outros dispostos neste Decreto e no Decreto Federal nº 9.013 de 29 de março de 2017 e alterações subsequentes, no RTIQ ou na legislação vigente.
+ Art. 115. A utilização de aditivos ou coadjuvantes de tecnologia deve atender aos limites estabelecidos pelo órgão regulador da saúde e pelo Ministério da Agricultura, Pecuária e Abastecimento, observado o que segue:
+ I - o órgão regulador da saúde definirá os aditivos e coadjuvantes de tecnologia autorizados para uso em alimentos e seus limites máximos de adição;
+ II - é proibido o emprego de substâncias que possam ser prejudiciais ou nocivas ao consumidor.
+ Art. 116. O sal e seus substitutivos, os condimentos e as especiarias empregados no preparo de produtos de origem animal devem ser isentos de substâncias estranhas à sua composição e devem atender à legislação específica.
+ Parágrafo único. É proibido o reaproveitamento de sal, para produtos comestíveis, após seu uso em processos de salga.
+ Art. 117. É proibido o emprego de salmouras turvas, sujas, alcalinas, com cheiro amoniacal, fermentadas ou inadequadas por qualquer outra razão."(NR)
+ Art. 118. Consideram-se impróprios para o consumo humano, na forma como se apresentam, no todo ou em parte, as matérias-primas e/ou os produtos e/ou os subprodutos de origem animal que:
+ I - apresentam-se alterados;
+ II - apresentem-se adulterados;
+ III - tenham sido danificados por umidade ou fermentação, deteriorados, estejam rançosos, e/ou com características físicas ou sensoriais anormais por qualquer forma;
+ IV - estejam em mau estado de conservação e com aspecto repugnante;
+ V - contenham qualquer sujidade, ou aparentam pouco cuidado na respectiva manipulação, elaboração, conservação e/ou acondicionamento;
+ VI - tenham sido fraudados, adulterados ou falsificados;
+ VII - contenham substâncias ou contaminantes que não possuam limite estabelecido em legislação, mas que possam prejudicar a saúde do consumidor;
+ VIII - estejam por qualquer forma inadequados para o fim a que se destinam;
+ IX - apresentem modificações de natureza física, química ou biológica, que possam interferir em suas características sensoriais, composição intrínseca, valor nutritivo e inocuidade; x apresentem alterações por tratamento tecnológico inadequado, ou por negligência, ou por imperícia do produtor durante as etapas do processamento;
+ XI - tenham sido tratados por antissépticos ou conservadores não autorizados;
+ XII - sejam obtidos de animais que estejam sendo submetidos a tratamento com produtos de uso veterinário durante o período de carência recomendado pelo fabricante;
+ XIII - sejam obtidos de animais que receberam alimentos ou produtos de uso veterinário que possam prejudicar a qualidade do produto;
+ XIV - apresentem embalagens estufadas, exceto quando parte do processo tecnológico de fabricação;
+ XV - apresentem embalagens defeituosas, com seu conteúdo exposto à contaminação e à deterioração;
+ XVI - estejam com o prazo de validade expirado;
+ XVII - não possuam procedência conhecida;
+ XVIII - não estejam claramente identificados como oriundos de estabelecimento sob inspeção sanitária;
+ IXX - contenham substâncias tóxicas ou compostos radioativos em níveis acima dos limites permitidos em legislação específica;
+ XX - contenham microrganismos patogênicos em níveis acima dos limites permitidos neste Decreto, em normas complementares e em legislação específica.
+ Parágrafo único. Outras situações não previstas neste inciso podem tornar as matérias-primas e os produtos impróprios para consumo humano, conforme critérios definidos pelo SIM-NH.
+ Art. 119. Para fins deste Decreto, são considerados alterados as matérias-primas ou os produtos que não apresentem condições higiênico-sanitárias adequadas ao fim a que se destinam e incorrem em risco à saúde pública.
+ Art. 120. Para fins deste Decreto, consideram-se adulteradas as matérias-primas ou os produtos de origem animal que foram fraudados ou falsificados.
+ § 1º Consideram-se fraudados:
+ I - as matérias-primas e os produtos que tenham sido privados parcial ou totalmente de seus componentes característicos em razão da substituição por outros inertes ou estranhos e não atendem ao disposto na legislação específica;
+ II - as matérias-primas e os produtos com adição de ingredientes, de aditivos, e coadjuvantes de tecnologia ou de substâncias com o objetivo de dissimular ou de ocultar alterações, deficiências de qualidade da matéria-prima ou defeitos na elaboração do produto;
+ III - as matérias-primas e os produtos elaborados com adição de ingredientes, de aditivos, e coadjuvantes de tecnologia ou de substâncias com o objetivo de aumentar o volume ou o peso do produto;
+ IV - as matérias-primas e os produtos elaborados ou comercializados em desacordo com a tecnologia ou o processo de fabricação estabelecido em normas complementares ou em desacordo com o processo de fabricação registrado, mediante supressão, abreviação ou substituição de etapas essenciais para qualidade ou identidade do produto.
+ § 2º Consideram-se falsificados:
+ I - as matérias-primas e os produtos em que tenham sido utilizadas denominações diferentes das previstas neste Decreto, em normas complementares ou no registro de produtos junto aos órgãos competentes;
+ II - as matérias-primas e os produtos que tenham sido elaborados, fracionados ou reembalados, expostos ou não ao consumo, com a aparência e as características gerais de outro produto registrado junto ao SIM-NH;
+ III - as matérias-primas e os produtos que tenham sido elaborados de espécie diferente da declarada no rótulo ou divergente da indicada no registro do produto;
+ IV - as matérias-primas e os produtos que não tenham sofrido o processamento especificado em seu registro, expostos ou não ao consumo, e que estejam indicados como um produto processado;
+ V - as matérias-primas e os produtos que sofram alterações no prazo de validade;
+ VI - as matérias-primas e os produtos que não atendam às especificações referentes à natureza ou à origem indicadas na rotulagem.
+ Seção IV - Das Carnes e Derivados
+ Art. 121. Nos estabelecimentos sob inspeção municipal, é permitido o abate de bovídeos, equídeos, suídeos, ovinos, caprinos, aves domésticas e lagomorfos e de animais exóticos, animais silvestres e pescado, atendido o disposto neste Decreto e em normas complementares.
+ § 1º O abate de diferentes espécies em um mesmo estabelecimento pode ser realizado em instalações e equipamentos específicos para a correspondente finalidade.
+ § 2º O abate de que trata o § 1º pode ser realizado desde que seja evidenciada a completa segregação entre as diferentes espécies e seus respectivos produtos durante todas as etapas do processo operacional, respeitadas as particularidades de cada espécie, inclusive quanto à higienização das instalações e dos equipamentos.
+ § 3º Nenhum animal pode ser abatido sem autorização do SIM-NH."(NR)
+ Art. 122. Os animais deverão ser obrigatoriamente submetidos à inspeção veterinária ante-mortem e post-mortem conforme o Decreto nº 9.013 de 29 de março de 2017 do Ministério da Agricultura e legislações que vierem a substituir e/ou alterá-lo e, abatidos mediante processo humanitário, seguindo o preconizado pela Instrução Normativa nº 3 de 17 de janeiro de 2000 do Ministério da Agricultura, Pecuária e Abastecimento MAPA, ou a que vier a substituir e ou alterá-la e demais legislações pertinentes, específicas para cada espécie.
+ Art. 123. A inspeção industrial e sanitária de estabelecimentos de produtos de origem animal será realizada preconizando o disposto na legislação municipal vigente. Em casos não previstos na legislação municipal será obedecido o Decreto Federal nº 9.013 de 29 de março de 2017 ou o que vier a substituí-lo e/ou alterá-lo.
+ Art. 124. Além dos casos previstos no art. 118 deste Decreto, as carnes e/ou os produtos cárneos são considerados impróprios para consumo humano, na forma como se apresentam, quando:
+ I - foram obtidos de animais que se enquadrem nos casos de condenação previstos em legislação;
+ II - estiverem em mau estado de conservação, aspecto, cor ou odor repugnante;
+ III - apresentarem-se mofados ou bolorentos, exceto nos produtos em que a presença de mofos seja uma consequência natural de seu processamento tecnológico;
+ IV - apresentarem-se infestados por parasitas ou com indícios de ação por insetos ou roedores.
+ Parágrafo único. São ainda considerados impróprios para consumo humano a carne ou os produtos cárneos obtidos de animais ou matérias-primas animais não submetidos à inspeção sanitária oficial.
+ Seção V - Dos Pescados
+ Art. 125. Entende-se por pescado os peixes, os crustáceos, os moluscos, os anfíbios, os répteis, os equinodermos e outros animais aquáticos usados na alimentação humana.
+ Art. 126. É obrigatória a lavagem prévia do pescado utilizado como matéria-prima para consumo humano direto ou para a industrialização de forma a promover a limpeza, a remoção de sujidades e microbiota superficial.
+ Art. 127. Na avaliação dos atributos de peixes, devem ser verificadas as seguintes características sensoriais:
+ I - superfície do corpo limpa, com relativo brilho metálico e reflexos multicores próprios da espécie, sem qualquer pigmentação estranha;
+ II - olhos claros, vivos, brilhantes, luzentes, convexos, transparentes, ocupando toda a cavidade orbitária;
+ III - brânquias ou guelras róseas ou vermelhas, úmidas e brilhantes com odor natural, próprio e suave;
+ IV - abdômen com forma normal, firme, não deixando impressão duradoura à pressão dos dedos;
+ V - escamas brilhantes, bem aderentes à pele, e nadadeiras apresentando certa resistência aos movimentos provocados;
+ VI - carne firme, consistência elástica, da cor própria da espécie;
+ VII - vísceras íntegras, perfeitamente diferenciadas, peritônio aderente à parede da cavidade celomática;
+VIII ânus fechado;
+ IX - odor próprio, característico da espécie.
+ Art. 128. Além de considerar-se impróprio para o consumo o pescado que não preencher os requisitos estabelecidos no art. 118, será condenado o pescado:
+ I - de aspecto repugnante, mutilado, traumatizado ou deformado;
+ II - portador de lesões ou doenças microbianas, ou substâncias que possam prejudicar a saúde do consumidor;
+ III - com infestação muscular por parasitas, ainda que não prejudiquem a saúde do consumidor;
+ IV - apresentem sinais de deterioração;
+ V - tratado com anti-sépticos ou conservadores não aprovados pelo SIM-NH;
+ VI - proveniente de águas contaminadas ou poluídas;
+ VII - procedente de pesca realizada em desacordo com a legislação vigente, ou recolhido quando já morto;
+ VIII - em mau estado de conservação.
+ Art. 129. O estabelecimento é responsável por garantir a identidade, a qualidade e a rastreabilidade do pescado, desde sua obtenção na produção primária até a recepção no estabelecimento, incluído o transporte.
+ § 1º O estabelecimento que recebe pescado oriundo da produção primária deve possuir cadastro atualizado de fornecedores, contemplando os produtores.
+ § 2º O estabelecimento que recebe pescado da produção primária é responsável pela implementação de programas.
+ Art. 130. A inspeção industrial e sanitária dos pescados será realizada preconizando o disposto na legislação municipal vigente e o Decreto Federal nº 9.013 de 29 de março de 2017 ou o que vier a substituí-lo e/ou alterá-lo.
+ Seção VI - Dos Ovos e Derivados
+ Art. 131. Para os fins do disposto neste Decreto, entende-se por ovos, sem outra especificação, os ovos de galinha em casca.
+ Art. 132. Os ovos recebidos pelas unidades de beneficiamento de ovos e seus derivados devem ser provenientes de estabelecimentos avícolas registrados junto ao Serviço Oficial de Saúde Animal.
+ Parágrafo único. As granjas avícolas também devem ser registradas junto ao serviço oficial de saúde animal.
+ Art. 133. O estabelecimento é responsável por garantir a identidade, a qualidade e a rastreabilidade dos ovos, desde sua obtenção na produção primária até a recepção no estabelecimento, incluído o transporte.
+ Art. 134. Somente podem ser disponibilizados ao consumo público, quando previamente submetidos à inspeção e classificação prevista na legislação vigente e que se adequem ao Regulamento Técnico de Identidade e Qualidade.
+ Art. 135. Entende-se por ovos frescos os que não forem conservados por qualquer processo e se enquadrem na classificação estabelecida neste Decreto e em normas complementares.
+ Art. 136. Ovos conservados, os que se enquadrem no padrão de classificação estabelecido na legislação vigente aplicável e sofreram algum processo de conservação, inclusive refrigeração.
+ Art. 137. Os estabelecimentos de ovos e derivados devem executar os seguintes procedimentos, além dos outros descritos neste Decreto, que serão verificados pelo SIM-NH:
+ I - apreciação geral do estado de limpeza e integridade da casca;
+ II - exame pela ovoscopia;
+ III - classificação dos ovos;
+ IV - verificação das condições de higiene e integridade da embalagem;
+ V - a classificação dos ovos deve atender a legislação vigente, especialmente, ao Regulamento Técnico de Identidade e Qualidade;
+ VI - ser devidamente registrada, contemplando dados de quantidade por categoria e peso, dados que permitam rastreabilidade de origem, e demais exigíveis do SIM, tendo em vista as peculiaridades de cada caso;
+ VII - para a produção de ovos coloniais, caipira, ou capoeira, a agroindústria deve obedecer ao disposto na norma ABNT NBR 16437.
+ Art. 138. Além dos casos previstos no art. 118, os ovos e derivados devem ser considerados impróprios para consumo humano, na forma como se encontram, quando apresentem:
+ I - alterações da gema e/ou da clara, com, exemplificativamente, gema aderente à casca, gema arrebentada com manchas escuras, presença de sangue alcançando também a clara, presença de embrião com mancha orbitária ou em adiantado estado de desenvolvimento;
+ II - mumificação (ovo seco);
+ III - podridão vermelha, negra ou branca;
+ IV - presença de fungos, externa ou internamente;
+ V - cor, odor e/ou sabor anormais;
+ VI - sujeira externa, decorrente de materiais estercorais, ou substâncias de qualquer outra natureza capazes de transmitir odores ou sabores estranhos;
+ VII - rompimento da casca e/ou da membrana testácea, desde que o respectivo conteúdo tenha entrado em contato com material de embalagem;
+ VIII - substâncias tóxicas;
+ IX - ovos que foram submetidos ao processo de incubação;
+ X - outros problemas apurados pelo SIM-NH, devidamente detalhados.
+ Art. 139. Os ovos limpos, trincados ou quebrados, e que apresentem a membrana testácea intacta podem ser destinados para a industrialização, tão rapidamente quanto possível.
+ Seção VII - Do Leite e Derivados
+ Art. 140. A inspeção de leite e derivados a que se refere esta Seção é aplicável ao leite de vaca e, no que couber, às demais espécies produtoras de leite, respeitadas suas particularidades.
+ Parágrafo único. A inspeção de leite e derivados, além do disposto neste Decreto e em normas complementares, será realizada preconizando o disposto na legislação municipal vigente e o Decreto Federal nº 9.013 de 29 de março de 2017 e nas Instruções Normativas nº 76/2018 e nº 77/2018 do Ministério da Agricultura Pecuária e Abastecimento (MAPA), ou normas que vierem a substituí-las e/ou alterá-las.
+ Art. 141. Para os fins deste Decreto, entende-se por leite, sem outra especificação, o produto oriundo da ordenha completa, ininterrupta, em condições de higiene, de vacas sadias, bem alimentadas e descansadas.
+ § 1º O leite de outros animais deve denominar-se segundo a espécie de que proceda.
+ § 2º É permitida a mistura de leite de espécies animais diferentes, desde que conste na denominação de venda do produto e seja informada na rotulagem a porcentagem do leite de cada espécie.
+ Art. 142. A inspeção de leite e derivados, além das exigências previstas neste Decreto e nas Instruções Normativas nº 76/2018 e nº 77/2018 do MAPA, abrange a verificação:
+ I - do estado sanitário do rebanho, do processo de ordenha, do acondicionamento, da conservação e do transporte do leite;
+ II - das matérias-primas, do processamento, do produto, da estocagem e da expedição;
+ III - das instalações laboratoriais, dos equipamentos, dos controles e das análises laboratoriais.
+ Art. 143. O leite deve ser produzido em condições higiênicas, abrangendo o manejo do gado leiteiro e os procedimentos de ordenha, conservação e transporte.
+ § 1º Logo após a ordenha, manual ou mecânica, o leite deve ser filtrado por meio de utensílios específicos previamente higienizados.
+ § 2º O vasilhame ou o equipamento para conservação do leite na propriedade rural até a sua captação deve permanecer em local próprio e específico e deve ser mantido em condições de higiene.
+ Art. 144. É proibido o envio a qualquer estabelecimento industrial do leite de fêmeas que, independentemente da espécie:
+ I - pertençam à propriedade que esteja sob interdição;
+ II - pertençam à propriedade que esteja sob interdição determinada por órgão de saúde animal competente;
+ III - não se apresentem clinicamente saudáveis e em bom estado de nutrição;
+ IV - com escore corporal mínimo de 2,5 baseada no sistema de índice de condição corporal;
+ V - estejam no último mês de gestação ou na fase colostral;
+ VI - apresentem diagnóstico clínico ou resultado de provas diagnósticas que indiquem a presença de doenças infecto contagiosas que possam ser transmitidas ao ser humano pelo leite;
+ VII - estejam sendo submetidas a tratamento com produtos de uso veterinário durante o período de carência recomendado pelo fabricante;
+ VIII - estejam sendo submetidas a tratamento com produtos de uso veterinário durante o período de carência recomendado pelo fabricante;
+ IX - recebam alimentos ou produtos de uso veterinário que possam prejudicar a qualidade do leite;
+ X - recebam alimentos ou produtos de uso veterinário que possam prejudicar a qualidade do leite;
+ XI - estejam em propriedade que não atende às exigências do órgão de saúde animal competente.
+ Art. 145. O estabelecimento é responsável por garantir a identidade, a qualidade e a rastreabilidade do leite cru, desde a sua captação na propriedade rural até a recepção no estabelecimento, incluído o seu transporte, respeitando o disposto na Instrução Normativa nº 77/2018 do MAPA.
+ Art. 146. Considera-se leite o produto que atenda às seguintes especificações previstas na Instrução normativa nº 76, de 26 de novembro de 2018 do MAPA ou outra que vier a substituí-la:
+ I - características físico-químicas normais;
+ II - teor mínimo de gordura de 3,0g/100g (três gramas por cem gramas);
+ III - teor mínimo de proteína de 2,9g/100g (dois inteiros e nove décimos de gramas por cem gramas);
+ IV - teor mínimo de lactose de 4,3g/100g (quatro inteiros e três décimos de gramas por cem gramas);
+ V - teor mínimo de sólidos não gordurosos de 8,4g/100g (oito inteiros e quatro décimos de gramas por cem gramas);
+ VI - teor mínimo de sólidos totais de 11,4g/100g (onze inteiros e quatro décimos de gramas por cem gramas);
+ VII - acidez titulável entre 0,14 (quatorze centésimos) e 0,18 (dezoito centésimos) expressa em gramas de ácido lático/100 mL;
+ VIII - densidade relativa a 15ºC (quinze graus Celsius) entre 1,028 (um inteiro e vinte e oito milésimos) e 1,034 (um inteiro e trinta e quatro milésimos) expressa em g/mL; e IX índice crioscópico entre -0,530ºH (quinhentos e trinta milésimos de grau Hortvet negativos) e -0,555ºH (quinhentos e cinquenta e cinco milésimos de grau Hortvet negativos).
+ Art. 147. O leite não pode apresentar substâncias estranhas à sua composição, tais como agentes inibidores do crescimento microbiano, neutralizantes da acidez, reconstituintes da densidade ou do índice crioscópico; bem como não deve apresentar resíduos de produtos de uso veterinário e contaminantes acima dos limites máximos previstos na legislação vigente.
+ Art. 148. O estabelecimento deve realizar o controle diário do leite cru refrigerado de cada compartimento do tanque do veículo transportador, contemplando as seguintes análises:
+ I - temperatura;
+ II - teste do Álcool/Alizarol na concentração mínima de 72% v/v (setenta e dois por cento volume/volume);
+ III - acidez titulável;
+ IV - índice crioscópico;
+ V - densidade relativa a 15/15ºC (quinze/quinze graus Celsius);
+ VI - teor de gordura;
+ VII - teor de sólidos totais e teor de sólidos não gordurosos;
+ VIII - pesquisas de neutralizantes de acidez;
+ IX - pesquisas de reconstituintes de densidade ou do índice crioscópico; x pesquisas de substâncias conservadoras.
+ § 1º O leite cru recebido em latões deve atender aos mesmos critérios estabelecidos para o leite cru refrigerado.
+ § 2º Quando tratar-se de Granjas Leiteiras devem realizar as seguintes análises do leite antes de cada beneficiamento:
+ I - temperatura;
+ II - acidez titulável;
+ III - índice crioscópico;
+ IV - densidade relativa a 15/15ºC (quinze/quinze graus Celsius);
+ V - teor de gordura;
+ VI - teor de sólidos totais e teor de sólidos não gordurosos.
+ Art. 149. A coleta, o acondicionamento e o envio para análises de amostras de leite mensais, provenientes das propriedades rurais para atendimento ao programa nacional de melhoria da qualidade do leite, são de responsabilidade do estabelecimento, e abrange, conforme a Instrução Normativa 76, de 26 de novembro de 2018 do MAPA, ou outra que vier a substituí-la os seguintes parâmetros:
+ I - contagem de células somáticas CCS;
+ II - contagem bacteriana total CBT;
+ III - contagem padrão em placas CPP;
+ IV - composição centesimal;
+ V - detecção de resíduos de produtos de uso veterinário; e
+ VI - outras que venham a ser determinadas em norma complementar.
+ Parágrafo único. Devem ser observados os procedimentos de coleta, acondicionamento e envio de amostras estabelecidos pelo Ministério da Agricultura, Pecuária e Abastecimento.
+ Art. 150. O estabelecimento industrial é responsável pelo controle das condições de recepção e seleção do leite destinado ao beneficiamento ou à industrialização, conforme especificações definidas neste Decreto e em normas complementares.
+ § 1º Só pode ser beneficiado o leite que atenda às especificações previstas no art. 146.
+ § 2º Quando detectada qualquer não conformidade nos resultados de análises de seleção do leite, o estabelecimento receptor será responsável pela destinação adequada do leite, de acordo com a legislação vigente.
+ § 3º A destinação do leite que não atenda às especificações previstas no art. 146 e seja proveniente de estabelecimentos industriais, desde que ainda não tenha sido internalizado, é de responsabilidade do estabelecimento fornecedor, facultada a destinação do produto no estabelecimento receptor.
+ § 4º Na hipótese de que trata o § 3º, o estabelecimento receptor fica obrigado a comunicar ao SIM a ocorrência, devendo manter registros auditáveis das análises realizadas e dos controles de rastreabilidade e destinação, quando esta ocorrer em suas instalações." (NR)
+ Art. 151. O processamento do leite após a seleção e a recepção em qualquer estabelecimento compreende, entre outros processos:
+ I - pré-beneficiamento do leite, compreendidas no mínimo, as etapas de filtração, clarificação, microfiltração, padronização do teor de gordura, termização (pré-aquecimento), homogeneização e refrigeração;
+ II - beneficiamento do leite: além do disposto no inciso I, inclui os tratamentos térmicos de pasteurização ou ultra-alta temperatura UAT ou UHT ou esterilização e etapa de envase.
+ § 1º É permitido o congelamento do leite para aquelas espécies em que o procedimento seja tecnologicamente justificado, desde que estabelecido em regulamento técnico específico.
+ § 2º É proibido o emprego de substâncias químicas na conservação do leite.
+ § 3º Todo leite destinado ao processamento industrial deve ser submetido à filtração antes de qualquer operação de pré-beneficiamento ou beneficiamento.
+ Art. 152. Para os fins deste Decreto, entende-se por filtração a retirada das impurezas do leite por processo mecânico, mediante passagem sob pressão por material filtrante apropriado.
+ Art. 153. Para os fins deste Decreto, entende-se por clarificação a retirada das impurezas do leite por processo mecânico, mediante centrifugação ou outro processo tecnológico equivalente, aprovado pelo SIM-NH.
+ Parágrafo único. Todo leite destinado ao consumo humano direto deve ser submetido à clarificação.
+ Art. 154. Para os fins deste Decreto, entende-se por termização ou pré-aquecimento a aplicação de calor ao leite em aparelhagem própria com a finalidade de reduzir sua carga microbiana, sem alteração das características do leite cru.
+ Parágrafo único. O leite termizado deve ser refrigerado imediatamente após o aquecimento e deve manter o perfil enzimático do leite cru.
+ Art. 155. Para os fins deste Decreto, entende-se por pasteurização o tratamento térmico aplicado ao leite com objetivo de evitar perigos à saúde pública decorrentes de microrganismos patogênicos eventualmente presentes, e que promovam mínimas modificações químicas, físicas, sensoriais e nutricionais.
+ § 1º Permitem-se os seguintes processos de pasteurização do leite:
+ I - pasteurização lenta, que consiste no aquecimento indireto do leite entre 63ºC (sessenta e três graus Celsius) e 65ºC (sessenta e cinco graus Celsius) pelo período de trinta minutos, mantendo-se o leite sob agitação mecânica, lenta, em aparelhagem própria;
+ II - pasteurização rápida, que consiste no aquecimento do leite em camada laminar entre
+72ºC (setenta e dois graus Celsius) e 75ºC (setenta e cinco graus Celsius) pelo período de quinze a vinte segundos, em aparelhagem própria.
+ § 2º Podem ser aceitos pelo SIM-NH outros binômios de tempo e temperatura, desde que comprovada a equivalência aos processos estabelecidos na pasteurização lenta e pasteurização rápida.
+ § 3º É obrigatória a utilização de aparelhagem convenientemente instalada e em perfeito funcionamento, provida de dispositivos de controle automático de temperatura, registradores de temperatura, termômetros e outros que venham a ser considerados necessários para o controle técnico e sanitário da operação.
+ § 4º O leite pasteurizado deve apresentar provas de fosfatase alcalina negativa e de peroxidase positiva.
+ § 5º É proibida a repasteurização do leite para consumo humano direto.
+ Art. 156. O leite pasteurizado destinado ao consumo humano direto deve ser:
+ I - refrigerado imediatamente após a pasteurização;
+ II - envasado em sistema semi automático ou automático, preferencialmente em circuito fechado, no menor prazo possível;
+ III - acondicionado em embalagem inviolável e específica para as condições previstas de armazenamento;
+ IV - expedido ao consumo ou armazenado em câmara frigorífica em temperatura não superior a 5ºC (cinco graus Celsius).
+ Parágrafo único. Os equipamentos de envase devem possuir dispositivos que garantam a manutenção das condições assépticas das embalagens de acordo com as especificidades do processo.
+ Art. 157. É permitido o armazenamento frigorífico do leite pasteurizado em tanques isotérmicos providos de termômetros e agitadores automáticos à temperatura entre 2ºC (dois graus Celsius) e 5ºC (cinco graus Celsius).
+ Art. 158. Na conservação do leite devem ser atendidos os seguintes limites máximos de temperatura do produto:
+ I - conservação e expedição no posto de refrigeração: 5ºC (cinco graus Celsius);
+ II - conservação na unidade de beneficiamento de leite e derivados antes da pasteurização: 5ºC (cinco graus Celsius);
+ III - estocagem em câmara frigorífica do leite pasteurizado: 5ºC (cinco graus Celsius);
+ IV - entrega ao consumo do leite pasteurizado: 7ºC (sete graus Celsius).
+ Parágrafo único. A temperatura de conservação do leite cru refrigerado na unidade de beneficiamento de leite e derivados pode ser de até 7ºC (sete graus Celsius), quando o leite estocado apresentar contagem microbiológica máxima de 300.000 UFC/mL (trezentas mil unidades formadoras de colônia por mililitro) anteriormente ao beneficiamento.
+ Art. 159. Os padrões físico químicos e microbiológicos do leite beneficiado, bem como seus derivados devem atender aos Regulamentos Técnicos de Identidade e Qualidade (RTIQ) específicos e ao disposto na legislação vigente.
+ Art. 160. Para os fins deste Decreto, além dos casos previstos no art. 118, considera-se impróprio para qualquer tipo de aproveitamento, o leite cru, quando:
+ I - provenha de propriedade interditada pela autoridade de saúde animal competente;
+ II - na seleção da matéria-prima, apresente resíduos de produtos inibidores, de neutralizantes de acidez, de reconstituintes de densidade ou do índice crioscópico, de conservadores, de agentes inibidores do crescimento microbiano ou de outras substâncias estranhas à sua composição;
+ III - apresente corpos estranhos ou impurezas que causem repugnância;
+ IV - revele presença de colostro;
+ V - não seja aprovado nos testes de estabilidade térmica estabelecidos em normas complementares.
+ Parágrafo único. O leite considerado impróprio para qualquer tipo de aproveitamento e qualquer produto que tenha sido preparado com ele ou que a ele tenha sido misturado devem ser descartados e inutilizados pelo estabelecimento.
+ Seção VIII - Dos Produtos de Abelha
+ Art. 161. Entende-se por mel o produto alimentício produzido pelas abelhas melíferas, a partir do néctar das flores ou das secreções procedentes de partes vivas das plantas ou de excreções de insetos sugadores de plantas que ficam sobre partes vivas de plantas, que as abelhas recolhem, transformam, combinam com substâncias específicas próprias, armazenam e deixam madurar nos favos da colmeia.
+ Parágrafo único. Quanto a produção do mel e subprodutos, além da legislação federal, estadual e municipal aplicável, deverá ser atendido pelo estabelecimento produtor, o disposto no (RTIQ).
+ Art. 162. Considera-se produtos de abelha aqueles elaborados pelas abelhas, delas extraídos ou extraídos das colmeias, sem qualquer estímulo de alimentação artificial capaz de alterar sua composição original, classificando-se em:
+ I - produtos de abelhas do gênero Apis, que são o mel, o pólen apícola, a geleia real, a própolis, a cera de abelhas e a apitoxina;
+ II - produtos de abelhas sem ferrão ou nativas, que são o mel de abelhas sem ferrão, o pólen de abelhas sem ferrão e a própolis de abelhas sem ferrão.
+ Parágrafo único. Os produtos de abelhas podem ser submetidos a processos de liofilização, de desidratação, de maceração ou a outro processo tecnológico específico. As análises de produtos de abelhas, para sua recepção e seleção no estabelecimento processador, devem abranger as características sensoriais e as análises determinadas em normas complementares, além da pesquisa de indicadores de fraudes que se façam necessários.
+ Parágrafo único. Quando detectada qualquer não conformidade nos resultados das análises de seleção da matéria-prima, o estabelecimento receptor será responsável pela destinação adequada do produto, de acordo com o disposto neste Decreto e em normas complementares.
+ Art. 163. O mel e o mel de abelhas sem ferrão, quando submetidos ao processo de descristalização, pasteurização ou desumidificação, devem respeitar o binômio tempo e temperatura e o disposto em normas complementares.
+ Art. 164. Os estabelecimentos de produtos de abelhas são responsáveis por garantir a identidade, a qualidade e a rastreabilidade dos produtos, desde sua obtenção na produção primária até a recepção no estabelecimento, incluído o transporte.
+ § 1º Os estabelecimentos que recebem produtos oriundos da produção primária devem possuir cadastro atualizado de produtores.
+ § 2º Os estabelecimentos que recebem produtos da produção primária são responsáveis pela implementação de programas de melhoria da qualidade da matéria-prima e de educação continuada dos produtores.
+ Art. 165. Extração da matéria-prima por produtor rural deve ser realizada em local registrado em serviço de inspeção, inclusive unidades móveis.
+ Art. 166. Os produtos de abelhas sem ferrão devem ser procedentes de criadouros, na forma de meliponários, autorizados pelo órgão ambiental competente.
+ Art. 167. Para fins deste Decreto, além dos casos previstos no art. 118, são considerados impróprios para consumo humano, na forma como se apresentam, o mel e o mel de abelhas sem ferrão:
+ I - que evidenciem fermentação avançada;
+ II - com hidroximetilfurfural acima do estabelecido na legislação vigente.
+ Seção IX - Da Reinspeção Industrial
+ Art. 168. Os produtos de origem animal podem ser reinspecionados tantas vezes quantas necessárias, antes de serem expedidos para o consumo.
+ § 1º Na reinspeção da carne em natureza ou conservada pelo frio, deve ser condenada a que apresentar qualquer alteração que que cause aspecto repugnante faça suspeitar de qualquer alteração em suas características.
+ § 2º É proibido o retorno ao estabelecimento de origem dos produtos que, na reinspeção, sejam considerados impróprios ao consumo, devendo-se promover sua inutilização ou aproveitamento condicional, a juízo do SIM-NH.
+ Art. 169. Nas distribuidoras, armazéns ou casas comerciais, onde se encontrem depositados produtos de origem animal procedente de estabelecimentos sob Inspeção Municipal, Estadual ou Federal, a reinspeção será sempre em caráter complementar à fiscalização sanitária local realizada pela Vigilância Sanitária Municipal.
+ Art. 170. Na hipótese de constatação de perda das características originais de conservação, é proibida a recuperação de frio dos produtos e das matérias-primas que permaneceram em condições inadequadas de temperatura.
+ § 1º Os produtos e as matérias-primas que apresentarem sinais de perda de suas características originais de conservação devem ser armazenados em condições adequadas até sua inutilização devendo a mesma ser comprovada através de documentação entregue ao SIM-NH.
+ § 2º Cabe ao infrator arcar com os eventuais custos de remoção, de transporte e de destruição dos produtos condenados.
+ Art. 171. A reinspeção dos produtos deve ser realizada em local ou em instalação que preserve as condições sanitárias dos produtos.
+ Parágrafo único. A reinspeção de que trata o caput abrange:
+ I - a verificação das condições de integridade das embalagens, dos envoltórios e dos recipientes;
+ II - a rotulagem, as marcas oficiais de inspeção e as datas de fabricação e de validade;
+ III - a avaliação das características sensoriais, quando couber;
+ IV - a coleta de amostras para análises físicas, microbiológicas, físico-químicas, de biologia molecular e histológicas, quando c couber;
+ V - a documentação fiscal e sanitária de respaldo ao trânsito e à comercialização, quando couber;
+ VI - as condições de manutenção e de higiene do veículo transportador e o funcionamento do equipamento de geração de frio, quando couber;
+ VII - a presença de produtos de origem animal sem registro no órgão de inspeção sanitária competente ou em desconformidade com o âmbito de comercialização da esfera de inspeção;
+ VIII - o número e a integridade do lacre do estabelecimento de origem ou do correspondente serviço oficial de controle do estabelecimento de procedência, no caso de produtos importados, quando couber.
+ Art. 172. Na reinspeção de matérias-primas ou de produtos que apresentem evidências de alterações ou de fraudes, devem ser aplicados os procedimentos previstos neste Decreto e em normas complementares.
+ Parágrafo único. Os produtos que, na reinspeção, forem julgados impróprios para o consumo humano devem ser reaproveitados para a fabricação de produtos não comestíveis ou inutilizados, vedada a sua destinação a outros estabelecimentos sem prévia autorização do SIM-NH.
+ CAPÍTULO VII - DO REGISTRO DE PRODUTOS, DA EMBALAGEM, DA ROTULAGEM E DOS CARIMBOS DE INSPEÇÃO
+ Art. 173. Todo produto de origem animal comestível produzido no município deve ser registrado no SIM-NH, exceto os que estiverem sob inspeção Estadual ou Federal.
+ Parágrafo único. O registro de produtos de origem animal será concedido mediante apresentação do Formulário de Registro de rótulo devidamente preenchido e assinado pelo responsável técnico e responsável legal pelo estabelecimento, a aprovação da formulação e do processo de fabricação do produto e o registro pelo SIM-NH do croqui do rótulo.
+ Art. 174. A matéria prima, os subprodutos, os derivados, e as carcaças originárias dos estabelecimentos inspecionados pelo SIM-NH deverão ser devidamente identificados, etiquetados, rotulados e carimbados, em conformidade ao estabelecido neste Decreto, e na legislação federal, estadual e municipal pertinente.
+ Seção I - Do Registro de Produto
+ Art. 175. No processo de solicitação de registro, deverá ser preenchido um Formulário de Registro de Rótulo cujo modelo é fornecido pelo SIM-NH, onde deverá constar, o seguinte:
+ I - Identificação do estabelecimento;
+ II - Natureza da solicitação: Registro de produto, alteração de composição, alteração do processo de fabricação, acréscimo de rótulo, alteração de rótulo, acréscimo de embalagem, cancelamento ou outro;
+ III - Denominação do produto/nome do produto ou denominação de venda do produto conforme RTIQ, se houver;
+ IV - Características, materiais e demais especificações do rótulo e embalagens;
+ V - Formas de apresentação;
+ VI - Validade e forma Conservação;
+ VII - Composição do produto com a formulação fechada indicando em ordem decrescente de quantidade a matéria-prima, os ingredientes, mixes e aditivos, quando houver; e a formulação aberta, com composição centesimal de cada ingrediente, e os respectivos percentuais;
+ VIII - descrição detalhada, ordenada, clara, abrangendo as etapas de obtenção e/ou recepção, processamento, fracionamento, incluindo tempo e temperatura, formas de acondicionamento, armazenamento, conservação e transporte do produto, e ainda as especificações que confiram características distintivas ao produto, sua identidade, qualidade e inocuidade;
+ IX - Assinatura do Termo de Responsabilidade.
+ X - reprodução fidedigna e legível do rótulo, em suas cores originais, com a indicação de suas dimensões e do tamanho dos caracteres, expresso em milímetro (mm), para todas as informações constantes do rótulo; o rótulo que apresentar variações em suas dimensões, cores e desenhos deverá ter todas suas versões encaminhadas para registro;
+ XI - demais documentos ou informações necessários para comprovar características ou atributos específicos do produto indicados na rotulagem.
+ XII - Deve ser anexado, quando aplicável:
+ a) Ficha técnica ou especificações técnicas de todos os ingredientes, mixes, aditivos e coadjuvantes de tecnologia, quando houver, dispondo de informação clara sobre sua composição e seus percentuais, informações sobre alérgenos e demais informações pertinentes.
+ b) Ficha técnica nutricional do produto assinada pelo responsável pelas informações.
+ Art. 176. Poderão ser registrados sob o mesmo número:
+ I - cortes de carne dos animais de abate, submetidos ao mesmo processo de fabricação;
+ II - peixe ou camarão, de diferentes espécies ou formas de apresentação, quando possuírem a mesma composição e forem submetidos ao mesmo processo de fabricação;
+ III - ovos de mesma classificação de peso, desde que descritos e apresentados os diversos tipos de embalagem, quantidades e cores dos ovos; e
+ IV - outras situações autorizadas pelo SIM-NH.
+ Parágrafo único. Caso um processo de registro de ovos contemple diferentes classificações de peso, cada variação deverá r receber um número distinto, podendo haver tipos de embalagem e cor diferenciados, que devem ser descritos no procedimento de registro.
+ Art. 177. As informações contidas no processo de registro do produto devem corresponder aos procedimentos realizados pelo estabelecimento.
+ Art. 178. Nenhuma modificação na formulação, no processo de fabricação ou no rótulo pode ser realizada sem prévia aprovação do registro no SIM-NH, sob pena de ter o registro do produto suspenso.
+ Parágrafo único. Os estabelecimentos devem manter seus registros atualizados, incluindo a documentação anexada, de acordo com as normas vigentes.
+ Art. 179. É permitida a fabricação de produtos de origem animal não previstos em normas complementares, desde que seu processo de fabricação e sua composição sejam aprovados pelo SIM-NH.
+ § 1º Nas solicitações de registro de produtos de que trata o caput, além dos requisitos o requerente deve apresentar ao SIM-NH:
+ I - proposta de denominação de venda do produto;
+ II - especificação dos parâmetros físico-químicos e microbiológicos do produto, seus requisitos de identidade e de qualidade e seus métodos de avaliação da conformidade, observadas as particularidades de cada produto;
+ III - informações acerca do histórico do produto, quando existentes;
+ IV - embasamento em legislação nacional ou internacional, quando existentes;
+ V - literatura técnico- científica relacionada à fabricação do produto, se existente.
+ § 2º O SIM-NH julgará a pertinência dos pedidos de registro, considerados:
+ I - a segurança e a inocuidade do produto;
+ II - os requisitos de identidade e de qualidade propostos, com vistas a preservar os interesses dos consumidores;
+ III - a existência de métodos validados de avaliação da conformidade do produto final.
+ § 3º Nos casos em que a tecnologia proposta ou o produto possua similaridade com processos produtivos ou produto já existente, será utilizado as mesmas análises físico químicas e microbiológicas do produto similar que possua RTIQ.
+ Seção II - Da Embalagem
+ Art. 180. Os produtos de origem animal devem ser acondicionados ou embalados em recipientes ou continentes que confiram a necessária proteção, atendidas as características específicas do produto e as condições de armazenamento e transporte, além de autorizado pelo órgão regulador da saúde.
+ Art. 181. Somente será permitida a reutilização de recipientes para o envase ou o acondicionamento de produtos e de matérias-primas utilizadas na alimentação humana quando, previamente autorizados o seu uso pelo SIM-NH, e estiverem íntegros, higienizados e que assegurem a inocuidade do produto.
+ Parágrafo único. É proibida a reutilização de recipientes que tenham sido empregados no acondicionamento de produtos ou de matérias-primas de uso não comestível, para o envase ou o acondicionamento de produtos comestíveis.
+ Seção III - Da Rotulagem
+ Art. 182. Os estabelecimentos só podem expedir ou comercializar matérias-primas e produtos de origem animal registrados pelo SIM- NH e identificados por meio de rótulos previamente dispostos em local visível, quando destinados diretamente ao consumo ou quando enviados a outros estabelecimentos que os processarão.
+ § 1º O rótulo deve ser resistente às condições de armazenamento e de transporte dos produtos e, quando em contato direto com o produto, o material utilizado em sua confecção deve ser previamente autorizado pelo órgão regulador da saúde.
+ § 2º As informações constantes nos rótulos devem ser visíveis, com caracteres legíveis, em cor contrastante com o fundo e indeléveis, conforme legislação específica.
+ Art. 183. O uso de ingredientes, de aditivos e de coadjuvantes de tecnologia em produtos de origem animal e a sua forma de indicação na rotulagem devem atender à legislação específica.
+ Art. 184. Os rótulos somente podem ser utilizados nos produtos registrados aos quais correspondam, devendo constar nestes a declaração do número de registro do produto no SIM-NH.
+ Art. 185. Além de outras exigências previstas neste Decreto, em normas complementares e em legislação específica, os rótulos devem conter, de forma clara e legível:
+ I - nome do produto conforme seu RTIQ, quando possuir;
+ II - nome da empresa ou do produtor e endereço do estabelecimento;
+ III - carimbo oficial do SIM-NH;
+ IV - CNPJ ou CPF, ou IE nos casos em que couber;
+ V - marca comercial do produto, quando houver;
+ VI - data de fabricação, prazo de validade e identificação do lote;
+ VII - lista de ingredientes e aditivos, em ordem decrescente;
+ VIII - indicação do número de registro do produto no SIM-NH;
+ IX - instruções sobre a conservação do produto;
+ X - Indicação de peso ou volume;
+ XI - instruções sobre o preparo e o uso do produto, quando necessário;
+ XII - no caso de conter glúten, lactose ou alérgenos em sua composição, deve constar abaixo dos ingredientes, conforme a legislação vigente;
+ XIII - no caso de conter saborizantes e/ou aromatizantes artificiais deve ser descrito no rótulo, conforme legislação vigentes;
+ XIV - tabela nutricional, se a legislação do produto assim exigir;
+ XV - a inscrição Indústria Brasileira.
+ § 1º A data de fabricação e o prazo de validade, expressos em dia, mês e ano, e a identificação do lote, devem ser impressos, gravados ou declarados por meio de carimbo, conforme a natureza do continente ou do envoltório, observadas a legislação vigente.
+ § 2º No caso de terceirização da produção, deve constar a expressão "Fabricado por", ou expressão equivalente, seguida da identificação do fabricante, e a expressão "Para", ou expressão equivalente, seguida da identificação do estabelecimento contratante.
+ § 3º Quando ocorrer apenas o processo de fracionamento ou de embalagem de produto, deve constar a expressão "Fracionado por" ou "Embalado por", respectivamente, em substituição à expressão "fabricado por".
+ § 4º Nos casos de que trata o § 3º, deve constar a data de validade, com prazo menor ou igual ao estabelecido pelo fabricante do produto.
+ Art. 186. Nos rótulos, podem constar referências a prêmios ou a menções honrosas, certificados, selos, desde que devidamente comprovadas as suas concessões e vigência.
+ Art. 187. Na composição de marcas, é permitido o emprego de desenhos alusivos a elas.
+ Art. 188. Nos rótulos dos produtos de origem animal é vedada a presença de expressões, marcas, vocábulos, sinais, denominações, símbolos, emblemas, ilustrações ou outras representações gráficas que possam transmitir informações falsas, incorretas, insuficientes ou que possam, direta ou indiretamente, induzir o consumidor a equívoco, erro, confusão ou engano em relação à verdadeira natureza, composição, rendimento, procedência, tipo, qualidade, quantidade, validade, características nutritivas ou forma de uso do produto.
+ § 1º Os rótulos dos produtos de origem animal não podem destacar a presença ou ausência de componentes que sejam intrínsecos ou próprios de produtos de igual natureza, exceto nos casos previstos em legislação específica.
+ § 2º Os rótulos dos produtos de origem animal não podem indicar propriedades medicinais ou terapêuticas.
+ CAPÍTULO VIII - DOS CARIMBOS DE INSPEÇÃO
+ Art. 189. O carimbo da Inspeção Municipal, ilustrado no ANEXO XI, representa a marca oficial usada unicamente em estabelecimentos sujeitos à fiscalização do SIM-NH e constitui o sinal de garantia de que o produto foi inspecionado pela autoridade competente.
+ Art. 190. Os diferentes modelos de carimbo de Inspeção Municipal, a serem usados nos estabelecimentos de fiscalização do SIM-NH, obedecerão às seguintes especificações, conforme abaixo especificado:
+ I - o carimbo MODELO 1 será utilizado em carcaça ou quartos de bovino em condições de consumo em natureza, aplicado externamente sobre as massas musculares de cada quarto:
+ a) dimensões: 7 cm X 5 cm (sete por cinco centímetros);
+ b) forma: elíptica no sentido horizontal, 2 cm;
+ c) dizeres: a palavra "INSPECIONADO", colocada horizontalmente e centralizada, e logo abaixo o número de registro do estabelecimento, isolado. A palavra "NOVO HAMBURGO-RS" deve acompanhar a curva superior da elipse e acompanhando a curva inferior da elipse iniciais "SIM." A espessura da letra da palavra INSPECIONADO e do número de registro deverá ser de no mínimo 1mm com espaçamento de 1,5 mm entre as letras.
+ II - o carimbo MODELO 2 será utilizado em carcaças de suínos, ovinos e caprinos em condições de consumo em natureza, aplicado externamente em cada quarto; sobre cortes de carnes frescas ou frigorificadas de qualquer espécie de açougue:
+ a) dimensões: 5 cm X 3 cm (cinco por três centímetros) para suínos, ovinos, caprinos;
+ III - o carimbo MODELO 3 será utilizado em todos os rótulos de produtos de origem animal registrados no SIM-NH:
+ a) dimensões: 3 cm X 1,5 cm (três por um e meio centímetros) de diâmetro quando aplicado em recipiente superior ou igual a um quilograma ou litro; 2 cm X 1 cm (dois por um cm), nos recipientes de até um quilograma ou litro, em geral, nos rótulos impressos em papel, plástico ou outro tipo aceito pelo SIM-NH;
+ b) forma: elíptica no sentido horizontal;
+ c) dizeres: a palavra "INSPECIONADO", colocada horizontalmente e centralizada, e logo abaixo o número de registro do estabelecimento, isolado. A palavra "NOVO HAMBURGO-RS" deve acompanhar a curva superior da elipse e acompanhando a curva inferior da elipse iniciais "SIM".
+ CAPÍTULO IX - DAS RESPONSABILIDADES, DAS MEDIDAS CAUTELARES E DAS INFRAÇÕES
+ Art. 191. As infrações ao presente Regulamento e seus anexos, considerando o disposto pelo art. 8º da Lei nº 3.202, de 19 de agosto de 2019, serão punidas administrativamente, em conformidade com a Lei Federal nº 14.515, de 29 de dezembro de 2022, sem prejuízo de outras cabíveis por força da legislação estadual e/ou federal, cível ou criminal.
+ Art. 192. Os servidores do SIM-NH, quando em serviço de fiscalização ou de inspeção industrial e sanitária, têm livre entrada a qualquer dia e hora, em qualquer estabelecimento registrado no Serviço de Inspeção Municipal.
+ Art. 193. O Poder Executivo Municipal poderá solicitar o apoio técnico e operacional dos
+órgãos de fiscalização estadual e federal, exercer fiscalização conjunta com tais órgãos, reivindicar a participação de associações profissionais ligadas à matéria para opinar sobre determinado caso, e solicitar o auxílio policial, quando necessário para o desenvolvimento das suas funções.
+ Seção I - Dos Responsáveis pela Infração
+ Art. 194. Serão responsabilizadas pela infração às disposições deste Decreto, para efeito da aplicação das penalidades nele previstas, as pessoas físicas ou jurídicas, os proprietários, locatários ou arrendatários de estabelecimentos registrados no SIM-NH, onde forem recebidos, manipulados, beneficiados, processados, fracionados, industrializados, conservados, acondicionados, rotulados, armazenados, distribuídos ou expedidos matérias-primas ou produtos de origem animal, bem como os expedirem ou transportarem matérias-primas ou produtos de origem animal. 
+ Parágrafo único. A responsabilidade a que se refere o caput abrange as infrações cometidas por quaisquer empregados ou prepostos das pessoas físicas ou jurídicas que exerçam atividades industriais e comerciais de produtos de origem animal ou de matérias-primas.
+ Seção II - Das Medidas
+ Art. 195. Quando houver evidência ou suspeita de que um produto de origem animal represente risco à saúde pública ou tenha sido adulterado, ou que o estabelecimento apresente graves problemas produtivos ou higiênico sanitários, o SIM-NH adotará, isolada ou cumulativamente, as seguintes medidas cautelares:
+ I - apreensão e ou condenação das matérias-primas, produtos, subprodutos, e derivados quando não apresentarem condições higiênico-sanitárias adequadas ao fim a que se destinam, ou forem adulteradas ou alteradas;
+ II - suspensão temporária de atividade, de etapa ou de processo de fabricação de produto;
+ § 1º Não será aplicada medida cautelar quando a não conformidade puder ser sanada durante a ação de fiscalização.
+ § 2º As medidas cautelares adotadas devem ser proporcionais e tecnicamente relacionadas aos fatos que as motivaram.
+ § 3º As medidas cautelares adotadas cujas suspeitas que levaram à sua aplicação não forem confirmadas serão levantadas.
+ § 4º Após a identificação da causa da irregularidade e a adoção das medidas corretivas cabíveis, a retomada do processo de fabricação será autorizada.
+ § 5º O disposto no caput não afasta as competências de outros órgãos fiscalizadores, na forma da legislação.
+ Art. 196. A apreensão cautelar será objeto de Auto de Apreensão, nos mesmos moldes estabelecidos para o Auto de Infração no que refere a conteúdo, cópia ao Autuado e respectiva ciência, que deverá especificar a natureza, quantidade, nome e/ou marca, tipo e procedência do que for apreendido, local do respectivo depósito e responsável pela sua guarda.
+ § 1º Quando for tecnicamente pertinente, a liberação de produtos apreendidos poderá ser condicionada à apresentação de laudos laboratoriais que evidenciem a inexistência da irregularidade.
+ § 2º Quando a apreensão cautelar de produtos for motivada por deficiências de controle do processo de produção, as medidas cautelares poderão ser estendidas a outros lotes de produtos fabricados sob as mesmas condições.
+ § 3º A aplicação da medida cautelar de apreensão das matérias primas e dos produtos de origem animal será aplicada quando não apresentarem condições higiênico-sanitárias adequadas ao fim a que se destinam ou que se encontrem alterados ou adulterados, sem prejuízo de outras previsões deste Decreto, nos casos definidos nos arts. 118, 124, 128, 138, 160 e 167.
+ § 4º O infrator arcará com os eventuais custos de remoção, de transporte e de destruição dos produtos condenados.
+ Art. 197. A medida cautelar de Suspensão de Atividades, de que trata o inciso II art. 195, será aplicada nos seguintes casos, sem prejuízo a outras previsões deste Decreto, quando caracterizado risco ou ameaça de natureza higiênico-sanitária:
+ I - adulteração ou falsificação habitual do produto;
+ II - constatação de inexistência de condições higiênico-sanitárias adequadas.
+ III - desobediência ou inobservância às exigências sanitárias relativas ao funcionamento e à higiene das instalações, dos equipamentos, dos utensílios e dos trabalhos de manipulação e de preparo de matérias-primas e produtos;
+ IV - omissão de elementos informativos sobre a composição centesimal e tecnológica do processo de fabricação;
+ V - alteração de qualquer matéria-prima, ingrediente ou produto de origem animal;
+ VI - expedição de matérias-primas, ingredientes, produtos ou embalagens armazenados em condições inadequadas;
+ VII - recepção, utilização, transporte, armazenagem e/ou expedição de matéria-prima, ingrediente ou produto desprovido de comprovação de sua procedência;
+ VIII - simulação da legalidade de matérias-primas, ingredientes ou produtos de origem desconhecida;
+ IX - utilização de produtos com prazo de validade expirado em desacordo com os critérios estabelecidos neste Decreto ou em normas complementares ou apor aos produtos novos prazos depois de expirada a validade;
+ X - produção ou expedição de produtos que representem risco à saúde pública;
+ XI - utilização de matérias-primas e produtos condenados, não inspecionados ou sem procedência conhecida no preparo de produtos usados na alimentação humana;
+ XII - utilização de processo, substância, ingredientes ou aditivos que não atendam ao disposto na legislação específica;
+ XIII - utilização, substituição, subtração ou remoção, total ou parcial, de matéria-prima, produto, rótulo ou embalagem, apreendidos pelo SIM-NH e mantidos sob a guarda do estabelecimento;
+ XIV - prestação ou apresentação ao SIM-NH de informações incorretas ou inexatas referentes à quantidade, à qualidade e à procedência das matérias-primas, dos ingredientes e dos produtos;
+ XV - fraude de registros sujeitos à verificação pelo SIM-NH;
+ XVI - ultrapassagem da capacidade máxima de abate, de industrialização, de beneficiamento ou de armazenagem;
+ XVII - aquisição, manipulação, expedição ou distribuição de produtos de origem animal oriundos de estabelecimento não registrado no SIM-NH ou no órgão competente;
+ XVIII - não realização de recolhimento de produtos que possam incorrer em risco à saúde ou que tenham sido adulterados;
+ XIX - início de atividade sem atendimentos às exigências ou às pendências estabelecidas por ocasião da concessão do título de registro;
+ XX - recebimento, manipulação, beneficiamento, industrialização, fracionamento, conservação, armazenamento, acondicionamento, embalagem, rotulagem ou expedição de produtos de origem animal que não possuam registro no órgão de fiscalização competente;
+ XXI - descumprimento de determinações sanitárias de interdição total ou parcial de instalações ou equipamentos, de suspensão de atividades ou de outras impostas em decorrência de fiscalizações ou autuações, incluídas aquelas determinadas por medidas cautelares;
+ XXII - não realização de tratamentos de destinação industrial ou de aproveitamento condicional estabelecidos neste Decreto ou em normas complementares ou não destinação adequada a produtos condenados;
+ XXIII - descumprimento de apresentação de análises microbiológicas e/ou físico- químicas do produto pronto, matéria- prima ou água, quando determinado pelo SIM-NH;
+ XXIV - embaraço à ação de servidor do SIM-NH no exercício de suas funções, visando dificultar, retardar, impedir, restringir ou burlar os trabalhos de fiscalização;
+ XXV - desacato, intimidação, ameaça, agressão e/ou tentativa de suborno a servidor do SIM-NH;
+ XXVI - utilização, substituição, subtração ou remoção, total ou parcial, de matéria-prima, produto, rótulo e/ou embalagem apreendidos pelo SIM-NH e mantidos sob a guarda do estabelecimento;
+ XXVII - fraude documentos oficiais;
+ XXVIII - fraude de registros sujeitos à verificação pelo SIM-NH;
+ XXIX - descumprimento de determinações sanitárias de suspensão de atividades ou de outras impostas em decorrência de fiscalizações ou autuações, incluídas aquelas determinadas por medidas cautelares.
+ XXX - prestação ou apresentação ao SIM-NH de informações, declarações ou documentos falsos;
+ XXXI - descumprimento de determinações sanitárias de interdição total ou parcial de instalações ou equipamentos, de suspensão de atividades ou de outras impostas em decorrência de fiscalizações ou autuações, incluídas aquelas determinadas por medidas cautelares;
+ XXXII - prestação ou apresentação ao SIM-NH de informações, declarações ou documentos falsos;
+ XXIII - descumprimento dos prazos estabelecidos nos documentos expedidos ao SIM-NH, em atendimento a planos de ação, fiscalizações, autuações, intimações ou notificações de forma deliberada ou de forma recorrente;
+ XXIV - prestação ou apresentação de informações, declarações ou documentos falsos ou inexatos perante o órgão fiscalizador, referente à quantidade, à qualidade e à procedência das matérias-primas, dos ingredientes e dos produtos, ou sonegação de informação que, direta ou indiretamente, interesse ao SIM-NH e ao consumidor.
+ § 1º A medida cautelar de suspensão de que se trata o caput será levantada após o atendimento das exigências que as motivaram.
+ § 2º A Suspensão de que trata o caput será aplicada de forma parcial aos setores ou equipamentos que não apresentam condições higiênico-sanitárias adequadas de funcionamento, ou de forma total, caso as condições inadequadas se estendam a todo o estabelecimento ou quando a natureza do risco identificado não permita a delimitação do setor ou equipamento envolvidos.
+ § 3º A suspensão de atividades de que trata o caput abrange as atividades produtivas, permitida, quando aplicável, a conclusão do processo de fabricação de produtos de fabricação prolongada cuja produção tenha sido iniciada antes do início dos efeitos da sanção.
+ § 4º A suspensão de atividades oriundas de embaraço à ação fiscalizadora poderá ter seu prazo de aplicação reduzido para, no mínimo, três dias, em infrações classificadas como leves ou moderadas ou na preponderância de circunstâncias atenuantes, excetuados os casos de reincidência específica.
+ Art. 198. A Suspensão de Atividade quando o estabelecimento causar risco ou ameaça de natureza higiênico sanitária ou quando causar embaraço à ação fiscalizadora, durará o tempo necessário à realização de testes, provas, análises ou outras providências necessárias.
+ § 1º Na hipótese de Suspensão cautelar será lavrado Auto de Suspensão, nos mesmos moldes estabelecidos para o Auto de Infração no que refere a conteúdo, cópia ao Autuado e respectiva ciência.
+ § 2º Após início dos efeitos das sanções de que trata o caput, o prazo de aplicação será contado em dias corridos.
+ § 3º A Suspensão cautelar não isenta o infrator de outras penalidades previstas neste Decreto.
+ § 4º O interessado terá o prazo de doze meses para reivindicar o levantamento da suspensão, mediante prova do atendimento das exigências que, por não atendidas, a motivaram, sob pena de cancelamento do registro do estabelecimento e do alvará para o exercício da atividade.
+ Seção III - Das Infrações
+ Art. 199. Constituem infrações ao disposto neste Decreto, além de outras previstas:
+ I - Infrações Leves:
+ a) construir, ampliar, remodelar ou reformar instalações sem a prévia aprovação do projeto, dos estabelecimentos, ou sem prévia atualização da documentação, quando houver aumento de capacidade de produção ou alteração do fluxo de matérias-primas, dos produtos ou dos funcionários.
+ b) não realizar as transferências de responsabilidade ou deixar de notificar o comprador, ou locatário ou o arrendatário sobre esta exigência legal, por ocasião da venda, da locação ou do arrendamento;
+ c) a utilização de rótulos não registrados no SIM-NH;
+ d) ultrapassar a capacidade máxima de abate, de industrialização, de beneficiamento ou de armazenagem;
+ e) omitir elementos informativos sobre composição centesimal e tecnológica do processo de fabricação;
+ f) expedir matérias-primas, ingredientes, produtos ou embalagens em condições inadequadas de transporte;
+ g) deixar de fornecer os dados estatísticos de interesse do SIM-NH nos prazos regulamentares;
+ II - Infrações Moderadas:
+ a) o descumprimento dos prazos estabelecidos pelo SIM-NH para o atendimento do processo administrativo e/ou notificações, ofícios e demais documentos;
+ b) não cumprir os prazos previstos nos documentos expedidos em resposta ao SIM-NH relativos a planos de ação, e demais correções solicitadas durante as fiscalizações;
+ c) não realizar os tratamentos de destinação industrial ou de aproveitamento condicional estabelecidos neste Decreto ou em normas complementares ou não dar a destinação adequada aos produtos condenados;
+ d) a desobediência e/ou inobservância aos preceitos higiênico-sanitários, e/ou tecnológicos relativos ao funcionamento e higiene de equipamentos e dependências do estabelecimento, bem como dos trabalhos de manipulação e preparo de matérias-primas e produtos;
+ e) o recebimento, a utilização, o transporte, a armazenagem, a expedição e/ou comercialização de matérias-primas, ingredientes, produtos ou embalagens, desprovidos de comprovação de procedência ou adulterados;
+ f) a utilização de equipamento, processo, substância, ingrediente, matéria prima e/ou aditivo em desacordo com a legislação específica;
+ g) elaborar produtos que não atendem ao disposto na legislação específica ou em desacordo com os processos de fabricação, de formulação e de composição registrados pelo SIM-NH;
+ h) prestar ou apresentar informações incorretas ou inexatas referentes à quantidade, à qualidade e à procedência das matérias-primas, dos ingredientes e dos produtos ao SIM-NH;
+ i) expedir produtos sem rótulos ou produtos que não tenham sido registrados e aprovados pelo SIM-NH;
+ j) a prestação ou apresentação de informações, dados estatísticos, declarações e/ou documentos falsos ou inexatos, ou a sonegação de informações ao SIM-NH.
+ III - Infrações Graves:
+ a) a adulteração ou falsificação de documento oficial e/ou de registro sujeito à verificação pelo SIM-NH;
+ b) ceder ou utilizar de forma irregular lacres, carimbos oficiais, rótulos e embalagens;
+ c) a aquisição de matéria-prima ingrediente ou produto de origem animal adulterados;
+ d) simular ou falsificar a legalidade de matérias-primas, de ingredientes ou de produtos de origem desconhecida;
+ e) iniciar atividade sem atender exigências ou pendências estabelecidas por ocasião da concessão do título de registro;
+ f) elaborar produtos em desconformidade dos processos de fabricação, de formulação e de composição registrados e aprovados no SIM-NH;
+ g) sonegar informação que, direta ou indiretamente, interesse ao Departamento de Inspeção de Produtos de Origem Animal;
+ h) fraudar registros sujeitos à verificação pelo SIM-NH;
+ i) a desobediência e/ou inobservância aos preceitos de bem-estar animal dispostos em normas complementares referentes aos produtos de origem animal;
+ j) fabricar, expedir ou distribuir produtos de origem animal com rotulagem falsificada;
+ k) a utilização de produtos ou matéria prima com prazo de validade vencido e/ou a colocação de novas e mais recentes datas de validade ou fabricação nos produtos vencidos;
+ l) adulterar matéria-prima, ingrediente ou produto de origem animal.
+ IV - Infrações Gravíssimas:
+ a) os atos que procurem embaraçar, dificultar, retardar, impedir, restringir ou burlar a ação dos servidores atuantes no SIM-NH, no exercício das respectivas funções;
+ b) o desacato, a intimidação, a ameaça, a agressão física e/ou verbal, e/ou a tentativa de suborno dos servidores atuantes no SIM-NH, no exercício das respectivas funções;
+ c) a produção e/ou expedição e/ou comercialização de produtos que por qualquer forma representem risco à saúde pública, e/ou sejam impróprios ao consumo humano;
+ d) a utilização de matérias-primas e/ou produtos e/ou ingredientes condenados e/ou não inspecionados, no preparo de produtos usados na alimentação humana;
+ e) a utilização, substituição, subtração e/ou remoção, total ou parcial, de matéria-prima, produto, rótulo e/ou embalagem apreendido pelo SIM-NH, e deixado sob depósito e guarda do estabelecimento;
+ f) fraudar documentos oficiais;
+ g) não realizar o recolhimento de produtos que possam incorrer em risco à saúde ou que tenham sido adulterados;
+ h) prestar ou apresentar informações, declarações ou documentos falsos ao SIM-NH;
+ i) receber, adquirir, manipular, beneficiar, industrializar, fracionar, conservar, armazenar, acondicionar, embalar, rotular ou expedir produtos de origem animal sem possuir registro no
+órgão de fiscalização competente e/ou desprovido da comprovação de sua procedência;
+ j) descumprir determinações sanitárias de suspensão total ou parcial de instalações ou equipamentos, ou outras impostas em decorrência de fiscalizações ou autuações, incluídas aquelas determinadas por medidas cautelares.
+ k) não apresentar produtos de origem animal sujeitos à reinspeção obrigatória no local de reinspeção autorizado
+ l) não apresentar para reinspeção os produtos de origem animal sujeitos à reinspeção obrigatória m) expedir ou comercializar produtos de origem animal sujeitos à reinspeção obrigatória anteriormente à realização da reinspeção;
+ Parágrafo único. As infrações classificadas como leves, moderadas ou graves poderão receber graduação superior, nos casos em que a falta cometida implicar risco à saúde ou aos interesses dos consumidores, ou, ainda, pelas sucessivas reincidências.
+ Art. 200. Nos casos previstos no art. 118, independentemente da penalidade administrativa aplicável, podem ser adotados os seguintes procedimentos:
+ I - nos casos de apreensão, após reinspeção completa e análise fiscal se necessário, as matérias-primas e os produtos podem ser condenados ou pode ser autorizado o seu aproveitamento condicional para a alimentação humana, conforme disposto em normas complementares;
+ II - nos casos de condenação, pode ser permitido o aproveitamento das matérias-primas e dos produtos para fins não comestíveis.
+ Art. 201. A habitualidade na adulteração ou na falsificação de produtos caracteriza-se quando for constatada idêntica infração por três vezes, consecutivas ou não, no período de doze meses.
+ § 1º Para os fins deste artigo, considera-se idêntica infração aquela que tenha por objeto o mesmo fato motivador, independentemente do enquadramento legal, que tenha sido constatada pela fiscalização.
+ § 2º Para contagem do número de infrações para caracterização da habitualidade, serão consideradas a primeira infração e duas outras que venham a ser constatadas, após a adoção, pelo estabelecimento, de medidas corretivas e preventivas para sanar a primeira irregularidade.
+ CAPÍTULO X - DAS PENALIDADES
+ Art. 202. As penalidades a serem aplicadas por autoridade competente terão natureza pecuniária e/ou consistirão em obrigação de fazer ou de não fazer, assegurados os direitos à ampla defesa e ao contraditório.
+ Art. 203. Sem prejuízo das responsabilidades civis e penais cabíveis, a infração ao disposto neste Decreto ou em normas complementares referentes aos produtos de origem animal, considerada a sua natureza e a sua gravidade, acarretará, isolada ou cumulativamente, as seguintes sanções:
+ I - advertência, quando o infrator for primário e não tiver agido com dolo ou má-fé;
+ II - multa, nos casos não compreendidos no inciso I;
+ III - condenação do produto, quando não apresentarem condições higiênico-sanitárias adequadas ao fim a que se destinam, ou forem adulterados;
+ IV - suspensão de atividades;
+ V - cancelamento de registro.
+ Seção I - Das Multas
+ Art. 204. As multas tratadas no art. 203, inciso II, serão aplicadas na seguinte graduação:
+ I - para infrações leves: multa de 10 URMs a 20 URMs;
+ II - para infrações moderadas: multa de 21 URMs a 60 URMs;
+ III - para infrações graves: multa de 61 URMs a 200 URMs;
+ IV - para infrações gravíssimas: multa de 201 URMs a 500 URMs.
+ § 1º O valor da multa poderá ser aumentado, entre um e cem por cento do valor máximo da multa, de acordo com a gravidade da falta e seu impacto na saúde pública ou na saúde animal, observadas as circunstâncias atenuantes e agravantes previstas no art. 205, parágrafos 1º e 2º.
+ § 2º As infrações classificadas como leves, moderadas ou graves poderão receber graduação superior, nos casos em que a falta cometida implicar risco à saúde ou aos interesses dos consumidores, ou, ainda, pelas sucessivas reincidências.
+ § 3º As multas serão agravadas até o grau máximo, nos casos de artifício, ardil, simulação,desacato, embaraço ou resistência à ação fiscal.
+ § 4º As multas previstas neste artigo serão aplicadas em dobro em caso de reincidência genérica ou específica.
+ § 5º As multas não isentam o infrator de outras penalidades, como condenação do produto, suspensão de atividades e cancelamento de registro, ou da ação criminal, quando tais medidas couberem.
+ Art. 205. Para efeito da fixação dos valores da multa de que trata o art. 204 serão considerados, além da gravidade do fato, em vista de suas consequências para a saúde pública e para os interesses do consumidor, os antecedentes do infrator e as circunstâncias atenuantes e agravantes.
+ § 1º São consideradas circunstâncias atenuantes:
+ I - o infrator ser primário na infração;
+ II - a ação do infrator não ter sido fundamental para a consecução do fato;
+ III - o infrator, espontaneamente, procurar minorar ou reparar as consequências do ato lesivo que lhe for imputado;
+ IV - a infração cometida configurar-se como sem dolo ou sem má-fé;
+ V - a infração ter sido cometida acidentalmente;
+ VI - a infração não acarretar vantagem econômica para o infrator;
+ VII - a infração não afetar a qualidade do produto;
+ VIII - o infrator comprovar que corrigiu a irregularidade que motivou a infração, até o prazo de apresentação da defesa.
+ § 2º São consideradas circunstâncias agravantes:
+ I - o infrator ser reincidente específico;
+ II - o infrator ter cometido a infração com vistas à obtenção de qualquer tipo de vantagem;
+ III - o infrator deixar de tomar providências para evitar o ato, mesmo tendo conhecimento de sua lesividade para a saúde pública;
+ IV - o infrator ter coagido outrem para a execução material da infração;
+ V - a infração ter consequência danosa para a saúde pública ou para o consumidor;
+ VI - o infrator ter colocado obstáculo ou embaraço à ação da fiscalização ou à inspeção;
+ VII - o infrator ter agido com dolo ou com má-fé; ou
+ VIII - o infrator ter descumprido as obrigações de depositário relativas à guarda do produto.
+ § 3º Na hipótese de haver concurso de circunstâncias atenuantes e agravantes, a aplicação da pena deve ser considerada em razão das que sejam preponderantes.
+ § 4º Verifica-se reincidência quando o infrator cometer nova infração depois do trânsito em julgado da decisão administrativa que o tenha condenado pela infração anterior, podendo ser genérica ou específica.
+ § 5º A reincidência genérica é caracterizada pelo cometimento de nova infração e a reincidência específica é caracterizada pela repetição de infração já anteriormente cometida.
+ § 6º Para efeito de reincidência, não prevalece a condenação anterior se entre a data do cumprimento ou da extinção da penalidade administrativa e a data da infração posterior tiver decorrido mais de dois anos, podendo norma específica reduzir esse tempo.
+ § 7º Quando a mesma infração for objeto de enquadramento em mais de um dispositivo deste Decreto, prevalece para efeito de punição o enquadramento mais específico em relação ao mais genérico.
+ Seção II - Da Condenação do Produto, Matéria-Prima ou Insumos
+ Art. 206. Para fins de aplicação das sanções de Condenação do Produto, matéria prima e/ou insumos, será considerado que as matérias primas e os produtos de origem animal não apresentam condições higiênico-sanitárias adequadas ao fim a que se destinam ou que se encontram alterados ou adulterados, sem prejuízo de outras previsões deste Decreto.
+ § 1º Cabe ao infrator arcar com os eventuais custos de remoção, de transporte e de destruição dos produtos condenados.
+ § 2º A apreensão será objeto de Auto de Apreensão, nos mesmos moldes estabelecidos para o Auto de Infração no que refere a conteúdo, cópia ao Autuado e respectiva ciência, que deverá especificar a natureza, quantidade, nome e/ou marca, tipo e procedência do que for apreendido, local do respectivo depósito e responsável pela sua guarda.
+ Art. 207. Na hipótese de apuração da prática de duas ou mais infrações em um processo administrativo, as penalidades serão aplicadas cumulativamente para cada infração praticada.
+ Seção III - Da Suspensão
+ Art. 208. A sanção de Suspensão de Atividades de que trata o art. 203 inciso IV, será aplicada nos seguintes casos, sem prejuízo a outras previsões deste Decreto, quando caracterizado risco ou ameaça de natureza higiênico-sanitária:
+ I - desobediência, inobservância ou inexistência de exigências sanitárias relativas ao funcionamento e à higiene das instalações, dos equipamentos, dos utensílios e dos trabalhos de manipulação e de preparo de matérias-primas e produtos;
+ II - omissão de elementos informativos sobre a composição centesimal e tecnológica do processo de fabricação;
+ III - alteração de qualquer matéria-prima, ingrediente ou produto de origem animal;
+ IV - expedição de matérias-primas, ingredientes, produtos ou embalagens armazenados em condições inadequadas;
+ V - recepção, utilização, transporte, armazenagem e/ou expedição de matéria-prima, ingrediente ou produto desprovido de comprovação de sua procedência;
+ VI - simulação da legalidade de matérias-primas, ingredientes ou produtos de origem desconhecida;
+ VII - utilização de produtos com prazo de validade expirado em desacordo com os critérios estabelecidos neste Decreto ou em normas complementares ou apor aos produtos novos prazos depois de expirada a validade;
+ VIII - produção ou expedição de produtos que representem risco à saúde pública;
+ IX - utilização de matérias-primas e produtos condenados, não inspecionados ou sem procedência conhecida no preparo de produtos usados na alimentação humana; x utilização de processo, substância, ingredientes ou aditivos que não atendam ao disposto na legislação específica;
+ XI - utilização, substituição, subtração ou remoção, total ou parcial, de matéria- prima, produto, rótulo ou embalagem, apreendidos pelo SIM-NH e mantidos sob a guarda do estabelecimento;
+ XII - prestação ou apresentação ao SIM-NH de informações incorretas ou inexatas referentes à quantidade, à qualidade e à procedência das matérias-primas, dos ingredientes e dos produtos;
+ XIII - fraude de registros sujeitos à verificação pelo SIM-NH;
+ XIV - ultrapassagem da capacidade máxima de abate, de industrialização, de beneficiamento ou de armazenagem;
+ XV - aquisição, manipulação, expedição ou distribuição de produtos de origem animal oriundos de estabelecimento não registrado no SIM-NH ou no órgão competente;
+ XVI - não realização de recolhimento de produtos que possam incorrer em risco à saúde ou que tenham sido adulterados;
+ XVII - início de atividade sem atendimentos às exigências ou às pendências estabelecidas por ocasião da concessão do título de registro;
+ XVIII - recebimento, manipulação, beneficiamento, industrialização, fracionamento, conservação, armazenamento, acondicionamento, embalagem, rotulagem ou expedição de produtos de origem animal que não possuam registro no órgão de fiscalização competente;
+ XIX - descumprimento de determinações sanitárias de interdição total ou parcial de instalações ou equipamentos, de suspensão de atividades ou de outras impostas em decorrência de fiscalizações ou autuações, incluídas aquelas determinadas por medidas cautelares;
+ XX - não realização de tratamentos de destinação industrial ou de aproveitamento condicional estabelecidos neste Decreto ou em normas complementares ou não destinação adequada a produtos condenados;
+ XXI - descumprimento de apresentação de análises microbiológicas e/ou físico-químicas do produto pronto, matéria- prima ou água, quando determinado pelo SIM-NH.
+ XXII - adulteração ou falsificação habitual do produto;
+ § 1º A habitualidade na adulteração ou na falsificação de produtos caracteriza-se quando for constatada idêntica infração por três vezes, consecutivas ou não, no período de doze meses
+ § 2º A suspensão de atividades quando causar risco ou ameaça de natureza higiênico- sanitária serão levantadas após o atendimento das exigências que as motivaram.
+ Art. 208-A. A sanção de Suspensão das Atividades de que trata o art. 203 inciso IV, será aplicada nos seguintes casos, sem prejuízo a outras previsões deste Decreto, quando houver:
+ I - Embaraço à ação de servidor do SIM-NH no exercício de suas funções, visando dificultar, retardar, impedir, restringir ou burlar os trabalhos de fiscalização;
+ II - Desacato, intimidação, ameaça, agressão e/ou tentativa de suborno a servidor do SIM-NH;
+ III - Simular a legalidade de matérias-primas, de ingredientes ou de produtos de origem desconhecida;
+ IV - Utilização, substituição, subtração ou remoção, total ou parcial, de matéria- prima, produto, rótulo e/ou embalagem apreendidos pelo SIM-NH e mantidos sob a guarda do estabelecimento;
+ V - Fraude documentos oficiais;
+ VI - Fraude de registros sujeitos à verificação pelo SIM-NH;
+ VII - Descumprimento de determinações sanitárias de interdição total ou parcial de instalações ou equipamentos, de suspensão de atividades ou de outras impostas em decorrência de fiscalizações ou autuações, incluídas aquelas determinadas por medidas cautelares;
+ VIII - Prestação ou apresentação ao SIM-NH de informações, declarações ou documentos falsos;
+ IX - Descumprimento dos prazos estabelecidos nos documentos expedidos ao SIM-NH, em atendimento a planos de ação, fiscalizações, autuações, intimações ou 215A e 215B notificações de forma deliberada ou de forma recorrente;
+ X - Prestação ou apresentação de informações, declarações ou documentos falsos ou inexatos perante o órgão fiscalizador, referente à quantidade, à qualidade e à procedência das matérias-primas, dos ingredientes e dos produtos, ou sonegação de informação que, direta ou indiretamente, interesse ao SIM-NH e ao consumidor.
+ Art. 208-B. As sanções de Suspensão, total ou parcial do estabelecimento em decorrência de adulteração ou falsificação habitual do produto ou de suspensão de atividades oriundas de embaraço à ação fiscalizadora serão aplicadas pelo prazo de, e no mínimo sete dias, que poderá ser aumentado em quinze, trinta ou sessenta dias, de acordo com o histórico de infrações, as sucessivas reincidências e as demais circunstâncias agravantes previstas no art. 205, § 2º, independentemente da correção das irregularidades que as motivaram.
+ § 1º É permitida, quando aplicável, a conclusão do processo de fabricação de produtos de fabricação prolongada cuja produção tenha sido iniciada antes do início dos efeitos da sanção.
+ § 2º Após início dos efeitos das sanções, o prazo de aplicação será contado em dias corridos.
+ § 3º Caso as sanções de que trata o caput tenham sido aplicadas por medida cautelar, o período de duração das ações cautelares, quando superior a um dia, será deduzido do prazo de aplicação das sanções ao término da apuração administrativa.
+ § 4º A suspensão de atividades poderá ocorrer de forma cautelar, não isentando o infrator de outras penalidades previstas neste Decreto.
+ Seção IV - Da Cassação de Registro do Estabelecimento
+ Art. 209. A sanção de cassação de registro do estabelecimento deve ser aplicada nos casos de:
+ I - reincidência em infração cuja penalidade tenha sido a suspensão de atividades, no período de doze meses;
+ II - não levantamento da interdição do estabelecimento após decorridos doze meses;
+ III - quando não houver processamento em um período de doze meses consecutivos, salvo quando devidamente justificado e com anuência do SIM-NH.
+ Parágrafo único. A cassação do registro, de cadastro ou de credenciamento do estabelecimento caberá ao Coordenador do SIM-NH.
+ CAPÍTULO XI - DO PROCESSO ADMINISTRATIVO
+ Art. 210. O descumprimento às disposições deste Decreto e às normas complementares será apurado em processo administrativo devidamente instruído, iniciado com a lavratura do auto de infração, assegurados os direitos à ampla defesa e ao contraditório, observados o rito e prazos estabelecidos neste Regulamento.
+ Seção I - Do Auto de Infração
+ Art. 211. O auto de infração será lavrado por servidor do SIM-NH que houver constatado a infração, no local onde foi comprovada a irregularidade ou na sede da repartição competente, devendo conter:
+ I - nome da empresa e do respectivo representante legal, seu domicílio e CNPJ ou Inscrição Estadual, bem como os demais elementos necessários à completa qualificação e identificação;
+ II - local e data da lavratura do Auto de Infração;
+ III - descrição da infração, com expressa menção aos dispositivos legais e/ou regulamentares transgredidos;
+ IV - penalidades a que está sujeito o infrator, e os dispositivos legais e/ou regulamentares que autorizam a sua imposição;
+ V - ciência expressa, pelo autuado, de que responderá pelo fato em processo administrativo;
+ VI - assinatura do autuado ou, na sua ausência ou recusa, assinatura de duas testemunhas, e do Autuante, acompanhadas de menção expressa ao ocorrido; 
+ VII - prazo para a apresentação de defesa.
+ § 1º O Auto de infração será lavrado em duplicata, sendo que uma via permanecerá arquivada na sede do SIM-NH e a outra via entregue ao responsável legal do estabelecimento para sua ciência.
+ § 2º Para fins de apuração administrativa de infrações à legislação referente aos produtos de origem animal e aplicação de penalidades, será considerada como data do fato gerador da infração a data em que foi iniciada a ação fiscalizatória que permitiu a detecção da irregularidade, da seguinte forma:
+ I - a data da fiscalização, no caso de infrações constatadas em inspeções, fiscalizações ou auditorias realizadas nos estabelecimentos ou na análise de documentação ou informações constantes nos sistemas eletrônicos oficiais;
+ II - a data da coleta, no caso de produtos submetidos a análises laboratoriais.
+ § 3º O Auto de Infração, quando lavrado in loco, deve conter, além dos incisos I a VII, o horário da constatação da infração.
+ Art. 212. A lavratura do auto de infração não isenta o infrator do cumprimento da exigência que a tenha motivado.
+ § 1º Sempre que for lavrado o Auto de Infração os estabelecimentos deverão apresentar um plano de ação ao SIM-NH contendo as ações corretivas imediatas e programadas para a resolução/adequação das não conformidades/infrações, no prazo de quinze dias a contar da ciência do Auto.
+ § 2º O Plano de Ação referido no caput deste artigo não constitui defesa ao Auto de Infração.
+ Seção II - Da Ciência
+ Art. 213. A ciência expressa do auto de infração, quando não realizada de forma presencial, deverá ocorrer preferencialmente por via postal, com aviso de recebimento AR, ou outro meio que assegure a certeza da cientificação do interessado.
+ § 1º No caso de infratores indeterminados, desconhecidos ou com domicílio indefinido ou na impossibilidade da cientificação de que trata o caput deste artigo, a ciência será efetuada por publicação oficial.
+ § 2º A cientificação será nula quando feita sem observância das prescrições legais.
+ Seção III - Da Defesa
+ Art. 214. A defesa do autuado deve ser apresentada por escrito, em vernáculo e protocolado na sede do SIM-NH.
+ Art. 215. Não será conhecida a defesa apresentada:
+ I - fora do prazo;
+ II - perante órgão incompetente;
+ III - por pessoa não legitimada;
+ IV - após exaurida a esfera administrativa.
+ § 1º O não conhecimento da defesa não impede a administração pública de rever de ofício o ato ilegal, desde que não tenha ocorrido a preclusão administrativa.
+ § 2º Para o autuado, a perda do prazo de defesa impossibilitará o exercício do direito de defesa e do contraditório, o que não significa, necessariamente, a procedência da infração.
+ Art. 216. O Autuado poderá, em primeira instância, pessoalmente, através do Responsável Técnico ou de procurador regularmente constituído, oferecer defesa escrita e regularmente protocolada, no prazo de 15 (quinze) dias contados da sua notificação.
+ § 1º A contagem do prazo de que trata o caput será realizada de modo contínuo e iniciar- se-á no primeiro dia útil subsequente à data da cientificação.
+ § 2º O prazo será prorrogado até o primeiro dia útil subsequente caso o vencimento ocorra em data que não houver expediente ou o expediente for encerrado antes do horário habitual.
+ Art. 217. Apresentada ou não a defesa, o órgão autuante juntará ao processo administrativo, e instruirá através de Relatório de Informação.
+ Parágrafo único. Quando o autuado não apresentar defesa no prazo legal, o autuante juntará o Termo de Revelia ao Relatório de Informação.
+ Seção IV - Do Julgamento em Primeira Instância
+ Art. 218. O Auto de Infração será julgado, em primeira instância pelo Coordenador do SIM-NH, que poderá, precedentemente ao julgamento, entender adequado e/ou necessário:
+ I - determinar a produção de provas documentais, testemunhais e/ou periciais, produção esta que deverá ser acompanhada pelo Autuado;
+ II - solicitar a prestação de mais esclarecimentos sobre o caso pelo servidor autuante e pelo Autuado, que, neste caso, terão o prazo de 10 (dez) dias para manifestarem-se por escrito, após a intimação para tanto.
+ Parágrafo único. Em caso de impedimento do Coordenador do SIM-NH em julgar a primeira instância, como nos casos em que este for o autuante, caberá decisão da primeira instância ao Diretor de Fomento ao Desenvolvimento Rural ou o órgão que vier substituí-lo.
+ Art. 219. O Autuado será cientificado, conforme o art. 213, com menção expressa do integral teor da Decisão Administrativa do julgamento da primeira instância.
+ Art. 220. Nos casos de decisão pela subsistência do Auto de Infração e, consequentemente imposição de penalidades, o autuado terá a possibilidade de interpor, em última instância administrativa, recurso escrito e regularmente protocolado, face às razões de legalidade e do mérito, no prazo de 10 (dez) dias, contados do primeiro dia útil subsequente à data de ciência ou da data de divulgação oficial da decisão, ao Diretor de Fomento ao Desenvolvimento Rural ou o órgão que vier a substituí-lo.
+ § 1º Não será conhecido o recurso interposto conforme descrito no art. 215.
+ § 2º O recurso deve ser dirigido à autoridade que proferiu a decisão administrativa e protocolado na sede do SIM-NH, e terá efeito suspensivo sobre a penalidade pecuniária aplicada.
+ Art. 221. Não caberá recurso na hipótese de condenação definitiva do produto em razão de laudo laboratorial confirmado em perícia de contraprova, ou nos casos de fraude, falsificação ou adulteração.
+ Seção VI - Do Julgamento em Segunda Instância
+ Art. 222. O Recurso, que deverá respeitar os prazos e os procedimentos previstos na Seção V, será julgado em segunda e última instância pelo Diretor de Desenvolvimento Rural.
+ Art. 223. O Diretor de Fomento ao Desenvolvimento Rural poderá determinar, à vista das circunstâncias do caso, antes do julgamento do recurso, novo exame pericial, a ser realizado na segunda amostra do produto, substância ou matéria prima apreendido, deixada em laboratório para análise.
+ Art. 224. Julgado o recurso, o Autuado será cientificado, conforme o art. 213, com menção expressa do integral teor da Decisão Administrativa do Julgamento da segunda instância.
+ CAPÍTULO XII - DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
+ Art. 225. O não recolhimento do valor da multa no prazo de trinta dias, implicará o encaminhamento do débito para inscrição em dívida ativa com a municipalidade.
+ Art. 226. Poderá ser dado conhecimento público dos produtos e dos estabelecimentos que incorrerem em adulteração ou falsificação comprovadas em processos com trânsito em julgado no âmbito administrativo.
+ Parágrafo único. O recolhimento de produtos que coloquem em risco a saúde ou que tenham sido adulterados também poderá ser divulgado.
+ Art. 227. Os arquivos do SIM-NH somente serão acessados mediante solicitação por escrito dirigida ao Coordenador do SIM-NH para visualização e acesso, não sendo permitida a reprodução total ou parcial de qualquer documento, exceto sob autorização expressa do Coordenador do SIM-NH.
+ Art. 228. O SIM-NH poderá implementar normas e procedimentos complementares ao disposto neste regulamento, objetivando qualificar a respectiva atuação, e prevenir prejuízos para a saúde da população.
+ Parágrafo único. As eventuais normas complementares a este Regulamento, concretizar- se-ão, conforme o caso, por Portarias Normativas e Instruções Normativas nos termos do Decreto nº 9.751/2021 ou Decretos do Poder Executivo Municipal.
+ Art. 229. A legislação estadual e federal pertinentes é supletivamente aplicável em qualquer situação, especialmente quando omisso este Regulamento quanto ao caso.
+ Art. 230. Os casos omissos ou dúvidas que surgirem na implantação e execução do presente regulamento serão resolvidos pela Secretária Municipal de Desenvolvimento Econômico em consonância técnica com a Coordenadoria do SIM-NH, podendo estes editarem atos complementares que se fizerem necessários para o cumprimento deste Regulamento.
+ Art. 231. O SIM-NH elaborará cursos de capacitação para técnicos e estabelecimentos, Programas de Educação Sanitária e Combate à Fraude e à Clandestinidade.
+ Art. 232. Os estabelecimentos registrados no SIM-NH terão o prazo de cento e oitenta dias, contados da data de entrada em vigor, para se adequarem às novas disposições deste Decreto, relativas às condições gerais das instalações e dos equipamentos.
+ Art. 233. Ficam aprovadas as Normas Técnicas do Serviço de Inspeção Municipal SIM-NH, constantes nos Anexos de I a IX: 
+ I - Anexo I: Normas Técnicas Para Unidade de Beneficiamento de Carne e Produtos Cárneos;
+ II - Anexo II: Normas Técnicas para Unidade de Beneficiamento de Carne e Produtos Cárneos em Supermercados, Açougue, Casa De Carnes e Similares;
+ III - Anexo III: Normas Técnicas para Unidades de Beneficiamento de Pescado e Produtos de Pescado;
+ IV - Anexo IV: Normas Técnicas para Granja Avícola;
+ V - Anexo V: Normas Técnicas para Unidades de Beneficiamento de Ovos e Derivados;
+ VI - Anexo VI: Normas Técnicas para Granjas Leiteiras e Unidades de Beneficiamento de Leite e Derivados;
+ VII - Anexo VII: Normas Técnicas para Microqueijarias;
+ VIII - Anexo VIII: Normas Técnicas para Unidades de Extração e Beneficiamento de Produtos de Abelhas;
+ IX - Anexo IX: Normas Técnicas para Unidade de Fracionamento e Armazenagem de produtos de Origem Animal. x Anexo X contém a obtenção do Risco Estimado Associado ao Estabelecimento (R) e do Risco Estimado do Estabelecimento Associado ao Produto (REP);
+ XI - Anexo XI contém os carimbos do SIM-NH.
+ Art. 234. Fica revogado:
+ I - o Decreto nº 10.682 , de 04 de abril de 2023.
+ Art. 235. Este Decreto entra em vigor na data de sua publicação.
+ GABINETE DO PREFEITO DO MUNICÍPIO DE NOVO HAMBURGO, aos 17 (dezessete) dias do mês de fevereiro do ano de 2025.
+GUSTAVO DIOGO FINCK
+Prefeito
+ Registre-se e Publique-se.
+ANDREA SCHNEIDER PASCOAL
+Secretária Municipal de Gestão, Governança e Desburocratização
+ . 
+ ANEXO I
+ . . . 
+ ANEXO II
+ . . . 
+ ANEXO III
+ . . 
+ ANEXO IV
+ . . 
+ ANEXO V
+ . . . 
+ ANEXO VI
+ . . . 
+ ANEXO VII
+ . . . 
+ ANEXO VIII
+ . . . 
+ ANEXO IX
+ . . . 
+ ANEXO X
+ . . . 
+ ANEXO XI
+ . . .

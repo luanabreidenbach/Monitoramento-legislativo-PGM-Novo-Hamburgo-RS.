@@ -1,0 +1,80 @@
+INSTRUÇÃO NORMATIVA SMGGD Nº 011, DE 09/09/2025 INSTRUÇÃO NORMATIVA SMGGD N° 11/2025 DE 09 DE SETEMBRO DE 2025 DISPÕE SOBRE OS FLUXOS ADMINISTRATIVOS DA DIRETORIA GERAL DE COMPRAS E LICITAÇÕES - DGCL DO MUNICÍPIO DE NOVO HAMBURGO. 
+ A SECRETÁRIA DE GESTÃO, GOVERNANÇA E DESBUROCRATIZAÇÃO DO MUNICÍPIO DE NOVO HAMBURGO, na qualidade de responsável por coordenar processos licitatórios e gerenciar contratos, conforme o estabelecido no artigo 4º, inc. V, da Lei 3.572 , de 13 de janeiro de 2025 e considerando a necessidade de disciplinar o fluxo administrativo da Diretoria Geral de Compras e Licitações:
+DETERMINA:
+ CAPÍTULO I - DISPOSIÇÕES PRELIMINARES
+ Art. 1º Fica instituído, no âmbito da Diretoria Geral de Compras e Licitações - DGCL, o fluxo obrigatório de tramitação dos processos administrativos de compras e licitações encaminhados pelas Secretarias do Município de Novo Hamburgo, o qual deverá ser observado como instrumento de padronização procedimental e de conformidade com os princípios previstos na Lei Federal nº 14.133 , de 1º de abril de 2021.
+ Art. 2º Todos os processos deverão, obrigatoriamente, ser autuados e tramitados por meio do sistema administrativo Atende.net, módulo Governo Digital Processo Digital, vedada a tramitação por outros meios físicos ou eletrônicos.
+ Art. 3º O fluxo a ser observado encontra-se estabelecido no Fluxograma de Procedimentos da DGCL, que integra a presente Instrução Normativa (Anexo I).
+ Art. 4º Os processos administrativos de compras e licitações encaminhados à
+DGCL deverão ser, obrigatoriamente, instruídos, no mínimo, com os seguintes documentos:
+ I - Documento de Formalização da Demanda DFD;
+ II - Estudos Técnicos Preliminares ETP;
+ III - Termo de Referência (TR) ou Projeto Básico, conforme a natureza do objeto.
+ § 1º Quando a complexidade ou a natureza do objeto exigir, o processo deverá ser instruído também com:
+ I - Projeto Executivo, nos casos de obras e serviços de engenharia que assim demandarem;
+ II - Matriz de Riscos, quando se tratar de contratações de grande vulto ou em hipóteses definidas no planejamento pela Administração.
+ § 2º A ausência ou instrução deficiente dos documentos previstos neste artigo ensejará a devolução do processo pela DGCL, para adequação, nos termos do art. 5º, inciso V desta Instrução Normativa.
+ CAPÍTULO II - DAS COMPETÊNCIAS
+ Art. 5º Compete à DGCL:
+ I - conferir o cumprimento do fluxo aprovado;
+ II - devolver, quando necessário, processos que não atendam às exigências do fluxo definido nesta Instrução Normativa;
+ III - manter atualizado o fluxograma e promover sua divulgação junto às Secretarias;
+ IV - orientar as Secretarias municipais quanto à correta instrução dos processos, sempre que houver atualização normativa ou procedimental;
+ V - devolver os processos administrativos que apresentarem ausência de documentos obrigatórios ou instrução deficiente, em desconformidade com a Lei Federal nº 14.133 , de 1º de abril de 2021, bem como com as disposições do Capítulo V Da Fase Preparatória da Licitação e da Contratação Direta do Decreto Municipal nº 10.652/2023 , que regulamenta, no âmbito do Poder Executivo de Novo Hamburgo, a aplicação da referida Lei Federal.
+ Art. 6º Compete às Secretarias municipais:
+ I - observar rigorosamente o fluxo aprovado;
+ II - instruir corretamente os processos administrativos antes do encaminhamento à
+DGCL;
+ III - assegurar que os documentos e informações sejam inseridos no sistema IPM de forma adequada e tempestiva.
+ Art. 7º Cada Secretaria Municipal deverá designar formalmente um servidor para a função de Solicitante, responsável pela autuação e tramitação dos processos digitais de compras e licitações no sistema administrativo Atende.net, módulo Governo Digital Processo Digital, atuando como ponto focal e elo oficial de comunicação entre a Secretaria demandante e a Diretoria Geral de Compras e Licitações DGCL.
+ § 1º Compete ao Solicitante:
+ I - promover a abertura e correta instrução dos processos administrativos;
+ II - acompanhar a tramitação processual até sua decisão final;
+ III - prestar informações e esclarecimentos complementares sempre que solicitado pela DGCL;
+ IV - disseminar, no âmbito da Secretaria demandante, as orientações repassadas pela DGCL quanto ao fluxo processual.
+ § 2º A designação do Solicitante deverá ser formalizada por ato da autoridade máxima da respectiva Secretaria, que será também responsável por garantir a manutenção e a regularidade dessa função.
+ CAPÍTULO III - DOS PRAZOS E DOCUMENTOS PARA ADITAMENTOS, NOVAS LICITAÇÕES E CONTRATAÇÕES DIRETAS
+ Art. 8º Os pedidos de aditamento contratual que envolvam a prorrogação do prazo de vigência deverão ser encaminhados pelas Secretarias demandantes à Diretoria Geral de Compras e Licitações - DGCL, exclusivamente por meio do sistema administrativo Atende.net, módulo Governo Digital Processo Digital, com antecedência mínima de 60 (sessenta) dias da data de término do contrato.
+ § 1º O não atendimento do prazo previsto no caput ensejará a devolução do processo à Secretaria de origem, sem prejuízo de registro da ocorrência para fins de controle administrativo.
+ § 2º Compete ao Gestor do Contrato, assessorado pelo Fiscal designado, zelar pelo cumprimento do prazo estabelecido, promovendo o encaminhamento tempestivo da demanda à DGCL.
+ Art. 9º O pedido de prorrogação do prazo de vigência contratual, deverá, obrigatoriamente, ser instruído com os seguintes documentos:
+ I - Termo de aceite da empresa contratada;
+ II - Certidão Negativa de Débitos Relativos a Tributos Federais e à Dívida Ativa da União;
+ III - Certidão Negativa de Débitos Estaduais;
+ IV - Certidão Negativa de Débitos Municipais do domicílio ou sede da empresa contratada;
+ V - Certidão de Regularidade do Fundo de Garantia do Tempo de Serviço FGTS;
+ VII - Certidão Negativa de Débitos Trabalhistas CNDT;
+ VIII - Novo cronograma fisico-financeiro, quando se tratar de obras ou serviços de engenharia cujo prazo esteja sendo prorrogado;
+ IX - Atestado de condições e preços vantajosos, mediante pesquisa de mercado a ser realizada através de contratações similares feitas pela administração pública (Licitacon e/ou PNCP) e/ou utilização de dados de pesquisa publicada em mídia especializada, tabela de referência e sítios eletrônicos especializados ou de domínio amplo e/ou por fim, pesquisa direta com no mínimo 3 fornecedores. x Declaração ou outro documento que ateste, emitido pelo gestor e fiscal, que o contrato está sendo executado nas condições contratuais.
+ Parágrafo único. A ausência de qualquer dos documentos listados neste artigo ensejará a devolução do processo para complementação, nos termos do art. 5º, inciso V, desta Instrução Normativa.
+ Art. 10. Os pedidos de aditamento contratual de natureza econômico-financeira deverão observar os seguintes critérios:
+ I - Reajuste ( art. 134 da Lei Federal nº 14.133/2021 ): deverá ser formalizado dentro do prazo de vigência contratual, em conjunto com o pedido de prorrogação de prazo, sendo efetivado por meio de Termo Aditivo a cargo da DGCL após a divulgação oficial do índice correspondente ao período de impacto previsto no contrato.
+ II - Repactuação ( art. 135 da Lei Federal nº 14.133/2021 ): deverá ser requerida pela empresa contratada após a publicação e vigência da Convenção Coletiva de Trabalho CCT, a qual deverá obrigatoriamente instruir o pedido. Nos casos de serviços continuados ou terceirização, a empresa contratada deverá encaminhar, adicionalmente, planilha orçamentária detalhada refletindo a aplicação da repactuação em arquivo aberto, para conferência pela Administração.
+ III - Reequilíbrio econômico-financeiro ( art. 135 da Lei Federal nº 14.133/2021 ): deverá ser requerido pela empresa contratada imediatamente após a ocorrência do evento motivador, devidamente instruído com a documentação comprobatória, vedada a retroatividade de efeitos a período anterior ao da formalização do pedido no sistema administrativo. 
+ Parágrafo único. Todos os pedidos previstos neste artigo deverão ser instruídos em conformidade com os arts. 134 a 136 da Lei Federal nº 14.133/2021 e com as normas complementares estabelecidas pelo Decreto Municipal nº 10.652/2023 .
+ Art. 11. As Secretarias Municipais deverão solicitar à Diretoria Geral de Compras e Licitações DGCL a abertura de novo processo licitatório, quando não houver possibilidade de prorrogação do contrato vigente, com antecedência mínima de:
+ I 180 (cento e oitenta) dias, nos casos de contratações de maior complexidade, tais como obras, serviços de engenharia, serviços contínuos essenciais ou contratações de grande vulto; e 
+ II 90 (noventa) dias, nos casos de contratações de fornecimentos comuns;
+ § 1º Os prazos fixados neste artigo têm por finalidade assegurar o adequado planejamento da contratação e prevenir a descontinuidade na prestação dos serviços ou no fornecimento dos bens à Administração.
+ § 2º Em situações excepcionais, devidamente justificadas pela Secretaria demandante, a DGCL poderá admitir prazo inferior ao estabelecido, desde que não comprometa a observância das fases legais do procedimento licitatório.
+ § 3º O processo de nova licitação deverá ser instruído em conformidade com as disposições da Lei Federal nº 14.133/2021 , em especial o seu Capítulo V Da Fase Preparatória da Licitação, e com as normas complementares previstas no Decreto Municipal nº 10.652/2023 , que regulamenta a matéria no âmbito do Poder Executivo de Novo Hamburgo.
+ Art. 12. Os pedidos de contratação direta, seja por dispensa ou inexigibilidade de licitação, deverão ser encaminhados pelas Secretarias demandantes à Diretoria Geral de Compras e Licitações DGCL, exclusivamente por meio de processo digital no sistema administrativo Atende.net, módulo Governo Digital Processo Digital, com antecedência mínima de 30 (trinta) dias da data em que se pretenda a contratação.
+ § 1º O processo de contratação direta deverá ser instruído com os documentos exigidos pelo art. 72 da Lei Federal nº 14.133/2021 , bem como pelas disposições correspondentes do Decreto Municipal nº 10.652/2023 , que regulamenta a matéria no âmbito do Poder Executivo de Novo Hamburgo.
+ § 2º O não atendimento ao prazo e à adequada instrução documental prevista neste artigo ensejará a devolução do processo à Secretaria de origem, nos termos do art. 5º, inciso V, desta Instrução Normativa.
+ CAPÍTULO IV - DAS HIPÓTESES DE EXCLUSÃO DE COMPETÊNCIA DA DGCL
+ Art. 13. Não deverão ser encaminhados à Diretoria Geral de Compras e Licitações DGCL os processos administrativos que versem sobre matérias de competência direta da Secretaria da Fazenda, dentre os quais se incluem:
+ I - Folha de pagamento e encargos correlatos;
+ II - Contribuições e obrigações relativas ao Instituto de Previdência e Assistência dos Servidores Municipais de Novo Hamburgo IPASEM;
+ III - Processos referentes à cessão ou cedência de servidores;
+ IV - Ressarcimentos e taxas de qualquer natureza (incluindo fatura de energia elétrica);
+ V - Repasses do Programa Municipal de Gestão Financeira na Escola;
+ VI - Aluguel Social; e
+ V - Auxílio Moradia e Alimentação do Programa Mais Médicos do Ministério da Saúde. 
+ Parágrafo único. Os processos descritos neste artigo deverão ser instruídos e tramitados diretamente à Secretaria da Fazenda, mediante registro no sistema administrativo Atende.net, módulo Governo Digital Processo Digital.
+ CAPÍTULO V - DISPOSIÇÕES FINAIS
+ Art. 14. No que se refere ao Documento de Formalização da Demanda (DFD) as secretarias deverão necessariamente utilizar o modelo padrão do sistema administrativo Atende.net.
+ Art. 15. Integra esta Instrução Normativa como modelo padrão a ser utilizado pelas Secretarias as Minutas de Estudo Técnico Preliminar ETP (Anexo II), Termo de Referência TR (Anexo III).
+ Art. 16. Esta Instrução Normativa entra em vigor na data de sua publicação.
+ SECRETARIA DE GESTÃO, GOVERNANÇA E DESBUROCRATIZAÇÃO, aos 09 (nove) dias do mês de setembro do ano de 2025.
+ ANDREA SCHNEIDER PASCOAL
+Secretária Municipal de Gestão, Governança e Desburocratização

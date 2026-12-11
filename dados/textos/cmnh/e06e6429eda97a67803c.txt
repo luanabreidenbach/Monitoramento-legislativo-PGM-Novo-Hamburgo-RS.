@@ -1,0 +1,491 @@
+PROJETO DE LEI COMPLEMENTAR Nº 1, DE 16 DE MARÇO DE 2026
+Acrescenta e altera dispositivos, altera o
+Anexo I, e acrescenta o Anexo II, todos da
+Lei Municipal nº 154, de 24 de dezembro
+de 1992, que dispõe sobre o Sistema de
+Seguridade Social dos Servidores Públicos
+do Município de Novo Hamburgo, e dá
+outras providências. 
+O PREFEITO DO MUNICÍPIO DE NOVO HAMBURGO , no uso de suas atribuições
+constitucionais e legais, observando os princípios e as normas da Constituição
+Federal de 1988 e da Lei Orgânica do Município:
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me
+confere o artigo 44 da Lei Orgânica do Município, sanciono a seguinte Lei
+Complementar:
+Art. 1º. O artigo 96 da Lei Municipal nº 154, de 24 de dezembro de 1992, passa a
+vigorar com as seguintes alterações:
+“Art. 96. Quaisquer quantias devidas ao Instituto pelo Município, suas
+autarquias e fundações de direito público que não tenham sido recolhidas
+e pagas nos prazos legais, ficam sujeitas a partir da data do respectivo
+vencimento a: 
+a) correção monetária pelo Índice Nacional de Preços ao Consumidor; 
+b) juros de mora simples de 6% (seis por cento) ao ano; 
+c) multa de 1% (um por cento).” (NR)
+Art. 2º. O inciso III do artigo 111 da Lei Municipal nº 154, de 24 de dezembro de
+1992, passa a vigorar com a seguinte redação:
+“Art. 111.................
+..............................
+III - a Quota de Previdência devida pelo Município, suas autarquias e
+fundações de direito público ao Instituto, corresponderá a valor mensal
+obtido de percentual, incidente sobre o Salário-de-Contribuição definido
+no artigo 35 desta Lei, de 15,52% (quinze inteiros e cinquenta e dois
+centésimos por cento) em relação aos servidores ativos em geral e de
+17,92% (dezessete inteiros e noventa e dois centésimos por cento) em
+relação aos servidores ativos profissionais da educação básica, já
+computado o percentual de 2,92% (dois inteiros e noventa e dois
+centésimos por cento) destinado ao suporte das despesas de
+administração, sem prejuízo do escalonamento de alíquotas
+suplementares fixadas nas tabelas constantes no Anexo I e no Anexo II
+desta Lei; 
+..............................
+...........................…” (NR)
+Art. 3º. O Anexo da Lei Municipal nº 154, de 24 de dezembro de 1992, passa a ser
+nominado Anexo I, e a vigorar com as seguintes alterações:
+“ANEXO I
+PLANO DE CUSTEIO TOTAL
+Vigência Alíquota Normal Alíquota
+Suplementa
+r
+Total (%)
+Servidor Ente/
+Entidade
+Ente/
+Entidade
+2026 14,00% 16,91%* 39% 69,91%**
+2027 a
+2059
+14,00% 16,91%* 45,28% 76,19%**
+*Percentual correspondente à média ponderada entre a alíquota para o
+quadro do magistério e alíquota do quadro geral, das alíquotas normais
+de Quota de Previdência previstas no art. 111, inciso III, desta Lei.
+**Percentual total correspondente a somatório que considera média
+ponderada das alíquotas normais de Quota de Previdência previstas no
+art. 111, inciso III, desta Lei.” (NR)
+Art. 4º. Fica acrescido o Anexo II à Lei Municipal nº 154, de 24 de dezembro de
+1992, com a seguinte redação:
+“ANEXO II
+PLANO DE AMORTIZAÇÃO
+An
+o
+Perce
+ntual
+(%)
+Base de
+Cálculo
+(R$)
+Saldo
+Inicial
+(R$)
+(-)
+Pagame
+nto (R$)
+Juros
+(R$)
+Saldo
+Final (R$)
+20
+26
+39,00 252.246.
+105,98
+2.026.139
+.008,21
+98.375.9
+81,33
+105.156.
+614,53
+2.032.919
+.641,41
+20
+27
+45,28 254.768.
+567,04
+2.032.919
+.641,41
+115.359.
+207,16
+105.508.
+529,39
+2.023.068
+.963,64
+20
+28
+45,28 257.316.
+252,71
+2.023.068
+.963,64
+116.512.
+799,23
+104.997.
+279,21
+2.011.553
+.443,62
+20
+29
+45,28 259.889.
+415,24
+2.011.553
+.443,62
+117.677.
+927,22
+104.399.
+623,72
+1.998.275
+.140,13
+20
+30
+45,28 262.488.
+309,39
+1.998.275
+.140,13
+118.854.
+706,49
+103.710.
+479,77
+1.983.130
+.913,41
+20
+31
+45,28 265.113.
+192,48
+1.983.130
+.913,41
+120.043.
+253,56
+102.924.
+494,41
+1.966.012
+.154,26
+20
+32
+45,28 267.764.
+324,41
+1.966.012
+.154,26
+121.243.
+686,09
+102.036.
+030,81
+1.946.804
+.498,97
+20
+33
+45,28 270.441.
+967,65
+1.946.804
+.498,97
+122.456.
+122,95
+101.039.
+153,50
+1.925.387
+.529,52
+20
+34
+45,28 273.146.
+387,33
+1.925.387
+.529,52
+123.680.
+684,18
+99.927.6
+12,78
+1.901.634
+.458,12
+20
+35
+45,28 275.877.
+851,20
+1.901.634
+.458,12
+124.917.
+491,02
+98.694.8
+28,38
+1.875.411
+.795,47
+20
+36
+45,28 278.636.
+629,71
+1.875.411
+.795,47
+126.166.
+665,93
+97.333.8
+72,18
+1.846.579
+.001,72
+20
+37
+45,28 281.422.
+996,01
+1.846.579
+.001,72
+127.428.
+332,59
+95.837.4
+50,19
+1.814.988
+.119,32
+20
+38
+45,28 284.237.
+225,97
+1.814.988
+.119,32
+128.702.
+615,92
+94.197.8
+83,39
+1.780.483
+.386,79
+20
+39
+45,28 287.079.
+598,23
+1.780.483
+.386,79
+129.989.
+642,08
+92.407.0
+87,77
+1.742.900
+.832,49
+20
+40
+45,28 289.950.
+394,21
+1.742.900
+.832,49
+131.289.
+538,50
+90.456.5
+53,21
+1.702.067
+.847,19
+20
+41
+45,28 292.849.
+898,16
+1.702.067
+.847,19
+132.602.
+433,88
+88.337.3
+21,27
+1.657.802
+.734,58
+20
+42
+45,28 295.778.
+397,14
+1.657.802
+.734,58
+133.928.
+458,22
+86.039.9
+61,92
+1.609.914
+.238,28
+20
+43
+45,28 298.736.
+181,11
+1.609.914
+.238,28
+135.267.
+742,81
+83.554.5
+48,97
+1.558.201
+.044,44
+20
+44
+45,28 301.723.
+542,92
+1.558.201
+.044,44
+136.620.
+420,23
+80.870.6
+34,21
+1.502.451
+.258,41
+20
+45
+45,28 304.740.
+778,35
+1.502.451
+.258,41
+137.986.
+624,44
+77.977.2
+20,31
+1.442.441
+.854,29
+20
+46
+45,28 307.788.
+186,13
+1.442.441
+.854,29
+139.366.
+490,68
+74.862.7
+32,24
+1.377.938
+.095,84
+20 45,28 310.866. 1.377.938 140.760. 71.514.9 1.308.692
+47 067,99 .095,84 155,59 87,17 .927,43
+20
+48
+45,28 313.974.
+728,67
+1.308.692
+.927,43
+142.167.
+757,14
+67.921.1
+62,93
+1.234.446
+.333,22
+20
+49
+45,28 317.114.
+475,96
+1.234.446
+.333,22
+143.589.
+434,71
+64.067.7
+64,69
+1.154.924
+.663,20
+20
+50
+45,28 320.285.
+620,72
+1.154.924
+.663,20
+145.025.
+329,06
+59.940.5
+90,02
+1.069.839
+.924,16
+20
+51
+45,28 323.488.
+476,93
+1.069.839
+.924,16
+146.475.
+582,35
+55.524.6
+92,06
+978.889.0
+33,87
+20
+52
+45,28 326.723.
+361,70
+978.889.0
+33,87
+147.940.
+338,18
+50.804.3
+40,86
+881.753.0
+36,55
+20
+53
+45,28 329.990.
+595,31
+881.753.0
+36,55
+149.419.
+741,56
+45.762.9
+82,60
+778.096.2
+77,59
+20
+54
+45,28 333.290.
+501,27
+778.096.2
+77,59
+150.913.
+938,97
+40.383.1
+96,81
+667.565.5
+35,42
+20
+55
+45,28 336.623.
+406,28
+667.565.5
+35,42
+152.423.
+078,36
+34.646.6
+51,29
+549.789.1
+08,35
+20
+56
+45,28 339.989.
+640,34
+549.789.1
+08,35
+153.947.
+309,15
+28.534.0
+54,72
+424.375.8
+53,93
+20
+57
+45,28 343.389.
+536,74
+424.375.8
+53,93
+155.486.
+782,24
+22.025.1
+06,82
+290.914.1
+78,51
+20
+58
+45,28 346.823.
+432,11
+290.914.1
+78,51
+157.041.
+650,06
+15.098.4
+45,86
+148.970.9
+74,31
+20
+59
+45,28 350.291.
+666,43
+148.970.9
+74,31
+158.612.
+066,56
+7.731.59
+3,57
+-
+1.909.498
+,68
+Art. 5º. Esta Lei Complementar entra em vigor na data de sua publicação.
+GABINETE DO PREFEITO DO MUNICÍPIO DE NOVO HAMBURGO, aos ___ (_________)
+dias do mês de ____ do ano de 2026.
+GUSTAVO DIOGO FINCK
+Prefeito
+ DAIANA DE LEONCO MONZON
+Secretária Municipal de Gestão, Governança e Desburocratização

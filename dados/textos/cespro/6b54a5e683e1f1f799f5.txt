@@ -1,0 +1,77 @@
+DECRETO MUNICIPAL Nº 12.182, DE 10/11/2025 ABRE CRÉDITO ADICIONAL SUPLEMENTAR NAS DOTAÇÕES ORÇAMENTÁRIAS, APONTA RECURSO E DÁ OUTRAS PROVIDÊNCIAS. 
+ (vigência esgotada) 
+O PREFEITO MUNICIPAL DE NOVO HAMBURGO, no uso de suas atribuições legais e nos termos da Lei Municipal nº 3.571/2024 de 26 de dezembro de 2024, artigo 8º, Inciso IV parágrafo Único.
+DECRETA:
+ Art. 1º É aberto crédito adicional suplementar, num total de R$ 4.600.000,00 (quatro milhões, seiscentos mil reais) a(s) seguinte(s) dotação(ões) orçamentária(s):
+ 06 Secretaria Municipal da Fazenda
+06.004.0028.0843.0017.0001 Despesas com Pagamento de Encargos Especiais
+34691710000000000000 Principal da dívida contratual resgatado ................ 3.600.000,00
+06.004.0028.0846.0017.0002 Pagamento de Sentenças Judiciais
+34690910000000000000 Sentenças judiciais ................ 1.000.000,00
+ TOTAL DO CRÉDITO ADICIONAL SUPLEMENTAR ................ 4.600.000,00 
+ Parágrafo único. Servirá de recurso para atender a(s) despesa(s) prevista(s) a anulação de parte da(s) seguinte(s) dotação(ões) orçamentária(s):
+ 03 Secretaria Municipal de Gestão, Governança e Desburocratização
+03.003.0004.0122.0002.2006 Manutenção da Diretoria
+33390370000000000000 Locação de mão-de-obra ................ 500.000,00
+03.003.0004.0122.0002.2098 Revitalizações, Reformas e Ampliações nos Próprios Municipais
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................ 75.000,00
+03.004.0004.0128.0002.2409 Programa Agente Valorização do Servidor
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................ 64.000,00
+03.005.0004.0131.0002.2006 Manutenção da Diretoria
+33390300000000000000 Material de consumo ................ 70.000,00
+03.005.0004.0131.0002.2006 Manutenção da Diretoria
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................ 360.000,00
+03.006.0004.0122.0002.2006 Manutenção da Diretoria
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................ 80.000,00
+03.006.0004.0122.0002.2445 Almoxarifado Administrativo
+33390300000000000000 Material de consumo ................ 50.000,00
+03.010.0004.0126.0002.2728 Manutenção de Sistemas de Informação
+34490520000000000000 Equipamentos e material permanente ................ 60.000,00
+03.010.0004.0126.0002.2729 Manutenção de Infraestrutura e Redes
+33390300000000000000 Material de consumo ................ 23.000,00
+ 07 Secretaria Municipal de Desenvolvimento Econômico, Inovação e Turismo 
+07.008.0022.0661.0020.2006 Manutenção da Diretoria
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................ 400.000,00
+ 08 Secretaria Municipal de Obras Públicas e Infraestrutura 
+08.002.0017.0512.0021.2036 Manutenção das Atividades Finalísticas da Semopsu
+34490510000000000000 Obras e instalações ................ 250.000,00
+08.004.0017.0512.0021.2006 Manutenção da Diretoria
+33390370000000000000 Locação de mão-de-obra ................ 100.000,00
+08.004.0017.0512.0021.2006 Manutenção da Diretoria
+34490510000000000000 Obras e instalações ................ 800.000,00
+08.007.0004.0122.0006.2525 Manutenção da Frota Municipal
+33390370000000000000 Locação de mão-de-obra ................ 90.000,00
+ 13 Secretaria Municipal da Cultura 
+13.002.0013.0392.0023.2006 Manutenção da Diretoria
+33390300000000000000 Material de consumo ................ 48.000,00
+13.002.0013.0392.0023.2006 Manutenção da Diretoria
+33390360000000000000 Outros serviços de terceiros pessoa física ................ 40.000,00
+13.002.0013.0392.0023.2006 Manutenção da Diretoria
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................ 200.000,00
+13.002.0013.0392.0023.2006 Manutenção da Diretoria
+34490510000000000000 Obras e instalações ................ 50.000,00
+13.002.0013.0392.0023.2006 Manutenção da Diretoria
+34490520000000000000 Equipamentos e material permanente ................ 52.500,00
+13.002.0013.0392.0023.2100 Manutenção Biblioteca Municipal Machado de Assis
+34490510000000000000 Obras e instalações ................ 120.000,00
+13.002.0013.0392.0023.2442 Promover ações, atividades, projetos e eventos artísticos e culturais
+33390300000000000000 Material de consumo ................ 97.000,00
+13.002.0013.0392.0023.2442 Promover ações, atividades, projetos e eventos artísticos e culturais
+33390370000000000000 Locação de mão-de-obra ................ 75.000,00
+13.002.0013.0392.0023.2442 Promover ações, atividades, projetos e eventos artísticos e culturais
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................ 129.000,00
+13.002.0013.0392.0023.2703 Promover a concessão de apoio financeiro a entidades culturais
+33350430000000000000 - Subvenções sociais ................ 500.000,00
+ 14 Secretaria Municipal de Segurança Pública 
+14.002.0006.0181.0026.3105 Ações de Policiamento Preventivo, Comunitário e Projetos Sociais - Projeto Gameplay Contrapartida
+34490520000000000000 - Equipamentos e material permanente ................ 52.500,00
+ 15 Secretaria Municipal de Meio Ambiente e Desenvolvimento Urbano 
+15.002.0018.0541.0027.2006 Manutenção da Diretoria
+33390360000000000000 Outros serviços de terceiros - pessoa física ................ 260.000,00
+15.008.0015.0127.0027.2006 Manutenção da Diretoria
+34490520000000000000 - Equipamentos e material permanente ................ 54.000,00
+ TOTAL DA ANULAÇÃO ................ 4.600.000,00 
+ Art. 2º Este(a) DECRETO entra em vigor na data de sua publicação, com efeito a partir do(s) 10 (dez) dias do mês de novembro 2025, revogadas as disposições em contrário.
+ GABINETE DO PREFEITO MUNICIPAL DE NOVO HAMBURGO, aos 10 (dez) dias do mês de novembro de 2025.
+GUSTAVO DIOGO FINCK
+Prefeito

@@ -1,0 +1,146 @@
+DECRETO MUNICIPAL Nº 11.882, DE 16/05/2025 REGULAMENTA A LEI MUNICIPAL Nº 3.547 , DE 30 DE AGOSTO DE 2024, QUE INSTITUI O SISTEMA MUNICIPAL DE INOVAÇÃO (SMI-NH), DE MECANISMOS DE INCENTIVO E FOMENTO À INOVAÇÃO E À TECNOLOGIA, E DÁ OUTRAS PROVIDÊNCIAS. 
+ O PREFEITO MUNICIPAL DE NOVO HAMBURGO, no uso das atribuições que lhe confere os incisos IV e VI, do artigo 59, da Lei Orgânica do Município , bem como o artigo 35 da Lei Municipal nº 3.547 , de 30 de agosto de 2024,
+DECRETA: 
+ CAPÍTULO I - DISPOSIÇÕES PRELIMINARES 
+ Art. 1º Este Decreto regulamenta o Sistema Municipal de Inovação (SMI-NH), os Incentivos à Inovação, o Fundo Municipal de Inovação (FINH) e o Sandbox Novo Hamburgo, conforme previsto na Lei Municipal nº 3.547/2024 , visando fomentar a inovação, o empreendedorismo, a experimentação regulatória e a modernização da gestão pública no Município de Novo Hamburgo.
+ Art. 2º Para os fins deste Decreto, considera-se:
+ I - Sistema Municipal de Inovação (SMINH): Arranjo institucional criado para articular, integrar e promover a cooperação entre setor público, setor privado, academia e sociedade civil com o objetivo de fortalecer o ecossistema de inovação de Novo Hamburgo.
+ II - Start-Ups: organizações empresariais ou societárias com atuação na inovação aplicada a modelo de negócios ou a produtos e serviços ofertados, com receita bruta anual de até R$ 16 milhões de reais e até dez anos de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) conforme prevê a Lei complementar nº 182 , de 1º de junho de 2021;
+ III - Incubadora: organizações e complexos que incentivam a criação e o desenvolvimento de micro e pequenas empresas industriais ou de prestação de serviços, de base tecnológica ou de manufaturas leves, por meio do provimento de infraestrutura básica e da qualificação técnica e gerencial do empreendedor, em caráter complementar, para viabilizar seu acesso à inovação tecnológica e sua inserção competitiva no mercado;
+ IV - Aceleradoras: pessoas jurídicas dedicadas ao processo de apoio à projetos de empreendedores e startups, ligadas a atividades de seleção, investimento financeiro, acompanhamento e aconselhamento técnico, jurídico e mercadológico, além de realizarem a aproximação dos empreendedores e startups a potenciais clientes e investidores;
+ V - Hubs de Tecnologia: os espaços físicos propícios para inovação que conectam pessoas, empresas e organizações, oferecendo um ecossistema com infraestrutura para todas as atividades; 
+ VI - Hackatons: as maratonas de desenvolvimento nas quais se reúnem hackers, programadores, designers e outros profissionais das mais diversas áreas de negócio, a fim de, explorar dados abertos, desvendar códigos e sistemas lógicos, discutir novas ideias e desenvolver projetos de software ou mesmo de hardware com potencial de inovação; 
+ VII - Plano de Trabalho: Documento exigido para solicitação de incentivos, que deve apresentar a proposta do projeto, demonstrando seu impacto, viabilidade técnica e financeira, e o caráter inovador da iniciativa;
+ VIII - Caráter Inovador: Elemento essencial dos projetos que acessam os mecanismos de fomento. Refere-se ao uso de tecnologia, processos ou ideias novas, ou aplicação inovadora de recursos existentes para resolver problemas ou criar oportunidades;
+ IX- Autorização Temporária: Permissão concedida a uma empresa ou entidade para operar sob condições regulatórias especiais e por tempo determinado dentro do Sandbox, com objetivo de testar soluções inovadoras com segurança e monitoramento;
+ X- Modelo de Negócio Inovador: Configuração organizacional que utiliza tecnologia de forma criativa ou inovadora para desenvolver produtos ou serviços que não existem ou que se diferenciam significativamente dos modelos tradicionais de mercado;
+ XI- Plano de Experimentação: Documento técnico que descreve a solução inovadora a ser testada no Sandbox, justificando a necessidade de flexibilização regulatória, definindo prazos, riscos, impactos esperados e indicadores de sucesso;
+ XII - Comitê de Sandbox: Instância colegiada formada por representantes da administração municipal, setor privado, academia e sociedade civil, responsável por selecionar, avaliar, acompanhar e propor aprimoramentos regulatórios com base nos resultados das experimentações;
+ XIII - Centro de Inovação Tecnológica de Novo Hamburgo (CITNH): Estrutura física e institucional de apoio ao SMI-NH e ao Sandbox, responsável por atuar na incubação e na aceleração de startups, além de oferecer infraestrutura para testes e facilitar conexões entre empreendedores, governo e investidores. 
+ § 1º A pessoa jurídica de direito privado que deseje participar da iniciativa instituída por esta norma pode ter estrutura jurídica diversa, desde que o pedido guarde pertinência com seu objeto social, previsto no ato constitutivo, e esteja constituída segundo a legislação civil em vigor. 
+ § 2º O modelo de negócio deverá ter o potencial de promover ganhos de eficiência, redução de custos e vantagens para o Município de Novo Hamburgo ou benefícios aos munícipes, bem como a ampliação do acesso do público em geral a produtos e serviços.
+ CAPÍTULO II - DO SISTEMA MUNICIPAL DE INOVAÇÃO - SMI-NH
+ Art. 3º O SMI-NH será composto pelos seguintes integrantes: 
+ I - Empresas de base tecnológica e startups; 
+ II - Instituições de Ensino e Pesquisa; 
+ III - Órgãos e Entidades da Administração Pública; 
+ IV - Organizações da Sociedade Civil atuantes na área de inovação; 
+ V - Empresas privadas e setores industriais comprometidos com inovação; e 
+ VI - Centro de Inovação Tecnológica de Novo Hamburgo (CITNH), que atuará como polo estratégico para o desenvolvimento de inovações e projetos experimentais. 
+ Art. 4º O credenciamento das entidades interessadas deverá ser realizado junto à Secretaria de Desenvolvimento Econômico, Inovação e Turismo, por meio da Diretoria de Inovação e Tecnologia, mediante apresentação dos seguintes documentos: 
+ I - Formulário de credenciamento devidamente preenchido, conforme modelo disponibilizado em edital próprio; 
+ II - Cópia digital ou digitalizada do CNPJ da entidade; 
+ III - Contrato social ou estatuto, com suas alterações e atas de eleição, se houver, devidamente registrados nos órgãos competentes; e 
+ IV - cópia do RG, CPF e comprovante de endereço residencial do responsável legal da pessoa jurídica interessada. 
+ Parágrafo único. Após o recebimento da solicitação, a Secretaria de Desenvolvimento Econômico, Inovação e Turismo, através da Diretoria de Inovação e Tecnologia analisará a documentação e submeterá o credenciamento à homologação, nos termos da regulamentação vigente, conforme modelo disponibilizado em edital próprio.
+ Art. 5º O credenciamento no SMINH terá validade de 4 (quatro) anos, contados do deferimento do cadastro, admitida renovação por igual período mediante análise e deliberação da Secretaria de Desenvolvimento Econômico, Inovação e Turismo, através da Diretoria de Inovação e Tecnologia.
+ Art. 6º A pessoa jurídica interessada em acessar os mecanismos de Incentivo e fomento à Inovação e à tecnologia, deve primeiro se credenciar junto ao Sistema Municipal de Inovação - SMI-NH. 
+ CAPÍTULO III - DOS MECANISMOS DE INCENTIVO E FOMENTO À INOVAÇÃO E À TECNOLOGIA
+ Art. 7º São considerados incentivos à inovação no âmbito municipal:
+ I - Subvenção econômica para startups e projetos inovadores;
+ II - Apoio à pesquisa aplicada e inovação tecnológica em parceria com universidades e empresas;
+ III - Isenção ou redução tributária para empresas inovadoras, conforme legislação vigente;
+ IV - Fomento a espaços de inovação, como incubadoras, aceleradoras e hubs de tecnologia;
+ V - Apoio a eventos, desafios de inovação e hackathons; e
+ VI - Programas de qualificação e capacitação para inovação e tecnologia.
+ Art. 8º A solicitação para acesso aos incentivos deverá ser feita junto à Secretaria de Desenvolvimento Econômico, Inovação e Turismo, acompanhada de plano de trabalho que demonstre o impacto, a viabilidade e o caráter inovador do projeto.
+ Parágrafo único. Os critérios para concessão dos incentivos serão detalhados em editais específicos, a serem elaborados pela Secretaria de Desenvolvimento Econômico, Inovação e Turismo, através da Diretoria de Inovação e Tecnologia.
+ CAPÍTULO IV - DO FUNDO MUNICIPAL DE INOVAÇÃO (FINH) 
+Art. 9º Fica instituído o Fundo Municipal de Inovação de Novo Hamburgo (FINH), fundo público especial de natureza orçamentária, financeira e contábil, com o objetivo de estimular e apoiar iniciativas para geração de um ambiente propício ao desenvolvimento de soluções inovadoras para desafios e problemas do município. 
+ Parágrafo único. O FINH terá escrituração contábil própria, ficando a aplicação de seus recursos sujeita à prestação de contas ao Tribunal de Contas do Estado e demais órgãos de controle externo e interno, na forma da Lei.
+ Art. 10. Constituem fontes de receita do FINH:
+ I - Dotações orçamentárias do Município;
+ II - Recursos provenientes da União, do Estado do Rio Grande do Sul ou de outros entes públicos;
+ III - Recursos provenientes de acordos, contratos e convênios com instituições públicas e privadas, nacionais e internacionais;
+ IV - Doações realizadas por pessoas físicas e jurídicas, nacionais ou estrangeiras;
+ V - Rendimentos de aplicações financeiras.
+ Art. 11. Os recursos do FINH poderão ser utilizados para: 
+ I - Apoiar projetos de inovação de interesse público e privado;
+ II - Fomentar parcerias entre setor público, empresas e universidades;
+ III - Investir em infraestrutura para inovação e transformação digital;
+ IV - Financiar programas de aceleração, incubação e capacitação;
+ V - Implementar políticas de governo digital e modernização pública;
+ VI - Fomentar a criação e o desenvolvimento de startups;
+ VII - Atrair empresas inovadoras nacionais e internacionais;
+ VIII - Modernizar e qualificar a mão de obra especializada da Administração Pública;
+ IX- Dinamizar o ambiente de negócios e promover novas oportunidades econômicas no Município;
+ X- Desenvolver e testar novas tecnologias e plataformas inovadoras que melhorem a qualidade de vida da população; e
+ XI - Financiar atividades de ativação do Centro de Inovação Tecnológica de Novo Hamburgo (CITNH).
+ Art. 12. O FINH será coordenado pela Secretaria de Desenvolvimento Econômico, Inovação e Turismo e contará com um Conselho Gestor, com competências consultivas e de fiscalização das boas práticas no uso dos recursos, composto por membros designados pelo Prefeito Municipal, sendo a participação e funcionamento regimentadas por meio de ato do Poder Executivo.
+ Parágrafo único. A gestão do FINH deverá observar os seguintes princípios:
+ I - Transparência na alocação e uso dos recursos;
+ II - Critérios técnicos para aprovação de projetos; e
+ III - Prestação de contas periódica e auditoria dos investimentos.
+ Art. 13. Os critérios para submissão de projetos e captação de recursos do FINH serão definidos em regulamento próprio, a ser elaborado pela Secretaria de Desenvolvimento Econômico, Inovação e Turismo através da Diretoria de Inovação e Tecnologia. 
+ Art. 14. Os recursos do fundo serão empregados após deliberação da Secretaria de Desenvolvimento Econômico, Inovação e Turismo, acompanhada de prévia manifestação do Conselho Gestor e serão realizados precedidos de editais públicos de seleção conforme a natureza da relação a ser estabelecida com os interessados, podendo, conforme o caso, seguir regramento de eventual financiador ou patrocinador que aportou recursos ao fundo, sempre nos termos da Legislação Municipal e Federal. 
+ Art. 15. Somente poderão receber recursos aqueles proponentes que estiverem em situação de regularidade fiscal perante o Município de Novo Hamburgo, bem como forem detentores de regularidade trabalhista e previdenciária, e desde que não possuam pendências relativas à prestação de contas, referentes a auxílios ou financiamentos concedidos pelo FINH. 
+ CAPÍTULO V - DO SANDBOX NOVO HAMBURGO 
+ Art. 16. Fica instituído o Sandbox Novo Hamburgo, programa de ambiente regulatório experimental que permite a testagem de soluções inovadoras em condições especiais e controladas. 
+ Art. 17. Constituem-se objetivos do Sandbox Novo Hamburgo:
+ I - Fomentar e apoiar a inovação, no desenvolvimento de negócios inovadores, assim como testar técnicas e tecnologias experimentais, no Município de Novo Hamburgo;
+ II - Incentivar as empresas locais a realizarem investimentos em pesquisa científica, tecnológica e de inovação; 
+ III - Incentivar pesquisadores, empreendedores e empresas instaladas no Município de Novo Hamburgo a desenvolver e aperfeiçoar projetos de pesquisa científica, tecnológica e de inovação; 
+ IV - Incentivar e apoiar os cidadãos residentes e domiciliados em Novo Hamburgo que queiram estabelecer no município um empreendimento inovador; 
+ V - Fortalecer e ampliar a base técnico-científica no Município de Novo Hamburgo, constituída por entidades de ensino, pesquisa e prestação de serviços técnicos especializados e por empresas privadas de produção de bens e serviços de elevado conteúdo tecnológico; 
+ VI - Orientar os participantes sobre questões regulatórias durante o desenvolvimento das atividades para aumentar a segurança jurídica de seus empreendimentos; 
+ VII - Diminuir custos e tempo de maturação no desenvolvimento de produtos, serviços e modelos de negócios inovadores; 
+ VIII - Aumentar a taxa de manutenção e sucesso das empresas locais que desenvolvem atividades de inovação; 
+ IX - Aumentar a visibilidade e tração de modelos de negócios inovadores existentes no Município de Novo Hamburgo, com possíveis impactos positivos em sua atratividade; 
+ X - Aumentar a competitividade das empresas instaladas no Município de Novo Hamburgo; 
+ XI - Fomentar a inclusão financeira decorrente do lançamento de produtos e serviços menos custosos e mais acessíveis; 
+ XII - Aprimorar o arcabouço regulatório aplicável às atividades a serem posteriormente regulamentadas; e 
+ XIII - Disseminar a cultura inovadora e empreendedora em todas as áreas de atuação ao alcance do Município de Novo Hamburgo. 
+ Parágrafo único. Os espaços Sandbox poderão ser implantados em qualquer área do Município, respeitando a legislação urbanística e ambiental vigente, garantindo-se sua ampliação conforme demanda e evolução do ecossistema de inovação local.
+ Art. 18. Podem se candidatar ao Programa Sandbox Novo Hamburgo:
+ I - Empresas de base tecnológica e startups;
+ II - Instituições de Ensino e Pesquisa;
+ III - Organizações do terceiro setor que atuem com inovação;
+ IV - Empresas que proponham soluções inovadoras para problemas urbanos.
+ Art. 19. O processo de seleção dos participantes ao Programa se iniciará por meio de Comunicado de Interesse em Planos de Experimentação, a ser proposto e divulgado por meio dos canais oficiais da gestão pública, e demais meios que possam ser estabelecidos pela Secretaria de Desenvolvimento Econômico, Inovação e Turismo através da Diretoria de Inovação e Tecnologia. 
+ Art. 20. Os interessados a realizar teste em ambiente público deverão apresentar um Plano de Experimentação para subsidiar o pedido de participação no Programa Sandbox Novo Hamburgo contendo, no mínimo: 
+ I - Descrição das características essenciais do teste a ser desenvolvido, incluindo necessariamente:
+ a) Os objetivos a serem atendidos com o teste;
+ b) A descrição dos processos, procedimentos, serviços ou produtos envolvidos; 
+ c) A existência e relevância da inovação envolvida; e
+ d) O estágio de desenvolvimento do negócio.
+ II - Indicação das normas de interesse que se pretende dispensar, com fundamentação da solicitação de dispensa. 
+ Art. 21. São considerados modelos de negócios inovadores, elegíveis ao Programa Sandbox Novo Hamburgo, os produtos, serviços, sistemas e processos que possam ser aprimorados por meio de testagem em ambiente real, de forma a promover avanço científico, tecnológico ou de operacionalização da solução, em relação ao estado técnico do mercado onde está inserido. 
+ Art. 22. Na análise das propostas recebidas, a Diretoria de Inovação e Tecnologia poderá solicitar informações adicionais ou esclarecimentos para sanar eventuais dúvidas ou vícios formais relativos as propostas recebidas.
+ Art. 23. As propostas consideradas inaptas à admissão no Programa Sandbox Novo Hamburgo serão recusadas pela Diretoria de Inovação e Tecnologia, sem prejuízo de novas tentativas de adesão ao Programa. 
+ Art. 24. A seleção dos participantes será realizada por um Comitê Gestor do Programa Sandbox Novo Hamburgo, composto pelos seguintes representantes, com os respectivos suplentes: 
+ I - 1 (um) representante indicado pela Secretaria de Desenvolvimento Econômico, Inovação e Turismo;
+ II - 1 (um) representante indicado pelo Sistema Municipal de Inovação; 
+ III - 2 (dois) especialistas indicados pela Administração Municipal; 
+ IV - 1 (um) representante indicado pelo setor privado, acadêmico e sociedade civil, conforme critérios definidos pela Secretaria. 
+ § 1º Os membros do Comitê Gestor do Programa Sandbox Novo Hamburgo serão designados em ato do Prefeito Municipal.
+ § 2º O Secretário Municipal de Desenvolvimento Econômico, Inovação e Turismo será o Presidente do Comitê, ficando a critério do órgão a instituição de Regimento Interno, que regulamentará a sua atuação.
+ § 3º O Comitê Gestor terá como atribuição a definição de critérios de elegibilidade, análise de propostas, acompanhamento dos projetos e avaliação dos impactos do programa e atuará de forma integrada ao Sistema Municipal de Inovação de Novo Hamburgo (SMINH), garantindo alinhamento estratégico e evitando sobreposições na governança da inovação.
+ § 4º O Comitê Gestor poderá a seu critério solicitar a participação, de forma consultiva, de representantes de outras Secretarias, órgãos, comitês e instituições públicas e privadas a fim de auxiliar a análise dos projetos apresentados com os pedidos de testagens, bem como para o acompanhamento de suas respectivas execuções durante o ciclo experimental. 
+ Art. 25. A autorização para participação no Programa Sandbox Novo Hamburgo será concedida por meio de Termo de Adesão, estabelecendo as regras, obrigações e responsabilidades da empresa participante. 
+ Art. 26. Os participantes do Programa Sandbox Novo Hamburgo deverão apresentar relatórios trimestrais e final à Diretoria de Inovação e Tecnologia e ao Comitê Gestor do Programa Sandbox Novo Hamburgo, contendo: 
+ I - Progresso do experimento e impactos observados; 
+ II - Avaliação dos benefícios e desafios enfrentados; 
+ III - Recomendações para ajustes regulatórios, caso necessário. 
+ Parágrafo único. Os relatórios apresentados pelas empresas participantes serão analisados pelo Comitê Gestor do Programa Sandbox Novo Hamburgo e encaminhados ao SMINH. Caso os resultados indiquem necessidade de ajustes regulatórios, o Comitê poderá propor recomendações à administração municipal para aprimoramento do ambiente regulatório experimental. 
+ Art. 27. Ao término do período experimental, os projetos poderão ser: 
+ I - Incorporados à Legislação Municipal, caso os resultados sejam positivos e tragam benefícios para a cidade; 
+ II - Encaminhados para novas fases de desenvolvimento, mediante ajustes e testes adicionais; 
+ III - Certificados, com atestado de capacidade técnica; 
+ IV - Encerrados, caso os objetivos não sejam atingidos ou se apresentarem riscos significativos à Administração Pública ou aos cidadãos. 
+ Art. 28. O Centro de Inovação Tecnológica de Novo Hamburgo (CITNH) será parte integrante do Sistema Municipal de Inovação (SMINH) e terá papel estratégico na execução do Programa Sandbox Novo Hamburgo, podendo: 
+ I - Apoiar a incubação e aceleração das empresas participantes do Sandbox; 
+ II - Fornecer infraestrutura para testes e validação de soluções inovadoras; 
+ III - Conectar startups, empresas e setor público para a cocriação de políticas e projetos inovadores; 
+ IV - Apoiar a captação de recursos e investimentos para projetos do Sandbox Novo Hamburgo. 
+ Parágrafo único. Os participantes do Programa Sandbox Novo Hamburgo terão acesso prioritário às infraestruturas, programas e eventos do CITNH, bem como suporte técnico e institucional durante a fase de experimentação. 
+ Art. 29. A Secretaria de Desenvolvimento Econômico, Inovação e Turismo, por meio da Diretoria de Inovação e Tecnologia, poderá elaborar editais específicos para operacionalizar o Programa Sandbox Novo Hamburgo. 
+ Art. 30. Os casos omissos deste capítulo serão resolvidos pelo Comitê Gestor do Programa Sandbox Novo Hamburgo, sem prejuízo da expedição de normativas complementares para a execução deste Decreto.
+ CAPÍTULO VI - DISPOSIÇÕES FINAIS 
+ Art. 31. Fica a Secretaria Municipal de Desenvolvimento Econômico, Inovação e Turismo, autorizada a baixar normas complementares para plena execução deste Decreto.
+ Art. 32. Este Decreto entra em vigor na data de sua publicação.
+ GABINETE DO PREFEITO DO MUNICÍPIO DE NOVO HAMBURGO, aos 16 (dezesseis) dias do mês de maio do ano de 2025.
+GUSTAVO DIOGO FINCK
+Prefeito
+ Registre-se e Publique-se
+ANDREA SCHNEIDER PASCOAL
+Secretária Municipal de Gestão, Governança e Desburocratização

@@ -1,0 +1,167 @@
+INSTRUÇÃO NORMATIVA SMGGD Nº 014, DE 11/08/2026 DISPÕE SOBRE OS PROCEDIMENTOS OPERACIONAIS DE ABERTURA, A TRAMITAÇÃO, OS PARÂMETROS DE SISTEMA E OS FLUXOS PROCESSUAIS DE OFÍCIOS EXTERNOS NO ÂMBITO DO SISTEMA ATENDE.NET, EM CUMPRIMENTO AO DECRETO MUNICIPAL N° 12.575/2026, E DÁ OUTRAS PROVIDÊNCIAS. 
+ A SECRETÁRIA MUNICIPAL DE GESTÃO, GOVERNANÇA E DESBUROCRATIZAÇÃO DO MUNICÍPIO DE NOVO HAMBURGO, no uso de suas atribuições legais,
+CONSIDERANDO as diretrizes estabelecidas no Decreto Municipal nº 12.575/2026, que regulamenta a tramitação eletrônica de ofícios externos na Administração Direta;
+CONSIDERANDO a necessidade de detalhar os procedimentos operacionais, códigos de parametrização de sistema, fluxos de distribuição eletrônica e responsabilidades técnicas no Sistema Atende.Net; e 
+CONSIDERANDO o dever de zelar pela segurança da informação e pela proteção de dados pessoais sensíveis em ambiente digital, em observância à Lei Geral de Proteção de Dados (LGPD),
+RESOLVE:
+ CAPÍTULO I - DISPOSIÇÕES PRELIMINARES E REGRAS DE SISTEMA
+Art. 1º Esta Instrução Normativa disciplina os procedimentos operacionais aplicáveis ao recebimento, registro, classificação, tramitação interna, expedição e arquivamento de ofícios externos e expedientes correlatos no âmbito da Prefeitura Municipal de Novo Hamburgo.
+ § 1º Todas as atividades descritas no caput deste artigo serão operacionalizadas por meio do sistema administrativo Atende.Net, módulo "Governo Digital Processo Digital", sendo terminantemente vedada a tramitação paralela em ambiente físico ou eletrônico diverso.
+ § 2º Compete privativamente à Diretoria de Expediente (DEXP/SMGGD) o recebimento inicial dos ofícios externos e a autuação do respectivo protocolo digital.
+ § 3º Na hipótese de recebimento direto de qualquer ofício pelas Secretarias Municipais, o documento deverá ser digitalizado e enviado, no mesmo dia útil, para o e-mail oficial dgd@novohamburgo.rs.gov.br para fins de autuação e triagem pela DEXP.
+ Art. 2º Os documentos nato-digitais ou digitalizados e inseridos no Sistema Atende.Net não poderão ser impressos para fins de tramitação interna, sob pena de perda de validade administrativa e responsabilização.
+ Parágrafo único. Caso a DEXP receba expedientes impressos em desacordo com esta regra, estes serão devolvidos imediatamente à unidade remetente para a devida regularização eletrônica, observado o Capítulo VII desta Instrução Normativa.
+ Art. 3º O servidor responsável pelo despacho ou manifestação digital responderá pessoal e integralmente pela clareza e conformidade dos arquivos anexados e dos textos inseridos no sistema eletrônico oficial.
+ Art. 4º O tratamento de expedientes que contenham dados pessoais, especialmente dados pessoais sensíveis, observará estritamente os parâmetros de controle de acesso previstos nesta Instrução Normativa e no Decreto Municipal de regência, devendo o usuário habilitar a opção "Processo Sigiloso/Restrito" no Sistema Atende.Net sempre que a matéria envolver dados médicos, prontuários, informações de menores de idade ou segredos de justiça.
+ CAPÍTULO II - PARÂMETROS E FLUXOS OPERACIONAIS DA DEFENSORIA PÚBLICA
+ Art. 5º Os ofícios expedidos pela Defensoria Pública destinados à Secretaria Municipal da Saúde (SMS) e à Secretaria Municipal de Desenvolvimento Social e Habitação (SDSH) deverão tramitar sob regime de sigilo sistêmico limitado exclusivamente aos respectivos centros de custo analíticos das referidas pastas.
+ Art. 6º A autuação de expedientes oriundos da Defensoria Pública observará os seguintes parâmetros obrigatórios no Sistema Atende.Net:
+ I - no módulo "Processo Digital", selecionar a opção "Incluir" e preencher os seguintes campos parametrizados:
+ a) Assunto: "154 SMGGD DEXP Protocolo de Ofícios";
+ b) Subassunto: "2419 Ofícios Defensoria Pública".
+ II - no campo "Descrição de Abertura", o operador da DEXP deverá preencher de forma padronizada os seguintes dados estruturados:
+ a) Número do ofício externo;
+ b) Data do recebimento oficial;
+ c) Prazo estipulado para resposta;
+ d) Resumo da solicitação ou transcrição integral do objeto do expediente; e 
+ e) A inserção da seguinte mensagem padrão de encaminhamento: "Segue em anexo oficio para deliberação desta Secretaria".
+ III - na aba de documentos, deverão ser obrigatoriamente anexados em formato PDF:
+ a) O inteiro teor do ofício da Defensoria Pública; e 
+ b) O e-mail institucional de encaminhamento do expediente, quando houver.
+ Art. 7º O fluxo eletrônico de tramitação dos expedientes da Defensoria Pública observará o seguinte roteiro sistêmico:
+ I - DEXP realiza a abertura e direciona o processo digital para o Secretário da pasta competente pela matéria;
+ II - O Secretário instrui a análise técnica de sua unidade e, caso verifique a existência de controvérsia jurídica nos termos do Decreto regulamentar, remete o feito à Procuradoria-Geral do Município (PGM) por meio do Centro de Custo da PGM cadastrado no sistema;
+ III - Elaborada a resposta final, a Secretaria Municipal remete o processo eletrônico para o Centro de Custo Cód. 25908 "DEXP/SMGGD Análise e Movimentação da Gestão Documental" para fins de expedição externa oficial.
+ Art. 8º Para a finalização e arquivamento eletrônico do processo, a DEXP deverá anexar a cópia digitalizada do ofício de resposta externa, o respectivo comprovante de envio eletrônico ou postal e clicar na opção "Finalizar/Encerrar" do Sistema Atende.Net.
+ CAPÍTULO III - PARÂMETROS OPERACIONAIS DE ENTIDADES DA ADMINISTRAÇÃO INDIRETA, CONSELHOS E PARCEIROS
+ Art. 9º Os ofícios provenientes do IPASEM, COMUSA, COMUR, FSNH, Conselhos Municipais, SINDPROF, GSFNH, FENAC, Conselho Tutelar e demais entidades congêneres seguirão o roteiro de tramitação interna de fluxo livre, sendo obrigatório o retorno do processo eletrônico à DEXP apenas quando for exigido o envio de resposta oficial firmada pelo Poder Executivo.
+ § 1º Os ofícios recebidos do Conselho Tutelar deverão tramitar, obrigatoriamente, com a marcação de acesso restrito e sigiloso aos centros de custo das unidades envolvidas na análise, em razão da presença de dados pessoais de crianças e adolescentes.
+ Art. 10. A autuação dos expedientes descritos neste Capítulo obedecerá à seguinte parametrização de sistema:
+ I - Assunto: "154 Protocolo de Ofícios DEXP";
+ II - Subassunto, conforme o remetente originário:
+ a) "2399 Ofícios IPASEM";
+ b) "2400 Ofícios COMUR";
+ c) "2401 Ofícios FENAC";
+ d) "2402 Ofícios COMUSA";
+ e) "2403 Ofícios SINDPROF";
+ f) "2404 Ofícios GSFNH";
+ g) "2405 Ofícios Conselhos Municipais";
+ h) "2418 Ofícios Conselho Tutelar"; e
+ i) "2425 Ofícios FSNH".
+ III - Descrição de Abertura: conterá o número do ofício, a data de recebimento, a descrição resumida da solicitação e a mensagem padrão: "Segue em anexo ofício para deliberação desta Secretaria.";
+ IV - Anexos obrigatórios: o arquivo integral em PDF do ofício original recebido e o e-mail de transmissão do documento.
+ Art. 11. Após a manifestação de ciência e a adoção das medidas administrativas cabíveis pela Secretaria destinatária, o processo eletrônico deverá ser encaminhado ao Centro de Custo Cód. 25908 "DEXP/SMGGD Análise e Movimentação da Gestão Documental" para o registro das respostas, juntada de comprovantes e posterior encerramento do protocolo.
+ CAPÍTULO IV - FLUXOS OPERACIONAIS DOS EXPEDIENTES DA CÂMARA MUNICIPAL
+Seção I - Das Indicações
+ Art. 12. As Indicações recebidas via Sistema de Apoio ao Processo Legislativo (SAPL) serão cadastradas no Sistema Atende.Net sob o Assunto "154 Protocolo de Ofícios DEXP" e Subassunto "2413 Indicações Câmara de Vereadores".
+ Art. 13. A descrição de abertura do protocolo eletrônico de Indicações deverá registrar:
+ I - Número do ofício da Câmara Municipal;
+ II - Número correlato da Indicação Legislativa;
+ III - Data do recebimento na DEXP;
+ IV - Prazo fatal estabelecido para retorno;
+ V - Distribuição de prazos fracionados por Secretaria envolvida, caso a demanda abranja mais de um órgão municipal;
+ VI - Resumo técnico do serviço ou melhoria indicada; e
+ VII - Mensagem padrão: "Segue em anexo a Indicação para deliberação desta Secretaria".
+ Art. 14. O roteiro de tramitação sistêmica das Indicações obedecerá ao seguinte fluxo obrigatório: Secretaria Competente; DEXP/SMGGD; Gabinete do Prefeito; DEXP/SMGGD (Envio via SAPL)
+ § 1º A Secretaria Municipal competente analisará a viabilidade operacional e orçamentária da indicação e enviará o despacho conclusivo à DEXP.
+ § 2º A DEXP direcionará o processo ao Centro de Custo do Gabinete do Prefeito para fins de validação política da resposta final e coleta de assinatura eletrônica do Chefe do Executivo e do Secretário da pasta.
+ § 3º Após as assinaturas eletrônicas, o processo retornará à DEXP, que efetuará o envio oficial do arquivo assinado à Câmara de Vereadores via SAPL, anexando o comprovante e finalizando o protocolo digital.
+ Seção II - Dos Requerimentos de Informação
+ Art. 15. Os Requerimentos de Informação serão autuados sob o Assunto "154 Protocolo de Ofícios DEXP" e Subassunto "2412 Requerimento Câmara de Vereadores", anexando-se em PDF o ofício do SAPL e a íntegra do requerimento formulado.
+ Art. 16. O fluxo operacional do Requerimento de Informação seguirá o mesmo roteiro estabelecido no art. 14 desta Instrução Normativa.
+ Seção III - Dos Projetos de Sugestão
+ Art. 17. Os Projetos de Sugestão legislativos serão catalogados no sistema sob o Assunto "154 Protocolo de Ofícios DEXP" e Subassunto "2416 Projetos de Sugestão Câmara de Vereadores", devendo constar na descrição de abertura a solicitação de manifestação técnica do órgão competente acerca da conveniência, viabilidade orçamentária e operacional da proposta.
+ Art. 18. O fluxo de tramitação observará o roteiro sistêmico: Secretaria Finalística; DEXP/SMGGD (Cód. 25908); Gabinete do Prefeito; DEXP/SMGGD (Envio via SAPL).
+ Parágrafo único. A DEXP centralizará a juntada da resposta final assinada pelo Secretário e pelo Prefeito, encaminhará o documento por meio eletrônico oficial da Câmara de Vereadores e encerrará o processo eletrônico no Atende.Net.
+ Seção IV - Dos Projetos de Lei: Rotinas de Sanção, Veto e Promulgação
+ Art. 19. Os autógrafos de Projetos de Lei aprovados pelo Poder Legislativo serão cadastrados sob o Assunto "154 Protocolo de Ofícios DEXP" e Subassunto "2415 Projetos de Lei Câmara de Vereadores", anexando-se o autógrafo, o texto aprovado e o ofício de encaminhamento do SAPL.
+ Art. 20. O processo digital tramitará imediatamente ao Gabinete do Prefeito para coordenação e instrução.
+ § 1º Em caso de decisão técnica e política por Sanção, observar-se-á o seguinte procedimento operacional:
+ a) O Gabinete do Prefeito encaminhará o processo eletrônico à DEXP (Centro de Custo Cód. 25908) para fins de lavratura da numeração sequencial da nova Lei Municipal;
+ b) A DEXP gerará a Lei e providenciará a coleta de assinaturas do Prefeito Municipal e da Secretária Municipal de Gestão, Governança e Desburocratização;
+ c) Após a assinatura, a DEXP providenciará a inserção da matéria para publicação eletrônica no Diário Oficial do Município de Novo Hamburgo e remeterá cópia oficial da Lei assinada à Câmara Municipal via sistema oficial.
+ § 2º Em caso de decisão jurídica e política por Veto (Total ou Parcial), observar-se-á o seguinte fluxo operacional:
+ a) O Gabinete do Prefeito remeterá o processo eletrônico à Procuradoria-Geral do Município (Centro de Custo da PGM) para análise e elaboração técnica da mensagem fundamentada com as razões jurídicas do veto;
+ b) Elaboradas as razões do veto, o processo eletrônico retornará à DEXP (Centro de Custo Cód. 25908) para formatação final da Mensagem de Veto;
+ c) A DEXP colherá a assinatura eletrônica do Prefeito Municipal e providenciará a remessa oficial da Mensagem de Veto à Câmara de Vereadores por protocolo eletrônico oficial.
+ Seção V - Do Checklist de Arquivamento dos Projetos de Lei
+ Art. 21. O controle de arquivamento decorrente dos Projetos de Lei será realizado de forma rigorosa pela DEXP no encerramento de cada protocolo digital, devendo o operador de arquivo conferir e indexar eletronicamente os seguintes documentos obrigatórios:
+ I - Em caso de Sanção do Projeto de Lei:
+ a) O registro textual no histórico do sistema contendo a informação padronizada: "Convertido na Lei Municipal nº que dispõe sobre [ementa da lei]";
+ b) Uma cópia em PDF do ofício oficial de encaminhamento do autógrafo à Câmara Municipal, quando aplicável;
+ c) O arquivo PDF da Lei sancionada contendo todas as assinaturas das autoridades validadas; e 
+ d) O arquivo do comprovante de publicação da Lei no Diário Oficial do Município.
+ II - Em caso de Veto Total ou Parcial:
+ a) A íntegra da manifestação técnica e jurídica contendo as razões formais do veto fundamentado; e
+ b) O comprovante eletrônico de envio e entrega da comunicação do veto à Mesa Diretora da Câmara Municipal de Vereadores.
+ III - Em caso de Sanção Tácita (ausência de manifestação no prazo de 15 dias úteis):
+ a) O ofício eletrônico encaminhado pela DEXP ao Poder Legislativo solicitando o número sequencial correspondente para fins de numeração da lei;
+ b) A comunicação formal expedida pela Câmara Municipal informando a promulgação do Projeto de Lei e sua conversão definitiva na respectiva lei;
+ c) O arquivo digitalizado da Lei devidamente promulgada e assinada pelo Presidente da Câmara Municipal; e
+ d) O comprovante de publicação da Lei no Diário Oficial da Câmara Municipal de Vereadores.
+ IV - Para fins de guarda física dos processos legislativos históricos em andamento de transição:
+ a) Autuação física em pasta de cor rosa identificada com o número da Lei correspondente e sua respectiva ementa;
+ b) Inclusão da cópia impressa do relatório de tramitação eletrônica integral;
+ c) Cópia do ofício original enviado pela Câmara de Vereadores;
+ d) Via original da Lei com assinaturas físicas colhidas; e 
+ e) Cópia da página de publicação da Lei no Diário Oficial.
+ Seção VI - Dos Pedidos de Providências
+ Art. 22. Os Pedidos de Providências legislativos serão cadastrados no sistema sob o Assunto "154 Protocolo de Ofícios DEXP" e Subassunto "1832 PP PEDIDO DE PROVIDÊNCIAS CÂMARA DE VEREADORES".
+ § 1º Na hipótese de a indicação legislativa abranger matéria de atribuição de mais de uma Secretaria, a DEXP providenciará a autuação de processos eletrônicos individualizados para cada pasta finalística, evitando tramitações sucessivas e atrasos de prazos.
+ § 2º O roteiro de tramitação interna observará o envio direto e exclusivo da DEXP para o Centro de Custo da Secretaria competente pela prestação do serviço público municipal
+ § 3º A própria Secretaria Municipal destinatária do processo será a responsável técnica pela finalização e encerramento do protocolo eletrônico no Sistema Atende.Net, devendo o servidor registrar em despacho fundamentado a execução do serviço urbano ou os motivos de ordem técnica, orçamentária ou física que inviabilizem o atendimento da providência.
+ Seção VII - Das Moções e Ofícios Diversos da Câmara
+ Art. 23. As Moções recebidas do Legislativo serão cadastradas sob o Assunto "154" e Subassunto "2414 Moções Câmara de Vereadores".
+ § 1º Após o envio para ciência do Secretário e do Prefeito Municipal e validação de eventual resposta formal, o processo eletrônico será encerrado pela DEXP por decurso de prazo.
+ Art. 24. Os Ofícios Diversos da Câmara Municipal serão inseridos sob o Assunto "154" e Subassunto de numeração parametrizada equivalente, devendo toda e qualquer resposta oficial ser obrigatoriamente submetida à assinatura conjunta descrita no art. 39, § 2º do Decreto Municipal de regência, vedada a devolução de ofícios à Câmara diretamente pelas Secretarias Municipais sem prévio envio para expedição centralizada pela DEXP.
+ Art. 25. O fluxo operacional dos Ofícios Diversos da Câmara Municipal seguirá o mesmo roteiro estabelecido no art. 14 desta Instrução Normativa.
+ Seção VIII - Da atuação da Procuradoria-Geral do Município e da Secretaria Municipal da Fazenda
+ Art. 26. Verificada qualquer das hipóteses de encaminhamento previstas nos arts. 12 a 17 do Decreto Municipal de regência, a Secretaria responsável ou o Gabinete do Prefeito submeterão o expediente à Procuradoria-Geral do Município para análise jurídica, observadas as competências previstas naquele ato normativo.
+ CAPÍTULO V - FLUXOS DOS OFÍCIOS DO MINISTÉRIO PÚBLICO E PODER JUDICIÁRIO
+ Art. 27. Os ofícios de natureza requisitória oriundos do Ministério Público Estadual (MPRS), Ministério Público Federal (MPF) e Ministério Público do Trabalho (MPT) serão autuados sob o Assunto "154 Protocolo de Ofícios DEXP" e Subassuntos específicos:
+ I - "2408 Ofícios Ministério Público Estadual MPRS";
+ II - "2409 Ofícios Ministério Público Federal MPF"; ou 
+ III - "2410 Ofícios Ministério Público do Trabalho MPT".
+ Art. 28. Os ofícios emanados do Poder Judiciário serão catalogados sob o Assunto "154 Protocolo de Ofícios DEXP" e Subassunto "2411 Ofícios Poder Judiciário", anexando-se a íntegra do ofício em formato PDF.
+ Art. 29. Nas hipóteses em que as demandas disciplinadas neste Capítulo envolverem processos judiciais, decisões judiciais, controvérsias jurídicas relevantes ou quaisquer das hipóteses de encaminhamento à Procuradoria-Geral do Município previstas no Decreto Municipal de regência, observar-se-á o seguinte fluxo operacional sistêmico obrigatório.
+ § 1º Em caso de Resposta Aprovada pela PGM: DEXP (Autuação); Secretaria Competente (Elaboração do Ofício Técnico); DEXP/SMGGD (Cód. 25908); Procuradoria-Geral do Município (Validação Jurídica); DEXP/SMGGD (Envio ao Órgão Solicitante).
+ § 2º Em caso de Resposta Não Aprovada ou Necessidade de Ajustes pela PGM: PGM (Análise e Glosa); Secretaria Competente (Ajustes Técnicos); PGM (Aprovação Final); DEXP/SMGGD (Cód. 25908 Expedição Externa).
+ Art. 30. Nos casos em que a demanda versar estritamente sobre dados de natureza operacional, estatística, cadastral ou relatórios técnicos informativos que prescindam de parecer de legalidade, conforme o art. 13 do Decreto regulamentar, o fluxo de tramitação será simplificado: DEXP (Autuação); Secretaria Competente (Elaboração da Resposta e Assinatura do Titular da Pasta); DEXP/SMGGD (Cód. 25908 Envio e Encerramento).
+ Art. 31. Os expedientes em reiteração deverão ser obrigatoriamente vinculados ou apensados no Sistema Atende. ao processo eletrônico originário principal pela DEXP, que inserirá na descrição de abertura os números dos ofícios e protocolos correspondentes da linha temporal histórica.
+ CAPÍTULO VI - CONVOCAÇÕES PARA AUDIÊNCIAS DE SERVIDORES MUNICIPAIS
+ Art. 32. Os ofícios de convocação de servidores municipais para deporem ou comparecerem a audiências no Ministério Público ou no Poder Judiciário serão autuados sob o Assunto "154 Protocolo de Ofícios DEXP" e Subassunto "2504 Ofícios de Convocação Audiência MP e PJ".
+ Art. 33. Recebida a convocação pela DEXP, o processo digital será remetido de forma imediata à Diretoria de Desenvolvimento Humano (DDH/SMGGD) para verificação da lotação do servidor, emissão do termo eletrônico de ciência pessoal obrigatório e registro nos assentamentos funcionais.
+ § 1º O servidor público municipal devidamente cientificado eletronicamente da convocação por meio do processo digital será o responsável técnico direto pela finalização e arquivamento do protocolo eletrônico no sistema oficial.
+ § 2º Constatado formalmente pela DDH que o indivíduo convocado não integra o quadro atualizado de servidores ativos da Administração Direta do Município, a DDH inserirá certidão nos autos e retornará o processo eletrônico à DEXP, que providenciará a remessa de ofício oficial de devolução ao órgão solicitante, arquivando o protocolo digital.
+ CAPÍTULO VII - PROCEDIMENTOS OPERACIONAIS DE ARQUIVAMENTO FÍSICO EM EXTINÇÃO
+Seção I - Dos Documentos Recebidos Em Meio Físico
+ Art. 34. Os documentos recebidos em meio físico constituem modalidade excepcional de ingresso de expedientes na Administração Municipal e deverão ser convertidos para meio eletrônico sempre que possível.
+ Art. 35. Recebido o documento físico, a unidade responsável deverá:
+ I - verificar a identificação do remetente;
+ II - registrar a data de recebimento;
+ III - conferir a existência dos anexos mencionados;
+ IV - identificar eventual prazo para manifestação;
+ V - promover sua digitalização e encaminhar para a DEXP para regularização do protocolo e controle dos prazos.
+ § 1º Após a digitalização, a tramitação do expediente ocorrerá exclusivamente por meio eletrônico.
+ § 2º A inexistência de digitalização imediata não impedirá o registro do protocolo, devendo a complementação documental ocorrer tão logo cessado o impedimento técnico.
+ Art. 36. Quando houver exigência legal de preservação do documento original, a unidade responsável deverá promover sua guarda pelo prazo aplicável, observadas as normas municipais de gestão documental.
+ Seção II - Dos Documentos Físicos em Fase de Extinção
+ Art. 37. Os processos físicos que se encontrem em tramitação na data de início da vigência do Decreto Municipal permanecerão em suporte físico até sua extinção definitiva, aplicando-se-lhes as seguintes rotinas de arquivo obrigatórias a serem observadas por todos os servidores municipais:
+ I - Toda e qualquer manifestação ou decisão nos autos físicos será realizada exclusivamente em folha de despacho oficial padronizada, de forma legível e preferencialmente digitada, utilizando-se frente e verso da folha na ordem cronológica de atos;
+ II - Fica terminantemente proibido o registro de despachos, anotações, carimbos ou assinaturas no verso de ofícios originais, croquis, mapas, relatórios técnicos ou documentos juntados pelas partes interessadas;
+ III - Não será admitida a inclusão ou colagem de nova folha de despacho física nos autos antes do integral aproveitamento e preenchimento de todas as linhas da folha de despacho anterior;
+ IV - Os novos documentos juntados aos autos físicos deverão ter seus espaços em branco remanescentes devidamente inutilizados pelo servidor encarregado mediante aplicação de carimbo ou anotação manuscrita destacada contendo a expressão "EM BRANCO", devidamente rubricada e identificada com carimbo funcional do servidor; e
+ V - Toda sigla técnica ou administrativa utilizada pelo servidor em seus relatórios físicos deverá ser obrigatoriamente precedida de sua descrição por extenso na primeira menção realizada na folha de despacho.
+ CAPÍTULO VIII - DISPOSIÇÕES FINAIS
+ Art. 38. Integram esta Instrução Normativa, como parte indissociável, os seguintes anexos operacionais constantes do Sistema de Gestão Documental:
+ I - Anexo I: Fluxogramas de tramitação externa de expedientes do SAPL (Câmara Municipal);
+ II - Anexo II: Fluxo de Tramitação Ministério Público e Defensoria Pública;
+ III - Anexo III Fluxo de Tramitação Poder Judiciário;
+ IV - Anexo IV Fluxo de Convocação para Audiências;
+ V - Anexo V Fluxo dos Ofícios Diversos;
+ VI - Anexo VI Parâmetros Sistemáticos de Protocolo e Centro de Custos;
+ VII - Anexo VII: Tabela consolidada de prazos regulamentares para controle da DEXP.
+ Art. 39. Esta Instrução Normativa entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
+ NOVO HAMBURGO, aos 11 (onze) dias do mês de agosto do ano de 2026.
+DAIANA DE LEONÇO MONZON
+Secretária Municipal de Gestão, Governança e Desburocratização - INTERINA

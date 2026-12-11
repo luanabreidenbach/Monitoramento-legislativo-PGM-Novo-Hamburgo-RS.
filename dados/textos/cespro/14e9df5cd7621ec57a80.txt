@@ -1,0 +1,86 @@
+ORDEM DE SERVIÇO Nº 002, DE 28/08/2026 ESTABELECE DIRETRIZES E FLUXOS OPERACIONAIS PARA A MANUTENÇÃO PREDIAL E AS REFORMAS NOS IMÓVEIS DO MUNICÍPIO DE NOVO HAMBURGO E REVOGA A ORDEM DE SERVIÇO N° 04/2025. 
+ O PREFEITO MUNICIPAL DE NOVO HAMBURGO, no uso das atribuições que lhe confere o inciso IV do artigo 59 da Lei Orgânica do Município , bem como o inciso IV do artigo 3º do Decreto nº 9.751 , de 28 de maio de 2021;
+CONSIDERANDO o dever da Administração Pública de assegurar a adequada conservação, manutenção e funcionalidade dos imóveis públicos municipais, de modo a preservar o patrimônio público e garantir condições adequadas para o desenvolvimento das atividades e a prestação dos serviços públicos;
+CONSIDERANDO a necessidade de assegurar a conservação e a valorização do patrimônio imobiliário municipal, mediante ações de manutenção preventiva, corretiva e, quando necessária, de reforma, observados critérios técnicos e de priorização das intervenções; e
+CONSIDERANDO a necessidade de estabelecer procedimentos uniformes para a solicitação, análise, priorização, planejamento, execução, fiscalização e registro dos serviços de manutenção e reforma nos imóveis públicos municipais, de forma a conferir maior eficiência, transparência e controle às intervenções realizadas.
+RESOLVE:
+ CAPÍTULO I - DAS DISPOSIÇÕES GERAIS
+Art. 1º Esta Ordem de Serviço estabelece diretrizes e procedimentos para a solicitação, análise, priorização, planejamento, execução, fiscalização e registro dos serviços de manutenção predial e de reformas nas dependências do Centro Administrativo Municipal Leopoldo Petry e nos Prédios Anexos , observados critérios técnicos e o grau de complexidade de cada demanda.
+ Parágrafo único. O disposto nesta Ordem de Serviço não afasta a observância das normas legais e regulamentares vigentes, notadamente a Lei de Licitações e Contratos Administrativos e o regular processo administrativo, quando exigíveis.
+ Art. 2º Sujeitam-se a esta Ordem de Serviço as secretarias, diretorias e setores da Administração Direta municipal, que deverão observar os procedimentos e os critérios técnicos aqui definidos, sob pena de não processamento da solicitação.
+ Parágrafo único. Compete ao órgão ou setor solicitante prestar as informações necessárias à adequada caracterização da demanda, inclusive quanto à sua localização, natureza, extensão e grau de urgência, respondendo a autoridade responsável pela solicitação pela veracidade das informações prestadas.
+ Art. 3º Para os fins desta Ordem de Serviço, considera-se:
+ I - manutenção predial simples: o reparo ou serviço rotineiro, de baixa complexidade, que não implique alteração estrutural relevante nem elaboração de projeto de engenharia;
+ II - reforma ou manutenção complexa: a intervenção estrutural ou de engenharia de maior impacto, que demande projeto, apostilamento ou destinação contratual específica;
+ III - manutenção preventiva: a intervenção planejada e periódica destinada a evitar a perda de desempenho e a prevenir falhas nos sistemas, elementos e componentes da edificação;
+ IV - manutenção corretiva: a intervenção destinada a sanar falha ou problema já existente, mediante abertura de chamado;
+ V - DIPAT: a Diretoria de Patrimônio;
+ VI - sistema informatizado: a ferramenta de gestão de chamados adotada pela DIPAT, que registra e organiza as demandas em ordem cronológica;
+ VII - prédios anexos : as edificações públicas municipais vinculadas à Administração Direta sob gestão e atendimento da Diretoria de Patrimônio (DIPAT), relacionadas no Anexo II desta Ordem de Serviço, excluídas as unidades escolares da Secretaria Municipal de Educação (SMED) e as unidades de saúde da Secretaria Municipal de Saúde (SMS).
+ CAPÍTULO II - DA CLASSIFICAÇÃO E DA PRIORIZAÇÃO DAS DEMANDAS
+ Art. 4º As demandas de manutenção e reforma classificam-se, quanto ao fluxo de atendimento, em:
+ I - manutenções prediais simples, submetidas ao fluxo do Capítulo III;
+ II - reformas e manutenções complexas, submetidas ao fluxo do Capítulo IV.
+ § 1º Enquadram-se, a título exemplificativo, como manutenções simples a troca de lâmpadas, a remoção ou transferência de mobiliário, manutenção de elevadores, os pequenos reparos hidráulicos ou elétricos e a manutenção corretiva de menor porte.
+ § 2º Enquadram-se, a título exemplificativo, como reformas ou manutenções complexas as intervenções de infraestrutura de maior porte, as que exijam projeto de engenharia, apostilamento contratual ou execução por empresa contratada e as que envolvam análise estrutural ou de segurança.
+ § 3º Em caso de dúvida quanto ao enquadramento da demanda ou quando a DIPAT verificar que o pedido foi encaminhado em desacordo com o fluxo correspondente à sua natureza ou complexidade, a solicitação será devolvida ao setor solicitante para adequação, mediante indicação das providências necessárias, devendo ser novamente encaminhada à DIPAT após o devido ajuste.
+ § 4º Quando a solicitação de manutenção ou reforma constituir etapa preparatória ou estiver associada à transferência de setores e unidades administrativas, ocupação de novos espaços ou reorganização de ambientes, os documentos, manifestações técnicas, orçamentos, registros e demais elementos produzidos no âmbito deste procedimento preliminar, que se mostrarem pertinentes ao caso, deverão ser exportados e juntados aos autos do processo administrativo digital correspondente, de modo a subsidiar sua instrução e a adequada análise e tomada de decisão administrativa.
+ Art. 5º As demandas serão priorizadas segundo os seguintes graus de urgência:
+ I - Urgente: situações de risco à segurança de pessoas ou ao patrimônio, tais como fiação elétrica exposta, vazamento intenso, risco de desabamento ou vidros quebrados com risco de ferimentos;
+ II - Alta: prejuízo funcional relevante, tais como ar-condicionado inoperante, porta de entrada com defeito, banheiro entupido ou falta total de iluminação;
+ III - Média: interferência na rotina funcional, tais como vazamento leve, iluminação parcial ou pintura descascada;
+ IV - Baixa: manutenção não urgente, sem prejuízo imediato à rotina.
+ § 1º As situações classificadas como urgentes terão prioridade sobre a ordem cronológica dos chamados, sem prejuízo do registro no sistema informatizado.
+ § 2º Nas situações que envolvam risco imediato à integridade das pessoas, ao patrimônio ou à continuidade de serviço público essencial, poderão ser adotadas, pela autoridade competente, as medidas emergenciais necessárias à mitigação do risco, devendo a demanda ser posteriormente registrada e formalizada no sistema informatizado.
+ § 3º A classificação do grau de urgência da demanda poderá ser excepcionalmente ajustada, para fins de priorização, quando as circunstâncias concretas do caso justificarem tratamento diverso daquele decorrente dos critérios estabelecidos no artigo anterior.
+ § 4º A necessidade de classificação diversa deverá ser devidamente fundamentada pela autoridade competente do setor solicitante no momento da abertura do pedido, com a indicação das circunstâncias fáticas que justificam a urgência ou a alteração da ordem de prioridade.
+ § 5º A classificação indicada pelo órgão ou setor solicitante possui caráter informativo e não vincula a análise técnica da Diretoria de Patrimônio, que poderá ratificá-la ou alterá-la, mediante justificativa devidamente registrada no sistema informatizado.
+ CAPÍTULO III - DO FLUXO DE MANUTENÇÕES SIMPLES
+ Art. 6º A solicitação de manutenção predial simples será realizada, exclusivamente, mediante mensagem enviada ao endereço eletrônico institucional dipatmanutencao@novohamburgo.rs.gov.br, dispensada, para fins de mero registro e triagem da demanda, a abertura imediata de processo administrativo próprio, sem prejuízo de sua instauração quando necessária à contratação, à execução da despesa, à formalização de atos administrativos ou ao atendimento de exigência legal ou regulamentar.
+ § 1º A mensagem deverá conter as informações mínimas constantes do Anexo I desta Ordem de Serviço.
+ § 2º Recebida a mensagem, a DIPAT gerará automaticamente o chamado no sistema informatizado, GLPI, que constituirá o registro oficial da demanda e assegurará sua rastreabilidade e ordem cronológica de atendimento.
+ § 3º A solicitação somente ingressará na fila de atendimento após o recebimento e a validação da mensagem no endereço eletrônico exclusivo, do que se dará ciência ao solicitante.
+ § 4º Se a manutenção predial simples compuser intervenção necessária à realização de mudança de unidade ou adequação prévia de espaço, a mensagem inicial e o histórico de atendimento do chamado registrado no sistema GLPI, poderão ser baixados e anexados ao processo administrativo digital de mudança instaurado para fins de documentação.
+ Art. 7º Para garantir a organização e a ordem cronológica da fila, não serão processados pedidos de manutenção simples encaminhados por memorando, telefone, aplicativo de mensagens ou qualquer outro meio diverso do canal previsto no art. 6º.
+ Parágrafo único. O disposto neste artigo não se aplica às situações emergenciais que demandem adoção imediata de medidas para preservação da segurança das pessoas, do patrimônio ou da continuidade de serviço público essencial, sem prejuízo do posterior registro da demanda no canal oficial.
+ CAPÍTULO IV - DAS REFORMAS E DAS MANUTENÇÕES COMPLEXAS
+ Art. 8º As reformas e manutenções complexas serão solicitadas mediante memorando oficial, assinado pelo titular ou responsável máximo do órgão demandante, dirigido à Diretoria de Patrimônio.
+ Parágrafo único. o memorando oficial de que trata o caput , acompanhado da análise preliminar da DIPAT e dos demais documentos técnicos produzidos, poderá servir como instrução documental para processo administrativo digital correspondente.
+ Art. 9º Recebida a demanda, a DIPAT realizará a análise administrativa necessária ao seu adequado encaminhamento, podendo, conforme o caso:
+ I - verificar a necessidade de vistoria ou de avaliação técnica do imóvel ou da intervenção;
+ II - solicitar informações e documentos necessários à adequada instrução da demanda;
+ III - encaminhar a demanda ao setor técnico ou profissional competente, quando necessária análise especializada;
+ IV - verificar a existência de contrato ou instrumento vigente que contemple o objeto da demanda; e
+ V - adotar as providências administrativas necessárias ao encaminhamento da demanda, observado o disposto nesta Ordem de Serviço.
+ Parágrafo único. A avaliação técnica da intervenção, inclusive quanto à sua natureza, extensão, complexidade, solução adequada e estimativa de custos, será realizada pelo setor técnico competente ou pela empresa contratada para esse fim, conforme o caso, observadas as respectivas atribuições e a necessidade de responsabilidade técnica.
+ Art. 10. Havendo contrato vigente para execução de serviços de manutenção, reforma ou conservação de próprios públicos, ou instrumento congênere, serão observados seus respectivos termos e prazo de vigência, bem como os seguintes procedimentos:
+ I - a DIPAT encaminhará a estimativa de custo ou proposta orçamentária, elaborada pelo setor técnico competente ou pela empresa contratada, à Secretaria requisitante, para manifestação quanto à disponibilidade orçamentária e financeira e à conveniência da execução da demanda;
+ II - a aprovação e a autorização para a execução serão formalizadas pela Secretaria responsável e encaminhadas à SMGGD;
+ III - nenhum serviço de obra ou manutenção complexa será iniciado sem o processo administrativo próprio e a devida autorização formal.
+ Parágrafo único. Na inexistência de contrato ou instrumento vigente que contemple o serviço, a execução ficará condicionada à adoção das providências administrativas necessárias à contratação, observada a legislação aplicável.
+ Art. 11. A abertura e o registro da demanda não implica, por si só, autorização para execução do serviço, obrigação de contratação ou direito à realização da intervenção, ficando seu atendimento condicionado à análise técnica, à priorização e, quando cabível, à disponibilidade orçamentária e financeira e às demais providências administrativas necessárias.
+ CAPÍTULO V - DA EXECUÇÃO, DA FISCALIZAÇÃO E DO PAGAMENTO
+ Art. 12. Quando a demanda for executada por terceiro contratado, a fiscalização da execução será realizada pelo fiscal do contrato formalmente designado, nos termos da legislação aplicável e do respectivo instrumento contratual, a quem compete acompanhar a execução, registrar as ocorrências pertinentes e atestar a conclusão dos serviços.
+ § 1º O pagamento dos serviços observará o disposto no respectivo contrato ou instrumento congênere e na legislação aplicável, ficando condicionado ao regular atesto da execução pelo fiscal do contrato, quando exigível.
+ § 2º Concluídos os serviços, o fiscal do contrato comunicará formalmente a conclusão à Diretoria de Patrimônio, que promoverá o registro da finalização da demanda no sistema informatizado e a atualização do histórico do imóvel, quando cabível.
+ § 3º A atuação da Diretoria de Patrimônio prevista neste artigo não substitui nem interfere nas atribuições do fiscal do contrato, competindo-lhe exclusivamente, para os fins desta Ordem de Serviço, o registro da conclusão da demanda e a atualização dos registros patrimoniais e técnicos pertinentes.
+ Art. 13. A execução dos serviços deverá observar o objeto e o escopo previamente definidos e autorizados, sendo vedada a ampliação ou alteração da demanda sem prévia análise e autorização do setor competente.
+ Parágrafo único. As alterações que impliquem acréscimo de serviços, custos ou materiais, ou modificação da solução técnica inicialmente estabelecida, deverão ser previamente justificadas e formalizadas no respectivo registro ou processo administrativo, conforme o caso.
+ CAPÍTULO VI - DA GESTÃO, DA MANUTENÇÃO PREVENTIVA E DO REGISTRO
+ Art. 14. A DIPAT promoverá, sempre que tecnicamente e administrativamente viável, ações de manutenção preventiva dos imóveis, com inspeções periódicas destinadas a preservar as características e o desempenho das edificações e a prevenir falhas, observadas, no que couber, as normas técnicas aplicáveis.
+ Parágrafo único. As demandas identificadas nas inspeções periódicas serão registradas no sistema informatizado e priorizadas segundo os critérios do art. 5º, independentemente de solicitação externa.
+ Art. 15. A DIPAT utilizará como instrumentos de gestão o sistema informatizado de chamados, as planilhas de controle por imóvel e o repositório digital de arquivos técnicos e históricos, e o chamado gerado no sistema constituirá o registro formal da demanda, inclusive das manutenções simples, assegurada a rastreabilidade e a manutenção do histórico de cada imóvel.
+ Parágrafo único. Os projetos, memoriais descritivos, laudos, registros fotográficos, orçamentos, documentos de responsabilidade técnica e demais documentos produzidos ou recebidos no curso da demanda deverão ser juntados ao respectivo registro ou processo administrativo, conforme o caso, assegurada sua vinculação ao histórico do imóvel.
+ CAPÍTULO VII - DAS DISPOSIÇÕES FINAIS
+ Art. 16. Compete às chefias das unidades administrativas orientar os usuários quanto ao cumprimento das disposições desta Ordem de Serviço e comunicar à Diretoria de Patrimônio eventuais situações de descumprimento.
+ Art. 17. A Diretoria de Patrimônio, em conjunto com os setores técnicos responsáveis, poderá promover orientações, verificações e demais medidas necessárias ao cumprimento das disposições desta Ordem de Serviço.
+ Art. 18. Os casos omissos serão resolvidos pela Secretaria Municipal de Gestão,
+Governança e Desburocratização.
+ Art. 19. Nas hipóteses em que a manutenção ou reforma estiver relacionada a procedimento de transferência de setores e unidades administrativas, ocupação de imóveis próprios ou reorganização de unidades administrativas, a Diretoria de Patrimônio (DIPAT) manterá, enquanto não estiver formalmente instaurado o respectivo processo administrativo digital no sistema Atende.net, os documentos e registros produzidos na fase preparatória que se mostrarem pertinentes, promovendo sua juntada ao processo administrativo correspondente.
+ Art. 20. Fica revogada a Ordem de Serviço nº 04/2025 , de 27 de agosto de 2025.
+ Art. 21. Esta Ordem de Serviço entra em vigor na data de sua publicação.
+ GABINETE DO PREFEITO MUNICIPAL DE NOVO HAMBURGO, aos 28 (vinte e oito) dias do mês de agosto do ano de 2026.
+GUSTAVO DIOGO FINCK
+Prefeito
+DAIANA DE LEONÇO MONZON
+Secretária Municipal de Gestão, Governança e Desburocratização INTERINA

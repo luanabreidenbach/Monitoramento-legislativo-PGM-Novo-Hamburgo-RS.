@@ -1,0 +1,71 @@
+DECRETO MUNICIPAL Nº 12.618, DE 08/09/2026 REGULAMENTA O PAGAMENTO DE CRÉDITOS DE NATUREZA TRIBUTÁRIA E NÃO TRIBUTÁRIA DEVIDOS AO MUNICÍPIO DE NOVO HAMBURGO POR MEIO DE CARTÃO DE DÉBITO OU DE CRÉDITO, E DÁ OUTRAS PROVIDÊNCIAS. 
+ O PREFEITO MUNICIPAL DE NOVO HAMBURGO, no uso das atribuições que lhe confere os incisos IV e VI do art. 59, da Lei Orgânica Municipal ,
+CONSIDERANDO o disposto no art. 161, § 4º, da Lei Municipal nº 1.031 , de 24 de dezembro de 2003 (Código Tributário Municipal), com redação dada pela Lei Complementar nº nº 3.682 , de 22 de dezembro de 2025;
+CONSIDERANDO a autorização legislativa constante da Lei Municipal nº 3.081 , de 15 de dezembro de 2017; e 
+CONSIDERANDO que o cometimento, a pessoas jurídicas de direito privado, do encargo ou da função de arrecadar tributos não constitui delegação de competência, nos termos do art. 7º, § 3º, da Lei Federal nº 5.172 , de 25 de outubro de 1966 (Código Tributário Nacional);
+CONSIDERANDO os preceitos da Lei Federal nº 14.133 , de 1º de abril de 2021, e da Lei Federal nº 13.709 , de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais - LGPD),
+DECRETA:
+ CAPÍTULO I - DAS DISPOSIÇÕES PRELIMINARES
+Art. 1º A operacionalização do recebimento de tributos e de outras receitas públicas de competência do Município de Novo Hamburgo por meio de cartão de débito ou de crédito, mediante o credenciamento de instituições autorizadas a operar no Sistema de Pagamentos Brasileiro (SPB), observará o disposto neste Decreto.
+ Art. 2º Para os fins deste Decreto, considera-se:
+ I - emissor de cartão: instituição autorizada a emitir instrumento de pagamento de débito ou crédito, responsável pelo limite de crédito e autorização da despesa;
+ II - adquirente: instituição autorizada e supervisionada pelo Banco Central do Brasil, responsável pelo credenciamento de recebedores e pela relação com as bandeiras e os emissores, bem como pela captura, transmissão, processamento e liquidação das transações de pagamento com cartões;
+ III - subadquirente: pessoa jurídica que, habilitada por adquirente, intermedeia a aceitação de pagamentos com cartões, sem participar diretamente da liquidação das transações perante os emissores;
+ IV - facilitador de pagamentos: pessoa jurídica que, habilitada por adquirente ou subadquirente, realiza a captura, a intermediação, o processamento e o controle das operações de pagamento com cartões;
+ V - arranjo de pagamento: conjunto de regras e procedimentos que disciplina a prestação de determinado serviço de pagamento ao público, aceito por mais de um recebedor, na forma da Lei Federal nº 12.865 , de 9 de outubro de 2013, e da regulamentação do Banco Central do Brasil;
+ VI - Sistema de Pagamentos Brasileiro SPB: conjunto de entidades, sistemas e procedimentos relacionados ao processamento e à liquidação de operações de transferência de recursos e de outros ativos financeiros;
+ VII - rede arrecadadora: instituições financeiras e demais agentes arrecadadores credenciados ou conveniados pela Secretaria Municipal da Fazenda para o recebimento e o repasse de tributos e demais receitas públicas municipais, observada a disciplina de arrecadação por ela estabelecida;
+ VIII - contribuinte ou devedor: pessoa física ou jurídica responsável pelo débito municipal de natureza tributária ou não tributária;
+ IX - titular do cartão: pessoa física ou jurídica contratante do cartão de débito ou crédito utilizado na operação financeira, podendo ou não coincidir com a figura do devedor do débito fiscal.
+ Art. 3º Compete à Secretaria Municipal da Fazenda, por meio das unidades competentes, participar da definição dos procedimentos e requisitos relacionados à arrecadação e ao recebimento de receitas e tributos por meio das empresas operadoras, bem como acompanhar a execução dos respectivos ajustes, sem prejuízo das competências atribuídas à unidade responsável pelos procedimentos de licitação e contratação.
+ § 1º Compete à unidade responsável pelos procedimentos de licitação e promover a instauração, instrução e processamento do procedimento de credenciamento, bem como a formalização dos respectivos termos de credenciamento, adesão ou outro instrumento congênere com as empresas operadoras, observada a participação da Secretaria Municipal da Fazenda nas matérias de sua competência.
+ § 2º O credenciamento e a celebração dos ajustes operacionais não acarretarão custos, repasse de recursos financeiros ou desembolso de qualquer natureza pelo Município de Novo Hamburgo, inexistindo direito a contraprestação pecuniária estatal, reembolsos ou indenizações.
+ CAPÍTULO II - DAS CONDIÇÕES DE ARRECADAÇÃO E AUSÊNCIA DE ÔNUS
+ Art. 4º A arrecadação por meio de cartão de débito ou crédito observará as seguintes diretrizes:
+ I - após a confirmação da aprovação e da efetivação da operação, a credenciada promoverá o recolhimento do valor do débito por meio da rede arrecadadora, de forma integral, à vista e líquida, para crédito na conta única do Tesouro Municipal, no prazo máximo de 1 (um) dia útil contado da aprovação da transação financeira, salvo prazo diverso definido em edital, encaminhando, no mesmo prazo, o arquivo eletrônico contendo os registros do movimento arrecadado para processamento e conciliação no Sistema de Administração de Receita;
+ II - os encargos financeiros, juros, tarifas de parcelamento e taxas de administração da operadora decorrentes do uso do cartão de débito ou crédito ficarão a cargo exclusivo do titular do cartão, sem qualquer retenção ou desconto sobre o montante devido ao erário;
+ III - a transação financeira constitui relação contratual de direito privado entre o titular do cartão e a instituição credenciada, correndo eventuais riscos de inadimplemento, chargeback, cancelamento ou contestação comercial inteiramente por conta e risco das operadoras e credenciadas;
+ IV - a extinção do débito perante a Fazenda Pública Municipal somente se com aperfeiçoará com o efetivo repasse financeiro do valor integral e o respectivo processamento do arquivo de conciliação bancária no Sistema de Administração de Receita do Município;
+ V - a apresentação do comprovante provisório de transação da máquina ou portal de pagamentos não substitui a quitação definitiva concedida pelo sistema tributário municipal.
+ Art. 5º O contribuinte poderá optar pelo pagamento à vista ou parcelado no cartão de crédito, conforme as opções oferecidas pelas operadoras credenciadas, observados os limites e vedações da legislação tributária municipal.
+ Parágrafo único. A instituição credenciada deverá disponibilizar simulador claro e transparente que permita ao titular do cartão tomar ciência inequívoca de todas as taxas, juros e custo efetivo total antes de confirmar a transação.
+ CAPÍTULO III - DAS OBRIGAÇÕES OPERACIONAIS DA CREDENCIADA
+ Art. 6º A instituição credenciada obriga-se, na execução das atividades de que trata este Decreto, a:
+ I - efetuar o recolhimento dos débitos junto à rede arrecadadora e o respectivo repasse ao Município, independentemente de o titular do cartão ser ou não o contribuinte ou devedor;
+ II - transmitir o arquivo de que trata o inciso I do art. 4º em leiaute e padrão de transmissão eletrônica definidos no edital, no termo de referência ou em instrução normativa da Secretaria Municipal da Fazenda, assegurando a conciliação com o Sistema de Administração de Receita;
+ III - fornecer ao contribuinte o documento de arrecadação e disponibilizar os respectivos comprovantes, na forma estabelecida pela Secretaria Municipal da Fazenda;
+ IV - disponibilizar ao contribuinte, previamente à confirmação da operação, as informações relativas ao valor original do débito na data da operação, aos encargos e acréscimos, ao valor das parcelas e ao montante total da operação financeira;
+ V - prestar as informações solicitadas pela Secretaria Municipal da Fazenda concernentes à arrecadação e às operações realizadas, prorrogáveis por igual período mediante autorização do órgão fazendário, observados os seguintes prazos, contados da ciência da solicitação:
+ a) 2 (dois) dias úteis, para informações rotineiras relativas a repasses, conciliação e situação de pagamentos; e 
+ b) 30 (trinta) dias, para as demais informações e para a certificação da com legitimidade da autenticação dos documentos de arrecadação, quando apresentado motivo relevante.
+ VI - manter os registros que comprovem todas as operações efetuadas pelo prazo de 5 (cinco) anos, contado do encerramento do contrato ou do credenciamento;
+ VII - disponibilizar e manter interface de comunicação (API/Webservice) que permita ao Município transmitir os dados dos débitos, consultar pagamentos e executar as demais funções relacionadas à operacionalização de que trata este Decreto.
+ Art. 7º A credenciada apresentará à Secretaria Municipal da Fazenda prestação de contas das atividades realizadas, na forma, no prazo e nas condições por esta estabelecidos, observados os ajustes operacionais e a disciplina de arrecadação por ela fixados.
+ CAPÍTULO IV - DO CREDENCIAMENTO E REQUISITOS DE HABILITAÇÃO
+ Art. 8º O credenciamento das interessadas será processado em conformidade com as regras gerais da Lei Federal nº 14.133 , de 1º de abril de 2021, e com as condições fixadas no Edital e no Termo de Referência.
+ Art. 9º Sem prejuízo das exigências de habilitação jurídica, fiscal, social, trabalhista e econômico-financeira estabelecidas na legislação federal de regência e no edital, a interessada deverá demonstrar:
+ I - regular autorização de funcionamento e credenciamento perante o Banco Central do Brasil para integração ao Sistema de Pagamentos Brasileiro (SPB);
+ II - capacidade técnica e operacional para integração segura por meio de interfaces de comunicação (API/Webservice) com o sistema fazendário municipal, conforme padrões técnicos de transmissão e conciliação bancária;
+ III - comprovação de conformidade com os padrões internacionais de segurança para manuseio de dados de pagamento (como a certificação PCI-DSS ou equivalente).
+ CAPÍTULO V - DA SEGURANÇA DA INFORMAÇÃO, PRIVACIDADE E SIGILO
+ Art. 10. As empresas credenciadas deverão adotar medidas técnicas e organizacionais adequadas para garantir o sigilo fiscal e a segurança das informações acessadas, em conformidade com a Lei Federal nº 13.709 , de 14 de agosto de 2018 (LGPD), e com o sigilo previsto no Código Tributário Nacional.
+ Art. 11. É vedado à instituição credenciada, aos seus prepostos e colaboradores:
+ I - utilizar dados pessoais, cadastrais ou tributários do devedor para fins distintos da operacionalização do pagamento autorizado;
+ II - comercializar, ceder, transferir, compartilhar ou divulgar a terceiros, sob qualquer pretexto, informações obtidas no banco de dados da Secretaria Municipal da Fazenda;
+ III - reter dados sensíveis ou informações de pagamento além do estritamente indispensável ao cumprimento de obrigações legais e regulatórias.
+ Parágrafo único. Encerrado o credenciamento por qualquer motivo, os acessos lógicos e integrações de sistema serão imediatamente desativados.
+ CAPÍTULO VI - DA FISCALIZAÇÃO E PENALIDADES
+ Art. 12. A fiscalização da execução contratual caberá à Secretaria Municipal da Fazenda, a quem compete:
+ I - acompanhar a tempestividade e a exatidão dos repasses financeiros e dos arquivos de retorno;
+ II - auditar, por amostragem ou rotina contábil, a conciliação entre débitos baixados e valores creditados na conta única do Tesouro Municipal;
+ III - apurar inconsistências operacionais ou reclamações de usuários.
+ Art. 13. O descumprimento das obrigações assumidas sujeitará a credenciada às sanções administrativas previstas na Lei Federal nº 14.133/2021 e nas cláusulas do edital e instrumento contratual, sem prejuízo da responsabilidade civil e penal cabível.
+ CAPÍTULO VII - DAS DISPOSIÇÕES FINAIS
+ Art. 14. A Secretaria Municipal da Fazenda poderá editar instruções normativas complementares necessárias à fiel execução deste Decreto.
+ Art. 15. Este Decreto entra em vigor na data de sua publicação.
+ GABINETE DO PREFEITO DO MUNICÍPIO DE NOVO HAMBURGO, aos 08 (oito) dias do mês de setembro do ano de 2026.
+GUSTAVO DIOGO FINCK
+Prefeito
+ Publique-se e registre-se.
+DAIANA DE LEONÇO MONZON
+Secretária Municipal de Gestão, Governança e Desburocratização interina

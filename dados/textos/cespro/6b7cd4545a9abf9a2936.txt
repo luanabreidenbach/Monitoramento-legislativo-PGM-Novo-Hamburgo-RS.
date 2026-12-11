@@ -1,0 +1,157 @@
+DECRETO MUNICIPAL Nº 11.662, DE 13/01/2025 ABRE CRÉDITO ADICIONAL SUPLEMENTAR NAS DOTAÇÕES ORÇAMENTÁRIAS, APONTA RECURSO E DÁ OUTRAS PROVIDÊNCIAS. 
+ (vigência esgotada) 
+ O PREFEITO MUNICIPAL DE NOVO HAMBURGO, no uso de suas atribuições legais e nos termos da Lei Municipal nº 3.572/2025 de 13 de janeiro de 2025.
+DECRETA:
+ Art. 1º É aberto crédito adicional suplementar, num total de R$ 3.763.918,00 (três milhões, setecentos e sessenta e três mil e novecentos e dezoito reais) a(s) seguinte(s) dotação(ões) orçamentária(s):
+ 03 Secretaria Municipal de Gestão, Governança e Desburocratização 
+03.010.0004.0126.0002.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................. 1.214.028,00
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................. 1971.194,00
+03.010.0004.0126.0002.2006 Manutenção da Diretoria
+33190130000000000000 Obrigações patronais ................. 62.434,00
+03.010.0004.0126.0002.2006 Manutenção da Diretoria
+33190160000000000000 Outras despesas variáveis pessoal civil ................. 236,00
+03.010.0004.0126.0002.2006 Manutenção da Diretoria
+33191130000000000000 Contribuições patronais ................. 409.356,00
+03.010.0004.0126.0002.2006 Manutenção da Diretoria
+33391080000000000000 Outros benefícios assistenciais do servidor e do militar ................. 83.480,00
+33391080000000000000 Outros benefícios assistenciais do servidor e do militar ................. 23.190,00
+ TOTAL DO CRÉDITO ADICIONAL SUPLEMENTAR ................. 3.763.918,00 
+ Art. 2º É aberto crédito adicional especial, num total de R$ 11.181.705,00 (onze milhões, cento e oitenta e um mil e setecentos e cinco reais) a(s) seguinte(s) dotação(ões) orçamentária(s):
+ 03 Secretaria Municipal de Gestão, Governança e Desburocratização
+03.005.0004.0131.0002.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................. 152.405,00
+03.005.0004.0131.0002.2006 Manutenção da Diretoria
+33190130000000000000 Obrigações patronais ................. 32.395,00
+03.005.0004.0131.0002.2006 Manutenção da Diretoria
+33190160000000000000 Outras despesas variáveis pessoal civil ................. 118,00
+03.005.0004.0131.0002.2006 Manutenção da Diretoria
+33390300000000000000 Material de consumo ................. 100.000,00
+03.005.0004.0131.0002.2006 Manutenção da Diretoria
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................. 800.000,00
+03.005.0004.0131.0002.2006 Manutenção da Diretoria
+33391080000000000000 Outros benefícios assistenciais do servidor e do militar ................. 108,00 
+03.006.0004.01220002.2445 Almoxarifado Administrativo
+33390300000000000000 Material de consumo ................. 216.000,00
+03.007.0004.01220002.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................. 127.400,00
+03.007.0004.01220002.2006 Manutenção da Diretoria
+33190130000000000000 Obrigações patronais ................. 26.000,00
+03.007.0004.01220002.2006 Manutenção da Diretoria
+33191130000000000000 Contribuições patronais ................. 1.000,00
+03.007.0004.01220002.2006 Manutenção da Diretoria
+33391080000000000000 Outros benefícios assistenciais do servidor e do militar ................. 1.000,00 
+03.008.0004.01220002.2398 Manutenção da Unidade de Gestão de Projetos UGP
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................. 328.957,00
+03.008.0004.01220002.2398 Manutenção da Unidade de Gestão de Projetos UGP
+33190130000000000000 Obrigações patronais ................. 118,00
+03.008.0004.01220002.2398 Manutenção da Unidade de Gestão de Projetos UGP
+33190160000000000000 Outras despesas variáveis pessoal civil ................. 118,00
+03.008.0004.01220002.2398 Manutenção da Unidade de Gestão de Projetos UGP
+33191130000000000000 Contribuições patronais ................. 47.821,00
+03.008.0004.01220002.2398 Manutenção da Unidade de Gestão de Projetos UGP
+33391080000000000000 Outros benefícios assistenciais do servidor e do militar ................. 9.827,00 
+03.010.0004.0126.0002.2728 Manutenção de Sistemas de Informação
+33390350000000000000 Serviços de consultoria ................. 481.498,00
+03.010.0004.0126.0002.2728 Manutenção de Sistemas de Informação
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................. 25.000,00 
+03.010.0004.0126.0002.2728 Manutenção de Sistemas de Informação
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................. 3.431.727,00 
+03.010.0004.0126.0002.2728 Manutenção de Sistemas de Informação
+3449052000000000000 Equipamentos e material permanente ................. 80.000,00
+03.010.0004.0126.0002.2729 Manutenção de Infraestrutura e Redes
+33390300000000000000 Material de consumo ................. 262058,00
+33390300000000000000 Material de consumo ................. 15.800,00
+03.010.0004.0126.0002.2729 Manutenção de Infraestrutura e Redes
+33390350000000000000 Serviços de consultoria ................. 91.800,00
+03.010.0004.0126.0002.2729 Manutenção de Infraestrutura e Redes
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................. 154.248,00
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................. 1.200,00
+03.010.0004.0126.0002.2729 Manutenção de Infraestrutura e Redes
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................. 4.316.380,00 
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................. 56.349,00 
+03.010.0004.0126.0002.2729 Manutenção de Infraestrutura e Redes
+3449052000000000000 Equipamentos e material permanente ................. 422.378,00
+ TOTAL DO CRÉDITO ADICIONAL ESPECIAL ................. 11.181.705,00 
+ Parágrafo único. Servirá de recurso para atender a(s) despesa(s) prevista(s) a anulação de parte da(s) seguinte(s) dotação(ões) orçamentária(s):
+ 02 Gabinete do Prefeito
+02006.0004.01220001.2398 Manutenção da Unidade de Gestão de Projetos UGP
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................. 328.957,00
+02006.0004.01220001.2398 Manutenção da Unidade de Gestão de Projetos UGP
+33190130000000000000 Obrigações patronais ................. 118,00
+02006.0004.01220001.2398 Manutenção da Unidade de Gestão de Projetos UGP
+33190160000000000000 Outras despesas variáveis pessoal civil ................. 118,00
+02006.0004.01220001.2398 Manutenção da Unidade de Gestão de Projetos UGP
+33191130000000000000 Contribuições patronais ................. 47.821,00
+02006.0004.01220001.2398 Manutenção da Unidade de Gestão de Projetos UGP
+33391080000000000000 Outros benefícios assistenciais do servidor e do militar ................. 9.827,00 
+02007.0004.0131.0001.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................. 152.405,00
+02007.0004.0131.0001.2006 Manutenção da Diretoria
+33190130000000000000 Obrigações patronais ................. 32.395,00
+02007.0004.0131.0001.2006 Manutenção da Diretoria
+33190160000000000000 Outras despesas variáveis pessoal civil ................. 118,00
+02007.0004.0131.0001.2006 Manutenção da Diretoria
+33390300000000000000 Material de consumo ................. 100.000,00
+02007.0004.0131.0001.2006 Manutenção da Diretoria
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................. 800.000,00
+02007.0004.0131.0001.2006 Manutenção da Diretoria
+33391080000000000000 Outros benefícios assistenciais do servidor e do militar ................. 108,00 
+ 03 Secretaria Municipal de Gestão, Governança e Desburocratização 
+03.009.0004.01220002.2445 Almoxarifado Administrativo
+33390300000000000000 Material de consumo ................. 216.000,00
+03.010.0004.0126.0002.2006 Manutenção da Diretoria
+33390350000000000000 Serviços de consultoria ................. 481.498,00
+03.010.0004.0126.0002.2006 Manutenção da Diretoria
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................. 25.000,00
+03.010.0004.0126.0002.2006 Manutenção da Diretoria
+33390400000000000000 Serviços de tecnologia da informação e ................ 3.431.727,00 comunicação PJ
+03.010.0004.0126.0002.2006 Manutenção da Diretoria
+3449052000000000000 Equipamentos e material permanente ................. 80.000,00
+03.011.0004.0126.0002.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................. 1971.194,00
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................. 155.400,00
+03.011.0004.0126.0002.2006 Manutenção da Diretoria
+33190130000000000000 Obrigações patronais ................. 31.217,00
+03.011.0004.0126.0002.2006 Manutenção da Diretoria
+33190160000000000000 Outras despesas variáveis pessoal civil ................. 118,00
+03.011.0004.0126.0002.2006 Manutenção da Diretoria
+33191130000000000000 Contribuições patronais ................. 254.880,00
+03.011.0004.0126.0002.2006 Manutenção da Diretoria
+33390300000000000000 Material de consumo ................. 262058,00
+03.011.0004.0126.0002.2006 Manutenção da Diretoria
+33390350000000000000 Serviços de consultoria ................. 91.800,00 
+03.011.0004.0126.0002.2006 Manutenção da Diretoria
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................. 154.248,00
+03.011.0004.0126.0002.2006 Manutenção da Diretoria
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................. 4.316.380,00 
+03.011.0004.0126.0002.2006 Manutenção da Diretoria
+33391080000000000000 Outros benefícios assistenciais do servidor e do militar ................. 58.132,00 
+03.011.0004.0126.0002.2006 Manutenção da Diretoria
+3449052000000000000 Equipamentos e material permanente ................. 422.378,00
+03.0120004.0126.0002.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................. 1.214.028,00
+03.0120004.0126.0002.2006 Manutenção da Diretoria
+33190130000000000000 Obrigações patronais ................. 31.217,00
+03.0120004.0126.0002.2006 Manutenção da Diretoria
+33190160000000000000 Outras despesas variáveis pessoal civil ................. 118,00
+03.0120004.0126.0002.2006 Manutenção da Diretoria
+33191130000000000000 Contribuições patronais ................. 154.476,00
+03.0120004.0126.0002.2006 Manutenção da Diretoria
+33390300000000000000 Material de consumo ................. 15.800,00
+03.0120004.0126.0002.2006 Manutenção da Diretoria
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................. 1.200,00
+03.0120004.0126.0002.2006 Manutenção da Diretoria
+33390400000000000000 Serviços de tecnologia da informação e 56.349,00
+03.0120004.0126.0002.2006 Manutenção da Diretoria
+33391080000000000000 - Outros benefícios assistenciais do servidor e do militar ................. 25.348,00 
+03.013.0004.0126.0002.2006 Manutenção da Diretoria
+33391080000000000000 - Outros benefícios assistenciais do servidor e do militar ................. 23.190,00
+ TOTAL DA ANULAÇÃO ................. 14.945.623,00 
+ Art. 3º Este(a) DECRETO entra em vigor na data de sua publicação, com efeito a partir do(s) 13 (treze) dias do mês de janeiro 2025, revogadas as disposições em contrário.
+ GABINETE DO PREFEITO MUNICIPAL DE NOVO HAMBURGO, aos 13 (treze) dias do mês de janeiro de 2025.
+GUSTAVO DIOGO FINCK
+Prefeito
+ Registre-se e Publique-se.
+ANDREA SCHNEIDER PASCOAL
+Secretária Municipal de Gestão Governança e Desburocratização

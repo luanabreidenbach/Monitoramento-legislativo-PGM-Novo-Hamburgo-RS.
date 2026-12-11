@@ -1,0 +1,76 @@
+DECRETO MUNICIPAL Nº 11.976, DE 10/07/2025 ABRE CRÉDITO ADICIONAL SUPLEMENTAR NAS DOTAÇÕES ORÇAMENTÁRIAS, APONTA RECURSO E DÁ OUTRAS PROVIDÊNCIAS. 
+ (vigência esgotada) 
+ O PREFEITO MUNICIPAL DE NOVO HAMBURGO, no uso de suas atribuições legais e nos termos da Lei Municipal nº 3.571/2024 de 26 de dezembro de 2024, artigo 8º, inciso IV.
+DECRETA:
+ Art. 1º É aberto crédito adicional suplementar, num total de R$ 2.731989,76 (dois milhões, setecentos e trinta e um mil, novecentos e oitenta e nove reais e setenta e seis centavos) a(s) seguinte(s) dotação(ões) orçamentária(s):
+ 04 Procuradoria Geral do Município 
+04.002000200620001.2006 Manutenção da Diretoria
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................ 5.000,00
+ 05 Secretaria Municipal de Educação 
+05.003.00120361.0019.2021 Manutenção do Ensino Fundamental MDE
+34490510000000000000 Obras e instalações ................ 1.000.000,00
+ 06 Secretaria Municipal da Fazenda 
+06.001.0004.01220004.2005 Manutenção da Administração Central
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ................ 29.150,00 
+ 07 Secretaria Municipal de Desenvolvimento Econômico, Inovação e Turismo 
+07.0020004.05720020.2006 Manutenção da Diretoria
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................. 6.000,00 
+07.004.0023.0695.0020.2006 Manutenção da Diretoria
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................. 900,00 
+07.007.0011.0333.0020.2006 Manutenção da Diretoria
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................. 3.000,00 
+ 08 Secretaria Municipal de Obras Públicas e Infraestrutura 
+08.003.0015.0451.0021.1976 Execução e Ampliação de Obras na Área Urbana Contrapartida
+34490510000000000000 Obras e instalações ................. 52.678,08
+34490510000000000000 Obras e instalações ................. 1.089.259,82
+ 10 Secretaria Municipal da Saúde Fundo Municipal Saúde 
+10.0020010.0301.0022.2051 Manutenção Geral da SMS ASPS
+33390300000000000000 Material de consumo ................. 124.000,62
+10.0020010.0301.0022.2051 Manutenção Geral da SMS ASPS
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................. 248.001,24
+ 13 Secretaria Municipal da Cultura 
+13.0020013.03920023.2006 Manutenção da Diretoria
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................. 19.000,00 
+ 14 Secretaria Municipal de Segurança Pública 
+14.001.0004.01220009.2005 Manutenção da Administração Central
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................. 7.200,00 
+ 17 Secretaria Municipal de Desenvolvimento Social e Habitação 
+17.004.0004.01220011.2308 Manutenção das Coordenadorias
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................. 10.800,00 
+17.010.0016.04820028.2006 Manutenção da Diretoria
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................. 122000,00 
+ 24 Secretaria Municipal de Esporte e Lazer 
+24.003.0027.08120031.2006 Manutenção da Diretoria
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................. 15.000,00 
+ TOTAL DO CRÉDITO ADICIONAL SUPLEMENTAR ................. 2.731989,76 
+ Parágrafo único. Servirá de recurso para atender a(s) despesa(s) prevista(s) a anulação de parte da(s) seguinte(s) dotação(ões) orçamentária(s):
+ 03 Secretaria Municipal de Gestão, Governança e Desburocratização 
+03.010.0004.0126.0002.2728 Manutenção de Sistemas de Informação
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................. 109.114,00 
+03.010.0004.0126.0002.2729 Manutenção de Infraestrutura e Redes
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................. 23.686,00 
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................. 3.000,00 
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................. 6.900,00 
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................. 7.200,00
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................. 5.000,00 
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................. 15.000,00 
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................. 19.000,00 
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................. 29.150,00 
+ 05 Secretaria Municipal de Educação 
+05.003.00120365.0019.2625 Manutenção das Atividades da Educação Infantil
+33350430000000000000 Subvenções sociais ................. 1.000.000,00
+ 08 Secretaria Municipal de Obras Públicas e Infraestrutura 
+08.0020017.05120021.2036 Manutenção das Atividades Finalísticas da Semopsu
+34490510000000000000 Obras e instalações ................. 52.678,08
+34490510000000000000 Obras e instalações ................. 1.089.259,82
+ 13 Secretaria Municipal da Cultura 
+13.0020013.03920023.2442 Promover ações, atividades, projetos e eventos artísticos e culturais
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................. 372001,86
+ TOTAL DA ANULAÇÃO ................. 2.731989,76 
+ Art. 2º Este(a) DECRETO entra em vigor na data de sua publicação, com efeito a partir do(s) 10 (dez) dias do mês de julho 2025, revogadas as disposições em contrário.
+ GABINETE DO PREFEITO MUNICIPAL DE NOVO HAMBURGO, aos 10 (dez) dias do mês de julho de 2025.
+GUSTAVO DIOGO FINCK
+Prefeito
+ Registre-se e Publique-se.
+ANDREA PASCOAL
+Secretária Municipal de Gestão Governança e Desburocratização

@@ -1,0 +1,44 @@
+DECRETO MUNICIPAL Nº 12.273, DE 14/01/2026 CRIA O COMITÊ DE GOVERNANÇA EM TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO - CGTIC, NO ÂMBITO DA ADMINISTRAÇÃO PÚBLICA MUNICIPAL, E DÁ OUTRAS PROVIDÊNCIAS. 
+ O PREFEITO MUNICIPAL DE NOVO HAMBURGO, no uso das atribuições que lhe confere a Lei Orgânica do Município ,
+CONSIDERANDO a necessidade de aprimorar a governança, o planejamento e a gestão da Tecnologia da Informação e Comunicação no âmbito da Administração Pública Municipal;
+CONSIDERANDO as recomendações do Tribunal de Contas da União - TCU constantes nos diagnósticos e levantamentos sobre governança de Tecnologia da Informação;
+CONSIDERANDO a importância do alinhamento das ações de Tecnologia da Informação e Comunicação aos objetivos estratégicos da Administração Municipal;
+DECRETA:
+ Art. 1º Fica criado o Comitê de Governança em Tecnologia da Informação e Comunicação - CGTIC, no âmbito da Administração Pública Municipal, como instância colegiada de apoio à alta administração.
+ Art. 2º O CGTIC tem por finalidade definir diretrizes, orientar decisões estratégicas e promover o alinhamento das ações de Tecnologia da Informação e Comunicação - TIC aos objetivos institucionais do Município, assegurando que a tecnologia suporte a missão organizacional, agregue valor às políticas públicas e promova eficiência administrativa.
+ Art. 3º Compete ao Comitê de Governança em Tecnologia da Informação e Comunicação CGTIC:
+ I - definir, revisar e recomendar diretrizes, políticas, normas e padrões relacionados ao uso da Tecnologia da Informação e Comunicação no âmbito municipal;
+ II - promover o alinhamento das iniciativas de TIC aos objetivos estratégicos, planos de governo e necessidades institucionais;
+ III - apoiar a elaboração, revisão, acompanhamento e monitoramento do Plano Diretor de Tecnologia da Informação e Comunicação - PDTIC;
+ IV - priorizar projetos, ações e demandas de TIC, considerando critérios de valor público, risco, impacto institucional e viabilidade técnica e orçamentária;
+ V - orientar e avaliar decisões relativas a investimentos, contratações, modernização e sustentabilidade das soluções tecnológicas;
+ VI - acompanhar e apoiar as ações relacionadas à segurança da informação, proteção de dados, continuidade dos serviços e gestão de riscos tecnológicos;
+ VII - monitorar o desempenho dos serviços digitais e dos principais indicadores de Tecnologia da Informação e Comunicação;
+ VIII - promover a integração e o alinhamento entre as áreas da Administração Municipal, ampliando o nível de maturidade da governança de TIC;
+ IX - atuar como instância consultiva e de apoio à alta administração em matérias estratégicas relacionadas à Tecnologia da Informação e Comunicação;
+ X - recomendar melhorias nos processos de governança, gestão e controle de TIC, em consonância com boas práticas e orientações dos órgãos de controle.
+ Art. 4º O CGTIC será composto por representantes titulares e suplentes dos seguintes órgãos e secretarias:
+ I - Gabinete do Prefeito;
+ II - Secretaria Municipal da Fazenda;
+ III - Secretaria Municipal de Gestão, Governança e Desburocratização;
+ IV - Secretaria Municipal de Saúde;
+ V - Secretaria Municipal de Educação;
+ VI - Procuradoria-Geral do Município;
+ VII - Secretaria Municipal de Segurança Pública;
+ VIII - Diretoria-Geral de Transformação Digital - DGTD, que exercerá a coordenação do Comitê;
+ IX - Autarquias e Fundações Municipais, quando convocadas, conforme a matéria em pauta. 
+ Art. 5º Os membros do CGTIC serão indicados pelos titulares dos respectivos
+órgãos e secretarias e designados por ato do Chefe do Poder Executivo.
+ § 1º Cada órgão indicará 1 (um) membro titular e 1 (um) suplente.
+ § 2º Os membros indicados deverão possuir, preferencialmente, conhecimento ou atuação relacionada à Tecnologia da Informação, gestão de processos, segurança da informação, inovação ou planejamento estratégico.
+ Art. 6º A participação no CGTIC será considerada serviço público relevante, não remunerada.
+ Art. 7º O CGTIC reunir-se-á ordinariamente em periodicidade definida em seu regimento interno e, extraordinariamente, sempre que convocado por sua coordenação ou pela alta administração.
+ Art. 8º O Comitê poderá convidar servidores, especialistas ou representantes de outros órgãos ou entidades para participar de reuniões, sem direito a voto, sempre que a matéria em análise assim o exigir.
+ Art. 9º O CGTIC deverá elaborar e aprovar seu Regimento Interno no prazo de até 90 dias, contados da publicação deste Decreto.
+ Art. 10. Este Decreto entra em vigor na data de sua publicação.
+ GABINETE DO PREFEITO DO MUNICÍPIO DE NOVO HAMBURGO, aos 14 (quatorze) dias do mês de janeiro do ano de 2026.
+GUSTAVO DIOGO FINCK
+Prefeito 
+ Registre-se e publique-se.
+DAIANA DE LEONÇO MONZON
+Secretária Municipal de Gestão, Governança e Desburocratização - Interina

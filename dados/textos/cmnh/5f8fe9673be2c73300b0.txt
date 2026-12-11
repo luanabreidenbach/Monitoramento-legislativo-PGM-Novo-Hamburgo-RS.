@@ -1,0 +1,167 @@
+PROJETO DE LEI Nº 120, DE 13 DE OUTUBRO DE 2026. 
+Institui o Marco Regulatório
+Municipal para a criação, o envio, a
+tramitação eletrônica, a gestão e a
+preservação de documentos nato-
+digitais, bem como estabelece
+diretrizes para a integração e a
+interoperabilidade entre os sistemas
+eletrônicos utilizados pelo Poder
+Executivo e pelo Poder Legislativo, e
+dá outras providências.
+O PREFEITO DO MUNICÍPIO DE NOVO HAMBURGO, no uso das
+atribuições que lhe confere a Lei Orgânica do Município, faz saber que a Câmara
+Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
+CAPÍTULO I
+DAS DISPOSIÇÕES GERAIS
+Art. 1º Fica instituído o Marco Regulatório Municipal para a criação, o
+envio, a tramitação eletrônica, a gestão e a preservação de documentos nato-digitais,
+bem como estabelece diretrizes para a integração e a interoperabilidade entre os
+sistemas eletrônicos utilizados pelo Poder Executivo e pelo Poder Legislativo.
+Art. 2º Para os fins desta Lei, considera-se:
+I – documento nato digital: aquele produzido originariamente na forma
+eletrônica;
+II – tramitação eletrônica: a movimentação de proposições, processos e
+documentos por meio de sistema eletrônico de informação;
+III – assinatura eletrônica: conjunto de dados, em formato eletrônico,
+anexados ou logicamente associados a outros dados em formato eletrônico, utilizados
+pelo signatário para firmar o documento;
+IV – assinatura eletrônica qualificada: aquela baseada em certificado
+digital emitido no âmbito da ICP-Brasil;
+V – interoperabilidade: capacidade de sistemas de informação distintos
+trocarem dados, documentos e informações de forma automatizada, segura, íntegra e
+interoperável, mediante padrões técnicos compatíveis;
+VI – gestão documental: conjunto de procedimentos referentes à
+produção, tramitação, uso, avaliação e arquivamento de documentos;
+VII – preservação digital: conjunto de ações destinadas a garantir
+autenticidade, integridade, acessibilidade e disponibilidade dos documentos ao longo
+do tempo;
+VIII – metadados: informações estruturadas que descrevem, identificam e
+permitem a gestão dos documentos digitais;
+IX – Poder Legislativo: Câmara Municipal de Novo Hamburgo.
+Art. 3º A tramitação eletrônica de proposições e a gestão de documentos
+nato digitais reger-se-ão pelas seguintes diretrizes:
+I – eficiência, transparência e celeridade na atuação administrativa e
+legislativa;
+II – garantia de autenticidade, integridade, confiabilidade e disponibilidade
+dos documentos e processos;
+III – sustentabilidade ambiental mediante a eliminação progressiva do uso
+de papel;
+IV – cooperação técnica e padronização tecnológica entre o Poder
+Executivo e o Poder Legislativo;
+V – segurança da informação e proteção dos ativos informacionais.
+CAPÍTULO II
+DA TRAMITAÇÃO ELETRÔNICA E DA INTEGRAÇÃO ENTRE OS PODERES
+Art. 4º As proposições legislativas, mensagens, ofícios, projetos de lei,
+vetos e demais documentos oficiais encaminhados ou disponibilizados pelo Poder
+Executivo ao Poder Legislativo serão produzidos, assinados e transmitidos
+exclusivamente em meio eletrônico, na forma desta Lei.
+§ 1º O Poder Executivo não encaminhará ao Poder Legislativo
+documentos em meio físico, ressalvadas as hipóteses de indisponibilidade técnica,
+situação de emergência ou motivo de força maior, devidamente justificados.
+§ 2º A tramitação eletrônica observará os requisitos de autenticidade,
+integridade e rastreabilidade dos documentos.
+Art. 5º Os documentos inseridos no sistema eletrônico oficial são
+considerados originais para todos os efeitos legais, desde que observados os requisitos
+previstos nesta Lei.
+§ 1º A validade jurídica dos documentos digitais decorre do atendimento
+aos requisitos de autoria, integridade e preservação.
+§ 2º O disposto neste artigo não afasta a verificação da assinatura
+eletrônica.
+Art. 6º As proposições, ofícios, projetos de lei, vetos e demais
+documentos oficiais deverão atender aos seguintes requisitos:
+I – formato PDF/A ou outro que assegure a preservação de longo prazo;
+II – assinatura eletrônica qualificada da autoridade competente, nos
+termos da legislação federal; e
+III – envio por meio de sistema eletrônico ou canal oficial definido pela
+Câmara Municipal;
+IV – observância dos padrões técnicos eventualmente definidos em ato
+conjunto do Poder Executivo e do Poder Legislativo.
+Parágrafo único. Os requisitos previstos neste artigo constituem
+condição de admissibilidade documental.
+Art. 7º Serão recusados os documentos que:
+I – contenham assinaturas inválidas ou não verificáveis;
+II – estejam corrompidos ou inacessíveis;
+III – possuam mecanismos que impeçam a leitura do conteúdo;
+IV – não atendam aos requisitos desta Lei.
+Parágrafo único. Toda e qualquer recusa será justificada e comunicada
+ao remetente.
+Art. 8º O Poder Executivo e o Poder Legislativo atuarão de forma
+integrada para garantir a interoperabilidade entre seus respectivos sistemas de
+informação e processos eletrônicos.
+§ 1º A integração tecnológica observará padrões abertos de comunicação,
+protocolos seguros de transferência de dados e requisitos de segurança da informação.
+§ 2º Instrumentos de cooperação técnica ou atos administrativos
+conjuntos pormenorizarão os requisitos tecnológicos e os protocolos de envio e
+recepção das proposições.
+CAPÍTULO III
+DO SISTEMA OFICIAL
+Art. 9º O Sistema de Apoio ao Processo Legislativo – SAPL, ou outro
+sistema eletrônico oficialmente adotado pela Câmara Municipal para essa finalidade,
+constitui o sistema oficial de protocolo, tramitação, registro e gestão administrativa das
+proposições e documentos encaminhados pelo Poder Executivo.
+Parágrafo único. O sistema referido no caput será utilizado como
+repositório oficial dos documentos encaminhados pelo Poder Executivo, observadas as
+normas internas do Poder Legislativo.
+Art. 10. O Poder Legislativo, no âmbito de sua autonomia administrativa
+e organizacional, adotará as medidas necessárias ao adequado funcionamento do
+sistema oficial de tramitação eletrônica e à preservação da integridade, disponibilidade
+e segurança das informações nele registradas.
+CAPÍTULO IV
+DAS ASSINATURAS ELETRÔNICAS E DA GESTÃO DOCUMENTAL
+Art. 11. Os documentos e proposições disciplinados por esta Lei deverão
+observar os requisitos de assinatura eletrônica previstos na legislação federal aplicável,
+conforme o nível de segurança exigido para cada ato.
+Art. 12. Será obrigatória a utilização de assinatura eletrônica qualificada
+para:
+I – proposições legislativas oriundas do Poder Executivo;
+II – autógrafos de lei;
+III – sanções e vetos;
+IV – atos normativos que demandem atuação conjunta entre Poder
+Executivo e Poder Legislativo;
+V – documentos que produzam efeitos externos.
+Parágrafo único. A utilização de assinatura eletrônica observará o
+disposto na Lei Federal nº 14.063, de 23 de setembro de 2020, e na Medida Provisória
+nº 2.200-2, de 24 de agosto de 2001.
+Art. 13. Poderão ser utilizadas assinaturas eletrônicas simples ou
+avançadas para atos internos, mediante autorização e regulamentação administrativa.
+Art. 14. A gestão, a guarda e a preservação dos documentos nato-digitais
+observarão a política municipal de arquivos, a Lei Federal nº 8.159, de 8 de janeiro de
+1991, o Decreto Federal nº 12.002, de 22 de abril de 2024, e as normas nacionais de
+arquivística, assegurando a autenticidade, a temporalidade, a acessibilidade e a
+preservação dos acervos digitais.
+Art. 15. O Poder Legislativo, observada sua autonomia administrativa,
+adotará medidas destinadas a assegurar:
+I – a autenticidade dos documentos;
+II – a integridade das informações;
+III – a rastreabilidade das operações;
+IV – a preservação dos documentos digitais.
+Parágrafo único. As medidas previstas neste artigo deverão preservar o
+valor probatório, arquivístico e histórico dos documentos digitais
+Art. 16. Para fins de preservação digital, serão adotadas medidas que
+assegurem:
+I – o armazenamento em formatos adequados;
+II – a manutenção de metadados;
+III – a realização de cópias de segurança periódicas;
+IV – o controle de acesso e registro de operações;
+V – o uso de mecanismos de verificação de integridade dos arquivos.
+CAPÍTULO V
+DAS DISPOSIÇÕES FINAIS
+Art. 17. Os documentos digitais serão disponibilizados ao público,
+observadas as disposições contidas na Lei Federal nº 12.527, de 18 de novembro de
+2011, Lei Federal nº 13.709, de 14 de agosto de 2018, e na legislação municipal
+pertinente.
+Art. 18. Durante o período de transição, será admitido,
+excepcionalmente, o envio de documentos em formato híbrido.
+Parágrafo único. A validade jurídica do documento digital prevalecerá.
+Art. 19. Os procedimentos técnicos necessários à execução desta Lei
+poderão ser disciplinados mediante ato administrativo conjunto do Poder Executivo e
+da Câmara Municipal, observada a autonomia administrativa de cada Poder.
+Art. 20. Esta lei entra em vigor na data de sua publicação.
+GABINETE DO PREFEITO MUNICIPAL DE NOVO HAMBURGO, aos ___
+(_________) dias do mês de _____ de 2026.
+GUSTAVO DIOGO FINCK
+Prefeito
+Publique-se e registre-se.
+DAIANA DE LEONÇO MONZON
+Secretária Municipal de Gestão, Governança e Desburocratização Interina

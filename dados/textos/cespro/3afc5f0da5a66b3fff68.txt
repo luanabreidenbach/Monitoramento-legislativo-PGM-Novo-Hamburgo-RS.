@@ -1,0 +1,79 @@
+DECRETO MUNICIPAL Nº 12.319, DE 05/02/2026 ABRE CRÉDITO ADICIONAL SUPLEMENTAR NAS DOTAÇÕES ORÇAMENTÁRIAS, APONTA RECURSO E DÁ OUTRAS PROVIDÊNCIAS. 
+ O PREFEITO MUNICIPAL DE NOVO HAMBURGO, no uso de suas atribuições legais e nos termos da Lei Municipal nº 3.670/2025 de 17 de dezembro de 2025, artigo 9º, inciso III.
+DECRETA:
+ Art. 1º É aberto crédito adicional suplementar, num total de R$ 4.670.517,67 (quatro milhões, seiscentos e setenta mil, quinhentos e dezessete reais e sessenta e sete centavos) a(s) seguinte(s) dotação(ões) orçamentária(s):
+ 03 Secretaria Municipal de Gestão, Governança e Desburocratização 
+03.003.0004.0122.0002.2006 Manutenção da Diretoria
+33390920000000000000 Despesas de exercícios anteriores ................ 32.140,14
+03.004.0004.0122.0002.2006 Manutenção da Diretoria
+33390470000000000000 Obrigações tributárias e contributivas ................ 30.000,00
+ 05 Secretaria Municipal de Educação 
+05.003.0012.0361.0019.2021 Manutenção do Ensino Fundamental MDE
+33390920000000000000 Despesas de exercícios anteriores ................ 10.043,62
+05.003.0012.0361.0019.2021 Manutenção do Ensino Fundamental MDE
+33390930000000000000 Indenizações e restituições ................ 30.130,86
+05.003.0012.0365.0019.1036 Administração dos Recursos do Salário Educação União
+33390920000000000000 Despesas de exercícios anteriores ................ 239,88
+ 07 Secretaria Municipal de Desenvolvimento Econômico e Inovação 
+07.014.0004.0126.0005.2729 Manutenção de Infraestrutura e Redes
+33390920000000000000 Despesas de exercícios anteriores ................ 62.858,36
+ 10 Secretaria Municipal da Saúde Fundo Municipal Saúde 
+10.002.0010.0302.0022.1815 Aquisição de Equipamentos para Hospital Estado
+34450420000000000000 Auxílios ................ 4.000.000,00
+ 13 Secretaria Municipal de Cultura e Turismo 
+13.002.0013.0392.0023.2006 Manutenção da Diretoria
+33390920000000000000 Despesas de exercícios anteriores ................ 32.140,14
+ 14 Secretaria Municipal de Segurança Pública 
+14.002.0006.0181.0026.2327 Administração dos Recursos de Multas de Trânsito
+33390920000000000000 Despesas de exercícios anteriores ................ 420.889,00
+ 15 Secretaria Municipal de Meio Ambiente e Desenvolvimento Urbano 
+15.011.0026.0453.0046.2006 Manutenção da Diretoria
+33330410000000000000 Contribuições ................ 18.000,00
+ 17 Secretaria Municipal de Desenvolvimento Social e Habitação 
+17.005.0008.0245.0028.2627 Bloco da Proteção Social Especial de Média e Alta Complexidade
+33350920000000000000 Despesas de exercícios anteriores ................ 25.506,41
+17.005.0008.0245.0028.2627 Bloco da Proteção Social Especial de Média e Alta Complexidade
+33390920000000000000 Despesas de exercícios anteriores ................ 8.569,26
+ TOTAL DO CRÉDITO ADICIONAL SUPLEMENTAR ................ 4.670.517,67 
+ Parágrafo único. Servirá de recurso para atender a(s) despesa(s) prevista(s) a anulação de parte da(s) seguinte(s) dotação(ões) orçamentária(s): 
+ 03 Secretaria Municipal de Gestão, Governança e Desburocratização 
+03.003.0004.0122.0002.2006 Manutenção da Diretoria
+33390300000000000000 Material de consumo ................ 32.140,14
+03.004.0004.0122.0002.2006 Manutenção da Diretoria
+33190920000000000000 Despesas de exercícios anteriores ................ 30.000,00
+ 05 Secretaria Municipal de Educação 
+05.003.0012.0361.0019.2021 Manutenção do Ensino Fundamental MDE
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................ 30.130,86
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................ 10.043,62
+05.003.0012.0365.0019.1036 Administração dos Recursos do Salário Educação União
+33390300000000000000 Material de consumo ................ 239,88
+ 07 Secretaria Municipal de Desenvolvimento Econômico e Inovação 
+07.014.0004.0126.0005.2729 Manutenção de Infraestrutura e Redes
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................ 62.858,36
+ 10 Secretaria Municipal da Saúde Fundo Municipal Saúde 
+10.002.0010.0302.0022.1815 Aquisição de Equipamentos para Hospital Estado
+34490520000000000000 Equipamentos e material permanente ................ 4.000.000,00
+ 13 Secretaria Municipal de Cultura e Turismo 
+13.002.0013.0392.0023.2006 Manutenção da Diretoria
+33390300000000000000 Material de consumo ................ 32.140,14
+ 14 Secretaria Municipal de Segurança Pública 
+14.002.0006.0181.0026.2327 Administração dos Recursos de Multas de Trânsito
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................ 420.889,00
+ 15 Secretaria Municipal de Meio Ambiente e Desenvolvimento Urbano 
+15.011.0026.0453.0046.2006 Manutenção da Diretoria
+33390370000000000000 Locação de mão-de-obra ................. 18.000,00
+ 17 Secretaria Municipal de Desenvolvimento Social e Habitação 
+17.005.0008.0245.0028.2627 Bloco da Proteção Social Especial de Média e Alta Complexidade
+33350430000000000000 Subvenções sociais ................ 25.506,41
+17.005.0008.0245.0028.2627 Bloco da Proteção Social Especial de Média e Alta Complexidade
+33390300000000000000 Material de consumo ................ 606,60
+17.005.0008.0245.0028.2627 Bloco da Proteção Social Especial de Média e Alta Complexidade
+33390910000000000000 Sentenças judiciais ................ 7.962,66
+ TOTAL DA ANULAÇÃO ................ 4.670.517,67 
+ Art. 2º Este(a) DECRETO entra em vigor na data de sua publicação, com efeito a partir do(s) 5 (cinco) dias do mês de fevereiro 2026, revogadas as disposições em contrário.
+ GABINETE DO PREFEITO MUNICIPAL DE NOVO HAMBURGO, aos 5 (cinco) dias do mês de fevereiro de 2026.
+GUSTAVO DIOGO FINCK
+Prefeito
+ Registre-se e Publique-se.
+DAIANA DE LEONÇO MONZON
+Secretária Municipal de Gestão Governança e Desburocratização, Interina

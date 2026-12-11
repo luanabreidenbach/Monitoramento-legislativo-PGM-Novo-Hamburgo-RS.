@@ -1,0 +1,139 @@
+DECRETO MUNICIPAL Nº 11.671, DE 13/01/2025 ABRE CRÉDITO ADICIONAL ESPECIAL NAS DOTAÇÕES ORÇAMENTÁRIAS, APONTA RECURSO E DÁ OUTRAS PROVIDÊNCIAS. 
+ O PREFEITO MUNICIPAL DE NOVO HAMBURGO, no uso de suas atribuições legais e nos termos da Lei Municipal nº 3.572/2025 de 13 de janeiro de 2025.
+DECRETA:
+ Art. 1º É aberto crédito adicional especial, num total de R$ 6.559.548,00 (seis milhões, quinhentos e cinquenta e nove mil e quinhentos e quarenta e oito reais) a(s) seguinte(s) dotação(ões) orçamentária(s):
+ 02 Gabinete do Prefeito
+ 02004.0004.01220001.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................. 127.400,00
+02004.0004.01220001.2006 Manutenção da Diretoria
+33190130000000000000 Obrigações patronais ................. 26.000,00
+02004.0004.01220001.2006 Manutenção da Diretoria
+33191130000000000000 Contribuições patronais ................. 1.000,00
+02004.0004.01220001.2006 Manutenção da Diretoria
+33391080000000000000 Outros benefícios assistenciais do servidor e do militar ................ 1.000,00
+02008.0020.0606.0001.1246 Programa Criação e Fortalecimento de Agroindústrias
+33390300000000000000 Material de consumo ................. 10.000,00
+02008.0020.0606.0001.1246 Programa Criação e Fortalecimento de Agroindústrias
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................. 100.000,00
+02008.0020.0606.0001.1246 Programa Criação e Fortalecimento de Agroindústrias
+3449032000000000000 Material, Bem ou Serviço P/Distribuição Gratuita ................. 100.000,00
+02008.0020.0606.0001.1247 Programa Criação e Fortalecimento de Agroindústrias Contrapartida
+33390300000000000000 Material de consumo ................. 1.000,00
+02008.0020.0606.0001.1247 Programa Criação e Fortalecimento de Agroindústrias Contrapartida
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................. 10.000,00
+02008.0020.0606.0001.1247 Programa Criação e Fortalecimento de Agroindústrias Contrapartida
+3449052000000000000 Equipamentos e material permanente ................. 10.000,00
+02008.0020.0606.0001.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................. 1.281.533,00
+02008.0020.0606.0001.2006 Manutenção da Diretoria
+33190130000000000000 Obrigações patronais ................. 108,00
+02008.0020.0606.0001.2006 Manutenção da Diretoria
+33190160000000000000 Outras despesas variáveis pessoal civil ................. 118,00
+02008.0020.0606.0001.2006 Manutenção da Diretoria
+33191130000000000000 Contribuições patronais ................. 178.959,00
+02008.0020.0606.0001.2006 Manutenção da Diretoria
+33350430000000000000 Subvenções sociais ................. 30.000,00
+02008.0020.0606.0001.2006 Manutenção da Diretoria
+33390300000000000000 Material de consumo ................. 15.000,00
+02008.0020.0606.0001.2006 Manutenção da Diretoria
+33390330000000000000 Passagens e despesas com locomoção ................. 30.000,00
+02008.0020.0606.0001.2006 Manutenção da Diretoria
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................. 251960,00
+02008.0020.0606.0001.2006 Manutenção da Diretoria
+33390400000000000000 Serviços de tecnologia da informação e comunicação PJ ................. 7.175,00 
+02008.0020.0606.0001.2006 Manutenção da Diretoria
+33391080000000000000 Outros benefícios assistenciais do servidor e do militar ................. 33.405,00 
+02008.0020.0606.0001.2006 Manutenção da Diretoria
+3449052000000000000 Equipamentos e material permanente ................. 60.000,00
+02009.0004.01220001.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................. 127.400,00
+02009.0004.01220001.2006 Manutenção da Diretoria
+33190130000000000000 Obrigações patronais ................. 26.000,00
+02009.0004.01220001.2006 Manutenção da Diretoria
+33191130000000000000 Contribuições patronais ................. 1.000,00
+02009.0004.01220001.2006 Manutenção da Diretoria
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................. 3.805.000,00
+02009.0004.01220001.2006 Manutenção da Diretoria
+33391080000000000000 Outros benefícios assistenciais do servidor e do militar ................. 1.000,00 
+02010.0004.01220001.2345 Junta do Serviço Militar
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................. 187.922,00 
+02010.0004.01220001.2345 Junta do Serviço Militar
+33190130000000000000 Obrigações patronais ................. 118,00
+02010.0004.01220001.2345 Junta do Serviço Militar
+33190160000000000000 Outras despesas variáveis pessoal civil ................. 13.646,00
+02010.0004.01220001.2345 Junta do Serviço Militar
+33391080000000000000 Outros benefícios assistenciais do servidor e do militar ................. 2.804,00 
+02012.0020.0606.0001.2360 Administração do Fundo de Desenvolvimento da Agricultura Familiar FUNDAF
+33390300000000000000 Material de consumo ................. 40.000,00
+02012.0020.0606.0001.2360 Administração do Fundo de Desenvolvimento da Agricultura Familiar FUNDAF
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................. 40.000,00
+02012.0020.0606.0001.2360 Administração do Fundo de Desenvolvimento da Agricultura Familiar FUNDAF
+3449052000000000000 Equipamentos e material permanente ................. 40.000,00
+ TOTAL DO CRÉDITO ADICIONAL ESPECIAL ................. 6.559.548,00 
+ Parágrafo único. Servirá de recurso para atender a(s) despesa(s) prevista(s) a anulação de parte da(s) seguinte(s) dotação(ões) orçamentária(s):
+ 02 Gabinete do Prefeito
+ 02001.0004.01220001.2345 Junta do Serviço Militar
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................. 187.922,00
+02001.0004.01220001.2345 Junta do Serviço Militar
+33190130000000000000 Obrigações patronais ................. 118,00 
+02001.0004.01220001.2345 Junta do Serviço Militar
+33191130000000000000 Contribuições patronais ................. 13.646,00
+02001.0004.01220001.2345 Junta do Serviço Militar
+33391080000000000000 Outros benefícios assistenciais do servidor e do militar ................. 2.804,00 
+ 03 Secretaria Municipal de Gestão, Governança e Desburocratização 
+03.0020004.01220002.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................. 155.400,00
+03.0020004.01220002.2006 Manutenção da Diretoria
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................. 3.805.000,00
+ 07 Secretaria Municipal de Desenvolvimento Econômico, Inovação e Turismo 
+07.009.0020.0606.0020.1246 Programa Criação e Fortalecimento de Agroindústrias
+33390300000000000000 Material de consumo ................. R$ 10.000,00
+07.009.0020.0606.0020.1246 Programa Criação e Fortalecimento de Agroindústrias
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................. 100.000,00
+07.009.0020.0606.0020.1246 Programa Criação e Fortalecimento de Agroindústrias
+3449052000000000000 Equipamentos e material permanente ................. 100.000,00
+07.009.0020.0606.0020.1247 Programa Criação e Fortalecimento de Agroindústrias - Contrapartida
+33390300000000000000 Material de consumo ................. 1.000,00
+07.009.0020.0606.0020.1247 Programa Criação e Fortalecimento de Agroindústrias Contrapartida
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................. 10.000,00 
+07.009.0020.0606.0020.1247 Programa Criação e Fortalecimento de Agroindústrias Contrapartida
+3449052000000000000 Equipamentos e material permanente ................. 10.000,00
+07.009.0020.0606.0020.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................. 1.281.533,00
+07.009.0020.0606.0020.2006 Manutenção da Diretoria
+33190130000000000000 Obrigações patronais ................. 108,00
+07.009.0020.0606.0020.2006 Manutenção da Diretoria
+33190160000000000000 Outras despesas variáveis pessoal civil ................. 118,00
+07.009.0020.0606.0020.2006 Manutenção da Diretoria
+33191130000000000000 Contribuições patronais ................. 178.959,00
+07.009.0020.0606.0020.2006 Manutenção da Diretoria
+33350430000000000000 Subvenções sociais ................. 30.000,00
+07.009.0020.0606.0020.2006 Manutenção da Diretoria
+33390300000000000000 Material de consumo ................. 15.000,00
+07.009.0020.0606.0020.2006 Manutenção da Diretoria
+33390330000000000000 Passagens e despesas com locomoção ................. 30.000,00
+07.009.0020.0606.0020.2006 Manutenção da Diretoria
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................. 251960,00
+07.009.0020.0606.0020.2006 Manutenção da Diretoria
+33390400000000000000 Serviços de tecnologia da informação e do militar 7.175,00 
+07.009.0020.0606.0020.2006 Manutenção da Diretoria
+33391080000000000000 Outros benefícios assistenciais do servidor e do militar ................. 33.405,00 
+07.009.0020.0606.0020.2006 Manutenção da Diretoria
+3449052000000000000 Equipamentos e material permanente ................. 60.000,00
+07.010.0020.0606.0020.2360 Administração do Fundo de Desenvolvimento da Agricultura Familiar FUNDAF
+33390300000000000000 Material de consumo ................. 40.000,00
+07.010.0020.0606.0020.2360 Administração do Fundo de Desenvolvimento da Agricultura Familiar FUNDAF
+33390390000000000000 Outros serviços de terceiros pessoa jurídica ................. 40.000,00
+07.010.0020.0606.0020.2360 Administração do Fundo de Desenvolvimento da Agricultura Familiar FUNDAF
+3449052000000000000 Equipamentos e material permanente ................. 40.000,00
+ 08 Secretaria Municipal de Obras Públicas e Infraestrutura 
+08.008.0015.04520021.2006 Manutenção da Diretoria
+33190110000000000000 Vencimentos e vantagens fixas pessoal civil ................. 155.400,00
+ TOTAL DA ANULAÇÃO ................. 6.559.548,00 
+ Art. 2º Este(a) DECRETO entra em vigor na data de sua publicação, com efeito a partir do(s) 13 (treze) dias do mês de janeiro 2025, revogadas as disposições em contrário.
+ GABINETE DO PREFEITO MUNICIPAL DE NOVO HAMBURGO, aos 13 (treze) dias do mês de janeiro de 2025.
+GUSTAVO DIOGO FINCK 
+ Prefeito 
+ Registre-se e Publique-se.
+ANDREA SCHNEIDER PASCOAL
+Secretária Municipal de Gestão Governança e Desburocratização

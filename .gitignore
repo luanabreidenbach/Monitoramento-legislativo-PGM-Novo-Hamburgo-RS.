@@ -1,0 +1,8 @@
+# gerados a cada coleta a partir de dados/ (o GitHub Actions monta o painel publicado)
+painel/dados.js
+painel/textos-*.js
+dados/**/*.tmp
+dados/logs/
+__pycache__/
+*.pyc
+previa-painel.html

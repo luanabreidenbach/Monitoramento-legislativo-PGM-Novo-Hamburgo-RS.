@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monitor Legislativo – PGM Novo Hamburgo</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+  <div class="topo-in">
+    <div>
+      <h1>Monitor Legislativo <span>· Procuradoria-Geral do Município de Novo Hamburgo</span></h1>
+      <p class="sub" id="subtitulo">Projetos da Câmara Municipal e normas publicadas no CESPRO (todas as normativas), e proposições federais de interesse da PGM</p>
+    </div>
+    <div class="topo-dir">
+      <div id="infoColeta" class="info-coleta">Carregando…</div>
+      <button type="button" id="btnStatus" class="pill-status" title="Ver a situação da atualização">…</button>
+      <button class="btn-link" id="btnAjuda" type="button">Como funciona</button>
+    </div>
+  </div>
+  <nav class="casas" aria-label="Fonte">
+    <div class="casas-in">
+      <span class="grupo-casa">Novo Hamburgo</span>
+      <a href="?casa=cmnh" data-casa="cmnh">Projetos da Câmara Municipal <span class="n-casa" id="nCasa-cmnh"></span></a>
+      <a href="?casa=cespro" data-casa="cespro">Normas publicadas (CESPRO) <span class="n-casa" id="nCasa-cespro"></span></a>
+      <span class="grupo-casa">Federal (interesse da PGM)</span>
+      <a href="?casa=cd" data-casa="cd">Câmara dos Deputados <span class="n-casa" id="nCasa-cd"></span></a>
+      <a href="?casa=sf" data-casa="sf">Senado Federal <span class="n-casa" id="nCasa-sf"></span></a>
+    </div>
+  </nav>
+</header>
+
+<main class="conteudo">
+  <section class="kpis" id="kpis" aria-label="Resumo"></section>
+
+  <nav class="abas" role="tablist" id="abas"></nav>
+
+  <section class="filtros" aria-label="Filtros">
+    <form class="linha-busca" id="formBusca" role="search">
+      <div class="busca">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 3.9 10.6l4.7 4.7 1.4-1.4-4.7-4.7A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg>
+        <input id="fBusca" type="search" placeholder='Buscar por palavra, número, autor ou documento (use "aspas" para frase exata)' autocomplete="off">
+      </div>
+      <label class="escopo">Pesquisar em
+        <select id="fEscopo"></select>
+      </label>
+      <button type="submit" class="btn">Pesquisar</button>
+    </form>
+    <label class="chk integral-chk" id="lblIntegral"><input type="checkbox" id="fIntegral"> buscar também no <b>texto integral</b> <span id="escopoIntegral"></span> <span id="statusTexto" class="status-txt"></span></label>
+    <div class="linha-filtros">
+      <label id="lblPeriodo">Alterações em
+        <select id="fPeriodo">
+          <option value="ultima">Última coleta</option>
+          <option value="1">Últimas 24 horas</option>
+          <option value="7" selected>Últimos 7 dias</option>
+          <option value="15">Últimos 15 dias</option>
+          <option value="30">Últimos 30 dias</option>
+          <option value="90">Últimos 90 dias</option>
+          <option value="tudo">Todo o período</option>
+        </select>
+      </label>
+      <label id="lblAlteracao">Tipo de alteração
+        <select id="fAlteracao"></select>
+      </label>
+      <label id="lblAno" hidden>Ano
+        <select id="fAno"><option value="">Todos</option></select>
+      </label>
+      <label><span id="rotTipo">Espécie</span>
+        <select id="fTipo"><option value="">Todas</option></select>
+      </label>
+      <label id="lblVigencia" hidden>Situação
+        <select id="fVigencia"><option value="">Todas</option></select>
+      </label>
+      <label>Relevância PGM
+        <select id="fRelev">
+          <option value="">Todas</option>
+          <option value="alta">Somente alta (direta)</option>
+          <option value="media">Alta e média</option>
+          <option value="baixa">Qualquer relação</option>
+          <option value="docs" id="optDocsPgm">Com documento de interesse da PGM</option>
+        </select>
+      </label>
+      <label id="lblTema">Tema
+        <select id="fTema"><option value="">Todos</option></select>
+      </label>
+      <label>Ordenar por
+        <select id="fOrdem"></select>
+      </label>
+    </div>
+    <div class="linha-acoes">
+      <span id="contagem" class="contagem"></span>
+      <span id="acoesSeguidos" hidden>
+        <button type="button" class="btn" id="btnLinkSeg" title="Copia um link que abre o painel com esta lista em qualquer computador">Copiar link da minha lista</button>
+        <button type="button" class="btn-link escuro" id="btnExpSeg">Salvar lista</button> ·
+        <button type="button" class="btn-link escuro" id="btnImpSeg">Carregar lista</button>
+        <input type="file" id="arqSeg" accept=".json,application/json" hidden>
+      </span>
+      <span class="espaco"></span>
+      <button type="button" class="btn sec" id="btnLimpar">Limpar filtros</button>
+      <button type="button" class="btn" id="btnExcel" title="Exporta a lista filtrada para Excel (.xlsx)">Excel</button>
+      <button type="button" class="btn" id="btnWord" title="Gera relatório em Word (.docx) da lista filtrada">Word</button>
+    </div>
+  </section>
+
+  <div id="resumoBusca" class="resumo-busca" role="status" aria-live="polite" hidden></div>
+  <div id="avisoLista" class="aviso-lista" hidden>
+    <b>Sua lista fica guardada só neste navegador.</b> Para usá-la em outro computador, clique em <b>Copiar link da minha lista</b> e salve o link nos favoritos. Depois de marcar ou desmarcar itens, copie o link de novo.
+  </div>
+  <section id="lista" class="lista"></section>
+  <div class="mais"><button type="button" class="btn sec" id="btnMais" hidden>Mostrar mais</button></div>
+</main>
+
+<footer class="rodape">
+  <span id="fonteDados"></span>
+  A classificação de relevância para a PGM é automática (palavras-chave na ementa, nos títulos e no texto dos documentos) e deve ser conferida.
+</footer>
+
+<dialog id="dlgStatus">
+  <form method="dialog">
+    <h2>Situação da atualização</h2>
+    <div id="statusCorpo"></div>
+    <div class="dlg-acoes"><button class="btn">Fechar</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlgAjuda">
+  <form method="dialog">
+    <h2>Como funciona</h2>
+    <ol>
+      <li><b>Quatro fontes.</b> Use as abas no alto: <b>Projetos da Câmara Municipal</b> de Novo Hamburgo (SAPL), <b>Normas publicadas</b> no portal de legislação do Município (CESPRO), <b>Câmara dos Deputados</b> e <b>Senado Federal</b>.</li>
+      <li><b>Novo Hamburgo: tudo.</b> São monitorados <b>todos</b> os projetos normativos da Câmara (projetos de lei, de lei complementar, de resolução, de decreto legislativo, emendas à Lei Orgânica, emendas, substitutivos e vetos) e <b>todas</b> as normas publicadas no CESPRO (leis, leis complementares, decretos, portarias e instruções normativas, inclusive as da PGM, ordens de serviço etc.) desde 2024. A relação com a PGM serve para destacar e filtrar.</li>
+      <li><b>Federal: só o que interessa à PGM.</b> Na Câmara dos Deputados e no Senado entram apenas as proposições que atendem às regras de relação com a PGM (procuradores municipais, advocacia pública, honorários, dívida ativa, execução fiscal, precatórios, transação, Fazenda Pública em juízo, teto remuneratório…) e as da lista fixa de acompanhamento (<code>config/federal.json</code>).</li>
+      <li><b>Detecção de alterações.</b> A cada coleta o sistema compara com a anterior e registra: novos projetos, novos documentos (parecer jurídico da Procuradoria da Câmara, pareceres de comissão, emendas, substitutivos, vetos, redação final…), tramitações, mudanças de situação, votações, normas geradas, saídas de tramitação, novas normas publicadas e mudanças de vigência (revogação, vigência esgotada).</li>
+      <li><b>Relevância para a PGM.</b> Regras em <code>config/regras-pgm.json</code>: relação <b>direta</b> (PGM, procuradores, Lei nº 2.257/2011, Lei nº 3.487/2023 – honorários, Câmara de Conciliação de Precatórios, atos da PGM…) ou <b>indireta</b> (dívida ativa, execução fiscal, transação – Lei nº 3.630/2025, precatórios, desapropriação, bens públicos, matéria tributária, licitações e contratos, servidores…). Também procura no texto integral menções à PGM e a honorários.</li>
+      <li><b>Pesquisar.</b> Digite os termos e clique em <b>Pesquisar</b>. Palavras soltas: todas precisam aparecer; "frase exata" entre aspas; também aceita número (ex.: 39/2026, 3.759). Ignora acentos e maiúsculas. Marque "buscar também no texto integral" para procurar dentro dos documentos.</li>
+      <li><b>Acompanhar.</b> Clique na estrela ☆ para acompanhar um item na aba "★ Acompanhando". A lista fica guardada no navegador; use "Copiar link da minha lista" para levá-la a outro computador.</li>
+      <li><b>Exportar.</b> Os botões <b>Excel</b> e <b>Word</b> exportam exatamente a lista filtrada na tela.</li>
+      <li><b>Atualização.</b> A coleta roda automaticamente de segunda a sexta. O indicador colorido mostra a situação: <b>verde</b> = atualizado; <b>amarelo</b> = última coleta incompleta; <b>vermelho</b> = dias úteis sem coleta.</li>
+    </ol>
+    <p class="obs">Na primeira coleta (linha de base) não há histórico anterior; por isso, as "alterações" exibidas são as tramitações e publicações dos últimos 30 dias informadas pelas próprias fontes (marcadas como "histórico").</p>
+    <div class="dlg-acoes"><button class="btn">Fechar</button></div>
+  </form>
+</dialog>
+
+<script src="dados.js"></script>
+<script src="exportar.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

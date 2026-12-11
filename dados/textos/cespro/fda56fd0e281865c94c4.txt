@@ -1,0 +1,88 @@
+Versionamento: 
+ Clique abaixo, e tenha acesso aos textos atualizados
+conforme as datas e leis de referência:
+ Versão Original 
+ Versão COMPILADA 
+ Versão CONSOLIDADA 
+ DECRETO MUNICIPAL Nº 12.429, DE 22/04/2026 DISPÕE SOBRE OBSERVÂNCIA, DIRETRIZES E ORIENTAÇÕES GERAIS DE IMPLEMENTAÇÃO E ADEQUAÇÃO DA ESTRUTURA DE CONTROLES ADMINISTRATIVOS DA ORDEM CRONOLÓGICA DE PAGAMENTOS NO ÂMBITO DOS ÓRGÃOS DA ADMINISTRAÇÃO PÚBLICA MUNICIPAL DIRETA, FUNDOS, E DÁ OUTRAS PROVIDÊNCIAS. 
+ O PREFEITO MUNICIPAL DE NOVO HAMBURGO, no uso das atribuições que lhe confere os incisos IV e VI do art. 59, da Lei Orgânica Municipal ,
+CONSIDERANDO que compete à Secretaria Municipal da Fazenda normatizar, supervisionar, orientar e formular políticas nos aspectos orçamentários, financeiros e contábeis.
+CONSIDERANDO o disposto no caput do artigo 141 da Lei nº 14.133 , de 01 de abril de 2021, relativo ao dever de pagamento pela Administração em observância da ordem cronológica para cada fonte diferenciada de recursos;
+CONSIDERANDO o disposto no art. 4º da IN Seges/ME 77/2022;
+DECRETA:
+ CAPÍTULO I - DISPOSIÇÕES PRELIMINARES
+ Art. 1º Este Decreto regulamenta os procedimentos para a observância da ordem cronológica de pagamento das obrigações relativas ao fornecimento de bens, locações, prestação de serviços e realização de obras, no âmbito do Município de Novo Hamburgo, previstas na Lei Federal nº 14.133 , de 1º de abril de 2021.
+ Art. 2º Para fins deste Decreto, considera-se:
+ I - Unidade Administrativa: secretaria que compõe a estrutura administrativa Direta do Poder Executivo;
+ II - Secretaria Municipal da Fazenda (SMF), responsável pelo controle e gerenciamento da ordem cronológica;
+ III - Fonte de recurso: mecanismo adotado para o controle das destinações da receita, subdividindo-se em:
+ a) Recursos livres: aqueles que não apresentam nenhuma vinculação com finalidade específica para sua aplicação;
+ b) Recursos vinculados: aqueles legalmente vinculados a uma finalidade específica, conforme parágrafo único do art. 8º da Lei Complementar Federal nº 101 , 04 de maio de 2000.
+ IV - Ordem cronológica: classificação dos créditos em ordem decrescente de antiguidade, estabelecida pela data da sua exigibilidade;
+ V - Exigibilidade do crédito: data de pagamento limite prevista em contrato, mediante entrega das notas fiscais, faturas ou documentos equivalentes de cobrança e demais documentos exigidos no contrato como condição de pagamento;
+ VI - Liquidação de despesa: é o segundo estágio da despesa pública e consiste na verificação do direito adquirido pelo credor, tendo por base os títulos e documentos comprobatórios do respectivo crédito, após a execução do objeto ou de etapa do cronograma fisico-financeiro do contrato, conforme o caso;
+ VII - Recebimento da Nota Fiscal: data em que os serviços prestados ou os bens fornecidos foram devidamente atestados, atendendo aos requisitos estabelecidos e aos critérios de aceitação; e
+ VIII - Ateste: recebimento definitivo da mercadoria ou serviço, confirmando estar de acordo com as exigências contratuais.
+ CAPÍTULO II - DOS PROCEDIMENTOS
+ Art. 3º A ordem cronológica de exigibilidade terá como marco inicial, para efeito de inclusão do crédito na sequência de pagamentos, a liquidação de despesa.
+ § 1º O aceite formal, datado e assinado pelo servidor, inserido no documento comprobatório da despesa, no momento da pré-liquidação, deve assegurar inequivocamente o recebimento do material ou a conclusão do serviço contratado.
+ § 2º A despesa inscrita em restos a pagar não altera a posição da ordem cronológica de sua exigibilidade, não concorrendo com as liquidações do exercício corrente.
+ § 3º O pagamento das indenizações previstas no § 2º do art. 138 e no art. 149 da Lei nº 14.133 , de 1º de abril de 2021, deverá observar a ordem cronológica de exigibilidade, ainda que o contrato já tenha sido encerrado.
+ Art. 4º A operacionalização e o controle da ordem cronológica de pagamento serão realizados a partir dos registros de certificação, pré-liquidação, liquidação e pagamento efetuados por meio do Sistema Atende.net.
+ Parágrafo único. O preenchimento, bem como a veracidade e adequação dos registros de que trata o caput são de responsabilidade dos órgãos e entidades abrangidos por este Decreto.
+ Seção I - Das Providências e dos Prazos para liquidação e pagamento
+ Art. 5º As Secretarias deverão adotar as providências necessárias para a liquidação da despesa, observando o disposto no art. 63 da Lei Federal nº 4.320 , de 17 de março de 1964, a contar do recebimento da nota fiscal ou documento de cobrança equivalente, certificando-se o adimplemento da obrigação do contratado no prazo e forma previstos no instrumento contratual, bem como o envio das respectivas informações à Secretaria da Fazenda para conclusão do processo de liquidação e realização do pagamento.
+ § 1º A responsabilidade pela adoção das providências de que trata o caput deste artigo será:
+ I - do fiscal do contrato ou comissão especialmente designada pela autoridade competente para o recebimento do objeto;
+ II - do gestor da execução do contrato; e
+ III - do ordenador da despesa da Unidade Administrativa ou do Órgão.
+ § 2º Os documentos comprobatórios recebidos na Secretaria da Fazenda, que durante o processo de liquidação não atenderem ao disposto em contrato ou restarem incompletos, serão devolvidos aos responsáveis e estarão sujeitos à revisão na data de pagamento.
+ Art. 6º Os prazos para liquidação e pagamento são cláusulas necessárias nos instrumentos de contrato, nos termos do inciso VI do art. 92 da Lei nº 14.133 , de 2021.
+ Parágrafo único. Nas hipóteses de substituição do instrumento de contrato por outro instrumento hábil, conforme dispõe o art. 95 da Lei nº 14.133 , de 2021, os prazos para liquidação e pagamento constarão de instrumento convocatório, de aviso de contratação direta ou de outro documento negocial com o mercado.
+ Art. 7º A liquidação e o pagamento da obrigação ocorrerão em até 05 (cinco) dias úteis para a liquidação da despesa, a contar do recebimento da nota fiscal ou instrumento de cobrança equivalente pela Secretaria da Fazenda.
+ § 1º Os prazos poderão ser excepcionalmente prorrogados quando houver necessidade de realização de vistoria ou diligência para a aferição do atendimento das exigências contratuais, desde que devidamente justificado pelo Gestor do Órgão ou da Unidade Administrativa; e
+ § 2º O prazo para a solução, pelo contratado, de inconsistências na execução do objeto ou de saneamento da nota fiscal ou de instrumento de cobrança equivalente, verificadas pela Administração durante a análise prévia à liquidação de despesa, não será computado para os fins de que trata o inciso I do caput e o § 1º deste artigo.
+ § 3º Na hipótese de caso fortuito ou força maior que impeça a liquidação ou o pagamento da despesa, o prazo para o pagamento será suspenso até a sua regularização, devendo se mantida a posição da ordem cronológica que a despesa originalmente estava inscrita.
+ Art. 8º É vedado o pagamento parcial de crédito, exceto:
+ I - quando houver insuficiência de recursos financeiros disponíveis para a quitação integral da obrigação, permanecendo o saldo remanescente na mesma posição da ordem cronológica; e
+ II - quando houver necessidade de retenção cautelar de créditos para fazer frente aos valores contratuais com decisão fundamentada em processo administrativo.
+ Art. 9º Previamente ao pagamento, a Administração Pública deve verificar a manutenção das condições exigidas para a contratação.
+ § 1º Verificadas quaisquer irregularidades que impeçam o pagamento, a Unidade Administrativa deverá notificar o fornecedor contratado para que este regularize a sua situação, e informar a Unidade Gestora.
+ § 2º A eventual perda das condições de que trata o caput não enseja, por si, retenção de pagamento pelo Órgão ou Unidade Gestora, salvo condição contratual expressa.
+ Seção II - Da Exclusão e Alteração da Ordem Cronológica
+ Art. 10. Ficam excluídos excepcionalmente da obrigatoriedade de seguir a ordem cronológica de pagamentos:
+ I - Suprimentos de fundos, assim consideradas as despesas realizadas em regime de adiantamento;
+ II - Pagamento de subsídios, remuneração, vencimentos e outras verbas devidas a agentes públicos;
+ III - Obrigações tributárias;
+ IV - Despesas judiciárias e indenizações;
+ V - Empréstimos e financiamentos bancários;
+ VI - Taxas;
+ VII - Serviços de licenciamento veicular;
+ VIII - Pagamentos de anotações de função/responsabilidade técnica;
+ IX - Contribuições a conselhos profissionais; 
+ X - Contratos que tenham por objeto operação de crédito, interno ou externo, e gestão de dívida pública, incluídas as contratações de agente financeiro e a concessão de garantia relacionadas a esses contratos; e
+ Art. 11. A alteração da ordem cronológica de pagamento somente ocorrerá mediante prévia justificativa técnica da autoridade requisitante, no caso o Secretário(a) da pasta, à SMF que posteriormente fará comunicação à Unidade de Controle Interno, exclusivamente nas seguintes situações:
+ I - Grave perturbação da ordem, situação de emergência ou calamidade pública;
+ II - Pagamento a microempresa, empresa de pequeno porte, agricultor familiar, produtor rural pessoa física, microempreendedor individual e sociedade cooperativa, desde que demonstrado o risco de descontinuidade do cumprimento do objeto do contrato;
+ III - Pagamento de serviços necessários ao funcionamento dos sistemas estruturantes, desde que demonstrado o risco de descontinuidade do cumprimento do objeto do contrato;
+ IV - Pagamento de direitos oriundos de contratos em caso de falência, recuperação judicial ou dissolução da empresa contratada; ou
+ V - Pagamento de contrato cujo objeto seja imprescindível para assegurar a integridade do patrimônio público ou para manter o funcionamento das atividades finalísticas do
+órgão ou entidade, quando demonstrado o risco de descontinuidade da prestação de um serviço público de relevância ou o cumprimento da missão institucional.
+ § 1º Os pagamentos com alteração da ordem cronológica, decorrentes das hipóteses previstas nos incisos I a V deste artigo serão precedidos de justificativa circunstanciada, e deverão ser instruídas em memorando, assinadas pelo Secretário(a) da pasta correspondente e encaminhadas ao Secretário(a) da Fazenda para autorização do procedimento.
+ § 2º O prazo para a comunicação às autoridades listadas no caput deste artigo não poderá exceder a 30 (trinta) dias consecutivos contados da ocorrência do evento que motivou a alteração da ordem cronológica de pagamento.
+ Art. 12. As Secretarias poderão, mediante documento de solicitação (modelo em anexo), especificar situações para a alteração da ordem cronológica de pagamentos, desde que compreendidas na hipótese de que trata o inciso V do art. 9º.
+ Art. 13. Para fins de execução e operacionalização desta Instrução Normativa, em anexo apresentamos modelo de documento para justificativa à solicitação da prerrogativa de alteração da ordem cronologia conforme que trata o art. 11.
+ CAPÍTULO III - DAS DISPOSIÇÕES FINAIS
+ Art. 14. O Município de Novo Hamburgo deverá disponibilizar, mensalmente, em seção específica de acesso à informação em seu sítio na internet, a ordem cronológica de seus pagamentos, bem como as justificativas que fundamentaram a eventual alteração dessa ordem.
+ Art. 15. O contratado poderá impugnar a preterição de seu crédito, em até 2 (dois) dias úteis, contados da publicação da ordem cronológica de pagamentos ou da publicação da justificativa de suspensão.
+ Parágrafo único. A impugnação deverá ser dirigida a Unidade Gestora responsável pela ordem cronológica de pagamentos na qual está inserido o crédito, que deverá respondê-la no prazo de até 5 (cinco) dias úteis.
+ Art. 16. A inobservância imotivada das disposições contidas neste Decreto ensejará a apuração de responsabilidade do agente responsável, pelos gestores da Unidade Gestora e das Unidades Administrativas, cabendo aos órgãos de controle a sua fiscalização.
+ Art. 17. Para os contratos firmados antes da vigência deste Decreto, permanecerão as regras estabelecidas naqueles instrumentos, no que diz respeito aos prazos de liquidação e pagamento.
+Art. 18. Os casos omissos decorrentes da aplicação deste Decreto serão dirimidos pela Secretaria Municipal da Fazenda, com auxílio da Unidade de Controle Interno.
+Art.19. Este Decreto entra em vigor na data da sua publicação.
+ GABINETE DO PREFEITO DO MUNICÍPIO DE NOVO HAMBURGO, aos 22 (vinte e dois) dias do mês de abril do ano de 2026.
+GUSTAVO DIOGO FINCK
+Prefeito 
+ Publique-se e registre-se.
+DAIANA DE LEONÇO MONZON
+Secretária Municipal de Gestão, Governança e Desburocratização - Interina

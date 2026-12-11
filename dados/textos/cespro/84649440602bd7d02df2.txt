@@ -1,0 +1,117 @@
+DECRETO MUNICIPAL Nº 11.754, DE 14/02/2025 REGULAMENTA A UTILIZAÇÃO DA INFRAESTRUTURA DE MOBILIDADE URBANA DA CIDADE DE NOVO HAMBURGO PARA EXPLORAÇÃO DO SERVIÇO DE COMPARTILHAMENTO DE EQUIPAMENTOS DE MOBILIDADE INDIVIDUAL AUTOPROPELIDOS (PATINETES ELÉTRICAS E OUTROS), SEM ESTAÇÃO FÍSICA, POR MEIO DE PLATAFORMA TECNOLÓGICA EM VIAS E LOGRADOUROS PÚBLICOS. 
+ O PREFEITO MUNICIPAL DE NOVO HAMBURGO, no uso das atribuições que lhe confere o inciso IV do artigo 59, da Lei Orgânica do Município , bem como os artigos 18 e 19 da Lei Complementar nº 3.241 , de 17 de Dezembro de 2019;
+CONSIDERANDO o disposto na Lei Federal nº 12.587 , de 3 de janeiro de 2012, que institui as diretrizes da Política Nacional de Mobilidade Urbana, em especial o seu art. 18, o qual comete aos Municípios a atribuição de planejar, executar e avaliar a política de mobilidade urbana, bem como promover a regulamentação dos serviços de transporte urbano;
+CONSIDERANDO o disposto na Resolução do CONTRAN Nº 947, de 28 de março de 2022, em especial o seu § 4º do art. 1º, o qual delega aos órgãos e entidades executivos de trânsito dos municípios a regulamentação da circulação dos equipamentos de mobilidade individual autopropelidos, entre os quais, as patinetes elétricas;
+CONSIDERANDO as competências do Município para legislar não apenas sobre matérias de interesse local e para suplementar a legislação federal e estadual, no que couber, mas, também, para promover o adequado ordenamento territorial, mediante planejamento e controle do uso e da ocupação do solo urbano, bem como o pleno desenvolvimento das funções sociais do Município;
+CONSIDERANDO a necessidade de adequação da política de mobilidade urbana municipal com o avanço tecnológico e o surgimento de novas formas de locomoção;
+DECRETA:
+ CAPÍTULO I - DAS DISPOSIÇÕES PRELIMINARES
+ Art. 1º Fica regulamentada a utilização da infraestrutura de mobilidade urbana da Cidade de Novo Hamburgo para exploração do serviço de compartilhamento de equipamentos de mobilidade individual autopropelidos (patinetes elétricas e outros), sem estação física, por meio de plataforma tecnológica em vias e logradouros públicos, de modo a assegurar que tal operação se dê de forma segura e compatível com o bem-estar de todos os cidadãos.
+ Parágrafo único. Considera-se como equipamento de mobilidade individual autopropelido para fins deste Decreto, aquele provido de motor de propulsão elétrica, com potência, dimensões de largura e comprimento compatíveis com as definidas na Resolução CONTRAN nº 996/2023, não equiparável a bicicleta elétrica, motocicleta, ciclomotor ou motoneta.
+ CAPÍTULO II - DO CREDENCIAMENTO
+Art. 2º A utilização da infraestrutura de mobilidade urbana da Cidade de Novo Hamburgo para a execução do serviço de compartilhamento de equipamentos de mobilidade individual autopropelidos (patinetes elétricas e outros), sem estação física, por meio de plataforma tecnológica, fica condicionada ao prévio credenciamento da pessoa jurídica operadora no Município, a ser solicitado observando o modelo a ser disponibilizado pela Diretoria de Mobilidade Urbana e protocolado junto à Secretaria Municipal de Obras Públicas e Infraestrutura, e do qual constará:
+ I - cópia do ato constitutivo e dos demais documentos comprobatórios da regularidade da pessoa jurídica requerente;
+ II - descrição do serviço e dos equipamentos;
+ III - comprovante da contratação de seguro de responsabilidade civil para cobrir eventuais danos aos usuários e causados a terceiros, inclusive ao patrimônio público, decorrentes do uso dos equipamentos de mobilidade individual;
+ IV - plano inicial de implantação do serviço de compartilhamento de patinetes elétricas.
+ § 1º O plano inicial de implantação do serviço de compartilhamento de patinetes elétricas, a ser apresentado para fins de credenciamento, que deverá conter:
+ a) descrição técnica e desenho da patinete elétrica, aptos a demonstrar que possui os equipamentos e acessórios obrigatórios e que observa a identificação visual, nos termos da legislação aplicável;
+ b) número de patinetes elétricas a serem disponibilizadas por área da Cidade,
+ c) proposta dos locais de disponibilização das patinetes elétricas, incluindo mapa detalhado e a planilha de endereços propostos,
+ d) cronograma de implantação do serviço;
+ e) descrição da interface da plataforma digital utilizada para disponibilização do serviço aos usuários;
+ f) detalhamento do módulo de acesso, em tempo real, a ser disponibilizado aos órgãos do Município responsáveis pela fiscalização dos serviços;
+ g) forma de disponibilização ao Município dos dados georreferenciados relativos às patinetes elétricas, com viagens realizadas e locais de retirada e devolução dos equipamentos, localização das estações, atualizada diariamente;
+ h) outros documentos e informações que a requerente entender pertinentes para a análise do pedido de credenciamento.
+ § 2º Caberá à Secretaria Municipal de Obras Públicas e Infraestrutura, por meio da Diretoria de Mobilidade Urbana, a análise e a aprovação do plano inicial de que trata o § 1º deste artigo.
+ § 3º A Diretoria de Mobilidade Urbana, poderá solicitar outros documentos e informações da empresa requerente para o julgamento do pedido de credenciamento.
+ CAPÍTULO III - DO DIREITO DOS USUÁRIOS
+ Art. 3º São direitos dos usuários dos serviços de compartilhamento de que tratam o presente Decreto:
+ I - receber os equipamentos em adequadas condições de uso, com manutenção, reparos ou a remoção das vias e logradouros públicos de equipamentos que estejam danificados;
+ II - ser informados ou receber informações de forma clara e acessível sobre o manuseio e a operação dos equipamentos, bem como das recomendações de segurança;
+ III - receber medidas permanentes de educação, sobretudo na plataforma tecnológica e nas vias públicas;
+ IV - ter condições de segurança e acesso para a utilização dos equipamentos de micromobilidade e regras de convívio com segurança;
+ V - receber orientações das operadoras quanto à utilização de equipamentos necessários à condução dos patinetes com segurança por meio de alertas, informativos e campanhas;
+ VI - receber orientações sobre as normas de trânsito e suas atualizações.
+ CAPÍTULO IV - DAS NORMAS DE UTILIZAÇÃO DO ESPAÇO VIÁRIO
+Art. 4º Os sistemas de compartilhamento de equipamentos previstos no art. 1º deste Decreto deverão observar as diretrizes abaixo:
+ I - a preferência ao pedestre nas calçadas e demais espaços compartilhados com os equipamentos;
+ II - Os equipamentos elétricos autopropelidos individuais podem compartilhar o espaço viário com automóveis e demais veículos automotores, sendo necessária autorização prévia da Diretoria de Mobilidade Urbana, para vias com velocidade máxima regulamentada de até 40 km/h;
+ III - o estímulo à integração com as demais redes e modais de transporte da cidade de Novo Hamburgo, preferindo-se o sistema de transporte coletivo;
+ IV - a distribuição dos equipamentos elétricos autopropelidos individuais (patinetes elétricas e outros) em locais com infraestrutura cicloviária;
+ V - a colaboração com o aprimoramento das políticas de mobilidade para o Município;
+ VI - a realização de programas direcionados a comunidades de baixa renda, de modo a promover o uso do sistema de compartilhamento de equipamentos elétricos autopropelidos individuais (patinetes elétricas e outros), sem estação física, em toda a Cidade, concedendo descontos na tarifa de uso, valores diferentes ou isenções para determinado público;
+ VII - a promoção de esclarecimentos à população quanto ao uso e às regras de convívio com segurança.
+ Art. 5º É vedada a realização de reparos nas áreas públicas, nos termos do art. 179 da Lei Federal nº 9.503 , de 23 de setembro de 1997 - Código de Trânsito Brasileiro (CTB).
+ CAPÍTULO V - DAS OBRIGAÇÕES DOS USUÁRIOS E DAS EMPRESAS OPERADORAS DE COMPARTILHAMENTO 
+ Art. 6º A disponibilização e o estacionamento de equipamentos de mobilidade individual autopropelidos (patinetes elétricas e outros), sem estação física, deverão ser na posição vertical, ao lado de paraciclos ou em outra área especificamente designada, na faixa de serviço e onde não existam proibições, respeitada as medidas previstas nas legislações de acessibilidade.
+ § 1º Poderão servir também para a disponibilização e ao estacionamento:
+ I - vagas na via pública, desde que oficialmente demarcadas e designadas pelo Poder Público como área para tais equipamentos e mediante o pagamento de preço público;
+ II - áreas de recuo predial e áreas privadas mediante acordo com o proprietário.
+ § 2º É vedado o estacionamento de equipamentos de mobilidade individual autopropelidos (patinetes elétricas e outros):
+ I - de maneira que obstrua as áreas de passagem de pedestres nas calçadas;
+ II - em equipamentos públicos, tais como hidrante, cabina telefônica, parada de ônibus, poste, caixa de serviços ou qualquer instalação de emergência;
+ III - de maneira que impeça ou interfira com o uso razoável de qualquer vitrina, estabelecimento, ponto comercial ou o acesso de entrada ou saída de qualquer imóvel, sem autorização expressa do proprietário.
+ Art. 7º Compete às operadoras do Sistema:
+ I - disponibilizar o serviço observando as legislações de trânsito e de ordenamento urbano;
+ II - disponibilizar as regras de utilização de forma clara e acessível aos usuários, em conformidade com as normas municipais e federais;
+ III - adotar medidas permanentes de educação dos usuários, sobretudo na plataforma tecnológica e nas vias públicas;
+ IV - disponibilizar as autoridades locais canais exclusivos de contato pelo Município, 24h (vinte e quatro horas), 7 (sete) dias por semana, para resolução de eventuais problemas em relação à operação e que gerem conflitos com as regras deste Decreto ou outra legislação existente;
+ V - recolher os equipamentos de mobilidade individual autopropelidos (patinetes elétricas e outros) que estiverem estacionados em área pública causando prejuízo ou desordem à mobilidade, ao trânsito e ao ordenamento urbano, no prazo de até 4 (quatro) horas após a notificação pelas autoridades públicas ou por denúncia da população, sob pena de autuação da operadora proprietária do bem e aplicação das penalidades e medidas administrativas previstas no art. 245 da Lei Federal nº 9.503 , de 23 de setembro de 1997 - CTB;
+ VI - locar equipamentos dotados dos dispositivos de segurança que possibilitem a limitação da velocidade máxima da patinete a 20km/h (vinte quilômetros por hora), ou a 15km/h (quinze quilômetros por hora) nas 10 (dez) primeiras corridas de cada usuário;
+ VII - recolher os equipamentos de mobilidade individual autopropelidos (patinetes elétricas e outros) que estiverem estacionados em via pública nos casos de ruas de lazer fechadas ao público em dias e horários específicos, antes da reabertura;
+ VIII - fornecer ao Município os dados da utilização do serviço, em atendimento aos incs. III, IV e V do art. 4º deste Decreto;
+ IX - disponibilizar os equipamentos de mobilidade individual autopropelidos (patinetes elétricas e outros) em adequadas condições de uso, realizando manutenção, reparos ou a remoção das vias públicas de equipamentos que estejam danificados;
+ X - responsabilizar-se pelos danos e sanções administrativas decorrentes da prestação do serviço, ainda que gerados por caso fortuito, força maior, dolo ou culpa de usuários;
+ XI - prestar informações acerca do quantitativo de usuários e dos registros de acidentes, conforme disciplina a ser estabelecida pelo Conselho Municipal de Mobilidade Urbana e Transporte Público - COMUTP;
+ XII - estabelecer o preço cobrado pelo serviço;
+ XIII - colaborar com empresas locais ou outras organizações para promover o uso de capacetes por usuários do Sistema, por meio de parcerias, créditos promocionais e outros incentivos.
+ Parágrafo único. Sem prejuízo ao disposto no inc. VII deste artigo, a critério das operadoras e mediante a celebração de termo de confidencialidade, as operadoras disponibilizarão informações anonimizadas sobre pontos de início e fim das viagens, contendo faixas horárias do dia, quantidades de viagens e usos da plataforma, quilometragem percorrida pelos usuários e demais relatórios que poderão contribuir para as políticas públicas de mobilidade urbana.
+ CAPÍTULO VI - DAS NORMAS DE UTILIZAÇÃO DE EQUIPAMENTOS ELÉTRICOS
+Art. 8º. Os equipamentos de mobilidade individual autopropelidos (patinetes elétricas e outros) devem atender às condições estabelecidas na Resolução nº 996, de 15 de junho de 2023 do Conselho Nacional de Trânsito Resolução (CONTRAN) e outras normas específicas que sejam aplicáveis, sendo permitida sua circulação somente em áreas de circulação de pedestres, ciclovias, ciclo faixas e ciclorrotas, atendidas as seguintes condições:
+ I - velocidade máxima de 6 km/h (seis quilômetros por hora) em áreas de circulação de pedestres;
+ II - velocidade máxima de 20 km/h (vinte quilômetros por hora) em ciclovias, ciclo faixas e ciclorrotas, sendo que nas primeiras 10 (dez) corridas de cada usuário, a velocidade máxima permitida deverá ser de 15 km/h (quinze quilômetros por hora);
+ III - dimensões de largura e comprimento iguais ou inferiores às de uma cadeira de rodas, especificadas pela Norma Brasileira (NBR) 9050/2004.
+ Parágrafo único. Os veículos deverão ser dotados de:
+ I - indicador de velocidade;
+ II - campainha;
+ III - sinalização noturna, dianteira, traseira e lateral;
+ CAPÍTULO VII - DA DESIGNAÇÃO DE ESPAÇO EM VIA PÚBLICA
+Art. 9º As operadoras credenciadas poderão propor ao Município a designação de espaço em via pública dedicado a estacionamento de equipamentos de mobilidade individual autopropelidos (patinetes elétricas e outros), observadas as seguintes disposições:
+ I - avaliação do pedido e a designação dos espaços pela Diretoria de Mobilidade Urbana, mediante critérios técnicos e de conveniência administrativa, informando à operadora o resultado do pedido
+ II - localização de cada espaço com observância da distância de no mínimo 100 m (cem metros) das estações fixas de bicicletas compartilhadas instaladas na Cidade;
+ III - aprovação pela Diretoria de Mobilidade Urbana, de projeto para a implantação de vagas em espaço público.
+ § 1º Na hipótese de interesse por mais de uma operadora relativamente a um mesmo espaço, a Diretoria de Mobilidade Urbana, definirá a quem caberá a utilização da área, observando-se os projetos apresentados, a distribuição igualitária dos espaços e outros critérios técnicos e isonômicos pertinentes.
+ § 2º As vagas deverão ser sinalizadas pelas operadoras, podendo ser utilizadas por qualquer usuário do equipamento de mobilidade individual autopropelido (patinete elétrica e outros), sejam compartilhados, de aluguel ou próprios.
+ § 3º A operadora credenciada será responsável e arcará com todos os custos de implantação, manutenção e eventual remoção das vagas, que deverão contemplar obrigatoriamente:
+ I - sinalização vertical (placas);
+ II - sinalização horizontal (pintura de solo, balizadores, segregadores, entre outros);
+ III - instalação opcional de paraciclos.
+ § 4º A Diretoria de Mobilidade Urbana é responsável por fornecer as especificações básicas e o layout para sinalização vertical e horizontal.
+ CAPÍTULO VIII - DO PREÇO PÚBLICO PELA UTILIZAÇÃO DE LOGRADOUROS PÚBLICOS
+Art. 10. As empresas operadoras de sistemas de compartilhamento de equipamentos de mobilidade individual autopropelidos, com ou sem estação - dockless ou freefloating, estarão sujeitas a cobrança de preço público pelo uso do espaço público a eles destinados para locação de seus equipamentos.
+ Parágrafo único. O preço público a ser pago pelas empresas operadoras levará em consideração a área ocupada para a sua instalação e corresponderá aos critérios e percentuais a serem estabelecidos em Decreto Municipal, após ouvido o Conselho Municipal de Mobilidade Urbana e Transporte Público - COMUTP.
+ Art.11. O valor do preço público mensal será calculado com base no valor venal do metro quadrado (m²) da quadra adjacente estabelecido na Planta Genérica de Valores em vigência.
+ Parágrafo único. Caso não haja valor atribuído à face de quadra adjacente pela Planta Genérica de Valores, deverá ser adotada a face de quadra mais próxima do local de instalação.
+ Art.12. A receita arrecadada com a cobrança do preço público será depositada mensalmente à conta bancária específica do Fundo Municipal de Mobilidade Urbana e Transporte Público - FUMUTP.
+ CAPÍTULO IX - DA RESCISÃO DO CREDENCIAMENTO
+Art. 13. Fica assegurado ao Município o direito de rescisão do credenciamento ou alteração de seu objeto, seja por culpa da operadora ou por questão de conveniência administrativa, mediante justificativa do ato e o devido processo administrativo.
+ Parágrafo único. Constituem hipóteses de rescisão por culpa da operadora:
+ I - decretação de falência ou insolvência civil da operadora autorizada;
+ II - decisão final do Município, quando comprovado, em processo administrativo, com garantia de ampla defesa:
+ a) de abandono ou desistência da prestação do serviço pela operadora autorizada; ou
+ b) de descumprimento prolongado e reiterado de obrigação essencial, disciplinada por este Decreto ou pelo termo de credenciamento, objeto de reiteradas advertências do Município, que represente grave lesão aos direitos dos usuários, ao ordenamento urbano e à segurança pública.
+ Art. 14. Fica facultado às operadoras autorizadas solicitar, a qualquer tempo, a rescisão do credenciamento.
+ CAPÍTULO X - DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
+ Art. 15. As disposições deste Decreto se aplicam aos proprietários e condutores de equipamentos de mobilidade individual autopropelidos (patinetes elétricas e outros), no tocante às normas e utilização do espaço público.
+ Art. 16. As empresas que atualmente atuam na prestação do serviço de compartilhamento de equipamentos de mobilidade individual autopropelidos (patinetes elétricas e outros) sem estação física deverão solicitar seu credenciamento no prazo de até 30 (trinta) dias, a contar da publicação deste Decreto, e em caso de aprovação pelo Município, terão o prazo de até 60 (Sessenta) dias para se adaptarem às normas deste Decreto, período em que a fiscalização terá cunho exclusivamente orientativo.
+ Parágrafo único. A ausência de solicitação de credenciamento no prazo previsto no caput, resultará na apreensão das patinetes elétricas disponibilizadas pela empresa que se encontrem nos logradouros públicos, nos termos do parágrafo único do art. 43 da Lei Complementar Municipal nº 06 , de 14 de Janeiro de 1991.
+ Art. 17. Durante o prazo de solicitação de credenciamento previsto no art.19, as empresas que atualmente operam na prestação do serviço de compartilhamento de equipamentos de mobilidade individual autopropelidos (patinetes elétricas e outros) sem estação física poderão operar provisoriamente, desde que observadas as normas previstas nos artigos 6º, 7º e 11 deste Decreto.
+ Parágrafo único. O funcionamento provisório previsto no caput não afasta a responsabilidade civil e criminal das empresas operadoras pelos danos causados aos usuários e terceiros, inclusive ao patrimônio público, decorrentes do uso dos equipamentos de mobilidade individual autopropelidos (patinetes elétricos e outros).
+ Art. 18. Este Decreto entra em vigor na data de sua publicação.
+ GABINETE DO PREFEITO DO MUNICÍPIO DE NOVO HAMBURGO, aos 14 (quatorze) dias do mês de fevereiro do ano de 2025.
+GUSTAVO DIOGO FINCK
+Prefeito
+ Registre-se e Publique-se.
+ANDREA SCHNEIDER PASCOAL
+Secretária Municipal de Gestão, Governança e Desburocratização
