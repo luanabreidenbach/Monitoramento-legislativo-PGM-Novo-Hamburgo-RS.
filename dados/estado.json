@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "inicioMonitoramento": "2026-12-11",
- "ultimaColeta": "2026-12-11 18:14",
+ "ultimaColeta": "2026-12-14 18:23",
  "execucoes": [
   {
    "inicio": "2026-12-11 16:52",
@@ -54,6 +54,15 @@
    "falhas": [],
    "acessos": 0,
    "eventos": 294
+  },
+  {
+   "inicio": "2026-12-14 18:18",
+   "tipo": "coleta",
+   "textosPendentes": 0,
+   "fim": "2026-12-14 18:23",
+   "falhas": [],
+   "acessos": 188,
+   "eventos": 23
   }
  ],
  "camara": {
@@ -1942,25 +1951,33 @@
     "ementa": "Dispõe sobre instituição da Lei Orgânica da Guarda Municipal de Novo Hamburgo e dá outras providências.",
     "apresentacao": "2026-11-09",
     "autores": "Executivo",
-    "localizacao": "Plenário - PLEN",
-    "status": "Aprovado(a) em 1ª votação",
+    "localizacao": "Secretaria - SECRET",
+    "status": "Aprovado(a) em votação única",
     "prazo": "",
-    "resultado": "Aprovado(a) em 1ª votação",
-    "ultTram": "2026-12-09",
-    "ultimaAcao": "Projeto aprovado com 13 votos favoráveis, em votação NOMINAL, na Ordem do Dia da Sessão Ordinária de 09 de dezembro de 2026, conforme a Ata nº 83/2026. Os vereadores Cristiano Coller, Deza Guerreiro, Eliton Avila, Enio Brizola, Felipe Kuhn Braun, Giovani Caju, Ico Heming, Ito Luciano, Joelson de Araújo, Juliano Souto, Nor Boeno, Professora Luciana Martins e Ricardo Ritter-Ica votaram SIM. A vereadora Daia Hanich estava ausente.",
+    "resultado": "Aprovado(a) em votação única",
+    "ultTram": "2026-12-14",
+    "ultimaAcao": "REDAÇÃO FINAL do Projeto aprovada com 13 votos favoráveis, em votação SIMBÓLICA, na Ordem do Dia da Sessão Ordinária de 14 de dezembro de 2026, conforme a Ata nº 84/2026. Os vereadores Cristiano Coller, Daia Hanich, Deza Guerreiro, Eliton Avila, Enio Brizola, Felipe Kuhn Braun, Giovani Caju, Ico Heming, Ito Luciano, Joelson de Araújo, Nor Boeno, Professora Luciana Martins e Ricardo Ritter-Ica votaram SIM. O vereador Juliano Souto presidia a sessão.",
     "vot": [
      {
       "d": "2026-12-09",
       "u": "https://sapl.camaranh.rs.gov.br/sessao/2042/ordemdia"
+     },
+     {
+      "d": "2026-12-14",
+      "u": "https://sapl.camaranh.rs.gov.br/sessao/2043/ordemdia"
+     },
+     {
+      "d": "2026-12-14",
+      "u": "https://sapl.camaranh.rs.gov.br/sessao/2043/ordemdia"
      }
     ],
-    "nDocs": 22,
+    "nDocs": 23,
     "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/111217/plc_14-2026.pdf",
     "norma": null,
     "url": "https://sapl.camaranh.rs.gov.br/materia/111217",
     "emTramitacao": true,
     "tipoCod": "5",
-    "_assin": "2026-12-09|Aprovado(a) em 1ª votação|Aprovado(a) em 1ª votação|22|111313,111316,111357,111539,111869|1|False|True",
+    "_assin": "2026-12-14|Aprovado(a) em votação única|Aprovado(a) em votação única|23|111313,111316,111357,111539,111869|3|False|True",
     "primeiroVisto": "2026-12-11",
     "anexadas": [
      {
@@ -2027,6 +2044,34 @@
     "_detalhado": true,
     "tram": [
      {
+      "id": "464797",
+      "d": "2026-12-14",
+      "de": "Plenário - PLEN",
+      "para": "Secretaria - SECRET",
+      "status": "Aprovado(a) em votação única"
+     },
+     {
+      "id": "464796",
+      "d": "2026-12-14",
+      "de": "Plenário - PLEN",
+      "para": "Secretaria - SECRET",
+      "status": "Aprovado(a) em votação única"
+     },
+     {
+      "id": "464711",
+      "d": "2026-12-14",
+      "de": "Setor de Apoio Legislativo - APOIOLEG",
+      "para": "Plenário - PLEN",
+      "status": "Incluído(a) na Ordem do Dia"
+     },
+     {
+      "id": "464709",
+      "d": "2026-12-14",
+      "de": "Plenário - PLEN",
+      "para": "Setor de Apoio Legislativo - APOIOLEG",
+      "status": "Aprovado(a) em 2ª votação"
+     },
+     {
       "id": "464159",
       "d": "2026-12-09",
       "de": "Plenário - PLEN",
@@ -2084,6 +2129,14 @@
      }
     ],
     "_docsSapl": [
+     {
+      "id": "54857",
+      "t": "Redação Final do PLC 14/2026",
+      "tipoSapl": "REDAÇÃO FINAL",
+      "data": "2026-12-14",
+      "autor": "Comissão de Constituição, Justiça e Redação - COJUR",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54857"
+     },
      {
       "id": "54806",
       "t": "Parecer COJUR",
@@ -2324,6 +2377,16 @@
       "pagina": "https://sapl.camaranh.rs.gov.br/materia/111869",
       "ementa": "Retira a Emenda nº 37/2026 e dá nova redação ao inciso IX do art. 18 da 2ª Mensagem Retificativa do Projeto de Lei Complementar nº 14/2026.",
       "visto": "",
+      "txt": "ok"
+     },
+     {
+      "id": "54857",
+      "t": "Redação Final do PLC 14/2026",
+      "tipo": "Redação final",
+      "data": "2026-12-14",
+      "autor": "Comissão de Constituição, Justiça e Redação - COJUR",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54857",
+      "visto": "2026-12-14",
       "txt": "ok"
      },
      {
@@ -2731,23 +2794,30 @@
     "apresentacao": "2026-11-26",
     "autores": "Executivo",
     "localizacao": "Procuradoria-Geral - PROGER",
-    "status": "Permanência em tramitação",
+    "status": "Apresentação de Mensagem Retificativa",
     "prazo": "",
     "resultado": "Matéria lida",
-    "ultTram": "2026-12-01",
-    "ultimaAcao": "Encaminhado à Procuradoria Geral.",
+    "ultTram": "2026-12-14",
+    "ultimaAcao": "Mensagem Retificativa anexada nos Documentos Acessórios do PLC 17/2026.",
     "vot": [],
-    "nDocs": 8,
+    "nDocs": 9,
     "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/111643/plc_17-2026_plano_diretor.pdf",
     "norma": null,
     "url": "https://sapl.camaranh.rs.gov.br/materia/111643",
     "emTramitacao": true,
     "tipoCod": "5",
-    "_assin": "2026-12-01|Permanência em tramitação|Matéria lida|8||0|False|True",
+    "_assin": "2026-12-14|Apresentação de Mensagem Retificativa|Matéria lida|9||0|False|True",
     "primeiroVisto": "2026-12-11",
     "anexadas": [],
     "_detalhado": true,
     "tram": [
+     {
+      "id": "464650",
+      "d": "2026-12-14",
+      "de": "Procuradoria-Geral - PROGER",
+      "para": "Procuradoria-Geral - PROGER",
+      "status": "Apresentação de Mensagem Retificativa"
+     },
      {
       "id": "463286",
       "d": "2026-12-01",
@@ -2771,6 +2841,14 @@
      }
     ],
     "_docsSapl": [
+     {
+      "id": "54855",
+      "t": "Mensagem Retificativa ao PLC 17/2026 - Of.7498",
+      "tipoSapl": "MENSAGEM RETIFICATIVA",
+      "data": "2026-12-14",
+      "autor": "Prefeito Municipal",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54855"
+     },
      {
       "id": "54696",
       "t": "Valida - Justificativa - PLC 17/2026",
@@ -2845,6 +2923,16 @@
       "u": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/111643/plc_17-2026_plano_diretor.pdf",
       "visto": "",
       "txt": "ok"
+     },
+     {
+      "id": "54855",
+      "t": "Mensagem Retificativa ao PLC 17/2026 - Of.7498",
+      "tipo": "Mensagem do Executivo",
+      "data": "2026-12-14",
+      "autor": "Prefeito Municipal",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54855",
+      "visto": "2026-12-14",
+      "txt": "falha"
      },
      {
       "id": "54696",
@@ -15750,16 +15838,20 @@
     "ementa": "Altera a Lei Municipal nº 2641, de 9 de dezembro de 2013, que dispõe sobre o estágio de estudantes e sobre o estágio curricular, e dá outras providências.",
     "apresentacao": "2026-04-24",
     "autores": "Executivo",
-    "localizacao": "Plenário - PLEN",
-    "status": "Aprovado(a) em 1ª votação",
+    "localizacao": "Secretaria - SECRET",
+    "status": "Aprovado(a) em 2ª votação",
     "prazo": "",
-    "resultado": "Aprovado(a) em 1ª votação",
-    "ultTram": "2026-12-09",
-    "ultimaAcao": "Projeto aprovado com 12 votos favoráveis, em votação SIMBÓLICA, na Ordem do Dia da Sessão Ordinária de 09 de dezembro de 2026, conforme a Ata nº 83/2026. Os vereadores Cristiano Coller, Deza Guerreiro, Eliton Avila, Enio Brizola, Felipe Kuhn Braun, Giovani Caju, Ico Heming, Ito Luciano, Joelson de Araújo, Nor Boeno, Professora Luciana Martins e Ricardo Ritter-Ica votaram SIM. A vereadora Daia Hancih estava ausente. O vereador Juliano Souto presidia a sessão.",
+    "resultado": "Aprovado(a) em 2ª votação",
+    "ultTram": "2026-12-14",
+    "ultimaAcao": "Projeto aprovado com 10 votos favoráveis e 03 votos contrários, em votação SIMBÓLICA, na Ordem do Dia da Sessão Ordinária de 14 de dezembro de 2026, conforme a Ata nº 84/2026. Os vereadores Cristiano Coller, Deza Guerreiro, Eliton Avila, Felipe Kuhn Braun, Giovani Caju, Ico Heming, Ito Luciano, Nor Boeno, Professora Luciana Martins e Ricardo Ritter-Ica votaram SIM. Os vereadores Daia Hanich, Enio Brizola e Joelson de Araújo votaram NÃO. O vereador Juliano Souto presidia a Sessão.",
     "vot": [
      {
       "d": "2026-12-09",
       "u": "https://sapl.camaranh.rs.gov.br/sessao/2042/ordemdia"
+     },
+     {
+      "d": "2026-12-14",
+      "u": "https://sapl.camaranh.rs.gov.br/sessao/2043/ordemdia"
      }
     ],
     "nDocs": 11,
@@ -15768,7 +15860,7 @@
     "url": "https://sapl.camaranh.rs.gov.br/materia/106675",
     "emTramitacao": true,
     "tipoCod": "1",
-    "_assin": "2026-12-09|Aprovado(a) em 1ª votação|Aprovado(a) em 1ª votação|11|109726|1|False|True",
+    "_assin": "2026-12-14|Aprovado(a) em 2ª votação|Aprovado(a) em 2ª votação|11|109726|2|False|True",
     "primeiroVisto": "2026-12-11",
     "anexadas": [
      {
@@ -15786,6 +15878,13 @@
     ],
     "_detalhado": true,
     "tram": [
+     {
+      "id": "464712",
+      "d": "2026-12-14",
+      "de": "Plenário - PLEN",
+      "para": "Secretaria - SECRET",
+      "status": "Aprovado(a) em 2ª votação"
+     },
      {
       "id": "464169",
       "d": "2026-12-09",
@@ -20876,16 +20975,20 @@
     "ementa": "Autoriza o Poder Executivo a contratar operação de crédito com a Caixa Econômica Federal, com a garantia da União e dá outras providências.",
     "apresentacao": "2026-09-28",
     "autores": "Executivo",
-    "localizacao": "Plenário - PLEN",
-    "status": "Incluído(a) na Ordem do Dia",
+    "localizacao": "Secretaria - SECRET",
+    "status": "Aprovado(a) em 2ª votação",
     "prazo": "",
-    "resultado": "Aprovado(a) em 1ª votação",
-    "ultTram": "2026-12-10",
-    "ultimaAcao": "Após término do pedido de VISTA, inclusão na Ordem do Dia da Sessão Ordinária de 14 de dezembro de 2026.",
+    "resultado": "Aprovado(a) em 2ª votação",
+    "ultTram": "2026-12-14",
+    "ultimaAcao": "Projeto aprovado com 07 votos favoráveis e 06 votos contrários, em votação NOMINAL, na Ordem do Dia da Sessão Ordinária de 14 de dezembro de 2026, conforme a Ata nº 84/2026. Os vereadores Eliton Avila, Felipe Kuhn Braun, Giovani Caju, Ico Heming, Ito Luciano, Nor Boeno e Ricardo Ritter-Ica votaram SIM. Os vereadores Cristiano Coller, Daia Hanich, Deza Guerreiro, Enio Brizola, Joelson de Araújo e Professora Luciana Martins. O vereador Juliano Souto presidia a sessão.",
     "vot": [
      {
       "d": "2026-11-16",
       "u": "https://sapl.camaranh.rs.gov.br/sessao/2035/ordemdia"
+     },
+     {
+      "d": "2026-12-14",
+      "u": "https://sapl.camaranh.rs.gov.br/sessao/2043/ordemdia"
      }
     ],
     "nDocs": 14,
@@ -20894,11 +20997,18 @@
     "url": "https://sapl.camaranh.rs.gov.br/materia/110407",
     "emTramitacao": true,
     "tipoCod": "1",
-    "_assin": "2026-12-10|Incluído(a) na Ordem do Dia|Aprovado(a) em 1ª votação|14||1|False|True",
+    "_assin": "2026-12-14|Aprovado(a) em 2ª votação|Aprovado(a) em 2ª votação|14||2|False|True",
     "primeiroVisto": "2026-12-11",
     "anexadas": [],
     "_detalhado": true,
     "tram": [
+     {
+      "id": "464716",
+      "d": "2026-12-14",
+      "de": "Plenário - PLEN",
+      "para": "Secretaria - SECRET",
+      "status": "Aprovado(a) em 2ª votação"
+     },
      {
       "id": "464318",
       "d": "2026-12-10",
@@ -24474,7 +24584,7 @@
     "localizacao": "Plenário - PLEN",
     "status": "Aguardando leitura no expediente",
     "prazo": "",
-    "resultado": "",
+    "resultado": "Matéria lida",
     "ultTram": "2026-12-10",
     "ultimaAcao": "Aguardando leitura no Expediente da Sessão Ordinária de 14 de dezembro de 2026.",
     "vot": [],
@@ -24484,7 +24594,7 @@
     "url": "https://sapl.camaranh.rs.gov.br/materia/111902",
     "emTramitacao": true,
     "tipoCod": "1",
-    "_assin": "2026-12-10|Aguardando leitura no expediente||4||0|False|True",
+    "_assin": "2026-12-10|Aguardando leitura no expediente|Matéria lida|4||0|False|True",
     "primeiroVisto": "2026-12-11",
     "anexadas": [],
     "_detalhado": true,
@@ -24582,7 +24692,7 @@
     "localizacao": "Plenário - PLEN",
     "status": "Aguardando leitura no expediente",
     "prazo": "",
-    "resultado": "",
+    "resultado": "Matéria lida",
     "ultTram": "2026-12-11",
     "ultimaAcao": "Aguardando leitura no Expediente da Sessão Ordinária de 14 de dezembro de 2026.",
     "vot": [],
@@ -24592,7 +24702,7 @@
     "url": "https://sapl.camaranh.rs.gov.br/materia/111945",
     "emTramitacao": true,
     "tipoCod": "1",
-    "_assin": "2026-12-11|Aguardando leitura no expediente||4||0|False|True",
+    "_assin": "2026-12-11|Aguardando leitura no expediente|Matéria lida|4||0|False|True",
     "primeiroVisto": "2026-12-11",
     "anexadas": [],
     "_detalhado": true,
@@ -24690,7 +24800,7 @@
     "localizacao": "Plenário - PLEN",
     "status": "Aguardando leitura no expediente",
     "prazo": "",
-    "resultado": "",
+    "resultado": "Matéria lida",
     "ultTram": "2026-12-11",
     "ultimaAcao": "Aguardando leitura no Expediente da Sessão Ordinária de 14 de dezembro de 2026.",
     "vot": [],
@@ -24700,7 +24810,7 @@
     "url": "https://sapl.camaranh.rs.gov.br/materia/111947",
     "emTramitacao": true,
     "tipoCod": "1",
-    "_assin": "2026-12-11|Aguardando leitura no expediente||4||0|False|True",
+    "_assin": "2026-12-11|Aguardando leitura no expediente|Matéria lida|4||0|False|True",
     "primeiroVisto": "2026-12-11",
     "anexadas": [],
     "_detalhado": true,
@@ -24785,6 +24895,155 @@
     "temas": [
      "Homenagens e Datas"
     ]
+   },
+   "111975": {
+    "id": "111975",
+    "sigla": "PL",
+    "numero": 143,
+    "ano": 2026,
+    "tipoDesc": "Projeto de Lei",
+    "ementa": "Autoriza o Poder Executivo a aportar recursos para a implantação de 300 unidades habitacionais no empreendimento Morada do Sol, no âmbito do Programa Minha Casa, Minha Vida.",
+    "apresentacao": "2026-12-14",
+    "autores": "Executivo",
+    "localizacao": "Plenário - PLEN",
+    "status": "Aprovado(a) em 1ª votação",
+    "prazo": "",
+    "resultado": "Aprovado(a) em 1ª votação",
+    "ultTram": "2026-12-14",
+    "ultimaAcao": "Projeto aprovado com 13 votos favoráveis, em votação SIMBÓLICA, na Ordem do Dia da Sessão Ordinária de 14 de dezembro de 2026, conforme a Ata nº 84/2026. Os vereadores Cristiano Coller, Daia Hanich, Deza Guerreiro, Eliton Avila, Enio Brizola, Felipe Kuhn Braun, Giovani Caju, Ico Heming, Ito Luciano, Joelson de Araújo, Nor Boeno, Professora Luciana Martins e Ricardo Ritter-Ica votaram SIM. O vereador Juliano Souto presidia a sessão.",
+    "vot": [
+     {
+      "d": "2026-12-14",
+      "u": "https://sapl.camaranh.rs.gov.br/sessao/2043/ordemdia"
+     }
+    ],
+    "nDocs": 4,
+    "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/111975/pl_143-2026.pdf",
+    "norma": null,
+    "url": "https://sapl.camaranh.rs.gov.br/materia/111975",
+    "emTramitacao": true,
+    "tipoCod": "1",
+    "_assin": "2026-12-14|Aprovado(a) em 1ª votação|Aprovado(a) em 1ª votação|4||1|False|True",
+    "primeiroVisto": "2026-12-14",
+    "anexadas": [],
+    "_detalhado": true,
+    "tram": [
+     {
+      "id": "464718",
+      "d": "2026-12-14",
+      "de": "Plenário - PLEN",
+      "para": "Plenário - PLEN",
+      "status": "Aprovado(a) em 1ª votação"
+     },
+     {
+      "id": "464524",
+      "d": "2026-12-14",
+      "de": "Diretoria Legislativa - DIRLEGIS",
+      "para": "Plenário - PLEN",
+      "status": "Incluído(a) na Ordem do Dia"
+     },
+     {
+      "id": "464523",
+      "d": "2026-12-14",
+      "de": "Plenário - PLEN",
+      "para": "Diretoria Legislativa - DIRLEGIS",
+      "status": "Matéria lida no Expediente"
+     },
+     {
+      "id": "464415",
+      "d": "2026-12-14",
+      "de": "Setor de Apoio Legislativo - APOIOLEG",
+      "para": "Plenário - PLEN",
+      "status": "Aguardando leitura no expediente"
+     }
+    ],
+    "_docsSapl": [
+     {
+      "id": "54842",
+      "t": "Valida - Justificativa - PL 143/2026",
+      "tipoSapl": "Validador Assinatura Digital",
+      "data": "2026-12-14",
+      "autor": "Setor de Apoio Legislativo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54842"
+     },
+     {
+      "id": "54841",
+      "t": "Valida - oF.7535 - PL 143/2026",
+      "tipoSapl": "Validador Assinatura Digital",
+      "data": "2026-12-14",
+      "autor": "Setor de Apoio Legislativo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54841"
+     },
+     {
+      "id": "54838",
+      "t": "Justificativa do PL 143/2026",
+      "tipoSapl": "Justificativa",
+      "data": "2026-12-14",
+      "autor": "Executivo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54838"
+     },
+     {
+      "id": "54837",
+      "t": "OF. 7535.2026 - PL 143/2026",
+      "tipoSapl": "Anexo(s)",
+      "data": "2026-12-14",
+      "autor": "Executivo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54837"
+     }
+    ],
+    "docs": [
+     {
+      "id": "orig",
+      "t": "Texto original",
+      "tipo": "Projeto",
+      "data": "2026-12-14",
+      "u": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/111975/pl_143-2026.pdf",
+      "visto": "",
+      "txt": "ok"
+     },
+     {
+      "id": "54842",
+      "t": "Valida - Justificativa - PL 143/2026",
+      "tipo": "Validador Assinatura Digital",
+      "data": "2026-12-14",
+      "autor": "Setor de Apoio Legislativo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54842",
+      "visto": ""
+     },
+     {
+      "id": "54841",
+      "t": "Valida - oF.7535 - PL 143/2026",
+      "tipo": "Validador Assinatura Digital",
+      "data": "2026-12-14",
+      "autor": "Setor de Apoio Legislativo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54841",
+      "visto": ""
+     },
+     {
+      "id": "54838",
+      "t": "Justificativa do PL 143/2026",
+      "tipo": "Justificativa",
+      "data": "2026-12-14",
+      "autor": "Executivo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54838",
+      "visto": ""
+     },
+     {
+      "id": "54837",
+      "t": "OF. 7535.2026 - PL 143/2026",
+      "tipo": "Ofício",
+      "data": "2026-12-14",
+      "autor": "Executivo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54837",
+      "visto": ""
+     }
+    ],
+    "relev": {
+     "score": 0,
+     "nivel": "nenhuma",
+     "motivos": []
+    },
+    "temas": []
    },
    "103738": {
     "id": "103738",
@@ -171508,9 +171767,9 @@
     "orgao": "CCP",
     "ultAndamento": {
      "d": "2026-12-11",
-     "desc": "Publicação de Proposição – Parecer recebido para publicação."
+     "desc": "Publicação de Proposição – Encaminhada à publicação. Parecer da Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural Publicado em avulso e no DCD de 12/12/2026, Letra A."
     },
-    "seq": 30,
+    "seq": 31,
     "emTramitacao": true,
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2568082",
     "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3015217",
@@ -171529,6 +171788,13 @@
       "d": "2026-12-11",
       "orgao": "CCP",
       "desc": "Publicação de Proposição – Parecer recebido para publicação.",
+      "u": ""
+     },
+     {
+      "id": "31",
+      "d": "2026-12-11",
+      "orgao": "CCP",
+      "desc": "Publicação de Proposição – Encaminhada à publicação. Parecer da Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural Publicado em avulso e no DCD de 12/12/2026, Letra A.",
       "u": ""
      },
      {
@@ -171939,14 +172205,14 @@
     "indexacao": " ",
     "apresentacao": "2026-12-10",
     "autores": "Senado Federal - Jaques Wagner",
-    "situacao": "Aguardando Promulgação",
+    "situacao": "Transformado em Norma Jurídica",
     "orgao": "MESA",
     "ultAndamento": {
      "d": "2026-12-11",
-     "desc": "Expedição de Documento – Remessa ao Senado Federal por meio do Of. nº 311/2026/SGM-P."
+     "desc": "Transformação em Norma Jurídica – Transformado na Emenda Constitucional 143/2026. DOU 13/12/2026 PÁG 01 COL 01."
     },
-    "seq": 81,
-    "emTramitacao": true,
+    "seq": 87,
+    "emTramitacao": false,
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664325",
     "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214278",
     "relev": {
@@ -182911,7 +183177,7 @@
      "d": "2025-10-02",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-14T12:47:56.7",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/153560",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4f1a5afb-6bee-4da4-ad3a-cf184cd60e16",
@@ -182948,7 +183214,7 @@
      "d": "2024-02-21",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-14T12:47:56.701",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/154299",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5be9fc8a-2620-41eb-a888-f0f3032e9e44",
@@ -185211,7 +185477,7 @@
      "d": "2023-08-31",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-14T12:47:56.702",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/154919",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4a03e702-e816-471c-8b44-ea09703a1867",
@@ -185240,7 +185506,7 @@
     "ano": 2022,
     "identificacao": "PL 2744/2022",
     "ementa": "Insere disposições nas Leis nºs 4.737, de 15 de julho de 1965 – Código Eleitoral; 8.429, de 2 de junho de 1992 – Lei da Improbidade Administrativa; 9.504, de 30 de setembro de 1997 – Lei das Eleições, e 14.133, de 1º de abril de 2021 – Lei de Licitações e Contratos Administrativos, para prevenir a prática de assédio eleitoral.",
-    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  VIOLAÇÃO ,  LEGISLAÇÃO ELEITORAL ,  CAPTAÇÃO ,  VOTO ,  OFERECIMENTO ,  VANTAGENS ,  VIOLENCIA ,  AMEAÇA GRAVE ,  PENA ,  MULTA . ALTERAÇÃO ,  CODIGO ELEITORAL ,  DEFINIÇÃO ,  CRIME ,  EMPREGADOR ,  OFERECIMENTO ,  VANTAGENS ,  ASSEDIO MORAL ,  COAÇÃO ,  VIOLENCIA ,  AMEAÇA GRAVE ,  LIBERDADE ,  VOTO ,  CIDADÃO ,  AMBITO ,  ELEIÇÕES ,  PENA ,  RECLUSÃO ,  PAGAMENTO ,  MULTA . ALTERAÇÃO ,  LEI FEDERAL ,  IMPROBIDADE ADMINISTRATIVA ,  ASSEDIO MORAL ,  AMEAÇA ,  SERVIDOR PUBLICO CIVIL ,  EMPREGO PUBLICO ,  LIBERDADE ,  VOTO ,  EMPREGADO ,  AMBITO ,  ELEIÇÕES . ALTERAÇÃO ,  LEI FEDERAL ,  PROIBIÇÃO ,  PARTICIPAÇÃO ,  LICITAÇÃO ,  CONTRATO ADMINISTRATIVO ,  CONDENAÇÃO ,  CRIME ,  ASSEDIO MORAL ,  ELEIÇÕES .",
+    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  VIOLAÇÃO ,  LEGISLAÇÃO ELEITORAL ,  CAPTAÇÃO ,  VOTO ,  OFERECIMENTO ,  VANTAGENS ,  VIOLENCIA ,  AMEAÇA GRAVE ,  PENA ,  MULTA . ALTERAÇÃO ,  CODIGO ELEITORAL ,  DEFINIÇÃO ,  CRIME ,  EMPREGADOR ,  OFERECIMENTO ,  VANTAGENS ,  ASSEDIO MORAL ,  COAÇÃO ,  VIOLENCIA ,  AMEAÇA GRAVE ,  LIBERDADE ,  VOTO ,  CIDADÃO ,  AMBITO ,  ELEIÇÕES ,  PENA ,  RECLUSÃO ,  PAGAMENTO ,  MULTA . ALTERAÇÃO ,  LEI FEDERAL ,  PROIBIÇÃO ,  PARTICIPAÇÃO ,  LICITAÇÃO ,  CONTRATO ADMINISTRATIVO ,  CONDENAÇÃO ,  CRIME ,  ASSEDIO MORAL ,  ELEIÇÕES . ALTERAÇÃO ,  LEI FEDERAL ,  IMPROBIDADE ADMINISTRATIVA ,  ASSEDIO MORAL ,  AMEAÇA ,  SERVIDOR PUBLICO CIVIL ,  EMPREGO PUBLICO ,  LIBERDADE ,  VOTO ,  EMPREGADO ,  AMBITO ,  ELEIÇÕES .",
     "apresentacao": "2022-11-08",
     "autores": "Senador Alessandro Vieira (PSDB/SE)",
     "situacao": "MATÉRIA COM A RELATORIA",
@@ -185248,7 +185514,7 @@
      "d": "2023-05-10",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-14T15:51:46.3",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/155060",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e3fbc7b3-65e5-46f1-b430-ee0c52123dd8",
@@ -187838,7 +188104,7 @@
      "d": "2026-12-04",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "2026-12-08T12:07:05.705",
+    "atualizado": "2026-12-14T15:16:29.1",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176733",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5f330bbe-dfb2-4233-8cfe-4f261bb96ec9",
@@ -188340,9 +188606,46 @@
       "desc": "EM TRAMITAÇÃO ANTES DA EC 32"
      }
     ]
+   },
+   "sf-9155695": {
+    "id": "sf-9155695",
+    "casa": "sf",
+    "sigla": "PLP",
+    "numero": 346,
+    "ano": 2026,
+    "identificacao": "PLP 346/2026",
+    "ementa": "Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), para autorizar o compartilhamento de informações protegidas por sigilo fiscal com órgãos responsáveis pela gestão de programas federais de transferência de renda e benefícios socioassistenciais, para fins de verificação dos requisitos legais de elegibilidade e prevenção de pagamentos indevidos.",
+    "indexacao": "",
+    "apresentacao": "2026-12-11",
+    "autores": "Senadora Leany Lemos (PSB/DF)",
+    "situacao": "AGUARDANDO DESPACHO",
+    "ultAndamento": {
+     "d": "2026-12-11",
+     "desc": "AGUARDANDO DESPACHO"
+    },
+    "atualizado": "2026-12-14T15:12:32.803",
+    "emTramitacao": true,
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176949",
+    "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/46845fd5-718f-4ce7-81ae-32b2edd009c9",
+    "relev": {
+     "score": 4,
+     "nivel": "media",
+     "motivos": [
+      "Tributos municipais / contencioso tributário (reforma tributária, IBS)"
+     ]
+    },
+    "nota": "",
+    "primeiroVisto": "2026-12-14",
+    "tram": [
+     {
+      "id": "2026-12-11AGUARDANDO DESPACHO",
+      "d": "2026-12-11",
+      "desc": "AGUARDANDO DESPACHO"
+     }
+    ]
    }
   },
-  "cdVarreduraAte": "2026-12-11"
+  "cdVarreduraAte": "2026-12-14"
  },
  "eventos": [
   {
@@ -190990,11 +191293,195 @@
    "desc": "AGUARDANDO DESPACHO",
    "coleta": "2026-12-11",
    "hist": true
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "doc",
+   "id": "111217",
+   "data": "2026-12-14",
+   "desc": "Redação final: Redação Final do PLC 14/2026",
+   "coleta": "2026-12-14"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "111217",
+   "data": "2026-12-14",
+   "desc": "Plenário - PLEN → Secretaria - SECRET – Aprovado(a) em votação única",
+   "coleta": "2026-12-14"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "111217",
+   "data": "2026-12-14",
+   "desc": "Plenário - PLEN → Secretaria - SECRET – Aprovado(a) em votação única",
+   "coleta": "2026-12-14"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "111217",
+   "data": "2026-12-14",
+   "desc": "Setor de Apoio Legislativo - APOIOLEG → Plenário - PLEN – Incluído(a) na Ordem do Dia",
+   "coleta": "2026-12-14"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "111217",
+   "data": "2026-12-14",
+   "desc": "Plenário - PLEN → Setor de Apoio Legislativo - APOIOLEG – Aprovado(a) em 2ª votação",
+   "coleta": "2026-12-14"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "mudanca_situacao",
+   "id": "111217",
+   "data": "2026-12-14",
+   "desc": "Aprovado(a) em 1ª votação → Aprovado(a) em votação única",
+   "coleta": "2026-12-14"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_votacao",
+   "id": "111217",
+   "data": "2026-12-14",
+   "desc": "Votação em 14/12/2026 – Aprovado(a) em votação única",
+   "coleta": "2026-12-14"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_votacao",
+   "id": "111217",
+   "data": "2026-12-14",
+   "desc": "Votação em 14/12/2026 – Aprovado(a) em votação única",
+   "coleta": "2026-12-14"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "doc",
+   "id": "111643",
+   "data": "2026-12-14",
+   "desc": "Mensagem do Executivo: Mensagem Retificativa ao PLC 17/2026 - Of.7498",
+   "coleta": "2026-12-14"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "111643",
+   "data": "2026-12-14",
+   "desc": "Procuradoria-Geral - PROGER → Procuradoria-Geral - PROGER – Apresentação de Mensagem Retificativa",
+   "coleta": "2026-12-14"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "mudanca_situacao",
+   "id": "111643",
+   "data": "2026-12-14",
+   "desc": "Permanência em tramitação → Apresentação de Mensagem Retificativa",
+   "coleta": "2026-12-14"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "106675",
+   "data": "2026-12-14",
+   "desc": "Plenário - PLEN → Secretaria - SECRET – Aprovado(a) em 2ª votação",
+   "coleta": "2026-12-14"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "mudanca_situacao",
+   "id": "106675",
+   "data": "2026-12-14",
+   "desc": "Aprovado(a) em 1ª votação → Aprovado(a) em 2ª votação",
+   "coleta": "2026-12-14"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_votacao",
+   "id": "106675",
+   "data": "2026-12-14",
+   "desc": "Votação em 14/12/2026 – Aprovado(a) em 2ª votação",
+   "coleta": "2026-12-14"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "110407",
+   "data": "2026-12-14",
+   "desc": "Plenário - PLEN → Secretaria - SECRET – Aprovado(a) em 2ª votação",
+   "coleta": "2026-12-14"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "mudanca_situacao",
+   "id": "110407",
+   "data": "2026-12-14",
+   "desc": "Incluído(a) na Ordem do Dia → Aprovado(a) em 2ª votação",
+   "coleta": "2026-12-14"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_votacao",
+   "id": "110407",
+   "data": "2026-12-14",
+   "desc": "Votação em 14/12/2026 – Aprovado(a) em 2ª votação",
+   "coleta": "2026-12-14"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "novo_processo",
+   "id": "111975",
+   "data": "2026-12-14",
+   "desc": "Autoriza o Poder Executivo a aportar recursos para a implantação de 300 unidades habitacionais no empreendimento Morada do Sol, no âmbito do Programa Minha Casa, Minha Vida.",
+   "coleta": "2026-12-14"
+  },
+  {
+   "casa": "cd",
+   "tipo": "nova_tramitacao",
+   "id": "cd-2568082",
+   "data": "2026-12-11",
+   "desc": "Publicação de Proposição – Encaminhada à publicação. Parecer da Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural Publicado em avulso e no DCD de 12/12/2026, Letra A.",
+   "coleta": "2026-12-14"
+  },
+  {
+   "casa": "cd",
+   "tipo": "nova_tramitacao",
+   "id": "cd-2664325",
+   "data": "2026-12-11",
+   "desc": "Transformação em Norma Jurídica – Transformado na Emenda Constitucional 143/2026. DOU 13/12/2026 PÁG 01 COL 01.",
+   "coleta": "2026-12-14"
+  },
+  {
+   "casa": "cd",
+   "tipo": "mudanca_situacao",
+   "id": "cd-2664325",
+   "data": "2026-12-14",
+   "desc": "Aguardando Promulgação → Transformado em Norma Jurídica",
+   "coleta": "2026-12-14"
+  },
+  {
+   "casa": "cd",
+   "tipo": "saiu_tramitacao",
+   "id": "cd-2664325",
+   "data": "2026-12-14",
+   "desc": "Transformado em Norma Jurídica",
+   "coleta": "2026-12-14"
+  },
+  {
+   "casa": "sf",
+   "tipo": "novo_processo",
+   "id": "sf-9155695",
+   "data": "2026-12-14",
+   "desc": "Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), para autorizar o compartilhamento de informações protegidas por sigilo fiscal com órgãos responsáveis pela gestão de programas federais de transferência de renda e benefícios socioassistenciais, para fins de verificação dos requisitos legais de elegibilidade e prevenção de pagamentos indevidos.",
+   "coleta": "2026-12-14"
   }
  ],
  "_inicializadas": {
-  "camara": "2026-12-11",
-  "cespro": "2026-12-11",
-  "federal": "2026-12-11"
+  "camara": "2026-12-14",
+  "cespro": "2026-12-14",
+  "federal": "2026-12-14"
  }
 }
