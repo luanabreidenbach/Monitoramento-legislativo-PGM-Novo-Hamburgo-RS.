@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "inicioMonitoramento": "2026-12-11",
- "ultimaColeta": "2026-12-15 09:39",
+ "ultimaColeta": "2026-12-15 18:22",
  "execucoes": [
   {
    "inicio": "2026-12-11 16:52",
@@ -72,6 +72,15 @@
    "falhas": [],
    "acessos": 157,
    "eventos": 12
+  },
+  {
+   "inicio": "2026-12-15 18:17",
+   "tipo": "coleta",
+   "textosPendentes": 0,
+   "fim": "2026-12-15 18:22",
+   "falhas": [],
+   "acessos": 187,
+   "eventos": 64
   }
  ],
  "camara": {
@@ -1960,12 +1969,12 @@
     "ementa": "Dispõe sobre instituição da Lei Orgânica da Guarda Municipal de Novo Hamburgo e dá outras providências.",
     "apresentacao": "2026-11-09",
     "autores": "Executivo",
-    "localizacao": "Secretaria - SECRET",
-    "status": "Aprovado(a) em votação única",
+    "localizacao": "Poder Executivo Municipal - EXEC",
+    "status": "Autógrafo",
     "prazo": "",
     "resultado": "Aprovado(a) em votação única",
-    "ultTram": "2026-12-14",
-    "ultimaAcao": "REDAÇÃO FINAL do Projeto aprovada com 13 votos favoráveis, em votação SIMBÓLICA, na Ordem do Dia da Sessão Ordinária de 14 de dezembro de 2026, conforme a Ata nº 84/2026. Os vereadores Cristiano Coller, Daia Hanich, Deza Guerreiro, Eliton Avila, Enio Brizola, Felipe Kuhn Braun, Giovani Caju, Ico Heming, Ito Luciano, Joelson de Araújo, Nor Boeno, Professora Luciana Martins e Ricardo Ritter-Ica votaram SIM. O vereador Juliano Souto presidia a sessão.",
+    "ultTram": "2026-12-15",
+    "ultimaAcao": "Autógrafo encaminhado através do Ofício nº 558/2026. [PRAZO 15 DIAS ÚTEIS]",
     "vot": [
      {
       "d": "2026-12-09",
@@ -1980,13 +1989,13 @@
       "u": "https://sapl.camaranh.rs.gov.br/sessao/2043/ordemdia"
      }
     ],
-    "nDocs": 23,
+    "nDocs": 24,
     "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/111217/plc_14-2026.pdf",
     "norma": null,
     "url": "https://sapl.camaranh.rs.gov.br/materia/111217",
     "emTramitacao": true,
     "tipoCod": "5",
-    "_assin": "2026-12-14|Aprovado(a) em votação única|Aprovado(a) em votação única|23|111313,111316,111357,111539,111869|3|False|True",
+    "_assin": "2026-12-15|Autógrafo|Aprovado(a) em votação única|24|111313,111316,111357,111539,111869|3|False|True",
     "primeiroVisto": "2026-12-11",
     "anexadas": [
      {
@@ -2052,6 +2061,13 @@
     ],
     "_detalhado": true,
     "tram": [
+     {
+      "id": "464817",
+      "d": "2026-12-15",
+      "de": "Secretaria - SECRET",
+      "para": "Poder Executivo Municipal - EXEC",
+      "status": "Autógrafo"
+     },
      {
       "id": "464797",
       "d": "2026-12-14",
@@ -2138,6 +2154,14 @@
      }
     ],
     "_docsSapl": [
+     {
+      "id": "54874",
+      "t": "Of.558/2026 - Autógrafo Red. Final PLC 14/2026",
+      "tipoSapl": "Ofício",
+      "data": "2026-12-15",
+      "autor": "Presidente",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54874"
+     },
      {
       "id": "54857",
       "t": "Redação Final do PLC 14/2026",
@@ -2387,6 +2411,15 @@
       "ementa": "Retira a Emenda nº 37/2026 e dá nova redação ao inciso IX do art. 18 da 2ª Mensagem Retificativa do Projeto de Lei Complementar nº 14/2026.",
       "visto": "",
       "txt": "ok"
+     },
+     {
+      "id": "54874",
+      "t": "Of.558/2026 - Autógrafo Red. Final PLC 14/2026",
+      "tipo": "Ofício",
+      "data": "2026-12-15",
+      "autor": "Presidente",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54874",
+      "visto": "2026-12-15"
      },
      {
       "id": "54857",
@@ -15897,12 +15930,12 @@
     "ementa": "Altera a Lei Municipal nº 2641, de 9 de dezembro de 2013, que dispõe sobre o estágio de estudantes e sobre o estágio curricular, e dá outras providências.",
     "apresentacao": "2026-04-24",
     "autores": "Executivo",
-    "localizacao": "Secretaria - SECRET",
-    "status": "Aprovado(a) em 2ª votação",
+    "localizacao": "Poder Executivo Municipal - EXEC",
+    "status": "Autógrafo",
     "prazo": "",
     "resultado": "Aprovado(a) em 2ª votação",
-    "ultTram": "2026-12-14",
-    "ultimaAcao": "Projeto aprovado com 10 votos favoráveis e 03 votos contrários, em votação SIMBÓLICA, na Ordem do Dia da Sessão Ordinária de 14 de dezembro de 2026, conforme a Ata nº 84/2026. Os vereadores Cristiano Coller, Deza Guerreiro, Eliton Avila, Felipe Kuhn Braun, Giovani Caju, Ico Heming, Ito Luciano, Nor Boeno, Professora Luciana Martins e Ricardo Ritter-Ica votaram SIM. Os vereadores Daia Hanich, Enio Brizola e Joelson de Araújo votaram NÃO. O vereador Juliano Souto presidia a Sessão.",
+    "ultTram": "2026-12-15",
+    "ultimaAcao": "Autógrafo encaminhado através do Ofício nº 559/2026. [PRAZO 15 DIAS ÚTEIS]",
     "vot": [
      {
       "d": "2026-12-09",
@@ -15913,13 +15946,13 @@
       "u": "https://sapl.camaranh.rs.gov.br/sessao/2043/ordemdia"
      }
     ],
-    "nDocs": 11,
+    "nDocs": 12,
     "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/106675/pl_56-2026.pdf",
     "norma": null,
     "url": "https://sapl.camaranh.rs.gov.br/materia/106675",
     "emTramitacao": true,
     "tipoCod": "1",
-    "_assin": "2026-12-14|Aprovado(a) em 2ª votação|Aprovado(a) em 2ª votação|11|109726|2|False|True",
+    "_assin": "2026-12-15|Autógrafo|Aprovado(a) em 2ª votação|12|109726|2|False|True",
     "primeiroVisto": "2026-12-11",
     "anexadas": [
      {
@@ -15937,6 +15970,13 @@
     ],
     "_detalhado": true,
     "tram": [
+     {
+      "id": "464818",
+      "d": "2026-12-15",
+      "de": "Secretaria - SECRET",
+      "para": "Poder Executivo Municipal - EXEC",
+      "status": "Autógrafo"
+     },
      {
       "id": "464712",
       "d": "2026-12-14",
@@ -16030,6 +16070,14 @@
      }
     ],
     "_docsSapl": [
+     {
+      "id": "54875",
+      "t": "Of.559/2026 - Autógrafo PL 56/2026",
+      "tipoSapl": "Ofício",
+      "data": "2026-12-15",
+      "autor": "Presidente",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54875"
+     },
      {
       "id": "54631",
       "t": "Parecer final COJUR",
@@ -16139,6 +16187,15 @@
       "ementa": "Altera os dispositivos que menciona do Projeto de Lei nº 56/2026.",
       "visto": "",
       "txt": "ok"
+     },
+     {
+      "id": "54875",
+      "t": "Of.559/2026 - Autógrafo PL 56/2026",
+      "tipo": "Ofício",
+      "data": "2026-12-15",
+      "autor": "Presidente",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54875",
+      "visto": "2026-12-15"
      },
      {
       "id": "54631",
@@ -17023,267 +17080,6 @@
      "Meio ambiente"
     ]
    },
-   "107535": {
-    "id": "107535",
-    "sigla": "PL",
-    "numero": 68,
-    "ano": 2026,
-    "tipoDesc": "Projeto de Lei",
-    "ementa": "Dispõe sobre diretrizes para incentivo à realização de feiras de adoção de animais em eventos oficiais do Município de Novo Hamburgo e dá outras providências.",
-    "apresentacao": "2026-06-03",
-    "autores": "Deza Guerreiro, Ico Heming",
-    "localizacao": "Poder Executivo Municipal - EXEC",
-    "status": "Autógrafo",
-    "prazo": "",
-    "resultado": "Aprovado(a) em 2ª votação",
-    "ultTram": "2026-11-26",
-    "ultimaAcao": "Autógrafo encaminhado através do Ofício nº 530/2026. [Prazo - 15 dias úteis]",
-    "vot": [
-     {
-      "d": "2026-11-23",
-      "u": "https://sapl.camaranh.rs.gov.br/sessao/2037/ordemdia"
-     },
-     {
-      "d": "2026-11-25",
-      "u": "https://sapl.camaranh.rs.gov.br/sessao/2038/ordemdia"
-     }
-    ],
-    "nDocs": 7,
-    "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/107535/pl_68-2026.pdf",
-    "norma": null,
-    "url": "https://sapl.camaranh.rs.gov.br/materia/107535",
-    "emTramitacao": true,
-    "tipoCod": "1",
-    "_assin": "2026-11-26|Autógrafo|Aprovado(a) em 2ª votação|7||2|False|True",
-    "primeiroVisto": "2026-12-11",
-    "anexadas": [],
-    "_detalhado": true,
-    "tram": [
-     {
-      "id": "462967",
-      "d": "2026-11-26",
-      "de": "Secretaria - SECRET",
-      "para": "Poder Executivo Municipal - EXEC",
-      "status": "Autógrafo"
-     },
-     {
-      "id": "462816",
-      "d": "2026-11-25",
-      "de": "Plenário - PLEN",
-      "para": "Secretaria - SECRET",
-      "status": "Aprovado(a) em 2ª votação"
-     },
-     {
-      "id": "462281",
-      "d": "2026-11-23",
-      "de": "Plenário - PLEN",
-      "para": "Plenário - PLEN",
-      "status": "Aprovado(a) em 1ª votação"
-     },
-     {
-      "id": "461817",
-      "d": "2026-11-19",
-      "de": "Diretoria Legislativa - DIRLEGIS",
-      "para": "Plenário - PLEN",
-      "status": "Incluído(a) na Ordem do Dia"
-     },
-     {
-      "id": "460329",
-      "d": "2026-11-04",
-      "de": "Plenário - PLEN",
-      "para": "Diretoria Legislativa - DIRLEGIS",
-      "status": "Matéria em vista"
-     },
-     {
-      "id": "460221",
-      "d": "2026-10-29",
-      "de": "Diretoria Legislativa - DIRLEGIS",
-      "para": "Plenário - PLEN",
-      "status": "Incluído(a) na Ordem do Dia"
-     },
-     {
-      "id": "459620",
-      "d": "2026-10-26",
-      "de": "Plenário - PLEN",
-      "para": "Diretoria Legislativa - DIRLEGIS",
-      "status": "Matéria em vista"
-     },
-     {
-      "id": "459300",
-      "d": "2026-10-22",
-      "de": "Diretoria Legislativa - DIRLEGIS",
-      "para": "Plenário - PLEN",
-      "status": "Incluído(a) na Ordem do Dia"
-     },
-     {
-      "id": "452764",
-      "d": "2026-08-18",
-      "de": "COJUR - Comissão de Constituição, Justiça e Redação",
-      "para": "Diretoria Legislativa - DIRLEGIS",
-      "status": "Permanência em tramitação"
-     },
-     {
-      "id": "449172",
-      "d": "2026-07-23",
-      "de": "Gerência das Comissões - GERCOMISSOES",
-      "para": "COJUR - Comissão de Constituição, Justiça e Redação",
-      "status": "Permanência em tramitação"
-     },
-     {
-      "id": "448053",
-      "d": "2026-07-15",
-      "de": "Procuradoria-Geral - PROGER",
-      "para": "Gerência das Comissões - GERCOMISSOES",
-      "status": "Parecer de juridicidade"
-     },
-     {
-      "id": "443855",
-      "d": "2026-06-09",
-      "de": "Diretoria Legislativa - DIRLEGIS",
-      "para": "Procuradoria-Geral - PROGER",
-      "status": "Permanência em tramitação"
-     },
-     {
-      "id": "443584",
-      "d": "2026-06-08",
-      "de": "Plenário - PLEN",
-      "para": "Diretoria Legislativa - DIRLEGIS",
-      "status": "Matéria lida no Expediente"
-     },
-     {
-      "id": "443357",
-      "d": "2026-06-03",
-      "de": "Setor de Apoio Legislativo - APOIOLEG",
-      "para": "Plenário - PLEN",
-      "status": "Aguardando leitura no expediente"
-     }
-    ],
-    "_docsSapl": [
-     {
-      "id": "54626",
-      "t": "Of.530/2026 - Autógrafo PL 68/2026",
-      "tipoSapl": "Ofício",
-      "data": "2026-11-26",
-      "autor": "Presidente",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54626"
-     },
-     {
-      "id": "53699",
-      "t": "Parecer COMAM",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-08-14",
-      "autor": "COMAM",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53699"
-     },
-     {
-      "id": "53696",
-      "t": "Parecer COFIN",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-08-14",
-      "autor": "COFIN",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53696"
-     },
-     {
-      "id": "53693",
-      "t": "Parecer COOSP",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-08-14",
-      "autor": "COOSP",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53693"
-     },
-     {
-      "id": "53570",
-      "t": "Parecer COJUR",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-08-04",
-      "autor": "COJUR",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53570"
-     },
-     {
-      "id": "53001",
-      "t": "Justificativa do PL 68/2026",
-      "tipoSapl": "Justificativa",
-      "data": "2026-06-03",
-      "autor": "Vereadores Deza Guerreiro e Ico Heming",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53001"
-     }
-    ],
-    "docs": [
-     {
-      "id": "orig",
-      "t": "Texto original",
-      "tipo": "Projeto",
-      "data": "2026-06-03",
-      "u": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/107535/pl_68-2026.pdf",
-      "visto": "",
-      "txt": "ok"
-     },
-     {
-      "id": "54626",
-      "t": "Of.530/2026 - Autógrafo PL 68/2026",
-      "tipo": "Ofício",
-      "data": "2026-11-26",
-      "autor": "Presidente",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54626",
-      "visto": "",
-      "txt": "ok"
-     },
-     {
-      "id": "53699",
-      "t": "Parecer COMAM",
-      "tipo": "Parecer de comissão – COMAM",
-      "data": "2026-08-14",
-      "autor": "COMAM",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53699",
-      "visto": ""
-     },
-     {
-      "id": "53696",
-      "t": "Parecer COFIN",
-      "tipo": "Parecer de comissão – COFIN",
-      "data": "2026-08-14",
-      "autor": "COFIN",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53696",
-      "visto": ""
-     },
-     {
-      "id": "53693",
-      "t": "Parecer COOSP",
-      "tipo": "Parecer de comissão – COOSP",
-      "data": "2026-08-14",
-      "autor": "COOSP",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53693",
-      "visto": ""
-     },
-     {
-      "id": "53570",
-      "t": "Parecer COJUR",
-      "tipo": "Parecer de comissão – COJUR",
-      "data": "2026-08-04",
-      "autor": "COJUR",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53570",
-      "visto": ""
-     },
-     {
-      "id": "53001",
-      "t": "Justificativa do PL 68/2026",
-      "tipo": "Justificativa",
-      "data": "2026-06-03",
-      "autor": "Vereadores Deza Guerreiro e Ico Heming",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53001",
-      "visto": ""
-     }
-    ],
-    "relev": {
-     "score": 0,
-     "nivel": "nenhuma",
-     "motivos": []
-    },
-    "temas": [
-     "Meio ambiente",
-     "Economia e Consumo"
-    ]
-   },
    "107659": {
     "id": "107659",
     "sigla": "PL",
@@ -17787,606 +17583,6 @@
      "motivos": []
     },
     "temas": []
-   },
-   "108539": {
-    "id": "108539",
-    "sigla": "PL",
-    "numero": 86,
-    "ano": 2026,
-    "tipoDesc": "Projeto de Lei",
-    "ementa": "Revoga a Lei Municipal nº 1.137, de 16 de julho de 2004, que dispõe sobre a proibição da instalação e da manutenção de desmanches, ferros-velhos e sucatas industriais ou automotivas na área territorial de Lomba Grande, e dá outras providências.",
-    "apresentacao": "2026-07-15",
-    "autores": "Executivo",
-    "localizacao": "Poder Executivo Municipal - EXEC",
-    "status": "Autógrafo",
-    "prazo": "",
-    "resultado": "Aprovado(a) em 2ª votação",
-    "ultTram": "2026-11-26",
-    "ultimaAcao": "Autógrafo encaminhado através do Ofício nº 529/2026. [Prazo - 15 dias úteis]",
-    "vot": [
-     {
-      "d": "2026-11-23",
-      "u": "https://sapl.camaranh.rs.gov.br/sessao/2037/ordemdia"
-     },
-     {
-      "d": "2026-11-25",
-      "u": "https://sapl.camaranh.rs.gov.br/sessao/2038/ordemdia"
-     }
-    ],
-    "nDocs": 7,
-    "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/108539/pl_86-2026.pdf",
-    "norma": null,
-    "url": "https://sapl.camaranh.rs.gov.br/materia/108539",
-    "emTramitacao": true,
-    "tipoCod": "1",
-    "_assin": "2026-11-26|Autógrafo|Aprovado(a) em 2ª votação|7||2|False|True",
-    "primeiroVisto": "2026-12-11",
-    "anexadas": [],
-    "_detalhado": true,
-    "tram": [
-     {
-      "id": "462966",
-      "d": "2026-11-26",
-      "de": "Secretaria - SECRET",
-      "para": "Poder Executivo Municipal - EXEC",
-      "status": "Autógrafo"
-     },
-     {
-      "id": "462825",
-      "d": "2026-11-25",
-      "de": "Plenário - PLEN",
-      "para": "Secretaria - SECRET",
-      "status": "Aprovado(a) em 2ª votação"
-     },
-     {
-      "id": "462280",
-      "d": "2026-11-23",
-      "de": "Plenário - PLEN",
-      "para": "Plenário - PLEN",
-      "status": "Aprovado(a) em 1ª votação"
-     },
-     {
-      "id": "461818",
-      "d": "2026-11-19",
-      "de": "Diretoria Legislativa - DIRLEGIS",
-      "para": "Plenário - PLEN",
-      "status": "Incluído(a) na Ordem do Dia"
-     },
-     {
-      "id": "460327",
-      "d": "2026-11-04",
-      "de": "Plenário - PLEN",
-      "para": "Diretoria Legislativa - DIRLEGIS",
-      "status": "Matéria em vista"
-     },
-     {
-      "id": "460219",
-      "d": "2026-10-29",
-      "de": "Diretoria Legislativa - DIRLEGIS",
-      "para": "Plenário - PLEN",
-      "status": "Incluído(a) na Ordem do Dia"
-     },
-     {
-      "id": "457501",
-      "d": "2026-10-01",
-      "de": "COJUR - Comissão de Constituição, Justiça e Redação",
-      "para": "Diretoria Legislativa - DIRLEGIS",
-      "status": "Permanência em tramitação"
-     },
-     {
-      "id": "453631",
-      "d": "2026-08-26",
-      "de": "Gerência das Comissões - GERCOMISSOES",
-      "para": "COJUR - Comissão de Constituição, Justiça e Redação",
-      "status": "Permanência em tramitação"
-     },
-     {
-      "id": "451934",
-      "d": "2026-08-12",
-      "de": "Procuradoria-Geral - PROGER",
-      "para": "Gerência das Comissões - GERCOMISSOES",
-      "status": "Parecer de juridicidade"
-     },
-     {
-      "id": "448809",
-      "d": "2026-07-22",
-      "de": "Diretoria Legislativa - DIRLEGIS",
-      "para": "Procuradoria-Geral - PROGER",
-      "status": "Permanência em tramitação"
-     },
-     {
-      "id": "448590",
-      "d": "2026-07-20",
-      "de": "Plenário - PLEN",
-      "para": "Diretoria Legislativa - DIRLEGIS",
-      "status": "Matéria lida no Expediente"
-     },
-     {
-      "id": "448044",
-      "d": "2026-07-15",
-      "de": "Setor de Apoio Legislativo - APOIOLEG",
-      "para": "Plenário - PLEN",
-      "status": "Aguardando leitura no expediente"
-     }
-    ],
-    "_docsSapl": [
-     {
-      "id": "54625",
-      "t": "Of.529/2026 - Autógrafo PL 86/2026",
-      "tipoSapl": "Ofício",
-      "data": "2026-11-26",
-      "autor": "Presidente",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54625"
-     },
-     {
-      "id": "54072",
-      "t": "Parecer COOSP",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-09-21",
-      "autor": "COOSP",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54072"
-     },
-     {
-      "id": "54038",
-      "t": "Parecer COFIN",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-09-16",
-      "autor": "COFIN",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54038"
-     },
-     {
-      "id": "53912",
-      "t": "Parecer COJUR",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-09-01",
-      "autor": "COJUR",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53912"
-     },
-     {
-      "id": "53650",
-      "t": "Parecer n° 159/2026-PG",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-08-11",
-      "autor": "Procuradoria-Geral",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53650"
-     },
-     {
-      "id": "53373",
-      "t": "Of. nº 10-B/3890-SMGGD/DEXP/GH",
-      "tipoSapl": "Anexo(s)",
-      "data": "2026-07-14",
-      "autor": "Executivo",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53373"
-     },
-     {
-      "id": "53372",
-      "t": "Of. nº 10-B/3890 Justificativa",
-      "tipoSapl": "Justificativa",
-      "data": "2026-07-14",
-      "autor": "Executivo",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53372"
-     }
-    ],
-    "docs": [
-     {
-      "id": "orig",
-      "t": "Texto original",
-      "tipo": "Projeto",
-      "data": "2026-07-15",
-      "u": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/108539/pl_86-2026.pdf",
-      "visto": "",
-      "txt": "ok"
-     },
-     {
-      "id": "54625",
-      "t": "Of.529/2026 - Autógrafo PL 86/2026",
-      "tipo": "Ofício",
-      "data": "2026-11-26",
-      "autor": "Presidente",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54625",
-      "visto": "",
-      "txt": "ok"
-     },
-     {
-      "id": "54072",
-      "t": "Parecer COOSP",
-      "tipo": "Parecer de comissão – COOSP",
-      "data": "2026-09-21",
-      "autor": "COOSP",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54072",
-      "visto": ""
-     },
-     {
-      "id": "54038",
-      "t": "Parecer COFIN",
-      "tipo": "Parecer de comissão – COFIN",
-      "data": "2026-09-16",
-      "autor": "COFIN",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54038",
-      "visto": ""
-     },
-     {
-      "id": "53912",
-      "t": "Parecer COJUR",
-      "tipo": "Parecer de comissão – COJUR",
-      "data": "2026-09-01",
-      "autor": "COJUR",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53912",
-      "visto": ""
-     },
-     {
-      "id": "53650",
-      "t": "Parecer n° 159/2026-PG",
-      "tipo": "Parecer jurídico (Procuradoria da Câmara)",
-      "data": "2026-08-11",
-      "autor": "Procuradoria-Geral",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53650",
-      "visto": ""
-     },
-     {
-      "id": "53373",
-      "t": "Of. nº 10-B/3890-SMGGD/DEXP/GH",
-      "tipo": "Ofício",
-      "data": "2026-07-14",
-      "autor": "Executivo",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53373",
-      "visto": ""
-     },
-     {
-      "id": "53372",
-      "t": "Of. nº 10-B/3890 Justificativa",
-      "tipo": "Ofício",
-      "data": "2026-07-14",
-      "autor": "Executivo",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53372",
-      "visto": ""
-     }
-    ],
-    "relev": {
-     "score": 0,
-     "nivel": "nenhuma",
-     "motivos": []
-    },
-    "temas": []
-   },
-   "108633": {
-    "id": "108633",
-    "sigla": "PL",
-    "numero": 89,
-    "ano": 2026,
-    "tipoDesc": "Projeto de Lei",
-    "ementa": "Dispõe sobre a revogação das Leis Municipais nº 3.559, de 16 de outubro de 2024, e nº 3.654, de 4 de dezembro de 2025, que vedam a realização de eventos festivos com a utilização de recursos públicos quando o Município se encontrar em estado de calamidade pública ou em situação de emergência, e dá outras providências.",
-    "apresentacao": "2026-07-17",
-    "autores": "Cristiano Coller, Daia Hanich, Enio Brizola, Felipe Kuhn Braun, Professora Luciana Martins",
-    "localizacao": "Setor de Apoio Legislativo - APOIOLEG",
-    "status": "Mensagem de veto do Executivo",
-    "prazo": "",
-    "resultado": "Aprovado(a) em 2ª votação",
-    "ultTram": "2026-12-02",
-    "ultimaAcao": "Mensagem de Veto do Poder Executivo encaminhada através do Of. 7287/2026.",
-    "vot": [
-     {
-      "d": "2026-11-09",
-      "u": "https://sapl.camaranh.rs.gov.br/sessao/2032/ordemdia"
-     },
-     {
-      "d": "2026-11-11",
-      "u": "https://sapl.camaranh.rs.gov.br/sessao/2034/ordemdia"
-     }
-    ],
-    "nDocs": 10,
-    "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/108633/pl_89-2026.pdf",
-    "norma": null,
-    "url": "https://sapl.camaranh.rs.gov.br/materia/108633",
-    "emTramitacao": true,
-    "tipoCod": "1",
-    "_assin": "2026-12-02|Mensagem de veto do Executivo|Aprovado(a) em 2ª votação|10|111752|2|False|True",
-    "primeiroVisto": "2026-12-11",
-    "anexadas": [
-     {
-      "id": "111752",
-      "sigla": "VETO",
-      "tipoDesc": "Veto",
-      "numero": 3,
-      "ano": 2026,
-      "ementa": "Mensagem de veto integral ao Projeto de Lei nº 89/2026.",
-      "autores": "Executivo",
-      "data": "2026-12-02",
-      "u": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/111752/of._no_7287-gp.pdf",
-      "pagina": "https://sapl.camaranh.rs.gov.br/materia/111752"
-     }
-    ],
-    "_detalhado": true,
-    "tram": [
-     {
-      "id": "463519",
-      "d": "2026-12-02",
-      "de": "Secretaria - SECRET",
-      "para": "Setor de Apoio Legislativo - APOIOLEG",
-      "status": "Mensagem de veto do Executivo"
-     },
-     {
-      "id": "463516",
-      "d": "2026-12-02",
-      "de": "Poder Executivo Municipal - EXEC",
-      "para": "Secretaria - SECRET",
-      "status": "Ofício do Executivo"
-     },
-     {
-      "id": "461084",
-      "d": "2026-11-11",
-      "de": "Secretaria - SECRET",
-      "para": "Poder Executivo Municipal - EXEC",
-      "status": "Autógrafo"
-     },
-     {
-      "id": "461083",
-      "d": "2026-11-11",
-      "de": "Plenário - PLEN",
-      "para": "Secretaria - SECRET",
-      "status": "Aprovado(a) em 2ª votação"
-     },
-     {
-      "id": "460861",
-      "d": "2026-11-09",
-      "de": "Plenário - PLEN",
-      "para": "Plenário - PLEN",
-      "status": "Aprovado(a) em 1ª votação"
-     },
-     {
-      "id": "460860",
-      "d": "2026-11-06",
-      "de": "Diretoria Legislativa - DIRLEGIS",
-      "para": "Plenário - PLEN",
-      "status": "Incluído(a) na Ordem do Dia"
-     },
-     {
-      "id": "458345",
-      "d": "2026-10-13",
-      "de": "COJUR - Comissão de Constituição, Justiça e Redação",
-      "para": "Diretoria Legislativa - DIRLEGIS",
-      "status": "Permanência em tramitação"
-     },
-     {
-      "id": "453634",
-      "d": "2026-08-26",
-      "de": "Gerência das Comissões - GERCOMISSOES",
-      "para": "COJUR - Comissão de Constituição, Justiça e Redação",
-      "status": "Permanência em tramitação"
-     },
-     {
-      "id": "452761",
-      "d": "2026-08-18",
-      "de": "Procuradoria-Geral - PROGER",
-      "para": "Gerência das Comissões - GERCOMISSOES",
-      "status": "Parecer de juridicidade"
-     },
-     {
-      "id": "448808",
-      "d": "2026-07-22",
-      "de": "Diretoria Legislativa - DIRLEGIS",
-      "para": "Procuradoria-Geral - PROGER",
-      "status": "Permanência em tramitação"
-     },
-     {
-      "id": "448593",
-      "d": "2026-07-20",
-      "de": "Plenário - PLEN",
-      "para": "Diretoria Legislativa - DIRLEGIS",
-      "status": "Matéria lida no Expediente"
-     },
-     {
-      "id": "448388",
-      "d": "2026-07-20",
-      "de": "Setor de Apoio Legislativo - APOIOLEG",
-      "para": "Plenário - PLEN",
-      "status": "Aguardando leitura no expediente"
-     }
-    ],
-    "_docsSapl": [
-     {
-      "id": "54752",
-      "t": "Valida ITI - of.7287 -Veto nº 3/2026 ao PL 89/2026",
-      "tipoSapl": "Validador Assinatura Digital",
-      "data": "2026-12-02",
-      "autor": "Setor de Apoio Legislativo",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54752"
-     },
-     {
-      "id": "54750",
-      "t": "Resposta do Executivo",
-      "tipoSapl": "Anexo(s)",
-      "data": "2026-12-02",
-      "autor": "Poder Executivo",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54750"
-     },
-     {
-      "id": "54483",
-      "t": "Of.503/2026 - Autógrafo PL 89/2026",
-      "tipoSapl": "Ofício",
-      "data": "2026-11-11",
-      "autor": "Presidente",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54483"
-     },
-     {
-      "id": "54198",
-      "t": "Parecer COEDU",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-10-07",
-      "autor": "COEDU",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54198"
-     },
-     {
-      "id": "54197",
-      "t": "Parecer CODIR",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-10-07",
-      "autor": "CODIR",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54197"
-     },
-     {
-      "id": "54073",
-      "t": "Parecer COOSP",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-09-21",
-      "autor": "COOSP",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54073"
-     },
-     {
-      "id": "54039",
-      "t": "Parecer COFIN",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-09-16",
-      "autor": "COFIN",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54039"
-     },
-     {
-      "id": "53914",
-      "t": "Parecer COJUR",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-09-01",
-      "autor": "COJUR",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53914"
-     },
-     {
-      "id": "53724",
-      "t": "Parecer n° 161/2026-PG",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-08-18",
-      "autor": "Procuradoria-Geral",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53724"
-     },
-     {
-      "id": "53414",
-      "t": "Justificativa do PL 89/2026",
-      "tipoSapl": "Justificativa",
-      "data": "2026-07-17",
-      "autor": "Vereadores Cristiano Coller, Daia Hanich, Enio Brizola, Felipe Kuhn Braun e Professora Luciana Martins",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53414"
-     }
-    ],
-    "docs": [
-     {
-      "id": "orig",
-      "t": "Texto original",
-      "tipo": "Projeto",
-      "data": "2026-07-17",
-      "u": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/108633/pl_89-2026.pdf",
-      "visto": "",
-      "txt": "ok"
-     },
-     {
-      "id": "m111752",
-      "t": "Veto nº 3/2026 – Executivo",
-      "tipo": "Veto",
-      "data": "2026-12-02",
-      "u": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/111752/of._no_7287-gp.pdf",
-      "pagina": "https://sapl.camaranh.rs.gov.br/materia/111752",
-      "ementa": "Mensagem de veto integral ao Projeto de Lei nº 89/2026.",
-      "visto": "",
-      "txt": "ok"
-     },
-     {
-      "id": "54752",
-      "t": "Valida ITI - of.7287 -Veto nº 3/2026 ao PL 89/2026",
-      "tipo": "Veto",
-      "data": "2026-12-02",
-      "autor": "Setor de Apoio Legislativo",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54752",
-      "visto": "",
-      "txt": "vazio"
-     },
-     {
-      "id": "54750",
-      "t": "Resposta do Executivo",
-      "tipo": "Anexo(s)",
-      "data": "2026-12-02",
-      "autor": "Poder Executivo",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54750",
-      "visto": ""
-     },
-     {
-      "id": "54483",
-      "t": "Of.503/2026 - Autógrafo PL 89/2026",
-      "tipo": "Ofício",
-      "data": "2026-11-11",
-      "autor": "Presidente",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54483",
-      "visto": "",
-      "txt": "ok"
-     },
-     {
-      "id": "54198",
-      "t": "Parecer COEDU",
-      "tipo": "Parecer de comissão – COEDU",
-      "data": "2026-10-07",
-      "autor": "COEDU",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54198",
-      "visto": ""
-     },
-     {
-      "id": "54197",
-      "t": "Parecer CODIR",
-      "tipo": "Parecer de comissão – CODIR",
-      "data": "2026-10-07",
-      "autor": "CODIR",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54197",
-      "visto": ""
-     },
-     {
-      "id": "54073",
-      "t": "Parecer COOSP",
-      "tipo": "Parecer de comissão – COOSP",
-      "data": "2026-09-21",
-      "autor": "COOSP",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54073",
-      "visto": ""
-     },
-     {
-      "id": "54039",
-      "t": "Parecer COFIN",
-      "tipo": "Parecer de comissão – COFIN",
-      "data": "2026-09-16",
-      "autor": "COFIN",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54039",
-      "visto": ""
-     },
-     {
-      "id": "53914",
-      "t": "Parecer COJUR",
-      "tipo": "Parecer de comissão – COJUR",
-      "data": "2026-09-01",
-      "autor": "COJUR",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53914",
-      "visto": ""
-     },
-     {
-      "id": "53724",
-      "t": "Parecer n° 161/2026-PG",
-      "tipo": "Parecer jurídico (Procuradoria da Câmara)",
-      "data": "2026-08-18",
-      "autor": "Procuradoria-Geral",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53724",
-      "visto": ""
-     },
-     {
-      "id": "53414",
-      "t": "Justificativa do PL 89/2026",
-      "tipo": "Justificativa",
-      "data": "2026-07-17",
-      "autor": "Vereadores Cristiano Coller, Daia Hanich, Enio Brizola, Felipe Kuhn Braun e Professora Luciana Martins",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53414",
-      "visto": ""
-     }
-    ],
-    "relev": {
-     "score": 0,
-     "nivel": "nenhuma",
-     "motivos": []
-    },
-    "temas": [
-     "Economia e Consumo"
-    ]
    },
    "109017": {
     "id": "109017",
@@ -19750,657 +18946,6 @@
      "Saúde"
     ]
    },
-   "109818": {
-    "id": "109818",
-    "sigla": "PL",
-    "numero": 106,
-    "ano": 2026,
-    "tipoDesc": "Projeto de Lei",
-    "ementa": "Proíbe a veiculação de publicidade de plataformas de apostas de quota fixa (bets) em bens públicos municipais e em espaços destinados à publicidade exterior sujeitos ao poder de polícia do Município de Novo Hamburgo.",
-    "apresentacao": "2026-08-28",
-    "autores": "Professora Luciana Martins",
-    "localizacao": "Poder Executivo Municipal - EXEC",
-    "status": "Autógrafo",
-    "prazo": "",
-    "resultado": "Aprovado(a) em 2ª votação",
-    "ultTram": "2026-12-01",
-    "ultimaAcao": "Autógrafo encaminhado através do Ofício nº 540/2026. [Prazo - 15 dias úteis]",
-    "vot": [
-     {
-      "d": "2026-11-25",
-      "u": "https://sapl.camaranh.rs.gov.br/sessao/2038/ordemdia"
-     },
-     {
-      "d": "2026-11-30",
-      "u": "https://sapl.camaranh.rs.gov.br/sessao/2039/ordemdia"
-     }
-    ],
-    "nDocs": 6,
-    "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/109818/pl_106-2026.docx",
-    "norma": null,
-    "url": "https://sapl.camaranh.rs.gov.br/materia/109818",
-    "emTramitacao": true,
-    "tipoCod": "1",
-    "_assin": "2026-12-01|Autógrafo|Aprovado(a) em 2ª votação|6||2|False|True",
-    "primeiroVisto": "2026-12-11",
-    "anexadas": [],
-    "_detalhado": true,
-    "tram": [
-     {
-      "id": "463358",
-      "d": "2026-12-01",
-      "de": "Secretaria - SECRET",
-      "para": "Poder Executivo Municipal - EXEC",
-      "status": "Autógrafo"
-     },
-     {
-      "id": "463177",
-      "d": "2026-11-30",
-      "de": "Plenário - PLEN",
-      "para": "Secretaria - SECRET",
-      "status": "Aprovado(a) em 2ª votação"
-     },
-     {
-      "id": "462822",
-      "d": "2026-11-25",
-      "de": "Plenário - PLEN",
-      "para": "Plenário - PLEN",
-      "status": "Aprovado(a) em 1ª votação"
-     },
-     {
-      "id": "462414",
-      "d": "2026-11-24",
-      "de": "Diretoria Legislativa - DIRLEGIS",
-      "para": "Plenário - PLEN",
-      "status": "Incluído(a) na Ordem do Dia"
-     },
-     {
-      "id": "461221",
-      "d": "2026-11-12",
-      "de": "COJUR - Comissão de Constituição, Justiça e Redação",
-      "para": "Diretoria Legislativa - DIRLEGIS",
-      "status": "Permanência em tramitação"
-     },
-     {
-      "id": "459138",
-      "d": "2026-10-21",
-      "de": "Gerência das Comissões - GERCOMISSOES",
-      "para": "COJUR - Comissão de Constituição, Justiça e Redação",
-      "status": "Permanência em tramitação"
-     },
-     {
-      "id": "458676",
-      "d": "2026-10-15",
-      "de": "Procuradoria-Geral - PROGER",
-      "para": "Gerência das Comissões - GERCOMISSOES",
-      "status": "Parecer de juridicidade"
-     },
-     {
-      "id": "454690",
-      "d": "2026-09-03",
-      "de": "Diretoria Legislativa - DIRLEGIS",
-      "para": "Procuradoria-Geral - PROGER",
-      "status": "Permanência em tramitação"
-     },
-     {
-      "id": "453918",
-      "d": "2026-08-31",
-      "de": "Plenário - PLEN",
-      "para": "Diretoria Legislativa - DIRLEGIS",
-      "status": "Matéria lida no Expediente"
-     },
-     {
-      "id": "453911",
-      "d": "2026-08-31",
-      "de": "Setor de Apoio Legislativo - APOIOLEG",
-      "para": "Plenário - PLEN",
-      "status": "Aguardando leitura no expediente"
-     }
-    ],
-    "_docsSapl": [
-     {
-      "id": "54726",
-      "t": "Of.540/2026 - Autógrafo PL 106/2026",
-      "tipoSapl": "Ofício",
-      "data": "2026-11-30",
-      "autor": "Presidente",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54726"
-     },
-     {
-      "id": "54479",
-      "t": "Parecer COOSP",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-11-11",
-      "autor": "COOSP",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54479"
-     },
-     {
-      "id": "54443",
-      "t": "Parecer CODIR",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-11-09",
-      "autor": "CODIR",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54443"
-     },
-     {
-      "id": "54321",
-      "t": "Parecer COJUR",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-10-26",
-      "autor": "COJUR",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54321"
-     },
-     {
-      "id": "54237",
-      "t": "Parecer n° 199/2026-PG",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-10-15",
-      "autor": "Procuradoria-Geral",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54237"
-     },
-     {
-      "id": "53824",
-      "t": "Justificativa do PL 106/2026",
-      "tipoSapl": "Justificativa",
-      "data": "2026-08-28",
-      "autor": "Vereadora Professora Luciana Martins",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53824"
-     }
-    ],
-    "docs": [
-     {
-      "id": "orig",
-      "t": "Texto original",
-      "tipo": "Projeto",
-      "data": "2026-08-28",
-      "u": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/109818/pl_106-2026.docx",
-      "visto": "",
-      "txt": "ok"
-     },
-     {
-      "id": "54726",
-      "t": "Of.540/2026 - Autógrafo PL 106/2026",
-      "tipo": "Ofício",
-      "data": "2026-11-30",
-      "autor": "Presidente",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54726",
-      "visto": "",
-      "txt": "ok"
-     },
-     {
-      "id": "54479",
-      "t": "Parecer COOSP",
-      "tipo": "Parecer de comissão – COOSP",
-      "data": "2026-11-11",
-      "autor": "COOSP",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54479",
-      "visto": ""
-     },
-     {
-      "id": "54443",
-      "t": "Parecer CODIR",
-      "tipo": "Parecer de comissão – CODIR",
-      "data": "2026-11-09",
-      "autor": "CODIR",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54443",
-      "visto": ""
-     },
-     {
-      "id": "54321",
-      "t": "Parecer COJUR",
-      "tipo": "Parecer de comissão – COJUR",
-      "data": "2026-10-26",
-      "autor": "COJUR",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54321",
-      "visto": ""
-     },
-     {
-      "id": "54237",
-      "t": "Parecer n° 199/2026-PG",
-      "tipo": "Parecer jurídico (Procuradoria da Câmara)",
-      "data": "2026-10-15",
-      "autor": "Procuradoria-Geral",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54237",
-      "visto": ""
-     },
-     {
-      "id": "53824",
-      "t": "Justificativa do PL 106/2026",
-      "tipo": "Justificativa",
-      "data": "2026-08-28",
-      "autor": "Vereadora Professora Luciana Martins",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53824",
-      "visto": ""
-     }
-    ],
-    "relev": {
-     "score": 5,
-     "nivel": "media",
-     "motivos": [
-      "Alienação, doação, permuta, desafetação ou uso de bens públicos",
-      "Processo administrativo / sanções administrativas"
-     ]
-    },
-    "temas": [
-     "Urbanismo e Patrimônio"
-    ]
-   },
-   "109820": {
-    "id": "109820",
-    "sigla": "PL",
-    "numero": 107,
-    "ano": 2026,
-    "tipoDesc": "Projeto de Lei",
-    "ementa": "Denomina Rua Rodrigo Weber Volz uma via pública.",
-    "apresentacao": "2026-08-28",
-    "autores": "Cristiano Coller",
-    "localizacao": "Poder Executivo Municipal - EXEC",
-    "status": "Autógrafo",
-    "prazo": "",
-    "resultado": "Aprovado(a) em 2ª votação",
-    "ultTram": "2026-11-26",
-    "ultimaAcao": "Autógrafo encaminhado através do Ofício nº 531/2026. [Prazo - 15 dias úteis]",
-    "vot": [
-     {
-      "d": "2026-11-23",
-      "u": "https://sapl.camaranh.rs.gov.br/sessao/2037/ordemdia"
-     },
-     {
-      "d": "2026-11-25",
-      "u": "https://sapl.camaranh.rs.gov.br/sessao/2038/ordemdia"
-     }
-    ],
-    "nDocs": 6,
-    "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/109820/pl_107-2026.docx",
-    "norma": null,
-    "url": "https://sapl.camaranh.rs.gov.br/materia/109820",
-    "emTramitacao": true,
-    "tipoCod": "1",
-    "_assin": "2026-11-26|Autógrafo|Aprovado(a) em 2ª votação|6||2|False|True",
-    "primeiroVisto": "2026-12-11",
-    "anexadas": [],
-    "_detalhado": true,
-    "tram": [
-     {
-      "id": "462968",
-      "d": "2026-11-26",
-      "de": "Secretaria - SECRET",
-      "para": "Poder Executivo Municipal - EXEC",
-      "status": "Autógrafo"
-     },
-     {
-      "id": "462817",
-      "d": "2026-11-25",
-      "de": "Plenário - PLEN",
-      "para": "Secretaria - SECRET",
-      "status": "Aprovado(a) em 2ª votação"
-     },
-     {
-      "id": "462277",
-      "d": "2026-11-23",
-      "de": "Plenário - PLEN",
-      "para": "Plenário - PLEN",
-      "status": "Aprovado(a) em 1ª votação"
-     },
-     {
-      "id": "461820",
-      "d": "2026-11-19",
-      "de": "Diretoria Legislativa - DIRLEGIS",
-      "para": "Plenário - PLEN",
-      "status": "Incluído(a) na Ordem do Dia"
-     },
-     {
-      "id": "458461",
-      "d": "2026-10-14",
-      "de": "COJUR - Comissão de Constituição, Justiça e Redação",
-      "para": "Diretoria Legislativa - DIRLEGIS",
-      "status": "Permanência em tramitação"
-     },
-     {
-      "id": "457338",
-      "d": "2026-09-30",
-      "de": "Gerência das Comissões - GERCOMISSOES",
-      "para": "COJUR - Comissão de Constituição, Justiça e Redação",
-      "status": "Permanência em tramitação"
-     },
-     {
-      "id": "454688",
-      "d": "2026-09-03",
-      "de": "Diretoria Legislativa - DIRLEGIS",
-      "para": "Gerência das Comissões - GERCOMISSOES",
-      "status": "Permanência em tramitação"
-     },
-     {
-      "id": "453919",
-      "d": "2026-08-31",
-      "de": "Plenário - PLEN",
-      "para": "Diretoria Legislativa - DIRLEGIS",
-      "status": "Matéria lida no Expediente"
-     },
-     {
-      "id": "453914",
-      "d": "2026-08-31",
-      "de": "Setor de Apoio Legislativo - APOIOLEG",
-      "para": "Plenário - PLEN",
-      "status": "Aguardando leitura no expediente"
-     }
-    ],
-    "_docsSapl": [
-     {
-      "id": "54627",
-      "t": "Of.531/2026 - Autógrafo PL 107/2026",
-      "tipoSapl": "Ofício",
-      "data": "2026-11-26",
-      "autor": "Presidente",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54627"
-     },
-     {
-      "id": "54180",
-      "t": "Parecer COJUR",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-10-06",
-      "autor": "COJUR",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54180"
-     },
-     {
-      "id": "53827",
-      "t": "Pl 107/2026-Foto",
-      "tipoSapl": "Anexo(s)",
-      "data": "2026-08-28",
-      "autor": "Vereador Cristiano Coller",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53827"
-     },
-     {
-      "id": "53826",
-      "t": "Pl 107/2026-Mapa",
-      "tipoSapl": "Anexo(s)",
-      "data": "2026-08-28",
-      "autor": "Vereador Cristiano Coller",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53826"
-     },
-     {
-      "id": "53825",
-      "t": "Justificativa do PL 107/2026",
-      "tipoSapl": "Justificativa",
-      "data": "2026-08-28",
-      "autor": "Vereador Cristiano Coller",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53825"
-     }
-    ],
-    "docs": [
-     {
-      "id": "orig",
-      "t": "Texto original",
-      "tipo": "Projeto",
-      "data": "2026-08-28",
-      "u": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/109820/pl_107-2026.docx",
-      "visto": "",
-      "txt": "ok"
-     },
-     {
-      "id": "54627",
-      "t": "Of.531/2026 - Autógrafo PL 107/2026",
-      "tipo": "Ofício",
-      "data": "2026-11-26",
-      "autor": "Presidente",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54627",
-      "visto": "",
-      "txt": "ok"
-     },
-     {
-      "id": "54180",
-      "t": "Parecer COJUR",
-      "tipo": "Parecer de comissão – COJUR",
-      "data": "2026-10-06",
-      "autor": "COJUR",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54180",
-      "visto": ""
-     },
-     {
-      "id": "53827",
-      "t": "Pl 107/2026-Foto",
-      "tipo": "Anexo(s)",
-      "data": "2026-08-28",
-      "autor": "Vereador Cristiano Coller",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53827",
-      "visto": ""
-     },
-     {
-      "id": "53826",
-      "t": "Pl 107/2026-Mapa",
-      "tipo": "Anexo(s)",
-      "data": "2026-08-28",
-      "autor": "Vereador Cristiano Coller",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53826",
-      "visto": ""
-     },
-     {
-      "id": "53825",
-      "t": "Justificativa do PL 107/2026",
-      "tipo": "Justificativa",
-      "data": "2026-08-28",
-      "autor": "Vereador Cristiano Coller",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53825",
-      "visto": ""
-     }
-    ],
-    "relev": {
-     "score": 0,
-     "nivel": "nenhuma",
-     "motivos": []
-    },
-    "temas": [
-     "Homenagens e Datas"
-    ]
-   },
-   "109821": {
-    "id": "109821",
-    "sigla": "PL",
-    "numero": 108,
-    "ano": 2026,
-    "tipoDesc": "Projeto de Lei",
-    "ementa": "Denomina Rua Everton Raniere Kirsch Jr. uma via pública.",
-    "apresentacao": "2026-08-28",
-    "autores": "Cristiano Coller",
-    "localizacao": "Poder Executivo Municipal - EXEC",
-    "status": "Autógrafo",
-    "prazo": "",
-    "resultado": "Aprovado(a) em 2ª votação",
-    "ultTram": "2026-11-26",
-    "ultimaAcao": "Autógrafo encaminhado através do Ofício nº 532/2026. [Prazo - 15 dias úteis]",
-    "vot": [
-     {
-      "d": "2026-11-23",
-      "u": "https://sapl.camaranh.rs.gov.br/sessao/2037/ordemdia"
-     },
-     {
-      "d": "2026-11-25",
-      "u": "https://sapl.camaranh.rs.gov.br/sessao/2038/ordemdia"
-     }
-    ],
-    "nDocs": 6,
-    "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/109821/pl_108-2026.docx",
-    "norma": null,
-    "url": "https://sapl.camaranh.rs.gov.br/materia/109821",
-    "emTramitacao": true,
-    "tipoCod": "1",
-    "_assin": "2026-11-26|Autógrafo|Aprovado(a) em 2ª votação|6||2|False|True",
-    "primeiroVisto": "2026-12-11",
-    "anexadas": [],
-    "_detalhado": true,
-    "tram": [
-     {
-      "id": "462969",
-      "d": "2026-11-26",
-      "de": "Secretaria - SECRET",
-      "para": "Poder Executivo Municipal - EXEC",
-      "status": "Autógrafo"
-     },
-     {
-      "id": "462818",
-      "d": "2026-11-25",
-      "de": "Plenário - PLEN",
-      "para": "Secretaria - SECRET",
-      "status": "Aprovado(a) em 2ª votação"
-     },
-     {
-      "id": "462278",
-      "d": "2026-11-23",
-      "de": "Plenário - PLEN",
-      "para": "Plenário - PLEN",
-      "status": "Aprovado(a) em 1ª votação"
-     },
-     {
-      "id": "461821",
-      "d": "2026-11-19",
-      "de": "Diretoria Legislativa - DIRLEGIS",
-      "para": "Plenário - PLEN",
-      "status": "Incluído(a) na Ordem do Dia"
-     },
-     {
-      "id": "459133",
-      "d": "2026-10-21",
-      "de": "COJUR - Comissão de Constituição, Justiça e Redação",
-      "para": "Diretoria Legislativa - DIRLEGIS",
-      "status": "Permanência em tramitação"
-     },
-     {
-      "id": "458479",
-      "d": "2026-10-14",
-      "de": "Gerência das Comissões - GERCOMISSOES",
-      "para": "COJUR - Comissão de Constituição, Justiça e Redação",
-      "status": "Permanência em tramitação"
-     },
-     {
-      "id": "454689",
-      "d": "2026-09-03",
-      "de": "Diretoria Legislativa - DIRLEGIS",
-      "para": "Gerência das Comissões - GERCOMISSOES",
-      "status": "Permanência em tramitação"
-     },
-     {
-      "id": "453920",
-      "d": "2026-08-31",
-      "de": "Plenário - PLEN",
-      "para": "Diretoria Legislativa - DIRLEGIS",
-      "status": "Matéria lida no Expediente"
-     },
-     {
-      "id": "453915",
-      "d": "2026-08-31",
-      "de": "Setor de Apoio Legislativo - APOIOLEG",
-      "para": "Plenário - PLEN",
-      "status": "Aguardando leitura no expediente"
-     }
-    ],
-    "_docsSapl": [
-     {
-      "id": "54628",
-      "t": "Of.532/2026 - Autógrafo PL 108/2026",
-      "tipoSapl": "Ofício",
-      "data": "2026-11-26",
-      "autor": "Presidente",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54628"
-     },
-     {
-      "id": "54258",
-      "t": "Parecer COJUR",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-10-19",
-      "autor": "COJUR",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54258"
-     },
-     {
-      "id": "53831",
-      "t": "Pl 108/2026-Foto",
-      "tipoSapl": "Anexo(s)",
-      "data": "2026-08-28",
-      "autor": "Vereador Cristiano Coller",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53831"
-     },
-     {
-      "id": "53830",
-      "t": "Pl 108/2026-Mapa",
-      "tipoSapl": "Anexo(s)",
-      "data": "2026-08-28",
-      "autor": "Vereador Cristiano Coller",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53830"
-     },
-     {
-      "id": "53829",
-      "t": "Justificativa do PL 108/2026",
-      "tipoSapl": "Justificativa",
-      "data": "2026-08-28",
-      "autor": "Vereador Cristiano Coller",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53829"
-     }
-    ],
-    "docs": [
-     {
-      "id": "orig",
-      "t": "Texto original",
-      "tipo": "Projeto",
-      "data": "2026-08-28",
-      "u": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/109821/pl_108-2026.docx",
-      "visto": "",
-      "txt": "ok"
-     },
-     {
-      "id": "54628",
-      "t": "Of.532/2026 - Autógrafo PL 108/2026",
-      "tipo": "Ofício",
-      "data": "2026-11-26",
-      "autor": "Presidente",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54628",
-      "visto": "",
-      "txt": "ok"
-     },
-     {
-      "id": "54258",
-      "t": "Parecer COJUR",
-      "tipo": "Parecer de comissão – COJUR",
-      "data": "2026-10-19",
-      "autor": "COJUR",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54258",
-      "visto": ""
-     },
-     {
-      "id": "53831",
-      "t": "Pl 108/2026-Foto",
-      "tipo": "Anexo(s)",
-      "data": "2026-08-28",
-      "autor": "Vereador Cristiano Coller",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53831",
-      "visto": ""
-     },
-     {
-      "id": "53830",
-      "t": "Pl 108/2026-Mapa",
-      "tipo": "Anexo(s)",
-      "data": "2026-08-28",
-      "autor": "Vereador Cristiano Coller",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53830",
-      "visto": ""
-     },
-     {
-      "id": "53829",
-      "t": "Justificativa do PL 108/2026",
-      "tipo": "Justificativa",
-      "data": "2026-08-28",
-      "autor": "Vereador Cristiano Coller",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53829",
-      "visto": ""
-     }
-    ],
-    "relev": {
-     "score": 0,
-     "nivel": "nenhuma",
-     "motivos": []
-    },
-    "temas": [
-     "Homenagens e Datas"
-    ]
-   },
    "109847": {
     "id": "109847",
     "sigla": "PL",
@@ -21034,12 +19579,12 @@
     "ementa": "Autoriza o Poder Executivo a contratar operação de crédito com a Caixa Econômica Federal, com a garantia da União e dá outras providências.",
     "apresentacao": "2026-09-28",
     "autores": "Executivo",
-    "localizacao": "Secretaria - SECRET",
-    "status": "Aprovado(a) em 2ª votação",
+    "localizacao": "Poder Executivo Municipal - EXEC",
+    "status": "Autógrafo",
     "prazo": "",
     "resultado": "Aprovado(a) em 2ª votação",
-    "ultTram": "2026-12-14",
-    "ultimaAcao": "Projeto aprovado com 07 votos favoráveis e 06 votos contrários, em votação NOMINAL, na Ordem do Dia da Sessão Ordinária de 14 de dezembro de 2026, conforme a Ata nº 84/2026. Os vereadores Eliton Avila, Felipe Kuhn Braun, Giovani Caju, Ico Heming, Ito Luciano, Nor Boeno e Ricardo Ritter-Ica votaram SIM. Os vereadores Cristiano Coller, Daia Hanich, Deza Guerreiro, Enio Brizola, Joelson de Araújo e Professora Luciana Martins. O vereador Juliano Souto presidia a sessão.",
+    "ultTram": "2026-12-15",
+    "ultimaAcao": "Autógrafo encaminhado através do Ofício nº 560/2026. [PRAZO 15 DIAS ÚTEIS]",
     "vot": [
      {
       "d": "2026-11-16",
@@ -21050,17 +19595,24 @@
       "u": "https://sapl.camaranh.rs.gov.br/sessao/2043/ordemdia"
      }
     ],
-    "nDocs": 14,
+    "nDocs": 15,
     "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/110407/pl_116-2026.pdf",
     "norma": null,
     "url": "https://sapl.camaranh.rs.gov.br/materia/110407",
     "emTramitacao": true,
     "tipoCod": "1",
-    "_assin": "2026-12-14|Aprovado(a) em 2ª votação|Aprovado(a) em 2ª votação|14||2|False|True",
+    "_assin": "2026-12-15|Autógrafo|Aprovado(a) em 2ª votação|15||2|False|True",
     "primeiroVisto": "2026-12-11",
     "anexadas": [],
     "_detalhado": true,
     "tram": [
+     {
+      "id": "464819",
+      "d": "2026-12-15",
+      "de": "Secretaria - SECRET",
+      "para": "Poder Executivo Municipal - EXEC",
+      "status": "Autógrafo"
+     },
      {
       "id": "464716",
       "d": "2026-12-14",
@@ -21161,6 +19713,14 @@
      }
     ],
     "_docsSapl": [
+     {
+      "id": "54876",
+      "t": "Of.560/2026 - Autógrafo PL 116/2026",
+      "tipoSapl": "Ofício",
+      "data": "2026-12-15",
+      "autor": "Presidente",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54876"
+     },
      {
       "id": "54745",
       "t": "Validador ITI - Justificativa -PL 116/2026",
@@ -21283,6 +19843,15 @@
       "u": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/110407/pl_116-2026.pdf",
       "visto": "",
       "txt": "ok"
+     },
+     {
+      "id": "54876",
+      "t": "Of.560/2026 - Autógrafo PL 116/2026",
+      "tipo": "Ofício",
+      "data": "2026-12-15",
+      "autor": "Presidente",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54876",
+      "visto": "2026-12-15"
      },
      {
       "id": "54745",
@@ -21771,263 +20340,6 @@
     "temas": [
      "Meio ambiente"
     ]
-   },
-   "110670": {
-    "id": "110670",
-    "sigla": "PL",
-    "numero": 120,
-    "ano": 2026,
-    "tipoDesc": "Projeto de Lei",
-    "ementa": "Institui o Marco Regulatório Municipal para a criação, o envio, a tramitação eletrônica, a gestão e a preservação de documentos nato-digitais, bem como estabelece diretrizes para a integração e a interoperabilidade entre os sistemas eletrônicos utilizados pelo Poder Executivo e pelo Poder Legislativo, e dá outras providências.",
-    "apresentacao": "2026-10-13",
-    "autores": "Executivo",
-    "localizacao": "Poder Executivo Municipal - EXEC",
-    "status": "Autógrafo",
-    "prazo": "",
-    "resultado": "Aprovado(a) em 2ª votação",
-    "ultTram": "2026-12-01",
-    "ultimaAcao": "Autógrafo encaminhado através do Ofício nº 538/2026. [Prazo - 15 dias úteis]",
-    "vot": [
-     {
-      "d": "2026-11-25",
-      "u": "https://sapl.camaranh.rs.gov.br/sessao/2038/ordemdia"
-     },
-     {
-      "d": "2026-11-30",
-      "u": "https://sapl.camaranh.rs.gov.br/sessao/2039/ordemdia"
-     }
-    ],
-    "nDocs": 8,
-    "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/110670/pl_120-2026.pdf",
-    "norma": null,
-    "url": "https://sapl.camaranh.rs.gov.br/materia/110670",
-    "emTramitacao": true,
-    "tipoCod": "1",
-    "_assin": "2026-12-01|Autógrafo|Aprovado(a) em 2ª votação|8||2|False|True",
-    "primeiroVisto": "2026-12-11",
-    "anexadas": [],
-    "_detalhado": true,
-    "tram": [
-     {
-      "id": "463356",
-      "d": "2026-12-01",
-      "de": "Secretaria - SECRET",
-      "para": "Poder Executivo Municipal - EXEC",
-      "status": "Autógrafo"
-     },
-     {
-      "id": "463175",
-      "d": "2026-11-30",
-      "de": "Plenário - PLEN",
-      "para": "Secretaria - SECRET",
-      "status": "Aprovado(a) em 2ª votação"
-     },
-     {
-      "id": "462820",
-      "d": "2026-11-25",
-      "de": "Diretoria Legislativa - DIRLEGIS",
-      "para": "Plenário - PLEN",
-      "status": "Aprovado(a) em 1ª votação"
-     },
-     {
-      "id": "461220",
-      "d": "2026-11-12",
-      "de": "COJUR - Comissão de Constituição, Justiça e Redação",
-      "para": "Diretoria Legislativa - DIRLEGIS",
-      "status": "Permanência em tramitação"
-     },
-     {
-      "id": "461073",
-      "d": "2026-11-11",
-      "de": "Gerência das Comissões - GERCOMISSOES",
-      "para": "COJUR - Comissão de Constituição, Justiça e Redação",
-      "status": "Permanência em tramitação"
-     },
-     {
-      "id": "460122",
-      "d": "2026-10-28",
-      "de": "Procuradoria-Geral - PROGER",
-      "para": "Gerência das Comissões - GERCOMISSOES",
-      "status": "Parecer de juridicidade"
-     },
-     {
-      "id": "458679",
-      "d": "2026-10-15",
-      "de": "Diretoria Legislativa - DIRLEGIS",
-      "para": "Procuradoria-Geral - PROGER",
-      "status": "Permanência em tramitação"
-     },
-     {
-      "id": "458468",
-      "d": "2026-10-14",
-      "de": "Plenário - PLEN",
-      "para": "Diretoria Legislativa - DIRLEGIS",
-      "status": "Matéria lida no Expediente"
-     },
-     {
-      "id": "458218",
-      "d": "2026-10-13",
-      "de": "Setor de Apoio Legislativo - APOIOLEG",
-      "para": "Plenário - PLEN",
-      "status": "Aguardando leitura no expediente"
-     }
-    ],
-    "_docsSapl": [
-     {
-      "id": "54724",
-      "t": "Of.538/2026 - Autógrafo PL 120/2026",
-      "tipoSapl": "Ofício",
-      "data": "2026-11-30",
-      "autor": "Presidente",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54724"
-     },
-     {
-      "id": "54482",
-      "t": "Parecer COOSP",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-11-11",
-      "autor": "COOSP",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54482"
-     },
-     {
-      "id": "54439",
-      "t": "Parecer COJUR",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-11-09",
-      "autor": "COJUR",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54439"
-     },
-     {
-      "id": "54337",
-      "t": "Parecer n° 208/2026-PG",
-      "tipoSapl": "Parecer(es)",
-      "data": "2026-10-28",
-      "autor": "Procuradoria-Geral",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54337"
-     },
-     {
-      "id": "54219",
-      "t": "Validador ITI - Justificativa -PL 120/2026",
-      "tipoSapl": "Validador Assinatura Digital",
-      "data": "2026-10-13",
-      "autor": "Setor de Apoio Legislativo",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54219"
-     },
-     {
-      "id": "54217",
-      "t": "Validador ITI - Of.6130",
-      "tipoSapl": "Validador Assinatura Digital",
-      "data": "2026-10-13",
-      "autor": "Setor de Apoio Legislativo",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54217"
-     },
-     {
-      "id": "54215",
-      "t": "Of. nº 10-B/6130-Justificativa",
-      "tipoSapl": "Justificativa",
-      "data": "2026-10-13",
-      "autor": "Executivo",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54215"
-     },
-     {
-      "id": "54214",
-      "t": "Of. nº 10-B/6130-SMGGD/DEXP/GH",
-      "tipoSapl": "Ofício",
-      "data": "2026-10-13",
-      "autor": "Executivo",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54214"
-     }
-    ],
-    "docs": [
-     {
-      "id": "orig",
-      "t": "Texto original",
-      "tipo": "Projeto",
-      "data": "2026-10-13",
-      "u": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/110670/pl_120-2026.pdf",
-      "visto": "",
-      "txt": "ok"
-     },
-     {
-      "id": "54724",
-      "t": "Of.538/2026 - Autógrafo PL 120/2026",
-      "tipo": "Ofício",
-      "data": "2026-11-30",
-      "autor": "Presidente",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54724",
-      "visto": "",
-      "txt": "ok"
-     },
-     {
-      "id": "54482",
-      "t": "Parecer COOSP",
-      "tipo": "Parecer de comissão – COOSP",
-      "data": "2026-11-11",
-      "autor": "COOSP",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54482",
-      "visto": ""
-     },
-     {
-      "id": "54439",
-      "t": "Parecer COJUR",
-      "tipo": "Parecer de comissão – COJUR",
-      "data": "2026-11-09",
-      "autor": "COJUR",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54439",
-      "visto": ""
-     },
-     {
-      "id": "54337",
-      "t": "Parecer n° 208/2026-PG",
-      "tipo": "Parecer jurídico (Procuradoria da Câmara)",
-      "data": "2026-10-28",
-      "autor": "Procuradoria-Geral",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54337",
-      "visto": ""
-     },
-     {
-      "id": "54219",
-      "t": "Validador ITI - Justificativa -PL 120/2026",
-      "tipo": "Validador Assinatura Digital",
-      "data": "2026-10-13",
-      "autor": "Setor de Apoio Legislativo",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54219",
-      "visto": ""
-     },
-     {
-      "id": "54217",
-      "t": "Validador ITI - Of.6130",
-      "tipo": "Validador Assinatura Digital",
-      "data": "2026-10-13",
-      "autor": "Setor de Apoio Legislativo",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54217",
-      "visto": ""
-     },
-     {
-      "id": "54215",
-      "t": "Of. nº 10-B/6130-Justificativa",
-      "tipo": "Ofício",
-      "data": "2026-10-13",
-      "autor": "Executivo",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54215",
-      "visto": ""
-     },
-     {
-      "id": "54214",
-      "t": "Of. nº 10-B/6130-SMGGD/DEXP/GH",
-      "tipo": "Ofício",
-      "data": "2026-10-13",
-      "autor": "Executivo",
-      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54214",
-      "visto": ""
-     }
-    ],
-    "relev": {
-     "score": 0,
-     "nivel": "nenhuma",
-     "motivos": []
-    },
-    "temas": []
    },
    "110750": {
     "id": "110750",
@@ -24964,12 +23276,12 @@
     "ementa": "Autoriza o Poder Executivo a aportar recursos para a implantação de 300 unidades habitacionais no empreendimento Morada do Sol, no âmbito do Programa Minha Casa, Minha Vida.",
     "apresentacao": "2026-12-14",
     "autores": "Executivo",
-    "localizacao": "Secretaria - SECRET",
-    "status": "Aprovado(a) em 2ª votação",
+    "localizacao": "Poder Executivo Municipal - EXEC",
+    "status": "Autógrafo",
     "prazo": "",
     "resultado": "Aprovado(a) em 2ª votação",
-    "ultTram": "2026-12-14",
-    "ultimaAcao": "Projeto aprovado em 2ª votação com 13 votos favoráveis, em votação NOMINAL, na Ordem do Dia da Sessão Extraordinária de 14 de dezembro de 2026, conforme a Ata nº 2/2026. Os vereadores Cristiano Coller, Daia Hanich, Deza Guerreiro, Eliton Avila, Enio Brizola, Felipe Kuhn Braun, Giovani Caju, Ico Heming, Ito Luciano, Joelson de Araújo, Nor Boeno, Professora Luciana Martins e Ricardo Ritter-Ica votaram SIM. O vereador Juliano Souto presidia a sessão.",
+    "ultTram": "2026-12-15",
+    "ultimaAcao": "Autógrafo encaminhado através do Ofício nº 565/2026. [Prazo 15 DIAS ÚTEIS]",
     "vot": [
      {
       "d": "2026-12-14",
@@ -24980,17 +23292,24 @@
       "u": "https://sapl.camaranh.rs.gov.br/sessao/2046/ordemdia"
      }
     ],
-    "nDocs": 4,
+    "nDocs": 5,
     "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/111975/pl_143-2026.pdf",
     "norma": null,
     "url": "https://sapl.camaranh.rs.gov.br/materia/111975",
     "emTramitacao": true,
     "tipoCod": "1",
-    "_assin": "2026-12-14|Aprovado(a) em 2ª votação|Aprovado(a) em 2ª votação|4||2|False|True",
+    "_assin": "2026-12-15|Autógrafo|Aprovado(a) em 2ª votação|5||2|False|True",
     "primeiroVisto": "2026-12-14",
     "anexadas": [],
     "_detalhado": true,
     "tram": [
+     {
+      "id": "464826",
+      "d": "2026-12-15",
+      "de": "Secretaria - SECRET",
+      "para": "Poder Executivo Municipal - EXEC",
+      "status": "Autógrafo"
+     },
      {
       "id": "464803",
       "d": "2026-12-14",
@@ -25028,6 +23347,14 @@
      }
     ],
     "_docsSapl": [
+     {
+      "id": "54880",
+      "t": "OF. 565/2026 - Autógrafo PL 143/2026",
+      "tipoSapl": "Ofício",
+      "data": "2026-12-15",
+      "autor": "Presidente",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54880"
+     },
      {
       "id": "54842",
       "t": "Valida - Justificativa - PL 143/2026",
@@ -25070,6 +23397,15 @@
       "u": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/111975/pl_143-2026.pdf",
       "visto": "",
       "txt": "ok"
+     },
+     {
+      "id": "54880",
+      "t": "OF. 565/2026 - Autógrafo PL 143/2026",
+      "tipo": "Ofício",
+      "data": "2026-12-15",
+      "autor": "Presidente",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54880",
+      "visto": "2026-12-15"
      },
      {
       "id": "54842",
@@ -93962,6 +92298,286 @@
     "situacaoFinal": "arquivado",
     "desfecho": "Matéria arquivada por inconstitucionalidade"
    },
+   "107535": {
+    "id": "107535",
+    "sigla": "PL",
+    "numero": 68,
+    "ano": 2026,
+    "tipoDesc": "Projeto de Lei",
+    "ementa": "Dispõe sobre diretrizes para incentivo à realização de feiras de adoção de animais em eventos oficiais do Município de Novo Hamburgo e dá outras providências.",
+    "apresentacao": "2026-06-03",
+    "autores": "Deza Guerreiro, Ico Heming",
+    "localizacao": "Arquivo - ARQUIVO",
+    "status": "Lei sancionada pelo(a) chefe do Executivo",
+    "prazo": "",
+    "resultado": "Aprovado(a) em 2ª votação",
+    "ultTram": "2026-12-15",
+    "ultimaAcao": "Lei nº 3770, de 10 de dezembro de 2026. Para Arquivo.",
+    "vot": [
+     {
+      "d": "2026-11-23",
+      "u": "https://sapl.camaranh.rs.gov.br/sessao/2037/ordemdia"
+     },
+     {
+      "d": "2026-11-25",
+      "u": "https://sapl.camaranh.rs.gov.br/sessao/2038/ordemdia"
+     }
+    ],
+    "nDocs": 8,
+    "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/107535/pl_68-2026.pdf",
+    "norma": {
+     "t": "Lei nº 3.770, de 10 de dezembro de 2026",
+     "u": "https://sapl.camaranh.rs.gov.br/norma/8928"
+    },
+    "url": "https://sapl.camaranh.rs.gov.br/materia/107535",
+    "emTramitacao": false,
+    "tipoCod": "1",
+    "_assin": "2026-12-15|Lei sancionada pelo(a) chefe do Executivo|Aprovado(a) em 2ª votação|8||2|True|False",
+    "primeiroVisto": "2026-12-11",
+    "anexadas": [],
+    "_detalhado": true,
+    "tram": [
+     {
+      "id": "464828",
+      "d": "2026-12-15",
+      "de": "Secretaria - SECRET",
+      "para": "Arquivo - ARQUIVO",
+      "status": "Lei sancionada pelo(a) chefe do Executivo"
+     },
+     {
+      "id": "464805",
+      "d": "2026-12-14",
+      "de": "Poder Executivo Municipal - EXEC",
+      "para": "Secretaria - SECRET",
+      "status": "Ofício do Executivo"
+     },
+     {
+      "id": "462967",
+      "d": "2026-11-26",
+      "de": "Secretaria - SECRET",
+      "para": "Poder Executivo Municipal - EXEC",
+      "status": "Autógrafo"
+     },
+     {
+      "id": "462816",
+      "d": "2026-11-25",
+      "de": "Plenário - PLEN",
+      "para": "Secretaria - SECRET",
+      "status": "Aprovado(a) em 2ª votação"
+     },
+     {
+      "id": "462281",
+      "d": "2026-11-23",
+      "de": "Plenário - PLEN",
+      "para": "Plenário - PLEN",
+      "status": "Aprovado(a) em 1ª votação"
+     },
+     {
+      "id": "461817",
+      "d": "2026-11-19",
+      "de": "Diretoria Legislativa - DIRLEGIS",
+      "para": "Plenário - PLEN",
+      "status": "Incluído(a) na Ordem do Dia"
+     },
+     {
+      "id": "460329",
+      "d": "2026-11-04",
+      "de": "Plenário - PLEN",
+      "para": "Diretoria Legislativa - DIRLEGIS",
+      "status": "Matéria em vista"
+     },
+     {
+      "id": "460221",
+      "d": "2026-10-29",
+      "de": "Diretoria Legislativa - DIRLEGIS",
+      "para": "Plenário - PLEN",
+      "status": "Incluído(a) na Ordem do Dia"
+     },
+     {
+      "id": "459620",
+      "d": "2026-10-26",
+      "de": "Plenário - PLEN",
+      "para": "Diretoria Legislativa - DIRLEGIS",
+      "status": "Matéria em vista"
+     },
+     {
+      "id": "459300",
+      "d": "2026-10-22",
+      "de": "Diretoria Legislativa - DIRLEGIS",
+      "para": "Plenário - PLEN",
+      "status": "Incluído(a) na Ordem do Dia"
+     },
+     {
+      "id": "452764",
+      "d": "2026-08-18",
+      "de": "COJUR - Comissão de Constituição, Justiça e Redação",
+      "para": "Diretoria Legislativa - DIRLEGIS",
+      "status": "Permanência em tramitação"
+     },
+     {
+      "id": "449172",
+      "d": "2026-07-23",
+      "de": "Gerência das Comissões - GERCOMISSOES",
+      "para": "COJUR - Comissão de Constituição, Justiça e Redação",
+      "status": "Permanência em tramitação"
+     },
+     {
+      "id": "448053",
+      "d": "2026-07-15",
+      "de": "Procuradoria-Geral - PROGER",
+      "para": "Gerência das Comissões - GERCOMISSOES",
+      "status": "Parecer de juridicidade"
+     },
+     {
+      "id": "443855",
+      "d": "2026-06-09",
+      "de": "Diretoria Legislativa - DIRLEGIS",
+      "para": "Procuradoria-Geral - PROGER",
+      "status": "Permanência em tramitação"
+     },
+     {
+      "id": "443584",
+      "d": "2026-06-08",
+      "de": "Plenário - PLEN",
+      "para": "Diretoria Legislativa - DIRLEGIS",
+      "status": "Matéria lida no Expediente"
+     },
+     {
+      "id": "443357",
+      "d": "2026-06-03",
+      "de": "Setor de Apoio Legislativo - APOIOLEG",
+      "para": "Plenário - PLEN",
+      "status": "Aguardando leitura no expediente"
+     }
+    ],
+    "_docsSapl": [
+     {
+      "id": "54626",
+      "t": "Of.530/2026 - Autógrafo PL 68/2026",
+      "tipoSapl": "Ofício",
+      "data": "2026-11-26",
+      "autor": "Presidente",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54626"
+     },
+     {
+      "id": "53699",
+      "t": "Parecer COMAM",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-08-14",
+      "autor": "COMAM",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53699"
+     },
+     {
+      "id": "53696",
+      "t": "Parecer COFIN",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-08-14",
+      "autor": "COFIN",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53696"
+     },
+     {
+      "id": "53693",
+      "t": "Parecer COOSP",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-08-14",
+      "autor": "COOSP",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53693"
+     },
+     {
+      "id": "53570",
+      "t": "Parecer COJUR",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-08-04",
+      "autor": "COJUR",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53570"
+     },
+     {
+      "id": "53001",
+      "t": "Justificativa do PL 68/2026",
+      "tipoSapl": "Justificativa",
+      "data": "2026-06-03",
+      "autor": "Vereadores Deza Guerreiro e Ico Heming",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53001"
+     }
+    ],
+    "docs": [
+     {
+      "id": "orig",
+      "t": "Texto original",
+      "tipo": "Projeto",
+      "data": "2026-06-03",
+      "u": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/107535/pl_68-2026.pdf",
+      "visto": "",
+      "txt": "ok"
+     },
+     {
+      "id": "54626",
+      "t": "Of.530/2026 - Autógrafo PL 68/2026",
+      "tipo": "Ofício",
+      "data": "2026-11-26",
+      "autor": "Presidente",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54626",
+      "visto": "",
+      "txt": "ok"
+     },
+     {
+      "id": "53699",
+      "t": "Parecer COMAM",
+      "tipo": "Parecer de comissão – COMAM",
+      "data": "2026-08-14",
+      "autor": "COMAM",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53699",
+      "visto": ""
+     },
+     {
+      "id": "53696",
+      "t": "Parecer COFIN",
+      "tipo": "Parecer de comissão – COFIN",
+      "data": "2026-08-14",
+      "autor": "COFIN",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53696",
+      "visto": ""
+     },
+     {
+      "id": "53693",
+      "t": "Parecer COOSP",
+      "tipo": "Parecer de comissão – COOSP",
+      "data": "2026-08-14",
+      "autor": "COOSP",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53693",
+      "visto": ""
+     },
+     {
+      "id": "53570",
+      "t": "Parecer COJUR",
+      "tipo": "Parecer de comissão – COJUR",
+      "data": "2026-08-04",
+      "autor": "COJUR",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53570",
+      "visto": ""
+     },
+     {
+      "id": "53001",
+      "t": "Justificativa do PL 68/2026",
+      "tipo": "Justificativa",
+      "data": "2026-06-03",
+      "autor": "Vereadores Deza Guerreiro e Ico Heming",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53001",
+      "visto": ""
+     }
+    ],
+    "relev": {
+     "score": 0,
+     "nivel": "nenhuma",
+     "motivos": []
+    },
+    "temas": [
+     "Meio ambiente",
+     "Economia e Consumo"
+    ],
+    "situacaoFinal": "aprovado",
+    "desfecho": "Aprovado – Lei nº 3.770, de 10 de dezembro de 2026"
+   },
    "107683": {
     "id": "107683",
     "sigla": "PL",
@@ -96674,6 +95290,286 @@
     "situacaoFinal": "aprovado",
     "desfecho": "Aprovado – Lei nº 3.758, de 03 de novembro de 2026"
    },
+   "108539": {
+    "id": "108539",
+    "sigla": "PL",
+    "numero": 86,
+    "ano": 2026,
+    "tipoDesc": "Projeto de Lei",
+    "ementa": "Revoga a Lei Municipal nº 1.137, de 16 de julho de 2004, que dispõe sobre a proibição da instalação e da manutenção de desmanches, ferros-velhos e sucatas industriais ou automotivas na área territorial de Lomba Grande, e dá outras providências.",
+    "apresentacao": "2026-07-15",
+    "autores": "Executivo",
+    "localizacao": "Arquivo - ARQUIVO",
+    "status": "Lei sancionada pelo(a) chefe do Executivo",
+    "prazo": "",
+    "resultado": "Aprovado(a) em 2ª votação",
+    "ultTram": "2026-12-15",
+    "ultimaAcao": "Lei nº 3771, de 10 de dezembro de 2026. Para Arquivo.",
+    "vot": [
+     {
+      "d": "2026-11-23",
+      "u": "https://sapl.camaranh.rs.gov.br/sessao/2037/ordemdia"
+     },
+     {
+      "d": "2026-11-25",
+      "u": "https://sapl.camaranh.rs.gov.br/sessao/2038/ordemdia"
+     }
+    ],
+    "nDocs": 8,
+    "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/108539/pl_86-2026.pdf",
+    "norma": {
+     "t": "Lei nº 3.771, de 10 de dezembro de 2026",
+     "u": "https://sapl.camaranh.rs.gov.br/norma/8929"
+    },
+    "url": "https://sapl.camaranh.rs.gov.br/materia/108539",
+    "emTramitacao": false,
+    "tipoCod": "1",
+    "_assin": "2026-12-15|Lei sancionada pelo(a) chefe do Executivo|Aprovado(a) em 2ª votação|8||2|True|False",
+    "primeiroVisto": "2026-12-11",
+    "anexadas": [],
+    "_detalhado": true,
+    "tram": [
+     {
+      "id": "464829",
+      "d": "2026-12-15",
+      "de": "Secretaria - SECRET",
+      "para": "Arquivo - ARQUIVO",
+      "status": "Lei sancionada pelo(a) chefe do Executivo"
+     },
+     {
+      "id": "464807",
+      "d": "2026-12-14",
+      "de": "Poder Executivo Municipal - EXEC",
+      "para": "Secretaria - SECRET",
+      "status": "Ofício do Executivo"
+     },
+     {
+      "id": "462966",
+      "d": "2026-11-26",
+      "de": "Secretaria - SECRET",
+      "para": "Poder Executivo Municipal - EXEC",
+      "status": "Autógrafo"
+     },
+     {
+      "id": "462825",
+      "d": "2026-11-25",
+      "de": "Plenário - PLEN",
+      "para": "Secretaria - SECRET",
+      "status": "Aprovado(a) em 2ª votação"
+     },
+     {
+      "id": "462280",
+      "d": "2026-11-23",
+      "de": "Plenário - PLEN",
+      "para": "Plenário - PLEN",
+      "status": "Aprovado(a) em 1ª votação"
+     },
+     {
+      "id": "461818",
+      "d": "2026-11-19",
+      "de": "Diretoria Legislativa - DIRLEGIS",
+      "para": "Plenário - PLEN",
+      "status": "Incluído(a) na Ordem do Dia"
+     },
+     {
+      "id": "460327",
+      "d": "2026-11-04",
+      "de": "Plenário - PLEN",
+      "para": "Diretoria Legislativa - DIRLEGIS",
+      "status": "Matéria em vista"
+     },
+     {
+      "id": "460219",
+      "d": "2026-10-29",
+      "de": "Diretoria Legislativa - DIRLEGIS",
+      "para": "Plenário - PLEN",
+      "status": "Incluído(a) na Ordem do Dia"
+     },
+     {
+      "id": "457501",
+      "d": "2026-10-01",
+      "de": "COJUR - Comissão de Constituição, Justiça e Redação",
+      "para": "Diretoria Legislativa - DIRLEGIS",
+      "status": "Permanência em tramitação"
+     },
+     {
+      "id": "453631",
+      "d": "2026-08-26",
+      "de": "Gerência das Comissões - GERCOMISSOES",
+      "para": "COJUR - Comissão de Constituição, Justiça e Redação",
+      "status": "Permanência em tramitação"
+     },
+     {
+      "id": "451934",
+      "d": "2026-08-12",
+      "de": "Procuradoria-Geral - PROGER",
+      "para": "Gerência das Comissões - GERCOMISSOES",
+      "status": "Parecer de juridicidade"
+     },
+     {
+      "id": "448809",
+      "d": "2026-07-22",
+      "de": "Diretoria Legislativa - DIRLEGIS",
+      "para": "Procuradoria-Geral - PROGER",
+      "status": "Permanência em tramitação"
+     },
+     {
+      "id": "448590",
+      "d": "2026-07-20",
+      "de": "Plenário - PLEN",
+      "para": "Diretoria Legislativa - DIRLEGIS",
+      "status": "Matéria lida no Expediente"
+     },
+     {
+      "id": "448044",
+      "d": "2026-07-15",
+      "de": "Setor de Apoio Legislativo - APOIOLEG",
+      "para": "Plenário - PLEN",
+      "status": "Aguardando leitura no expediente"
+     }
+    ],
+    "_docsSapl": [
+     {
+      "id": "54625",
+      "t": "Of.529/2026 - Autógrafo PL 86/2026",
+      "tipoSapl": "Ofício",
+      "data": "2026-11-26",
+      "autor": "Presidente",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54625"
+     },
+     {
+      "id": "54072",
+      "t": "Parecer COOSP",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-09-21",
+      "autor": "COOSP",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54072"
+     },
+     {
+      "id": "54038",
+      "t": "Parecer COFIN",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-09-16",
+      "autor": "COFIN",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54038"
+     },
+     {
+      "id": "53912",
+      "t": "Parecer COJUR",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-09-01",
+      "autor": "COJUR",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53912"
+     },
+     {
+      "id": "53650",
+      "t": "Parecer n° 159/2026-PG",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-08-11",
+      "autor": "Procuradoria-Geral",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53650"
+     },
+     {
+      "id": "53373",
+      "t": "Of. nº 10-B/3890-SMGGD/DEXP/GH",
+      "tipoSapl": "Anexo(s)",
+      "data": "2026-07-14",
+      "autor": "Executivo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53373"
+     },
+     {
+      "id": "53372",
+      "t": "Of. nº 10-B/3890 Justificativa",
+      "tipoSapl": "Justificativa",
+      "data": "2026-07-14",
+      "autor": "Executivo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53372"
+     }
+    ],
+    "docs": [
+     {
+      "id": "orig",
+      "t": "Texto original",
+      "tipo": "Projeto",
+      "data": "2026-07-15",
+      "u": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/108539/pl_86-2026.pdf",
+      "visto": "",
+      "txt": "ok"
+     },
+     {
+      "id": "54625",
+      "t": "Of.529/2026 - Autógrafo PL 86/2026",
+      "tipo": "Ofício",
+      "data": "2026-11-26",
+      "autor": "Presidente",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54625",
+      "visto": "",
+      "txt": "ok"
+     },
+     {
+      "id": "54072",
+      "t": "Parecer COOSP",
+      "tipo": "Parecer de comissão – COOSP",
+      "data": "2026-09-21",
+      "autor": "COOSP",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54072",
+      "visto": ""
+     },
+     {
+      "id": "54038",
+      "t": "Parecer COFIN",
+      "tipo": "Parecer de comissão – COFIN",
+      "data": "2026-09-16",
+      "autor": "COFIN",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54038",
+      "visto": ""
+     },
+     {
+      "id": "53912",
+      "t": "Parecer COJUR",
+      "tipo": "Parecer de comissão – COJUR",
+      "data": "2026-09-01",
+      "autor": "COJUR",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53912",
+      "visto": ""
+     },
+     {
+      "id": "53650",
+      "t": "Parecer n° 159/2026-PG",
+      "tipo": "Parecer jurídico (Procuradoria da Câmara)",
+      "data": "2026-08-11",
+      "autor": "Procuradoria-Geral",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53650",
+      "visto": ""
+     },
+     {
+      "id": "53373",
+      "t": "Of. nº 10-B/3890-SMGGD/DEXP/GH",
+      "tipo": "Ofício",
+      "data": "2026-07-14",
+      "autor": "Executivo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53373",
+      "visto": ""
+     },
+     {
+      "id": "53372",
+      "t": "Of. nº 10-B/3890 Justificativa",
+      "tipo": "Ofício",
+      "data": "2026-07-14",
+      "autor": "Executivo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53372",
+      "visto": ""
+     }
+    ],
+    "relev": {
+     "score": 0,
+     "nivel": "nenhuma",
+     "motivos": []
+    },
+    "temas": [],
+    "situacaoFinal": "aprovado",
+    "desfecho": "Aprovado – Lei nº 3.771, de 10 de dezembro de 2026"
+   },
    "108570": {
     "id": "108570",
     "sigla": "PL",
@@ -97121,6 +96017,354 @@
     "situacaoFinal": "aprovado",
     "desfecho": "Aprovado – Lei nº 3.734, de 06 de agosto de 2026",
     "cespro": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=20263734"
+   },
+   "108633": {
+    "id": "108633",
+    "sigla": "PL",
+    "numero": 89,
+    "ano": 2026,
+    "tipoDesc": "Projeto de Lei",
+    "ementa": "Dispõe sobre a revogação das Leis Municipais nº 3.559, de 16 de outubro de 2024, e nº 3.654, de 4 de dezembro de 2025, que vedam a realização de eventos festivos com a utilização de recursos públicos quando o Município se encontrar em estado de calamidade pública ou em situação de emergência, e dá outras providências.",
+    "apresentacao": "2026-07-17",
+    "autores": "Cristiano Coller, Daia Hanich, Enio Brizola, Felipe Kuhn Braun, Professora Luciana Martins",
+    "localizacao": "Arquivo - ARQUIVO",
+    "status": "Veto mantido",
+    "prazo": "",
+    "resultado": "Aprovado(a) em 2ª votação",
+    "ultTram": "2026-12-15",
+    "ultimaAcao": "Veto mantido e comunicação encaminhada ao Poder Executivo através do Ofício nº 561/2026.",
+    "vot": [
+     {
+      "d": "2026-11-09",
+      "u": "https://sapl.camaranh.rs.gov.br/sessao/2032/ordemdia"
+     },
+     {
+      "d": "2026-11-11",
+      "u": "https://sapl.camaranh.rs.gov.br/sessao/2034/ordemdia"
+     }
+    ],
+    "nDocs": 10,
+    "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/108633/pl_89-2026.pdf",
+    "norma": null,
+    "url": "https://sapl.camaranh.rs.gov.br/materia/108633",
+    "emTramitacao": false,
+    "tipoCod": "1",
+    "_assin": "2026-12-15|Veto mantido|Aprovado(a) em 2ª votação|10|111752|2|False|False",
+    "primeiroVisto": "2026-12-11",
+    "anexadas": [
+     {
+      "id": "111752",
+      "sigla": "VETO",
+      "tipoDesc": "Veto",
+      "numero": 3,
+      "ano": 2026,
+      "ementa": "Mensagem de veto integral ao Projeto de Lei nº 89/2026.",
+      "autores": "Executivo",
+      "data": "2026-12-02",
+      "u": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/111752/of._no_7287-gp.pdf",
+      "pagina": "https://sapl.camaranh.rs.gov.br/materia/111752"
+     }
+    ],
+    "_detalhado": true,
+    "tram": [
+     {
+      "id": "464821",
+      "d": "2026-12-15",
+      "de": "Setor de Apoio Legislativo - APOIOLEG",
+      "para": "Arquivo - ARQUIVO",
+      "status": "Veto mantido"
+     },
+     {
+      "id": "463519",
+      "d": "2026-12-02",
+      "de": "Secretaria - SECRET",
+      "para": "Setor de Apoio Legislativo - APOIOLEG",
+      "status": "Mensagem de veto do Executivo"
+     },
+     {
+      "id": "463516",
+      "d": "2026-12-02",
+      "de": "Poder Executivo Municipal - EXEC",
+      "para": "Secretaria - SECRET",
+      "status": "Ofício do Executivo"
+     },
+     {
+      "id": "461084",
+      "d": "2026-11-11",
+      "de": "Secretaria - SECRET",
+      "para": "Poder Executivo Municipal - EXEC",
+      "status": "Autógrafo"
+     },
+     {
+      "id": "461083",
+      "d": "2026-11-11",
+      "de": "Plenário - PLEN",
+      "para": "Secretaria - SECRET",
+      "status": "Aprovado(a) em 2ª votação"
+     },
+     {
+      "id": "460861",
+      "d": "2026-11-09",
+      "de": "Plenário - PLEN",
+      "para": "Plenário - PLEN",
+      "status": "Aprovado(a) em 1ª votação"
+     },
+     {
+      "id": "460860",
+      "d": "2026-11-06",
+      "de": "Diretoria Legislativa - DIRLEGIS",
+      "para": "Plenário - PLEN",
+      "status": "Incluído(a) na Ordem do Dia"
+     },
+     {
+      "id": "458345",
+      "d": "2026-10-13",
+      "de": "COJUR - Comissão de Constituição, Justiça e Redação",
+      "para": "Diretoria Legislativa - DIRLEGIS",
+      "status": "Permanência em tramitação"
+     },
+     {
+      "id": "453634",
+      "d": "2026-08-26",
+      "de": "Gerência das Comissões - GERCOMISSOES",
+      "para": "COJUR - Comissão de Constituição, Justiça e Redação",
+      "status": "Permanência em tramitação"
+     },
+     {
+      "id": "452761",
+      "d": "2026-08-18",
+      "de": "Procuradoria-Geral - PROGER",
+      "para": "Gerência das Comissões - GERCOMISSOES",
+      "status": "Parecer de juridicidade"
+     },
+     {
+      "id": "448808",
+      "d": "2026-07-22",
+      "de": "Diretoria Legislativa - DIRLEGIS",
+      "para": "Procuradoria-Geral - PROGER",
+      "status": "Permanência em tramitação"
+     },
+     {
+      "id": "448593",
+      "d": "2026-07-20",
+      "de": "Plenário - PLEN",
+      "para": "Diretoria Legislativa - DIRLEGIS",
+      "status": "Matéria lida no Expediente"
+     },
+     {
+      "id": "448388",
+      "d": "2026-07-20",
+      "de": "Setor de Apoio Legislativo - APOIOLEG",
+      "para": "Plenário - PLEN",
+      "status": "Aguardando leitura no expediente"
+     }
+    ],
+    "_docsSapl": [
+     {
+      "id": "54752",
+      "t": "Valida ITI - of.7287 -Veto nº 3/2026 ao PL 89/2026",
+      "tipoSapl": "Validador Assinatura Digital",
+      "data": "2026-12-02",
+      "autor": "Setor de Apoio Legislativo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54752"
+     },
+     {
+      "id": "54750",
+      "t": "Resposta do Executivo",
+      "tipoSapl": "Anexo(s)",
+      "data": "2026-12-02",
+      "autor": "Poder Executivo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54750"
+     },
+     {
+      "id": "54483",
+      "t": "Of.503/2026 - Autógrafo PL 89/2026",
+      "tipoSapl": "Ofício",
+      "data": "2026-11-11",
+      "autor": "Presidente",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54483"
+     },
+     {
+      "id": "54198",
+      "t": "Parecer COEDU",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-10-07",
+      "autor": "COEDU",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54198"
+     },
+     {
+      "id": "54197",
+      "t": "Parecer CODIR",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-10-07",
+      "autor": "CODIR",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54197"
+     },
+     {
+      "id": "54073",
+      "t": "Parecer COOSP",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-09-21",
+      "autor": "COOSP",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54073"
+     },
+     {
+      "id": "54039",
+      "t": "Parecer COFIN",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-09-16",
+      "autor": "COFIN",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54039"
+     },
+     {
+      "id": "53914",
+      "t": "Parecer COJUR",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-09-01",
+      "autor": "COJUR",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53914"
+     },
+     {
+      "id": "53724",
+      "t": "Parecer n° 161/2026-PG",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-08-18",
+      "autor": "Procuradoria-Geral",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53724"
+     },
+     {
+      "id": "53414",
+      "t": "Justificativa do PL 89/2026",
+      "tipoSapl": "Justificativa",
+      "data": "2026-07-17",
+      "autor": "Vereadores Cristiano Coller, Daia Hanich, Enio Brizola, Felipe Kuhn Braun e Professora Luciana Martins",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53414"
+     }
+    ],
+    "docs": [
+     {
+      "id": "orig",
+      "t": "Texto original",
+      "tipo": "Projeto",
+      "data": "2026-07-17",
+      "u": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/108633/pl_89-2026.pdf",
+      "visto": "",
+      "txt": "ok"
+     },
+     {
+      "id": "m111752",
+      "t": "Veto nº 3/2026 – Executivo",
+      "tipo": "Veto",
+      "data": "2026-12-02",
+      "u": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/111752/of._no_7287-gp.pdf",
+      "pagina": "https://sapl.camaranh.rs.gov.br/materia/111752",
+      "ementa": "Mensagem de veto integral ao Projeto de Lei nº 89/2026.",
+      "visto": "",
+      "txt": "ok"
+     },
+     {
+      "id": "54752",
+      "t": "Valida ITI - of.7287 -Veto nº 3/2026 ao PL 89/2026",
+      "tipo": "Veto",
+      "data": "2026-12-02",
+      "autor": "Setor de Apoio Legislativo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54752",
+      "visto": "",
+      "txt": "vazio"
+     },
+     {
+      "id": "54750",
+      "t": "Resposta do Executivo",
+      "tipo": "Anexo(s)",
+      "data": "2026-12-02",
+      "autor": "Poder Executivo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54750",
+      "visto": ""
+     },
+     {
+      "id": "54483",
+      "t": "Of.503/2026 - Autógrafo PL 89/2026",
+      "tipo": "Ofício",
+      "data": "2026-11-11",
+      "autor": "Presidente",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54483",
+      "visto": "",
+      "txt": "ok"
+     },
+     {
+      "id": "54198",
+      "t": "Parecer COEDU",
+      "tipo": "Parecer de comissão – COEDU",
+      "data": "2026-10-07",
+      "autor": "COEDU",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54198",
+      "visto": ""
+     },
+     {
+      "id": "54197",
+      "t": "Parecer CODIR",
+      "tipo": "Parecer de comissão – CODIR",
+      "data": "2026-10-07",
+      "autor": "CODIR",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54197",
+      "visto": ""
+     },
+     {
+      "id": "54073",
+      "t": "Parecer COOSP",
+      "tipo": "Parecer de comissão – COOSP",
+      "data": "2026-09-21",
+      "autor": "COOSP",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54073",
+      "visto": ""
+     },
+     {
+      "id": "54039",
+      "t": "Parecer COFIN",
+      "tipo": "Parecer de comissão – COFIN",
+      "data": "2026-09-16",
+      "autor": "COFIN",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54039",
+      "visto": ""
+     },
+     {
+      "id": "53914",
+      "t": "Parecer COJUR",
+      "tipo": "Parecer de comissão – COJUR",
+      "data": "2026-09-01",
+      "autor": "COJUR",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53914",
+      "visto": ""
+     },
+     {
+      "id": "53724",
+      "t": "Parecer n° 161/2026-PG",
+      "tipo": "Parecer jurídico (Procuradoria da Câmara)",
+      "data": "2026-08-18",
+      "autor": "Procuradoria-Geral",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53724",
+      "visto": ""
+     },
+     {
+      "id": "53414",
+      "t": "Justificativa do PL 89/2026",
+      "tipo": "Justificativa",
+      "data": "2026-07-17",
+      "autor": "Vereadores Cristiano Coller, Daia Hanich, Enio Brizola, Felipe Kuhn Braun e Professora Luciana Martins",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53414",
+      "visto": ""
+     }
+    ],
+    "relev": {
+     "score": 0,
+     "nivel": "nenhuma",
+     "motivos": []
+    },
+    "temas": [
+     "Economia e Consumo"
+    ],
+    "situacaoFinal": "aprovado",
+    "desfecho": "Aprovado – Veto mantido"
    },
    "108711": {
     "id": "108711",
@@ -98940,6 +98184,714 @@
     "situacaoFinal": "arquivado",
     "desfecho": "Matéria retirada"
    },
+   "109818": {
+    "id": "109818",
+    "sigla": "PL",
+    "numero": 106,
+    "ano": 2026,
+    "tipoDesc": "Projeto de Lei",
+    "ementa": "Proíbe a veiculação de publicidade de plataformas de apostas de quota fixa (bets) em bens públicos municipais e em espaços destinados à publicidade exterior sujeitos ao poder de polícia do Município de Novo Hamburgo.",
+    "apresentacao": "2026-08-28",
+    "autores": "Professora Luciana Martins",
+    "localizacao": "Arquivo - ARQUIVO",
+    "status": "Lei sancionada pelo(a) chefe do Executivo",
+    "prazo": "",
+    "resultado": "Aprovado(a) em 2ª votação",
+    "ultTram": "2026-12-15",
+    "ultimaAcao": "Lei nº 3775, de 10 de dezembro de 2026. Para Arquivo.",
+    "vot": [
+     {
+      "d": "2026-11-25",
+      "u": "https://sapl.camaranh.rs.gov.br/sessao/2038/ordemdia"
+     },
+     {
+      "d": "2026-11-30",
+      "u": "https://sapl.camaranh.rs.gov.br/sessao/2039/ordemdia"
+     }
+    ],
+    "nDocs": 7,
+    "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/109818/pl_106-2026.docx",
+    "norma": {
+     "t": "Lei nº 3.775, de 10 de dezembro de 2026",
+     "u": "https://sapl.camaranh.rs.gov.br/norma/8933"
+    },
+    "url": "https://sapl.camaranh.rs.gov.br/materia/109818",
+    "emTramitacao": false,
+    "tipoCod": "1",
+    "_assin": "2026-12-15|Lei sancionada pelo(a) chefe do Executivo|Aprovado(a) em 2ª votação|7||2|True|False",
+    "primeiroVisto": "2026-12-11",
+    "anexadas": [],
+    "_detalhado": true,
+    "tram": [
+     {
+      "id": "464833",
+      "d": "2026-12-15",
+      "de": "Secretaria - SECRET",
+      "para": "Arquivo - ARQUIVO",
+      "status": "Lei sancionada pelo(a) chefe do Executivo"
+     },
+     {
+      "id": "464814",
+      "d": "2026-12-14",
+      "de": "Poder Executivo Municipal - EXEC",
+      "para": "Secretaria - SECRET",
+      "status": "Ofício do Executivo"
+     },
+     {
+      "id": "463358",
+      "d": "2026-12-01",
+      "de": "Secretaria - SECRET",
+      "para": "Poder Executivo Municipal - EXEC",
+      "status": "Autógrafo"
+     },
+     {
+      "id": "463177",
+      "d": "2026-11-30",
+      "de": "Plenário - PLEN",
+      "para": "Secretaria - SECRET",
+      "status": "Aprovado(a) em 2ª votação"
+     },
+     {
+      "id": "462822",
+      "d": "2026-11-25",
+      "de": "Plenário - PLEN",
+      "para": "Plenário - PLEN",
+      "status": "Aprovado(a) em 1ª votação"
+     },
+     {
+      "id": "462414",
+      "d": "2026-11-24",
+      "de": "Diretoria Legislativa - DIRLEGIS",
+      "para": "Plenário - PLEN",
+      "status": "Incluído(a) na Ordem do Dia"
+     },
+     {
+      "id": "461221",
+      "d": "2026-11-12",
+      "de": "COJUR - Comissão de Constituição, Justiça e Redação",
+      "para": "Diretoria Legislativa - DIRLEGIS",
+      "status": "Permanência em tramitação"
+     },
+     {
+      "id": "459138",
+      "d": "2026-10-21",
+      "de": "Gerência das Comissões - GERCOMISSOES",
+      "para": "COJUR - Comissão de Constituição, Justiça e Redação",
+      "status": "Permanência em tramitação"
+     },
+     {
+      "id": "458676",
+      "d": "2026-10-15",
+      "de": "Procuradoria-Geral - PROGER",
+      "para": "Gerência das Comissões - GERCOMISSOES",
+      "status": "Parecer de juridicidade"
+     },
+     {
+      "id": "454690",
+      "d": "2026-09-03",
+      "de": "Diretoria Legislativa - DIRLEGIS",
+      "para": "Procuradoria-Geral - PROGER",
+      "status": "Permanência em tramitação"
+     },
+     {
+      "id": "453918",
+      "d": "2026-08-31",
+      "de": "Plenário - PLEN",
+      "para": "Diretoria Legislativa - DIRLEGIS",
+      "status": "Matéria lida no Expediente"
+     },
+     {
+      "id": "453911",
+      "d": "2026-08-31",
+      "de": "Setor de Apoio Legislativo - APOIOLEG",
+      "para": "Plenário - PLEN",
+      "status": "Aguardando leitura no expediente"
+     }
+    ],
+    "_docsSapl": [
+     {
+      "id": "54726",
+      "t": "Of.540/2026 - Autógrafo PL 106/2026",
+      "tipoSapl": "Ofício",
+      "data": "2026-11-30",
+      "autor": "Presidente",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54726"
+     },
+     {
+      "id": "54479",
+      "t": "Parecer COOSP",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-11-11",
+      "autor": "COOSP",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54479"
+     },
+     {
+      "id": "54443",
+      "t": "Parecer CODIR",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-11-09",
+      "autor": "CODIR",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54443"
+     },
+     {
+      "id": "54321",
+      "t": "Parecer COJUR",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-10-26",
+      "autor": "COJUR",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54321"
+     },
+     {
+      "id": "54237",
+      "t": "Parecer n° 199/2026-PG",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-10-15",
+      "autor": "Procuradoria-Geral",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54237"
+     },
+     {
+      "id": "53824",
+      "t": "Justificativa do PL 106/2026",
+      "tipoSapl": "Justificativa",
+      "data": "2026-08-28",
+      "autor": "Vereadora Professora Luciana Martins",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53824"
+     }
+    ],
+    "docs": [
+     {
+      "id": "orig",
+      "t": "Texto original",
+      "tipo": "Projeto",
+      "data": "2026-08-28",
+      "u": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/109818/pl_106-2026.docx",
+      "visto": "",
+      "txt": "ok"
+     },
+     {
+      "id": "54726",
+      "t": "Of.540/2026 - Autógrafo PL 106/2026",
+      "tipo": "Ofício",
+      "data": "2026-11-30",
+      "autor": "Presidente",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54726",
+      "visto": "",
+      "txt": "ok"
+     },
+     {
+      "id": "54479",
+      "t": "Parecer COOSP",
+      "tipo": "Parecer de comissão – COOSP",
+      "data": "2026-11-11",
+      "autor": "COOSP",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54479",
+      "visto": ""
+     },
+     {
+      "id": "54443",
+      "t": "Parecer CODIR",
+      "tipo": "Parecer de comissão – CODIR",
+      "data": "2026-11-09",
+      "autor": "CODIR",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54443",
+      "visto": ""
+     },
+     {
+      "id": "54321",
+      "t": "Parecer COJUR",
+      "tipo": "Parecer de comissão – COJUR",
+      "data": "2026-10-26",
+      "autor": "COJUR",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54321",
+      "visto": ""
+     },
+     {
+      "id": "54237",
+      "t": "Parecer n° 199/2026-PG",
+      "tipo": "Parecer jurídico (Procuradoria da Câmara)",
+      "data": "2026-10-15",
+      "autor": "Procuradoria-Geral",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54237",
+      "visto": ""
+     },
+     {
+      "id": "53824",
+      "t": "Justificativa do PL 106/2026",
+      "tipo": "Justificativa",
+      "data": "2026-08-28",
+      "autor": "Vereadora Professora Luciana Martins",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53824",
+      "visto": ""
+     }
+    ],
+    "relev": {
+     "score": 5,
+     "nivel": "media",
+     "motivos": [
+      "Alienação, doação, permuta, desafetação ou uso de bens públicos",
+      "Processo administrativo / sanções administrativas"
+     ]
+    },
+    "temas": [
+     "Urbanismo e Patrimônio"
+    ],
+    "situacaoFinal": "aprovado",
+    "desfecho": "Aprovado – Lei nº 3.775, de 10 de dezembro de 2026"
+   },
+   "109820": {
+    "id": "109820",
+    "sigla": "PL",
+    "numero": 107,
+    "ano": 2026,
+    "tipoDesc": "Projeto de Lei",
+    "ementa": "Denomina Rua Rodrigo Weber Volz uma via pública.",
+    "apresentacao": "2026-08-28",
+    "autores": "Cristiano Coller",
+    "localizacao": "Arquivo - ARQUIVO",
+    "status": "Lei sancionada pelo(a) chefe do Executivo",
+    "prazo": "",
+    "resultado": "Aprovado(a) em 2ª votação",
+    "ultTram": "2026-12-15",
+    "ultimaAcao": "Lei nº 3772, de 10 de dezembro de 2026. Para Arquivo.",
+    "vot": [
+     {
+      "d": "2026-11-23",
+      "u": "https://sapl.camaranh.rs.gov.br/sessao/2037/ordemdia"
+     },
+     {
+      "d": "2026-11-25",
+      "u": "https://sapl.camaranh.rs.gov.br/sessao/2038/ordemdia"
+     }
+    ],
+    "nDocs": 7,
+    "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/109820/pl_107-2026.docx",
+    "norma": {
+     "t": "Lei nº 3.772, de 10 de dezembro de 2026",
+     "u": "https://sapl.camaranh.rs.gov.br/norma/8930"
+    },
+    "url": "https://sapl.camaranh.rs.gov.br/materia/109820",
+    "emTramitacao": false,
+    "tipoCod": "1",
+    "_assin": "2026-12-15|Lei sancionada pelo(a) chefe do Executivo|Aprovado(a) em 2ª votação|7||2|True|False",
+    "primeiroVisto": "2026-12-11",
+    "anexadas": [],
+    "_detalhado": true,
+    "tram": [
+     {
+      "id": "464830",
+      "d": "2026-12-15",
+      "de": "Secretaria - SECRET",
+      "para": "Arquivo - ARQUIVO",
+      "status": "Lei sancionada pelo(a) chefe do Executivo"
+     },
+     {
+      "id": "464810",
+      "d": "2026-12-14",
+      "de": "Poder Executivo Municipal - EXEC",
+      "para": "Secretaria - SECRET",
+      "status": "Ofício do Executivo"
+     },
+     {
+      "id": "462968",
+      "d": "2026-11-26",
+      "de": "Secretaria - SECRET",
+      "para": "Poder Executivo Municipal - EXEC",
+      "status": "Autógrafo"
+     },
+     {
+      "id": "462817",
+      "d": "2026-11-25",
+      "de": "Plenário - PLEN",
+      "para": "Secretaria - SECRET",
+      "status": "Aprovado(a) em 2ª votação"
+     },
+     {
+      "id": "462277",
+      "d": "2026-11-23",
+      "de": "Plenário - PLEN",
+      "para": "Plenário - PLEN",
+      "status": "Aprovado(a) em 1ª votação"
+     },
+     {
+      "id": "461820",
+      "d": "2026-11-19",
+      "de": "Diretoria Legislativa - DIRLEGIS",
+      "para": "Plenário - PLEN",
+      "status": "Incluído(a) na Ordem do Dia"
+     },
+     {
+      "id": "458461",
+      "d": "2026-10-14",
+      "de": "COJUR - Comissão de Constituição, Justiça e Redação",
+      "para": "Diretoria Legislativa - DIRLEGIS",
+      "status": "Permanência em tramitação"
+     },
+     {
+      "id": "457338",
+      "d": "2026-09-30",
+      "de": "Gerência das Comissões - GERCOMISSOES",
+      "para": "COJUR - Comissão de Constituição, Justiça e Redação",
+      "status": "Permanência em tramitação"
+     },
+     {
+      "id": "454688",
+      "d": "2026-09-03",
+      "de": "Diretoria Legislativa - DIRLEGIS",
+      "para": "Gerência das Comissões - GERCOMISSOES",
+      "status": "Permanência em tramitação"
+     },
+     {
+      "id": "453919",
+      "d": "2026-08-31",
+      "de": "Plenário - PLEN",
+      "para": "Diretoria Legislativa - DIRLEGIS",
+      "status": "Matéria lida no Expediente"
+     },
+     {
+      "id": "453914",
+      "d": "2026-08-31",
+      "de": "Setor de Apoio Legislativo - APOIOLEG",
+      "para": "Plenário - PLEN",
+      "status": "Aguardando leitura no expediente"
+     }
+    ],
+    "_docsSapl": [
+     {
+      "id": "54627",
+      "t": "Of.531/2026 - Autógrafo PL 107/2026",
+      "tipoSapl": "Ofício",
+      "data": "2026-11-26",
+      "autor": "Presidente",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54627"
+     },
+     {
+      "id": "54180",
+      "t": "Parecer COJUR",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-10-06",
+      "autor": "COJUR",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54180"
+     },
+     {
+      "id": "53827",
+      "t": "Pl 107/2026-Foto",
+      "tipoSapl": "Anexo(s)",
+      "data": "2026-08-28",
+      "autor": "Vereador Cristiano Coller",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53827"
+     },
+     {
+      "id": "53826",
+      "t": "Pl 107/2026-Mapa",
+      "tipoSapl": "Anexo(s)",
+      "data": "2026-08-28",
+      "autor": "Vereador Cristiano Coller",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53826"
+     },
+     {
+      "id": "53825",
+      "t": "Justificativa do PL 107/2026",
+      "tipoSapl": "Justificativa",
+      "data": "2026-08-28",
+      "autor": "Vereador Cristiano Coller",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53825"
+     }
+    ],
+    "docs": [
+     {
+      "id": "orig",
+      "t": "Texto original",
+      "tipo": "Projeto",
+      "data": "2026-08-28",
+      "u": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/109820/pl_107-2026.docx",
+      "visto": "",
+      "txt": "ok"
+     },
+     {
+      "id": "54627",
+      "t": "Of.531/2026 - Autógrafo PL 107/2026",
+      "tipo": "Ofício",
+      "data": "2026-11-26",
+      "autor": "Presidente",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54627",
+      "visto": "",
+      "txt": "ok"
+     },
+     {
+      "id": "54180",
+      "t": "Parecer COJUR",
+      "tipo": "Parecer de comissão – COJUR",
+      "data": "2026-10-06",
+      "autor": "COJUR",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54180",
+      "visto": ""
+     },
+     {
+      "id": "53827",
+      "t": "Pl 107/2026-Foto",
+      "tipo": "Anexo(s)",
+      "data": "2026-08-28",
+      "autor": "Vereador Cristiano Coller",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53827",
+      "visto": ""
+     },
+     {
+      "id": "53826",
+      "t": "Pl 107/2026-Mapa",
+      "tipo": "Anexo(s)",
+      "data": "2026-08-28",
+      "autor": "Vereador Cristiano Coller",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53826",
+      "visto": ""
+     },
+     {
+      "id": "53825",
+      "t": "Justificativa do PL 107/2026",
+      "tipo": "Justificativa",
+      "data": "2026-08-28",
+      "autor": "Vereador Cristiano Coller",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53825",
+      "visto": ""
+     }
+    ],
+    "relev": {
+     "score": 0,
+     "nivel": "nenhuma",
+     "motivos": []
+    },
+    "temas": [
+     "Homenagens e Datas"
+    ],
+    "situacaoFinal": "aprovado",
+    "desfecho": "Aprovado – Lei nº 3.772, de 10 de dezembro de 2026"
+   },
+   "109821": {
+    "id": "109821",
+    "sigla": "PL",
+    "numero": 108,
+    "ano": 2026,
+    "tipoDesc": "Projeto de Lei",
+    "ementa": "Denomina Rua Everton Raniere Kirsch Jr. uma via pública.",
+    "apresentacao": "2026-08-28",
+    "autores": "Cristiano Coller",
+    "localizacao": "Arquivo - ARQUIVO",
+    "status": "Lei sancionada pelo(a) chefe do Executivo",
+    "prazo": "",
+    "resultado": "Aprovado(a) em 2ª votação",
+    "ultTram": "2026-12-15",
+    "ultimaAcao": "Lei nº 3773, de 10 de dezembro de 2026. Para Arquivo.",
+    "vot": [
+     {
+      "d": "2026-11-23",
+      "u": "https://sapl.camaranh.rs.gov.br/sessao/2037/ordemdia"
+     },
+     {
+      "d": "2026-11-25",
+      "u": "https://sapl.camaranh.rs.gov.br/sessao/2038/ordemdia"
+     }
+    ],
+    "nDocs": 7,
+    "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/109821/pl_108-2026.docx",
+    "norma": {
+     "t": "Lei nº 3.773, de 10 de dezembro de 2026",
+     "u": "https://sapl.camaranh.rs.gov.br/norma/8931"
+    },
+    "url": "https://sapl.camaranh.rs.gov.br/materia/109821",
+    "emTramitacao": false,
+    "tipoCod": "1",
+    "_assin": "2026-12-15|Lei sancionada pelo(a) chefe do Executivo|Aprovado(a) em 2ª votação|7||2|True|False",
+    "primeiroVisto": "2026-12-11",
+    "anexadas": [],
+    "_detalhado": true,
+    "tram": [
+     {
+      "id": "464831",
+      "d": "2026-12-15",
+      "de": "Secretaria - SECRET",
+      "para": "Arquivo - ARQUIVO",
+      "status": "Lei sancionada pelo(a) chefe do Executivo"
+     },
+     {
+      "id": "464812",
+      "d": "2026-12-14",
+      "de": "Poder Executivo Municipal - EXEC",
+      "para": "Secretaria - SECRET",
+      "status": "Ofício do Executivo"
+     },
+     {
+      "id": "462969",
+      "d": "2026-11-26",
+      "de": "Secretaria - SECRET",
+      "para": "Poder Executivo Municipal - EXEC",
+      "status": "Autógrafo"
+     },
+     {
+      "id": "462818",
+      "d": "2026-11-25",
+      "de": "Plenário - PLEN",
+      "para": "Secretaria - SECRET",
+      "status": "Aprovado(a) em 2ª votação"
+     },
+     {
+      "id": "462278",
+      "d": "2026-11-23",
+      "de": "Plenário - PLEN",
+      "para": "Plenário - PLEN",
+      "status": "Aprovado(a) em 1ª votação"
+     },
+     {
+      "id": "461821",
+      "d": "2026-11-19",
+      "de": "Diretoria Legislativa - DIRLEGIS",
+      "para": "Plenário - PLEN",
+      "status": "Incluído(a) na Ordem do Dia"
+     },
+     {
+      "id": "459133",
+      "d": "2026-10-21",
+      "de": "COJUR - Comissão de Constituição, Justiça e Redação",
+      "para": "Diretoria Legislativa - DIRLEGIS",
+      "status": "Permanência em tramitação"
+     },
+     {
+      "id": "458479",
+      "d": "2026-10-14",
+      "de": "Gerência das Comissões - GERCOMISSOES",
+      "para": "COJUR - Comissão de Constituição, Justiça e Redação",
+      "status": "Permanência em tramitação"
+     },
+     {
+      "id": "454689",
+      "d": "2026-09-03",
+      "de": "Diretoria Legislativa - DIRLEGIS",
+      "para": "Gerência das Comissões - GERCOMISSOES",
+      "status": "Permanência em tramitação"
+     },
+     {
+      "id": "453920",
+      "d": "2026-08-31",
+      "de": "Plenário - PLEN",
+      "para": "Diretoria Legislativa - DIRLEGIS",
+      "status": "Matéria lida no Expediente"
+     },
+     {
+      "id": "453915",
+      "d": "2026-08-31",
+      "de": "Setor de Apoio Legislativo - APOIOLEG",
+      "para": "Plenário - PLEN",
+      "status": "Aguardando leitura no expediente"
+     }
+    ],
+    "_docsSapl": [
+     {
+      "id": "54628",
+      "t": "Of.532/2026 - Autógrafo PL 108/2026",
+      "tipoSapl": "Ofício",
+      "data": "2026-11-26",
+      "autor": "Presidente",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54628"
+     },
+     {
+      "id": "54258",
+      "t": "Parecer COJUR",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-10-19",
+      "autor": "COJUR",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54258"
+     },
+     {
+      "id": "53831",
+      "t": "Pl 108/2026-Foto",
+      "tipoSapl": "Anexo(s)",
+      "data": "2026-08-28",
+      "autor": "Vereador Cristiano Coller",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53831"
+     },
+     {
+      "id": "53830",
+      "t": "Pl 108/2026-Mapa",
+      "tipoSapl": "Anexo(s)",
+      "data": "2026-08-28",
+      "autor": "Vereador Cristiano Coller",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53830"
+     },
+     {
+      "id": "53829",
+      "t": "Justificativa do PL 108/2026",
+      "tipoSapl": "Justificativa",
+      "data": "2026-08-28",
+      "autor": "Vereador Cristiano Coller",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53829"
+     }
+    ],
+    "docs": [
+     {
+      "id": "orig",
+      "t": "Texto original",
+      "tipo": "Projeto",
+      "data": "2026-08-28",
+      "u": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/109821/pl_108-2026.docx",
+      "visto": "",
+      "txt": "ok"
+     },
+     {
+      "id": "54628",
+      "t": "Of.532/2026 - Autógrafo PL 108/2026",
+      "tipo": "Ofício",
+      "data": "2026-11-26",
+      "autor": "Presidente",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54628",
+      "visto": "",
+      "txt": "ok"
+     },
+     {
+      "id": "54258",
+      "t": "Parecer COJUR",
+      "tipo": "Parecer de comissão – COJUR",
+      "data": "2026-10-19",
+      "autor": "COJUR",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54258",
+      "visto": ""
+     },
+     {
+      "id": "53831",
+      "t": "Pl 108/2026-Foto",
+      "tipo": "Anexo(s)",
+      "data": "2026-08-28",
+      "autor": "Vereador Cristiano Coller",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53831",
+      "visto": ""
+     },
+     {
+      "id": "53830",
+      "t": "Pl 108/2026-Mapa",
+      "tipo": "Anexo(s)",
+      "data": "2026-08-28",
+      "autor": "Vereador Cristiano Coller",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53830",
+      "visto": ""
+     },
+     {
+      "id": "53829",
+      "t": "Justificativa do PL 108/2026",
+      "tipo": "Justificativa",
+      "data": "2026-08-28",
+      "autor": "Vereador Cristiano Coller",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/53829",
+      "visto": ""
+     }
+    ],
+    "relev": {
+     "score": 0,
+     "nivel": "nenhuma",
+     "motivos": []
+    },
+    "temas": [
+     "Homenagens e Datas"
+    ],
+    "situacaoFinal": "aprovado",
+    "desfecho": "Aprovado – Lei nº 3.773, de 10 de dezembro de 2026"
+   },
    "109878": {
     "id": "109878",
     "sigla": "PL",
@@ -100178,6 +100130,282 @@
     "temas": [],
     "situacaoFinal": "aprovado",
     "desfecho": "Aprovado – Lei nº 3.756, de 03 de novembro de 2026"
+   },
+   "110670": {
+    "id": "110670",
+    "sigla": "PL",
+    "numero": 120,
+    "ano": 2026,
+    "tipoDesc": "Projeto de Lei",
+    "ementa": "Institui o Marco Regulatório Municipal para a criação, o envio, a tramitação eletrônica, a gestão e a preservação de documentos nato-digitais, bem como estabelece diretrizes para a integração e a interoperabilidade entre os sistemas eletrônicos utilizados pelo Poder Executivo e pelo Poder Legislativo, e dá outras providências.",
+    "apresentacao": "2026-10-13",
+    "autores": "Executivo",
+    "localizacao": "Arquivo - ARQUIVO",
+    "status": "Lei sancionada pelo(a) chefe do Executivo",
+    "prazo": "",
+    "resultado": "Aprovado(a) em 2ª votação",
+    "ultTram": "2026-12-15",
+    "ultimaAcao": "Lei nº 3776, de 10 de dezembro de 2026. Para Arquivo.",
+    "vot": [
+     {
+      "d": "2026-11-25",
+      "u": "https://sapl.camaranh.rs.gov.br/sessao/2038/ordemdia"
+     },
+     {
+      "d": "2026-11-30",
+      "u": "https://sapl.camaranh.rs.gov.br/sessao/2039/ordemdia"
+     }
+    ],
+    "nDocs": 9,
+    "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/110670/pl_120-2026.pdf",
+    "norma": {
+     "t": "Lei nº 3.776, de 10 de dezembro de 2026",
+     "u": "https://sapl.camaranh.rs.gov.br/norma/8934"
+    },
+    "url": "https://sapl.camaranh.rs.gov.br/materia/110670",
+    "emTramitacao": false,
+    "tipoCod": "1",
+    "_assin": "2026-12-15|Lei sancionada pelo(a) chefe do Executivo|Aprovado(a) em 2ª votação|9||2|True|False",
+    "primeiroVisto": "2026-12-11",
+    "anexadas": [],
+    "_detalhado": true,
+    "tram": [
+     {
+      "id": "464834",
+      "d": "2026-12-15",
+      "de": "Secretaria - SECRET",
+      "para": "Arquivo - ARQUIVO",
+      "status": "Lei sancionada pelo(a) chefe do Executivo"
+     },
+     {
+      "id": "464815",
+      "d": "2026-12-14",
+      "de": "Poder Executivo Municipal - EXEC",
+      "para": "Secretaria - SECRET",
+      "status": "Ofício do Executivo"
+     },
+     {
+      "id": "463356",
+      "d": "2026-12-01",
+      "de": "Secretaria - SECRET",
+      "para": "Poder Executivo Municipal - EXEC",
+      "status": "Autógrafo"
+     },
+     {
+      "id": "463175",
+      "d": "2026-11-30",
+      "de": "Plenário - PLEN",
+      "para": "Secretaria - SECRET",
+      "status": "Aprovado(a) em 2ª votação"
+     },
+     {
+      "id": "462820",
+      "d": "2026-11-25",
+      "de": "Diretoria Legislativa - DIRLEGIS",
+      "para": "Plenário - PLEN",
+      "status": "Aprovado(a) em 1ª votação"
+     },
+     {
+      "id": "461220",
+      "d": "2026-11-12",
+      "de": "COJUR - Comissão de Constituição, Justiça e Redação",
+      "para": "Diretoria Legislativa - DIRLEGIS",
+      "status": "Permanência em tramitação"
+     },
+     {
+      "id": "461073",
+      "d": "2026-11-11",
+      "de": "Gerência das Comissões - GERCOMISSOES",
+      "para": "COJUR - Comissão de Constituição, Justiça e Redação",
+      "status": "Permanência em tramitação"
+     },
+     {
+      "id": "460122",
+      "d": "2026-10-28",
+      "de": "Procuradoria-Geral - PROGER",
+      "para": "Gerência das Comissões - GERCOMISSOES",
+      "status": "Parecer de juridicidade"
+     },
+     {
+      "id": "458679",
+      "d": "2026-10-15",
+      "de": "Diretoria Legislativa - DIRLEGIS",
+      "para": "Procuradoria-Geral - PROGER",
+      "status": "Permanência em tramitação"
+     },
+     {
+      "id": "458468",
+      "d": "2026-10-14",
+      "de": "Plenário - PLEN",
+      "para": "Diretoria Legislativa - DIRLEGIS",
+      "status": "Matéria lida no Expediente"
+     },
+     {
+      "id": "458218",
+      "d": "2026-10-13",
+      "de": "Setor de Apoio Legislativo - APOIOLEG",
+      "para": "Plenário - PLEN",
+      "status": "Aguardando leitura no expediente"
+     }
+    ],
+    "_docsSapl": [
+     {
+      "id": "54724",
+      "t": "Of.538/2026 - Autógrafo PL 120/2026",
+      "tipoSapl": "Ofício",
+      "data": "2026-11-30",
+      "autor": "Presidente",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54724"
+     },
+     {
+      "id": "54482",
+      "t": "Parecer COOSP",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-11-11",
+      "autor": "COOSP",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54482"
+     },
+     {
+      "id": "54439",
+      "t": "Parecer COJUR",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-11-09",
+      "autor": "COJUR",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54439"
+     },
+     {
+      "id": "54337",
+      "t": "Parecer n° 208/2026-PG",
+      "tipoSapl": "Parecer(es)",
+      "data": "2026-10-28",
+      "autor": "Procuradoria-Geral",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54337"
+     },
+     {
+      "id": "54219",
+      "t": "Validador ITI - Justificativa -PL 120/2026",
+      "tipoSapl": "Validador Assinatura Digital",
+      "data": "2026-10-13",
+      "autor": "Setor de Apoio Legislativo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54219"
+     },
+     {
+      "id": "54217",
+      "t": "Validador ITI - Of.6130",
+      "tipoSapl": "Validador Assinatura Digital",
+      "data": "2026-10-13",
+      "autor": "Setor de Apoio Legislativo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54217"
+     },
+     {
+      "id": "54215",
+      "t": "Of. nº 10-B/6130-Justificativa",
+      "tipoSapl": "Justificativa",
+      "data": "2026-10-13",
+      "autor": "Executivo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54215"
+     },
+     {
+      "id": "54214",
+      "t": "Of. nº 10-B/6130-SMGGD/DEXP/GH",
+      "tipoSapl": "Ofício",
+      "data": "2026-10-13",
+      "autor": "Executivo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54214"
+     }
+    ],
+    "docs": [
+     {
+      "id": "orig",
+      "t": "Texto original",
+      "tipo": "Projeto",
+      "data": "2026-10-13",
+      "u": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/110670/pl_120-2026.pdf",
+      "visto": "",
+      "txt": "ok"
+     },
+     {
+      "id": "54724",
+      "t": "Of.538/2026 - Autógrafo PL 120/2026",
+      "tipo": "Ofício",
+      "data": "2026-11-30",
+      "autor": "Presidente",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54724",
+      "visto": "",
+      "txt": "ok"
+     },
+     {
+      "id": "54482",
+      "t": "Parecer COOSP",
+      "tipo": "Parecer de comissão – COOSP",
+      "data": "2026-11-11",
+      "autor": "COOSP",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54482",
+      "visto": ""
+     },
+     {
+      "id": "54439",
+      "t": "Parecer COJUR",
+      "tipo": "Parecer de comissão – COJUR",
+      "data": "2026-11-09",
+      "autor": "COJUR",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54439",
+      "visto": ""
+     },
+     {
+      "id": "54337",
+      "t": "Parecer n° 208/2026-PG",
+      "tipo": "Parecer jurídico (Procuradoria da Câmara)",
+      "data": "2026-10-28",
+      "autor": "Procuradoria-Geral",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54337",
+      "visto": ""
+     },
+     {
+      "id": "54219",
+      "t": "Validador ITI - Justificativa -PL 120/2026",
+      "tipo": "Validador Assinatura Digital",
+      "data": "2026-10-13",
+      "autor": "Setor de Apoio Legislativo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54219",
+      "visto": ""
+     },
+     {
+      "id": "54217",
+      "t": "Validador ITI - Of.6130",
+      "tipo": "Validador Assinatura Digital",
+      "data": "2026-10-13",
+      "autor": "Setor de Apoio Legislativo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54217",
+      "visto": ""
+     },
+     {
+      "id": "54215",
+      "t": "Of. nº 10-B/6130-Justificativa",
+      "tipo": "Ofício",
+      "data": "2026-10-13",
+      "autor": "Executivo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54215",
+      "visto": ""
+     },
+     {
+      "id": "54214",
+      "t": "Of. nº 10-B/6130-SMGGD/DEXP/GH",
+      "tipo": "Ofício",
+      "data": "2026-10-13",
+      "autor": "Executivo",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54214",
+      "visto": ""
+     }
+    ],
+    "relev": {
+     "score": 0,
+     "nivel": "nenhuma",
+     "motivos": []
+    },
+    "temas": [],
+    "situacaoFinal": "aprovado",
+    "desfecho": "Aprovado – Lei nº 3.776, de 10 de dezembro de 2026"
    },
    "110802": {
     "id": "110802",
@@ -120045,6 +120273,59 @@
      "motivos": []
     },
     "temas": []
+   },
+   "202612741": {
+    "id": "202612741",
+    "titulo": "DECRETO MUNICIPAL Nº 12.741, DE 10/12/2026",
+    "ementa": "REGULAMENTA O ART. 79 DA LEI N° 14.133, DE 1° DE ABRIL DE 2021, PARA DISPOR SOBRE O PROCEDIMENTO AUXILIAR DE CREDENCIAMENTO PARA A CONTRATAÇÃO DE BENS E SERVIÇOS, NO ÂMBITO DA ADMINISTRAÇÃO PÚBLICA MUNICIPAL DIRETA.",
+    "status": "EM VIGOR",
+    "numero": "12.741",
+    "data": "2026-12-10",
+    "u": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=202612741",
+    "tipo": "Decretos Municipais",
+    "tipoCod": "1615",
+    "primeiroVisto": "2026-12-15",
+    "publicado": "2026-12-15",
+    "pdf": "https://www.cespro.com.br/geraPDF.php?pasta=7707/2026/D12741",
+    "assuntos": [],
+    "txt": "ok",
+    "_detalhado": true,
+    "relev": {
+     "score": 2,
+     "nivel": "baixa",
+     "motivos": [
+      "Concessões, PPPs, licitações, contratos e parcerias (consultoria da PGM)"
+     ]
+    },
+    "temas": [
+     "Organização administrativa"
+    ]
+   },
+   "202612734": {
+    "id": "202612734",
+    "titulo": "DECRETO MUNICIPAL Nº 12.734, DE 09/12/2026",
+    "ementa": "ALTERA O DECRETO MUNICIPAL N° 11.875, DE 12 DE MAIO DE 2025, QUE NOMEIA MEMBROS TITULARES E SUPLENTES DO CONSELHO GESTOR DO FUNDO MUNICIPAL DE HABITAÇÃO DE INTERESSE SOCIAL CGFMHIS, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "status": "EM VIGOR",
+    "numero": "12.734",
+    "data": "2026-12-09",
+    "u": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=202612734",
+    "tipo": "Decretos Municipais",
+    "tipoCod": "1615",
+    "primeiroVisto": "2026-12-15",
+    "publicado": "2026-12-15",
+    "pdf": "https://www.cespro.com.br/geraPDF.php?pasta=7707/2026/D12734",
+    "assuntos": [],
+    "txt": "ok",
+    "_detalhado": true,
+    "relev": {
+     "score": 0,
+     "nivel": "nenhuma",
+     "motivos": []
+    },
+    "temas": [
+     "Finanças e Orçamento",
+     "Nomeações e designações"
+    ]
    },
    "202612732": {
     "id": "202612732",
@@ -185406,7 +185687,7 @@
      "d": "2025-06-23",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-15T14:24:41.635",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/152782",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8c3da8ea-3870-4611-b3c7-4922f81a0f01",
@@ -186772,12 +187053,12 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  ESTATUTO ,  ADVOCACIA ,  DEFINIÇÃO ,  MEDIDA ,  PROTEÇÃO ,  ADVOGADO ,  AMEAÇA ,  VIOLENCIA ,  EXERCICIO ,  PROFISSÃO ,  GARANTIA ,  INTEGRIDADE ,  MORAL ,  PATRIMONIO ,  PROIBIÇÃO ,  RESTRIÇÃO ,  URGENCIA ,  PUNIÇÃO ,  CRIME ,  DESCUMPRIMENTO .",
     "apresentacao": "2024-12-30",
     "autores": "Câmara dos Deputados",
-    "situacao": "INCLUÍDA NA PAUTA DA REUNIÃO",
+    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
     "ultAndamento": {
-     "d": "2026-12-11",
-     "desc": "INCLUÍDA NA PAUTA DA REUNIÃO"
+     "d": "2026-12-15",
+     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-11T12:41:19.767",
+    "atualizado": "2026-12-15T14:20:03.987",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/167018",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5ce0f2f0-339d-42f9-9ff9-8c18c79e7332",
@@ -186791,6 +187072,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-15AGUARDANDO DESIGNAÇÃ",
+      "d": "2026-12-15",
+      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     },
      {
       "id": "2026-12-11INCLUÍDA NA PAUTA DA",
       "d": "2026-12-11",
@@ -187953,12 +188239,12 @@
     "indexacao": "REVOGAÇÃO ,  DISPOSITIVO ,  LEI FEDERAL ,  ESTATUTO ,  ADVOCACIA ,  OBJETIVO ,  DEFINIÇÃO ,  ABRANGENCIA ,  POSSIBILIDADE ,  DEDUÇÃO ,  HONORARIOS ,  AMBITO ,  JUROS DE MORA ,  PRECATORIO ,  UNIÃO FEDERAL ,  BENEFICIARIO ,  ESTADOS ,  MUNICIPIOS .",
     "apresentacao": "2026-06-11",
     "autores": "Câmara dos Deputados",
-    "situacao": "MATÉRIA DESPACHADA",
+    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
     "ultAndamento": {
-     "d": "2026-12-14",
-     "desc": "MATÉRIA DESPACHADA"
+     "d": "2026-12-15",
+     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-15T08:48:27.313",
+    "atualizado": "2026-12-15T09:07:33.98",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174591",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0b220d48-fe95-49dc-b28b-3ee41b959473",
@@ -187973,6 +188259,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-15AGUARDANDO DESIGNAÇÃ",
+      "d": "2026-12-15",
+      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     },
      {
       "id": "2026-12-14MATÉRIA DESPACHADA",
       "d": "2026-12-14",
@@ -188722,6 +189013,43 @@
      {
       "id": "2026-12-11AGUARDANDO DESPACHO",
       "d": "2026-12-11",
+      "desc": "AGUARDANDO DESPACHO"
+     }
+    ]
+   },
+   "sf-9158259": {
+    "id": "sf-9158259",
+    "casa": "sf",
+    "sigla": "PL",
+    "numero": 6288,
+    "ano": 2026,
+    "identificacao": "PL 6288/2026",
+    "ementa": "Altera a Lei nº 8.906, de 4 de julho de 1994, para assegurar participação mínima de mulheres nas listas sêxtuplas elaboradas pela Ordem dos Advogados do Brasil para o preenchimento de cargos nos tribunais judiciários.",
+    "indexacao": "",
+    "apresentacao": "2026-12-15",
+    "autores": "Senadora Soraya Thronicke (PSB/MS)",
+    "situacao": "AGUARDANDO DESPACHO",
+    "ultAndamento": {
+     "d": "2026-12-15",
+     "desc": "AGUARDANDO DESPACHO"
+    },
+    "atualizado": "2026-12-15T13:45:21.143",
+    "emTramitacao": true,
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176997",
+    "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/023ac9f8-ea85-4e12-b850-98e881b407bd",
+    "relev": {
+     "score": 4,
+     "nivel": "media",
+     "motivos": [
+      "Estatuto da Advocacia / prerrogativas do advogado"
+     ]
+    },
+    "nota": "",
+    "primeiroVisto": "2026-12-15",
+    "tram": [
+     {
+      "id": "2026-12-15AGUARDANDO DESPACHO",
+      "d": "2026-12-15",
       "desc": "AGUARDANDO DESPACHO"
      }
     ]
@@ -191654,6 +191982,422 @@
    "id": "sf-9063394",
    "data": "2026-12-15",
    "desc": "AGUARDANDO DESPACHO → MATÉRIA DESPACHADA",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "doc",
+   "id": "111217",
+   "data": "2026-12-15",
+   "desc": "Ofício: Of.558/2026 - Autógrafo Red. Final PLC 14/2026",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "111217",
+   "data": "2026-12-15",
+   "desc": "Secretaria - SECRET → Poder Executivo Municipal - EXEC – Autógrafo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "mudanca_situacao",
+   "id": "111217",
+   "data": "2026-12-15",
+   "desc": "Aprovado(a) em votação única → Autógrafo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "doc",
+   "id": "106675",
+   "data": "2026-12-15",
+   "desc": "Ofício: Of.559/2026 - Autógrafo PL 56/2026",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "106675",
+   "data": "2026-12-15",
+   "desc": "Secretaria - SECRET → Poder Executivo Municipal - EXEC – Autógrafo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "mudanca_situacao",
+   "id": "106675",
+   "data": "2026-12-15",
+   "desc": "Aprovado(a) em 2ª votação → Autógrafo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "doc",
+   "id": "110407",
+   "data": "2026-12-15",
+   "desc": "Ofício: Of.560/2026 - Autógrafo PL 116/2026",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "110407",
+   "data": "2026-12-15",
+   "desc": "Secretaria - SECRET → Poder Executivo Municipal - EXEC – Autógrafo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "mudanca_situacao",
+   "id": "110407",
+   "data": "2026-12-15",
+   "desc": "Aprovado(a) em 2ª votação → Autógrafo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "doc",
+   "id": "111975",
+   "data": "2026-12-15",
+   "desc": "Ofício: OF. 565/2026 - Autógrafo PL 143/2026",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "111975",
+   "data": "2026-12-15",
+   "desc": "Secretaria - SECRET → Poder Executivo Municipal - EXEC – Autógrafo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "mudanca_situacao",
+   "id": "111975",
+   "data": "2026-12-15",
+   "desc": "Aprovado(a) em 2ª votação → Autógrafo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "107535",
+   "data": "2026-12-15",
+   "desc": "Secretaria - SECRET → Arquivo - ARQUIVO – Lei sancionada pelo(a) chefe do Executivo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "107535",
+   "data": "2026-12-14",
+   "desc": "Poder Executivo Municipal - EXEC → Secretaria - SECRET – Ofício do Executivo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "mudanca_situacao",
+   "id": "107535",
+   "data": "2026-12-15",
+   "desc": "Autógrafo → Lei sancionada pelo(a) chefe do Executivo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "norma_gerada",
+   "id": "107535",
+   "data": "2026-12-15",
+   "desc": "Norma vinculada: Lei nº 3.770, de 10 de dezembro de 2026",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "saiu_tramitacao",
+   "id": "107535",
+   "data": "2026-12-15",
+   "desc": "Aprovado – Lei nº 3.770, de 10 de dezembro de 2026",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "108539",
+   "data": "2026-12-15",
+   "desc": "Secretaria - SECRET → Arquivo - ARQUIVO – Lei sancionada pelo(a) chefe do Executivo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "108539",
+   "data": "2026-12-14",
+   "desc": "Poder Executivo Municipal - EXEC → Secretaria - SECRET – Ofício do Executivo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "mudanca_situacao",
+   "id": "108539",
+   "data": "2026-12-15",
+   "desc": "Autógrafo → Lei sancionada pelo(a) chefe do Executivo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "norma_gerada",
+   "id": "108539",
+   "data": "2026-12-15",
+   "desc": "Norma vinculada: Lei nº 3.771, de 10 de dezembro de 2026",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "saiu_tramitacao",
+   "id": "108539",
+   "data": "2026-12-15",
+   "desc": "Aprovado – Lei nº 3.771, de 10 de dezembro de 2026",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "108633",
+   "data": "2026-12-15",
+   "desc": "Setor de Apoio Legislativo - APOIOLEG → Arquivo - ARQUIVO – Veto mantido",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "mudanca_situacao",
+   "id": "108633",
+   "data": "2026-12-15",
+   "desc": "Mensagem de veto do Executivo → Veto mantido",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "saiu_tramitacao",
+   "id": "108633",
+   "data": "2026-12-15",
+   "desc": "Aprovado – Veto mantido",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "109818",
+   "data": "2026-12-15",
+   "desc": "Secretaria - SECRET → Arquivo - ARQUIVO – Lei sancionada pelo(a) chefe do Executivo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "109818",
+   "data": "2026-12-14",
+   "desc": "Poder Executivo Municipal - EXEC → Secretaria - SECRET – Ofício do Executivo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "mudanca_situacao",
+   "id": "109818",
+   "data": "2026-12-15",
+   "desc": "Autógrafo → Lei sancionada pelo(a) chefe do Executivo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "norma_gerada",
+   "id": "109818",
+   "data": "2026-12-15",
+   "desc": "Norma vinculada: Lei nº 3.775, de 10 de dezembro de 2026",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "saiu_tramitacao",
+   "id": "109818",
+   "data": "2026-12-15",
+   "desc": "Aprovado – Lei nº 3.775, de 10 de dezembro de 2026",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "109820",
+   "data": "2026-12-15",
+   "desc": "Secretaria - SECRET → Arquivo - ARQUIVO – Lei sancionada pelo(a) chefe do Executivo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "109820",
+   "data": "2026-12-14",
+   "desc": "Poder Executivo Municipal - EXEC → Secretaria - SECRET – Ofício do Executivo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "mudanca_situacao",
+   "id": "109820",
+   "data": "2026-12-15",
+   "desc": "Autógrafo → Lei sancionada pelo(a) chefe do Executivo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "norma_gerada",
+   "id": "109820",
+   "data": "2026-12-15",
+   "desc": "Norma vinculada: Lei nº 3.772, de 10 de dezembro de 2026",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "saiu_tramitacao",
+   "id": "109820",
+   "data": "2026-12-15",
+   "desc": "Aprovado – Lei nº 3.772, de 10 de dezembro de 2026",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "109821",
+   "data": "2026-12-15",
+   "desc": "Secretaria - SECRET → Arquivo - ARQUIVO – Lei sancionada pelo(a) chefe do Executivo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "109821",
+   "data": "2026-12-14",
+   "desc": "Poder Executivo Municipal - EXEC → Secretaria - SECRET – Ofício do Executivo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "mudanca_situacao",
+   "id": "109821",
+   "data": "2026-12-15",
+   "desc": "Autógrafo → Lei sancionada pelo(a) chefe do Executivo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "norma_gerada",
+   "id": "109821",
+   "data": "2026-12-15",
+   "desc": "Norma vinculada: Lei nº 3.773, de 10 de dezembro de 2026",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "saiu_tramitacao",
+   "id": "109821",
+   "data": "2026-12-15",
+   "desc": "Aprovado – Lei nº 3.773, de 10 de dezembro de 2026",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "110670",
+   "data": "2026-12-15",
+   "desc": "Secretaria - SECRET → Arquivo - ARQUIVO – Lei sancionada pelo(a) chefe do Executivo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "110670",
+   "data": "2026-12-14",
+   "desc": "Poder Executivo Municipal - EXEC → Secretaria - SECRET – Ofício do Executivo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "mudanca_situacao",
+   "id": "110670",
+   "data": "2026-12-15",
+   "desc": "Autógrafo → Lei sancionada pelo(a) chefe do Executivo",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "norma_gerada",
+   "id": "110670",
+   "data": "2026-12-15",
+   "desc": "Norma vinculada: Lei nº 3.776, de 10 de dezembro de 2026",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "saiu_tramitacao",
+   "id": "110670",
+   "data": "2026-12-15",
+   "desc": "Aprovado – Lei nº 3.776, de 10 de dezembro de 2026",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cespro",
+   "tipo": "nova_norma",
+   "id": "202612741",
+   "data": "2026-12-15",
+   "desc": "DECRETO MUNICIPAL Nº 12.741, DE 10/12/2026 – REGULAMENTA O ART. 79 DA LEI N° 14.133, DE 1° DE ABRIL DE 2021, PARA DISPOR SOBRE O PROCEDIMENTO AUXILIAR DE CREDENCIAMENTO PARA A CONTRATAÇÃO DE BENS E SERVIÇOS, NO ÂMBITO DA ADMINISTRAÇÃO PÚBLICA MUNICIPAL DIRETA.",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cespro",
+   "tipo": "nova_norma",
+   "id": "202612734",
+   "data": "2026-12-15",
+   "desc": "DECRETO MUNICIPAL Nº 12.734, DE 09/12/2026 – ALTERA O DECRETO MUNICIPAL N° 11.875, DE 12 DE MAIO DE 2025, QUE NOMEIA MEMBROS TITULARES E SUPLENTES DO CONSELHO GESTOR DO FUNDO MUNICIPAL DE HABITAÇÃO DE INTERESSE SOCIAL CGFMHIS, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-8783916",
+   "data": "2026-12-15",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-8783916",
+   "data": "2026-12-15",
+   "desc": "INCLUÍDA NA PAUTA DA REUNIÃO → AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-9063394",
+   "data": "2026-12-15",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-9063394",
+   "data": "2026-12-15",
+   "desc": "MATÉRIA DESPACHADA → AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "sf",
+   "tipo": "novo_processo",
+   "id": "sf-9158259",
+   "data": "2026-12-15",
+   "desc": "Altera a Lei nº 8.906, de 4 de julho de 1994, para assegurar participação mínima de mulheres nas listas sêxtuplas elaboradas pela Ordem dos Advogados do Brasil para o preenchimento de cargos nos tribunais judiciários.",
    "coleta": "2026-12-15"
   }
  ],
