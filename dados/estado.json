@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "inicioMonitoramento": "2026-12-11",
- "ultimaColeta": "2026-12-14 18:23",
+ "ultimaColeta": "2026-12-15 09:39",
  "execucoes": [
   {
    "inicio": "2026-12-11 16:52",
@@ -63,6 +63,15 @@
    "falhas": [],
    "acessos": 188,
    "eventos": 23
+  },
+  {
+   "inicio": "2026-12-15 09:34",
+   "tipo": "coleta",
+   "textosPendentes": 0,
+   "fim": "2026-12-15 09:40",
+   "falhas": [],
+   "acessos": 157,
+   "eventos": 12
   }
  ],
  "camara": {
@@ -3345,19 +3354,19 @@
     "apresentacao": "2026-11-26",
     "autores": "Executivo",
     "localizacao": "Procuradoria-Geral - PROGER",
-    "status": "Permanência em tramitação",
+    "status": "Apresentação de Mensagem Retificativa",
     "prazo": "",
     "resultado": "Matéria lida",
-    "ultTram": "2026-12-01",
-    "ultimaAcao": "Encaminhado à Procuradoria-Geral.",
+    "ultTram": "2026-12-14",
+    "ultimaAcao": "Mensagem Retificativa anexada nos Documentos Acessórios do Projeto.",
     "vot": [],
-    "nDocs": 4,
+    "nDocs": 5,
     "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/111646/plc_20-2026.pdf",
     "norma": null,
     "url": "https://sapl.camaranh.rs.gov.br/materia/111646",
     "emTramitacao": true,
     "tipoCod": "5",
-    "_assin": "2026-12-01|Permanência em tramitação|Matéria lida|4|111931|0|False|True",
+    "_assin": "2026-12-14|Apresentação de Mensagem Retificativa|Matéria lida|5|111931|0|False|True",
     "primeiroVisto": "2026-12-11",
     "anexadas": [
      {
@@ -3375,6 +3384,13 @@
     ],
     "_detalhado": true,
     "tram": [
+     {
+      "id": "464802",
+      "d": "2026-12-14",
+      "de": "Procuradoria-Geral - PROGER",
+      "para": "Procuradoria-Geral - PROGER",
+      "status": "Apresentação de Mensagem Retificativa"
+     },
      {
       "id": "463289",
       "d": "2026-12-01",
@@ -3398,6 +3414,14 @@
      }
     ],
     "_docsSapl": [
+     {
+      "id": "54861",
+      "t": "Mensagem Retificativa ao PLC 20/2026 - Of.7492",
+      "tipoSapl": "MENSAGEM RETIFICATIVA",
+      "data": "2026-12-14",
+      "autor": "Prefeito Municipal",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54861"
+     },
      {
       "id": "54702",
       "t": "Valida - oF.7087 - PLC 20/2026",
@@ -3450,6 +3474,16 @@
       "pagina": "https://sapl.camaranh.rs.gov.br/materia/111931",
       "ementa": "Altera os dispositivos que menciona do Projeto de Lei Complementar nº 20/2026.",
       "visto": "",
+      "txt": "ok"
+     },
+     {
+      "id": "54861",
+      "t": "Mensagem Retificativa ao PLC 20/2026 - Of.7492",
+      "tipo": "Mensagem do Executivo",
+      "data": "2026-12-14",
+      "autor": "Prefeito Municipal",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54861",
+      "visto": "2026-12-15",
       "txt": "ok"
      },
      {
@@ -3681,19 +3715,19 @@
     "apresentacao": "2026-11-26",
     "autores": "Executivo",
     "localizacao": "Procuradoria-Geral - PROGER",
-    "status": "Permanência em tramitação",
+    "status": "Apresentação de Mensagem Retificativa",
     "prazo": "",
     "resultado": "Matéria lida",
-    "ultTram": "2026-12-01",
-    "ultimaAcao": "Encaminhado à Procuradoria-Geral.",
+    "ultTram": "2026-12-14",
+    "ultimaAcao": "Mensagem Retificativa anexada nos Documentos Acessórios do Projeto.",
     "vot": [],
-    "nDocs": 6,
+    "nDocs": 7,
     "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/111648/plc_22-2026.pdf",
     "norma": null,
     "url": "https://sapl.camaranh.rs.gov.br/materia/111648",
     "emTramitacao": true,
     "tipoCod": "5",
-    "_assin": "2026-12-01|Permanência em tramitação|Matéria lida|6|111888,111941,111948|0|False|True",
+    "_assin": "2026-12-14|Apresentação de Mensagem Retificativa|Matéria lida|7|111888,111941,111948|0|False|True",
     "primeiroVisto": "2026-12-11",
     "anexadas": [
      {
@@ -3724,6 +3758,13 @@
     "_detalhado": true,
     "tram": [
      {
+      "id": "464804",
+      "d": "2026-12-14",
+      "de": "Procuradoria-Geral - PROGER",
+      "para": "Procuradoria-Geral - PROGER",
+      "status": "Apresentação de Mensagem Retificativa"
+     },
+     {
       "id": "463330",
       "d": "2026-12-01",
       "de": "Diretoria Legislativa - DIRLEGIS",
@@ -3746,6 +3787,14 @@
      }
     ],
     "_docsSapl": [
+     {
+      "id": "54862",
+      "t": "Mensagem Retificativa ao PLC 22/2026 - Of.7493",
+      "tipoSapl": "MENSAGEM RETIFICATIVA",
+      "data": "2026-12-14",
+      "autor": "Prefeito Municipal",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54862"
+     },
      {
       "id": "54707",
       "t": "Valida - Justificativa - PLC 22/2026",
@@ -3826,6 +3875,16 @@
       "ementa": "Acrescenta dispositivo ao art. 61 do Projeto de Lei Complementar nº 22/2026, que “Disciplina o uso, a ocupação e o parcelamento do solo no Município de Novo Hamburgo, em conformidade com o Plano Diretor Urbanístico Ambiental – PDUA, e dá outras providências”.",
       "visto": "",
       "txt": "ok"
+     },
+     {
+      "id": "54862",
+      "t": "Mensagem Retificativa ao PLC 22/2026 - Of.7493",
+      "tipo": "Mensagem do Executivo",
+      "data": "2026-12-14",
+      "autor": "Prefeito Municipal",
+      "u": "https://sapl.camaranh.rs.gov.br/materia/docacessorio/texto/54862",
+      "visto": "2026-12-15",
+      "txt": "falha"
      },
      {
       "id": "54707",
@@ -24905,16 +24964,20 @@
     "ementa": "Autoriza o Poder Executivo a aportar recursos para a implantação de 300 unidades habitacionais no empreendimento Morada do Sol, no âmbito do Programa Minha Casa, Minha Vida.",
     "apresentacao": "2026-12-14",
     "autores": "Executivo",
-    "localizacao": "Plenário - PLEN",
-    "status": "Aprovado(a) em 1ª votação",
+    "localizacao": "Secretaria - SECRET",
+    "status": "Aprovado(a) em 2ª votação",
     "prazo": "",
-    "resultado": "Aprovado(a) em 1ª votação",
+    "resultado": "Aprovado(a) em 2ª votação",
     "ultTram": "2026-12-14",
-    "ultimaAcao": "Projeto aprovado com 13 votos favoráveis, em votação SIMBÓLICA, na Ordem do Dia da Sessão Ordinária de 14 de dezembro de 2026, conforme a Ata nº 84/2026. Os vereadores Cristiano Coller, Daia Hanich, Deza Guerreiro, Eliton Avila, Enio Brizola, Felipe Kuhn Braun, Giovani Caju, Ico Heming, Ito Luciano, Joelson de Araújo, Nor Boeno, Professora Luciana Martins e Ricardo Ritter-Ica votaram SIM. O vereador Juliano Souto presidia a sessão.",
+    "ultimaAcao": "Projeto aprovado em 2ª votação com 13 votos favoráveis, em votação NOMINAL, na Ordem do Dia da Sessão Extraordinária de 14 de dezembro de 2026, conforme a Ata nº 2/2026. Os vereadores Cristiano Coller, Daia Hanich, Deza Guerreiro, Eliton Avila, Enio Brizola, Felipe Kuhn Braun, Giovani Caju, Ico Heming, Ito Luciano, Joelson de Araújo, Nor Boeno, Professora Luciana Martins e Ricardo Ritter-Ica votaram SIM. O vereador Juliano Souto presidia a sessão.",
     "vot": [
      {
       "d": "2026-12-14",
       "u": "https://sapl.camaranh.rs.gov.br/sessao/2043/ordemdia"
+     },
+     {
+      "d": "2026-12-14",
+      "u": "https://sapl.camaranh.rs.gov.br/sessao/2046/ordemdia"
      }
     ],
     "nDocs": 4,
@@ -24923,11 +24986,18 @@
     "url": "https://sapl.camaranh.rs.gov.br/materia/111975",
     "emTramitacao": true,
     "tipoCod": "1",
-    "_assin": "2026-12-14|Aprovado(a) em 1ª votação|Aprovado(a) em 1ª votação|4||1|False|True",
+    "_assin": "2026-12-14|Aprovado(a) em 2ª votação|Aprovado(a) em 2ª votação|4||2|False|True",
     "primeiroVisto": "2026-12-14",
     "anexadas": [],
     "_detalhado": true,
     "tram": [
+     {
+      "id": "464803",
+      "d": "2026-12-14",
+      "de": "Plenário - PLEN",
+      "para": "Secretaria - SECRET",
+      "status": "Aprovado(a) em 2ª votação"
+     },
      {
       "id": "464718",
       "d": "2026-12-14",
@@ -165924,13 +165994,13 @@
     "indexacao": "Regulamentação, negociação coletiva de trabalho, representação sindical, sindicato, servidor público, empregado público, administração direta, autarquia, fundação pública, União, Estado (ente federado), Distrito Federal (Brasil), Município, relações trabalhistas. _Alteração, Regime Jurídico Único dos Servidores Públicos Civis da União (1990), garantia, direito à livre associação sindical, licença remunerada, mandato sindical. ",
     "apresentacao": "2026-04-16",
     "autores": "Poder Executivo",
-    "situacao": "Pronta para Pauta",
+    "situacao": "Aguardando Deliberação",
     "orgao": "PLEN",
     "ultAndamento": {
-     "d": "2026-09-03",
-     "desc": "Encerramentos – Matéria não apreciada em face do encerramento da Sessão."
+     "d": "2026-12-14",
+     "desc": "Encerramentos – Matéria não apreciada em face do encerramento da Ordem do Dia."
     },
-    "seq": 32,
+    "seq": 33,
     "emTramitacao": true,
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617268",
     "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3115560",
@@ -165944,6 +166014,13 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "33",
+      "d": "2026-12-14",
+      "orgao": "PLEN",
+      "desc": "Encerramentos – Matéria não apreciada em face do encerramento da Ordem do Dia.",
+      "u": ""
+     },
      {
       "id": "32",
       "d": "2026-09-03",
@@ -187876,12 +187953,12 @@
     "indexacao": "REVOGAÇÃO ,  DISPOSITIVO ,  LEI FEDERAL ,  ESTATUTO ,  ADVOCACIA ,  OBJETIVO ,  DEFINIÇÃO ,  ABRANGENCIA ,  POSSIBILIDADE ,  DEDUÇÃO ,  HONORARIOS ,  AMBITO ,  JUROS DE MORA ,  PRECATORIO ,  UNIÃO FEDERAL ,  BENEFICIARIO ,  ESTADOS ,  MUNICIPIOS .",
     "apresentacao": "2026-06-11",
     "autores": "Câmara dos Deputados",
-    "situacao": "AGUARDANDO DESPACHO",
+    "situacao": "MATÉRIA DESPACHADA",
     "ultAndamento": {
-     "d": "2026-06-12",
-     "desc": "AGUARDANDO DESPACHO"
+     "d": "2026-12-14",
+     "desc": "MATÉRIA DESPACHADA"
     },
-    "atualizado": "2026-06-19T10:15:04.972",
+    "atualizado": "2026-12-15T08:48:27.313",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174591",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0b220d48-fe95-49dc-b28b-3ee41b959473",
@@ -187896,6 +187973,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-14MATÉRIA DESPACHADA",
+      "d": "2026-12-14",
+      "desc": "MATÉRIA DESPACHADA"
+     },
      {
       "id": "2026-06-12AGUARDANDO DESPACHO",
       "d": "2026-06-12",
@@ -188645,7 +188727,7 @@
     ]
    }
   },
-  "cdVarreduraAte": "2026-12-14"
+  "cdVarreduraAte": "2026-12-15"
  },
  "eventos": [
   {
@@ -191477,11 +191559,107 @@
    "data": "2026-12-14",
    "desc": "Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), para autorizar o compartilhamento de informações protegidas por sigilo fiscal com órgãos responsáveis pela gestão de programas federais de transferência de renda e benefícios socioassistenciais, para fins de verificação dos requisitos legais de elegibilidade e prevenção de pagamentos indevidos.",
    "coleta": "2026-12-14"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "doc",
+   "id": "111646",
+   "data": "2026-12-14",
+   "desc": "Mensagem do Executivo: Mensagem Retificativa ao PLC 20/2026 - Of.7492",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "111646",
+   "data": "2026-12-14",
+   "desc": "Procuradoria-Geral - PROGER → Procuradoria-Geral - PROGER – Apresentação de Mensagem Retificativa",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "mudanca_situacao",
+   "id": "111646",
+   "data": "2026-12-15",
+   "desc": "Permanência em tramitação → Apresentação de Mensagem Retificativa",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "doc",
+   "id": "111648",
+   "data": "2026-12-14",
+   "desc": "Mensagem do Executivo: Mensagem Retificativa ao PLC 22/2026 - Of.7493",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "111648",
+   "data": "2026-12-14",
+   "desc": "Procuradoria-Geral - PROGER → Procuradoria-Geral - PROGER – Apresentação de Mensagem Retificativa",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "mudanca_situacao",
+   "id": "111648",
+   "data": "2026-12-15",
+   "desc": "Permanência em tramitação → Apresentação de Mensagem Retificativa",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "nova_tramitacao",
+   "id": "111975",
+   "data": "2026-12-14",
+   "desc": "Plenário - PLEN → Secretaria - SECRET – Aprovado(a) em 2ª votação",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "mudanca_situacao",
+   "id": "111975",
+   "data": "2026-12-15",
+   "desc": "Aprovado(a) em 1ª votação → Aprovado(a) em 2ª votação",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cd",
+   "tipo": "nova_tramitacao",
+   "id": "cd-2617268",
+   "data": "2026-12-14",
+   "desc": "Encerramentos – Matéria não apreciada em face do encerramento da Ordem do Dia.",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cd",
+   "tipo": "mudanca_situacao",
+   "id": "cd-2617268",
+   "data": "2026-12-15",
+   "desc": "Pronta para Pauta → Aguardando Deliberação",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-9063394",
+   "data": "2026-12-14",
+   "desc": "MATÉRIA DESPACHADA",
+   "coleta": "2026-12-15"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-9063394",
+   "data": "2026-12-15",
+   "desc": "AGUARDANDO DESPACHO → MATÉRIA DESPACHADA",
+   "coleta": "2026-12-15"
   }
  ],
  "_inicializadas": {
-  "camara": "2026-12-14",
-  "cespro": "2026-12-14",
-  "federal": "2026-12-14"
+  "camara": "2026-12-15",
+  "cespro": "2026-12-15",
+  "federal": "2026-12-15"
  }
 }
