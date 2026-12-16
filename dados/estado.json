@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "inicioMonitoramento": "2026-12-11",
- "ultimaColeta": "2026-12-16 08:56",
+ "ultimaColeta": "2026-12-16 17:57",
  "execucoes": [
   {
    "inicio": "2026-12-11 16:52",
@@ -90,6 +90,15 @@
    "falhas": [],
    "acessos": 162,
    "eventos": 6
+  },
+  {
+   "inicio": "2026-12-16 17:47",
+   "tipo": "coleta",
+   "textosPendentes": 0,
+   "fim": "2026-12-16 17:57",
+   "falhas": [],
+   "acessos": 174,
+   "eventos": 18
   }
  ],
  "camara": {
@@ -166284,13 +166293,13 @@
     "indexacao": "Regulamentação, negociação coletiva de trabalho, representação sindical, sindicato, servidor público, empregado público, administração direta, autarquia, fundação pública, União, Estado (ente federado), Distrito Federal (Brasil), Município, relações trabalhistas. _Alteração, Regime Jurídico Único dos Servidores Públicos Civis da União (1990), garantia, direito à livre associação sindical, licença remunerada, mandato sindical. ",
     "apresentacao": "2026-04-16",
     "autores": "Poder Executivo",
-    "situacao": "Aguardando Deliberação",
-    "orgao": "CCP",
+    "situacao": "Aguardando Envio ao Senado Federal",
+    "orgao": "PLEN",
     "ultAndamento": {
-     "d": "2026-12-15",
-     "desc": "Publicação de Proposição – Encaminhada à publicação. Parecer Proferido em Plenário publicado em avulso e no DCD de 16/12/2026, Letra A."
+     "d": "2026-12-16",
+     "desc": "Encaminhamento (Plenário) – A matéria vai ao Senado Federal (PL 1.893-B/2026)."
     },
-    "seq": 40,
+    "seq": 57,
     "emTramitacao": true,
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617268",
     "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3115560",
@@ -166304,6 +166313,125 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "57",
+      "d": "2026-12-16",
+      "orgao": "PLEN",
+      "desc": "Encaminhamento (Plenário) – A matéria vai ao Senado Federal (PL 1.893-B/2026).",
+      "u": ""
+     },
+     {
+      "id": "56",
+      "d": "2026-12-16",
+      "orgao": "PLEN",
+      "desc": "Aprovação de Proposição (Plenário) – Aprovada a Redação Final assinada pelo relator, Dep. André Figueiredo (PDT-CE).",
+      "u": ""
+     },
+     {
+      "id": "55",
+      "d": "2026-12-16",
+      "orgao": "PLEN",
+      "desc": "Votação (Plenário) – Votação da Redação Final.",
+      "u": ""
+     },
+     {
+      "id": "54",
+      "d": "2026-12-16",
+      "orgao": "PLEN",
+      "desc": "Retirada pelo Autor(a) (Plenário) – Retirado o DTQ 3 (UNIÃO, PP, PSD, REPUBLICANOS, MDB, Federação PSDB CIDADANIA, PODE): Destaque de Emenda de Plenário n. 6. (161, II)",
+      "u": ""
+     },
+     {
+      "id": "53",
+      "d": "2026-12-16",
+      "orgao": "PLEN",
+      "desc": "Retirada pelo Autor(a) (Plenário) – Retirado o DTQ 2 (Fdr PSOL-REDE): Destaque para Votação em Separado do §2º, do art. 6º do Substitutivo, apresentado ao PL 1893/2026, para fins de supressão. (161, I)",
+      "u": ""
+     },
+     {
+      "id": "52",
+      "d": "2026-12-16",
+      "orgao": "PLEN",
+      "desc": "Retirada pelo Autor(a) (Plenário) – Retirado o DTQ 1 (Fdr PSOL-REDE): Destaque para Votação em Separado do § 2º, do art. 6º (para sua supressão), apresentado ao PL 1893/2026. (161, I)",
+      "u": ""
+     },
+     {
+      "id": "51",
+      "d": "2026-12-16",
+      "orgao": "PLEN",
+      "desc": "Manutenção do texto (Plenário) – Mantido o texto.",
+      "u": ""
+     },
+     {
+      "id": "50",
+      "d": "2026-12-16",
+      "orgao": "PLEN",
+      "desc": "Encaminhamento da Votação – Encaminhou a Votação o Deputado Tarcísio Motta (PSOL/RJ).",
+      "u": ""
+     },
+     {
+      "id": "49",
+      "d": "2026-12-16",
+      "orgao": "PLEN",
+      "desc": "Destaques (Plenário) – Votação do DTQ 4 (Fdr PSOL-REDE): Destaque para Votação em Separado do §1º, do art. 6º da Subemenda Substitutiva, apresentado ao PL 1893/2026, para fins de supressão. (161, I)",
+      "u": ""
+     },
+     {
+      "id": "48",
+      "d": "2026-12-16",
+      "orgao": "PLEN",
+      "desc": "Prejudicialidade (Plenário) – Em consequência, ficam prejudicados o Substitutivo, a proposição inicial e as emendas apresentadas.",
+      "u": ""
+     },
+     {
+      "id": "47",
+      "d": "2026-12-16",
+      "orgao": "PLEN",
+      "desc": "Aprovação de Proposição (Plenário) – Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 1.893, de 2026, adotada pelo relator da Comissão de Administração e Serviço Público, ressalvado o destaque.",
+      "u": ""
+     },
+     {
+      "id": "46",
+      "d": "2026-12-16",
+      "orgao": "PLEN",
+      "desc": "Votação (Plenário) – Votação em turno único.",
+      "u": ""
+     },
+     {
+      "id": "45",
+      "d": "2026-12-16",
+      "orgao": "PLEN",
+      "desc": "Parecer do(a) Relator(a) – Parecer às Emendas de Plenário proferido pelo Relator Dep. André Figueiredo (PDT/CE) pela:• Comissão de Trabalho, que conclui pela aprovação das Emendas de Plenário nºs 1, 2 e 6, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Administração e Serviço Público, e pela rejeição das demais emendas.• Comissão de Administração e Serviço Público, que conclui pela aprovação das Emendas de Plenário nºs 1, 2 e 6, com a Subemenda Substitutiva adotada, e pela rejeição das demais emendas.• Comissão de Finanças e Tributação, que conclui pela não implicação em receitas ou despesas públicas de todas as Emendas de Plenário e da Subemenda Substitutiva adotada pelo relator da Comissão de Administração e Serviço Público.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário e da Subemenda Substitutiva adotada pelo relator da Comissão de Administração e Serviço Público.",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3217235"
+     },
+     {
+      "id": "44",
+      "d": "2026-12-16",
+      "orgao": "PLEN",
+      "desc": "Retirada pelo Autor(a) (Plenário) – Retirada a Emenda de Plenário nº 4 pelo autor.",
+      "u": ""
+     },
+     {
+      "id": "43",
+      "d": "2026-12-16",
+      "orgao": "PLEN",
+      "desc": "Acessórios – O Projeto foi emendado. Foram apresentadas as Emendas de Plenário n°s 1 a 6.",
+      "u": ""
+     },
+     {
+      "id": "42",
+      "d": "2026-12-16",
+      "orgao": "PLEN",
+      "desc": "Encerramento de Discussão – Encerrada a discussão.",
+      "u": ""
+     },
+     {
+      "id": "41",
+      "d": "2026-12-16",
+      "orgao": "PLEN",
+      "desc": "Discussão (Plenário) – Discussão em turno único.",
+      "u": ""
+     },
      {
       "id": "39",
       "d": "2026-12-15",
@@ -166464,69 +166592,6 @@
       "orgao": "CCP",
       "desc": "Publicação de Proposição – Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 02/07/2026.",
       "u": ""
-     },
-     {
-      "id": "14",
-      "d": "2026-06-09",
-      "orgao": "PLEN",
-      "desc": "Aprovação de Urgência (154, 155 ou 64 CF) – Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 2399/2026.",
-      "u": ""
-     },
-     {
-      "id": "13",
-      "d": "2026-06-09",
-      "orgao": "PLEN",
-      "desc": "Aprovação de Urgência (154, 155 ou 64 CF) – Aprovado o requerimento nº 2399/2026,dos Srs. Paulo Pimenta e Adolfo Viana, que solicita urgência (art. 155) para o PL 1893/2026.",
-      "u": ""
-     },
-     {
-      "id": "12",
-      "d": "2026-06-08",
-      "orgao": "MESA",
-      "desc": "Apresentação de Requerimento – Apresentação do REQ n. 3368/2026 (Requerimento de Inclusão de Matéria na Ordem do Dia), pela Deputada Denise Pessôa (PT/RS -Fdr PT-PCdoB-PV), que \"Requer a inclusão na Ordem do Dia do PL 1893/2026, que “Dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11 de dezembro de 1990.”\".",
-      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3142757"
-     },
-     {
-      "id": "11",
-      "d": "2026-05-06",
-      "orgao": "MESA",
-      "desc": "Apresentação de Requerimento – Apresentação do REQ n. 2663/2026 (Requerimento de Constituição de Comissão Especial de Projeto), pelo Deputado Beto Preto (PSD/PR), que \"Requer a criação de Comissão Especial para debater o Projeto de Lei 1.893/2026 que “Dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei n° 8.112, de 11 de dezembro de 1990\".",
-      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3124472"
-     },
-     {
-      "id": "10",
-      "d": "2026-04-27",
-      "orgao": "MESA",
-      "desc": "Apresentação de Requerimento – Apresentação do REQ n. 2399/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelos Deputados Paulo Pimenta (PT/RS -Fdr PT-PCdoB-PV) e Adolfo Viana PSDB      , que \"Requer, nos termos do artigo 155 do Regimento Interno, tramitação sob o regime de urgência do Projeto de Lei nº 1.893, de 2026\".",
-      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3118537"
-     },
-     {
-      "id": "8",
-      "d": "2026-04-22",
-      "orgao": "PLEN",
-      "desc": "Designação de Relator(a) – Designado Relator, Dep. André Figueiredo (PDT-CE).",
-      "u": ""
-     },
-     {
-      "id": "5",
-      "d": "2026-04-17",
-      "orgao": "MESA",
-      "desc": "Apresentação de Proposição – Apresentação da MSC n. 307/2026 (Mensagem), pelo Poder Executivo, que \"Submete à deliberação do Congresso Nacional o texto do projeto de lei que 'Dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11 de dezembro de 1990.'\".",
-      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3115733"
-     },
-     {
-      "id": "4",
-      "d": "2026-04-17",
-      "orgao": "MESA",
-      "desc": "Apresentação de Proposição – Apresentação da MSC n. 1893/2026 (Mensagem), pelo Poder Executivo, que \"Submete à deliberação do Congresso Nacional o texto do projeto de lei que 'Dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11 de dezembro de 1990.'\".",
-      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3115728"
-     },
-     {
-      "id": "1",
-      "d": "2026-04-16",
-      "orgao": "MESA",
-      "desc": "Apresentação de Proposição – Apresentação do PL n. 1893/2026 (Projeto de Lei), pelo Poder Executivo, que \"Dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11 de dezembro de 1990\".",
-      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3115560"
      }
     ]
    },
@@ -166622,13 +166687,13 @@
     "indexacao": "Isenção tributária, Imposto sobre a Renda da Pessoa Física (IRPF), rendimento, natureza militar, Profissional da segurança pública, benefício fiscal, tributação. ",
     "apresentacao": "2026-06-09",
     "autores": "Cabo Gilberto Silva",
-    "situacao": "Aguardando Deliberação",
+    "situacao": "Aguardando Encaminhamento",
     "orgao": "CSPCCO",
     "ultAndamento": {
-     "d": "2026-12-02",
-     "desc": "Encerramento de Prazo – Encerrado o prazo de 5 sessões para apresentação de emendas ao substitutivo (de 18/11/2026 a 02/12/2026). Não foram apresentadas emendas ao substitutivo."
+     "d": "2026-12-16",
+     "desc": "Aprovação do Parecer – Aprovado o Parecer."
     },
-    "seq": 21,
+    "seq": 25,
     "emTramitacao": true,
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630724",
     "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3143592",
@@ -166642,6 +166707,27 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "25",
+      "d": "2026-12-16",
+      "orgao": "CSPCCO",
+      "desc": "Aprovação do Parecer – Aprovado o Parecer.",
+      "u": ""
+     },
+     {
+      "id": "24",
+      "d": "2026-12-16",
+      "orgao": "CSPCCO",
+      "desc": "Discussão da Materia pelos(as) Deputados(as) – Discutiram a Matéria: os Deputados Sargento Fahur (PL/PR) e Cabo Gilberto Silva (PL/PB).",
+      "u": ""
+     },
+     {
+      "id": "23",
+      "d": "2026-12-16",
+      "orgao": "CSPCCO",
+      "desc": "Leitura e publicação do Parecer – Lido o Parecer.",
+      "u": ""
+     },
      {
       "id": "21",
       "d": "2026-12-02",
@@ -172432,13 +172518,13 @@
     "indexacao": "declaração; Missa; Jaguaruana (CE); Ceará; Manifestação cultural; Patrimônio imaterial; Festa religiosa; Romeiro; Turismo religioso; Novembro; registro; celebração; Instituto do Patrimônio Histórico e Artístico Nacional (Iphan); Data comemorativa; Cristianismo ",
     "apresentacao": "2026-11-18",
     "autores": "Júnior Mano",
-    "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+    "situacao": "",
     "orgao": "MESA",
     "ultAndamento": {
-     "d": "2026-11-18",
-     "desc": "Apresentação de Proposição – Apresentação do PL n. 5904/2026 (Projeto de Lei), pelo Deputado Júnior Mano (PSB/CE), que \"Declara a tradicional Missa de Cristo Rei, realizada no município de Jaguaruana, Estado do Ceará, como manifestação da cultura nacional e Patrimônio Cultural Imaterial do Brasil, e dá outras providências\"."
+     "d": "2026-12-16",
+     "desc": "Distribuição – Às Comissões deCultura eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD)."
     },
-    "seq": 1,
+    "seq": 7,
     "emTramitacao": true,
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655477",
     "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3199012",
@@ -172452,6 +172538,13 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "7",
+      "d": "2026-12-16",
+      "orgao": "MESA",
+      "desc": "Distribuição – Às Comissões deCultura eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD).",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205887"
+     },
      {
       "id": "1",
       "d": "2026-11-18",
@@ -172471,13 +172564,13 @@
     "indexacao": "alteração; Lei federal; Recuperação judicial; Recuperação extrajudicial; Pessoa jurídica de direito privado; Crise econômico-financeira; preservação; Empresa; vinculação; renegociação; Fluxo de caixa; manutenção; Posto de trabalho; separação; Grande devedor; Devedor contumaz; Contribuinte; Adimplente; Bom pagador; Conformidade tributária; exceção; Prazo máximo; Constrição judicial; Benefício fiscal; bloqueio; Ativo financeiro; Protesto extrajudicial; Regularidade fiscal; Tributação; criação; cadastro; Dívida ativa; critério; valor; Sonegação fiscal; Ilegalidade; diretrizes ",
     "apresentacao": "2026-11-24",
     "autores": "Mauricio Neves",
-    "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+    "situacao": "",
     "orgao": "MESA",
     "ultAndamento": {
-     "d": "2026-11-24",
-     "desc": "Apresentação de Proposição – Apresentação do PL n. 5957/2026 (Projeto de Lei), pelo Deputado Mauricio Neves (PP/SP), que \"Altera a Lei nº 13.988, de 14 de abril de 2020, e a Lei nº 10.522, de 19 de julho de 2002, para instituir modalidade de transação tributária vinculada à capacidade efetiva de pagamento, criar o Bônus de Conformidade Corrente para contribuintes adimplentes, instituir o Cadastro Nacional de Grandes Devedores Contumazes da Dívida Ativa e estabelecer regras céleres de cobrança e constrição patrimonial, e dá outras providências\"."
+     "d": "2026-12-16",
+     "desc": "Distribuição – Às Comissões deIndústria, Comércio e Serviços;Finanças e Tributação (Mérito e Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD)."
     },
-    "seq": 1,
+    "seq": 7,
     "emTramitacao": true,
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659238",
     "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3203998",
@@ -172492,6 +172585,13 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "7",
+      "d": "2026-12-16",
+      "orgao": "MESA",
+      "desc": "Distribuição – Às Comissões deIndústria, Comércio e Serviços;Finanças e Tributação (Mérito e Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD).",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207236"
+     },
      {
       "id": "1",
       "d": "2026-11-24",
@@ -172511,13 +172611,13 @@
     "indexacao": "alteração; Código Eleitoral (1965); Lei da Improbidade Administrativa (1992); obrigatoriedade; gratuidade; Transporte gratuito; Transporte público coletivo; Transporte de passageiro; Dia das Eleições; Eleitor; Domicílio eleitoral; medida de emergência; descumprimento; Crime eleitoral; Improbidade administrativa; Empresa de transporte ",
     "apresentacao": "2026-11-27",
     "autores": "Kiko Celeguim",
-    "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+    "situacao": "",
     "orgao": "MESA",
     "ultAndamento": {
-     "d": "2026-11-27",
-     "desc": "Apresentação de Proposição – Apresentação do PL n. 6009/2026 (Projeto de Lei), pelo Deputado Kiko Celeguim (PT/SP -Fdr PT-PCdoB-PV), que \"Torna obrigatórias a gratuidade e a oferta regular do transporte público coletivo de passageiros nos dias de eleição, plebiscito ou referendo, em todo o território nacional, e altera a Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), e a Lei nº 8.429, de 2 de junho de 1992 (Lei de Improbidade Administrativa)\"."
+     "d": "2026-12-16",
+     "desc": "Distribuição – Às Comissões deViação e Transportes;Administração e Serviço Público;Finanças e Tributação (Art. 54, RICD) eConstituição e Justiça e de Cidadania (Mérito e Art. 54, RICD).Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Prioridade (Art. 151, II, RICD)."
     },
-    "seq": 1,
+    "seq": 7,
     "emTramitacao": true,
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660506",
     "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206809",
@@ -172531,6 +172631,13 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "7",
+      "d": "2026-12-16",
+      "orgao": "MESA",
+      "desc": "Distribuição – Às Comissões deViação e Transportes;Administração e Serviço Público;Finanças e Tributação (Art. 54, RICD) eConstituição e Justiça e de Cidadania (Mérito e Art. 54, RICD).Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Prioridade (Art. 151, II, RICD).",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210646"
+     },
      {
       "id": "1",
       "d": "2026-11-27",
@@ -185747,13 +185854,13 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  ESTATUTO ,  ADVOCACIA ,  OBRIGATORIEDADE ,  PARIDADE ,  GENERO ,  HOMEM ,  MULHER ,  AMBITO ,  LISTA DE ESCOLHA ,  ORDEM DOS ADVOGADOS DO BRASIL (OAB) ,  INDICAÇÃO ,  ADVOGADO ,  NOMEAÇÃO ,  OCUPAÇÃO ,  VAGA ,  TRIBUNAIS .",
     "apresentacao": "2022-04-20",
     "autores": "Senadora Soraya Thronicke (UNIÃO/MS)",
-    "situacao": "MATÉRIA COM A RELATORIA",
+    "situacao": "RETIRADA PELO AUTOR",
     "ultAndamento": {
-     "d": "2025-06-23",
-     "desc": "MATÉRIA COM A RELATORIA"
+     "d": "2026-12-16",
+     "desc": "RETIRADA PELO AUTOR"
     },
     "atualizado": "2026-12-15T14:24:41.635",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/152782",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8c3da8ea-3870-4611-b3c7-4922f81a0f01",
     "relev": {
@@ -185766,6 +185873,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-16RETIRADA PELO AUTOR",
+      "d": "2026-12-16",
+      "desc": "RETIRADA PELO AUTOR"
+     },
      {
       "id": "2025-06-23MATÉRIA COM A RELATO",
       "d": "2025-06-23",
@@ -186967,7 +187079,7 @@
     "ano": 2024,
     "identificacao": "PL 3629/2024",
     "ementa": "Altera as Leis nºs 8.023, de 12 de abril de 1990 (legislação sobre o Imposto de Renda sobre o resultado da atividade rural), 8.171, de 17 de janeiro de 1991 (Política Agrícola), 12.651, de 25 de maio de 2012 (Código Florestal), 9.605, de 12 de fevereiro de 1998 (Lei dos Crimes Ambientais), 8.629, de 25 de fevereiro de 1993 (reforma agrária), 11.952, de 25 de junho de 2009 (regularização fundiária das ocupações incidentes em terras situadas em áreas da União, no âmbito da Amazônia Legal), 9.636, de 15 de maio de 1998 (regularização, administração, aforamento e alienação de bens imóveis de domínio da União), 6.766, de 19 de abril de 1979 (Parcelamento do Solo Urbano) e 13.465, de 11 de julho de 2017 (Lei da Regularização Fundiária Urbana - Reurb), para promover medidas de prevenção e combate aos incêndios florestais e em demais formas de vegetação, reduzir o uso irregular do fogo, garantir a recuperação das áreas de vegetação nativa atingidas por incêndios, qualificar os crimes de incêndio em áreas de vegetação nativa e aumentar as penas a eles correlatas.",
-    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  REGULARIZAÇÃO FUNDIÁRIA ,  AMBITO ,  Amazônia Legal ,  OCUPAÇÃO ,  IMOVEL ,  DOMINIO ,  UNIÃO FEDERAL ,  PARCELAMENTO ,  SOLO URBANO ,  Regularização Fundiária Urbana (Reurb) ,  REQUISITOS ,  CORRELAÇÃO ,  PREVENÇÃO ,  COMBATE ,  INCENDIO . ALTERAÇÃO ,  LEI FEDERAL ,  CRITERIOS ,  CALCULO ,  IMPOSTO DE RENDA ,  ATIVIDADE RURAL ,  DESPESA ,  INVESTIMENTO ,  CONSERVAÇÃO ,  VEGETAÇÃO NATIVA ,  PREVENÇÃO ,  INCENDIO . ALTERAÇÃO ,  LEI FEDERAL ,  POLITICA AGRICOLA ,  APLICAÇÃO ,  RECURSOS FINANCEIROS ,  PODER PUBLICO ,  DEFINIÇÃO ,  FUNÇÃO SOCIAL ,  IMOVEL RURAL ,  ACESSO ,  CREDITO RURAL ,  OBJETIVO ,  PREVENÇÃO ,  INCENDIO . ALTERAÇÃO ,  LEI FEDERAL ,  REFORMA AGRARIA ,  DEFINIÇÃO ,  FUNÇÃO SOCIAL ,  IMOVEL RURAL ,  PREVENÇÃO ,  COMBATE ,  INCENDIO ,  REQUISITOS ,  CONCESSÃO ,  TITULO ,  DOMINIO ,  PROPRIEDADE . ALTERAÇÃO ,  LEI FEDERAL ,  CRIME CONTRA O MEIO AMBIENTE ,  AUMENTO ,  PENA ,  INCENDIO ,  FLORESTA ,  VEGETAÇÃO ,  CIRCUNSTANCIA QUALIFICADORA . ALTERAÇÃO ,  LEI FEDERAL ,  CODIGO FLORESTAL ,  PROPRIETARIO ,  POSSUIDOR ,  OCUPAÇÃO ,  IMOVEL RURAL ,  OBRIGATORIEDADE ,  PREVENÇÃO ,  RECUPERAÇÃO ,  VEGETAÇÃO NATIVA ,  HIPOTESE ,  INCENDIO .",
+    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  REGULARIZAÇÃO FUNDIÁRIA ,  AMBITO ,  Amazônia Legal ,  OCUPAÇÃO ,  IMOVEL ,  DOMINIO ,  UNIÃO FEDERAL ,  PARCELAMENTO ,  SOLO URBANO ,  Regularização Fundiária Urbana (Reurb) ,  REQUISITOS ,  CORRELAÇÃO ,  PREVENÇÃO ,  COMBATE ,  INCENDIO . ALTERAÇÃO ,  LEI FEDERAL ,  REFORMA AGRARIA ,  DEFINIÇÃO ,  FUNÇÃO SOCIAL ,  IMOVEL RURAL ,  PREVENÇÃO ,  COMBATE ,  INCENDIO ,  REQUISITOS ,  CONCESSÃO ,  TITULO ,  DOMINIO ,  PROPRIEDADE . ALTERAÇÃO ,  LEI FEDERAL ,  CODIGO FLORESTAL ,  PROPRIETARIO ,  POSSUIDOR ,  OCUPAÇÃO ,  IMOVEL RURAL ,  OBRIGATORIEDADE ,  PREVENÇÃO ,  RECUPERAÇÃO ,  VEGETAÇÃO NATIVA ,  HIPOTESE ,  INCENDIO . ALTERAÇÃO ,  LEI FEDERAL ,  CRIME CONTRA O MEIO AMBIENTE ,  AUMENTO ,  PENA ,  INCENDIO ,  FLORESTA ,  VEGETAÇÃO ,  CIRCUNSTANCIA QUALIFICADORA . ALTERAÇÃO ,  LEI FEDERAL ,  CRITERIOS ,  CALCULO ,  IMPOSTO DE RENDA ,  ATIVIDADE RURAL ,  DESPESA ,  INVESTIMENTO ,  CONSERVAÇÃO ,  VEGETAÇÃO NATIVA ,  PREVENÇÃO ,  INCENDIO . ALTERAÇÃO ,  LEI FEDERAL ,  POLITICA AGRICOLA ,  APLICAÇÃO ,  RECURSOS FINANCEIROS ,  PODER PUBLICO ,  DEFINIÇÃO ,  FUNÇÃO SOCIAL ,  IMOVEL RURAL ,  ACESSO ,  CREDITO RURAL ,  OBJETIVO ,  PREVENÇÃO ,  INCENDIO .",
     "apresentacao": "2024-09-18",
     "autores": "Senadora Leila Barros (PDT/DF)",
     "situacao": "PEDIDO DE VISTA CONCEDIDO",
@@ -186975,7 +187087,7 @@
      "d": "2026-12-08",
      "desc": "PEDIDO DE VISTA CONCEDIDO"
     },
-    "atualizado": "2026-12-09T10:07:18.197",
+    "atualizado": "2026-12-16T14:54:59.319",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/165510",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/102b7453-8fac-4496-881b-aba234bf526d",
@@ -189095,7 +189207,7 @@
     "ano": 2026,
     "identificacao": "PL 6288/2026",
     "ementa": "Altera a Lei nº 8.906, de 4 de julho de 1994, para assegurar participação mínima de mulheres nas listas sêxtuplas elaboradas pela Ordem dos Advogados do Brasil para o preenchimento de cargos nos tribunais judiciários.",
-    "indexacao": "",
+    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  ESTATUTO ,  ORDEM DOS ADVOGADOS DO BRASIL (OAB) ,  GARANTIA ,  PARTICIPAÇÃO ,  MULHER ,  ADVOGADO ,  RELAÇÃO ,  INDICAÇÃO ,  PREENCHIMENTO ,  VAGA ,  TRIBUNAIS ,  JUDICIARIO ,  AÇÃO AFIRMATIVA ,  EDITAL ,  SELEÇÃO ,  INSCRIÇÃO .",
     "apresentacao": "2026-12-15",
     "autores": "Senadora Soraya Thronicke (PSB/MS)",
     "situacao": "AGUARDANDO DESPACHO",
@@ -189103,7 +189215,7 @@
      "d": "2026-12-15",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "2026-12-16T07:36:20.644",
+    "atualizado": "2026-12-16T12:05:38.034",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176997",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/023ac9f8-ea85-4e12-b850-98e881b407bd",
@@ -189346,6 +189458,201 @@
       "orgao": "MESA",
       "desc": "Apresentação de Proposição – Apresentação do PLV n. 17/2026 (Projeto de Lei de Conversão), pelo Comissão Mista da MPV 1393/2026, que \"Institui a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas e Microempreendedores Individuais Inadimplentes – Desenrola Brasil 3.0; prevê a adoção de medidas de promoção do crédito responsável; aumenta os valores das multas aplicáveis em caso de elevação de preço sem justa causa na comercialização de combustíveis; aprimora o Programa Minha Casa, Minha Vida; amplia os prazos para novação de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários e assistenciais pagos pelo Instituto Nacional do Seguro Social (INSS)\".",
       "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3217131"
+     }
+    ]
+   },
+   "cd-1734911": {
+    "id": "cd-1734911",
+    "casa": "cd",
+    "sigla": "PL",
+    "numero": 3053,
+    "ano": 2015,
+    "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que \"institui o Código de Trânsito Brasileiro\", para incluir na multa reparatória às vítimas de crimes de trânsito parcela indenizatória às despesas realizadas pelo Sistema Único de Saúde - SUS.",
+    "indexacao": "Alteração, Código de Trânsito Brasileiro, percentual, multa reparatória, vítima, acidente de trânsito, indenização, Sistema Único de Saúde (SUS), despesa, tratamento. ",
+    "apresentacao": "2015-09-22",
+    "autores": "Christiane de Souza Yared",
+    "situacao": "Pronta para Pauta",
+    "orgao": "PLEN",
+    "ultAndamento": {
+     "d": "2026-12-16",
+     "desc": "Notificacao para Publicação Intermediária – Designado Relator, Dep. Aureo Ribeiro (SOLIDARI-RJ), para o PL 8085/2014, ao qual esta proposição está apensada."
+    },
+    "seq": 40,
+    "emTramitacao": true,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1734911",
+    "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1389015",
+    "relev": {
+     "score": 5,
+     "nivel": "media",
+     "motivos": [
+      "Teto remuneratório / verbas indenizatórias (afeta a remuneração dos procuradores)"
+     ]
+    },
+    "nota": "",
+    "primeiroVisto": "2026-12-16",
+    "tram": [
+     {
+      "id": "40",
+      "d": "2026-12-16",
+      "orgao": "PLEN",
+      "desc": "Notificacao para Publicação Intermediária – Designado Relator, Dep. Aureo Ribeiro (SOLIDARI-RJ), para o PL 8085/2014, ao qual esta proposição está apensada.",
+      "u": ""
+     },
+     {
+      "id": "39",
+      "d": "2026-12-16",
+      "orgao": "PLEN",
+      "desc": "Aprovação de Urgência (154, 155 ou 64 CF) – Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 3143/2015.",
+      "u": ""
+     },
+     {
+      "id": "38",
+      "d": "2026-12-16",
+      "orgao": "PLEN",
+      "desc": "Aprovação de Urgência (154, 155 ou 64 CF) – Aprovado o requerimento nº 3143/2015, Da Sra. Christiane de Souza Yared, que solicita urgência (art. 155) para o PL 3053/2015.",
+      "u": ""
+     },
+     {
+      "id": "37",
+      "d": "2026-03-04",
+      "orgao": "PL808514",
+      "desc": "Notificacao para Publicação Intermediária – Designado Relator, Dep. Aureo Ribeiro (SOLIDARI-RJ), para o PL 8085/2014, ao qual esta proposição está apensada.",
+      "u": ""
+     },
+     {
+      "id": "36",
+      "d": "2019-02-26",
+      "orgao": "MESA",
+      "desc": "Desarquivamento a Pedido – Indeferido o pedido de desarquivamento desta proposição constante do REQ-358/2019porquanto a(s) proposição(ões) não foi(ram) arquivada(s).",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1714132"
+     },
+     {
+      "id": "34",
+      "d": "2019-02-22",
+      "orgao": "MESA",
+      "desc": "Desarquivamento a Pedido – Indeferido o pedido de desarquivamento desta proposição constante do REQ-262/2019porquanto a(s) proposição(ões) não foi(ram) arquivada(s).",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1713619"
+     },
+     {
+      "id": "35",
+      "d": "2019-02-22",
+      "orgao": "MESA",
+      "desc": "Desarquivamento a Pedido – Indeferido o pedido de desarquivamento desta proposição constante do REQ-262/2019porquanto a(s) proposição(ões) não foi(ram) arquivada(s).",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1713619"
+     },
+     {
+      "id": "33",
+      "d": "2019-02-22",
+      "orgao": "MESA",
+      "desc": "Desarquivamento a Pedido – Indeferido o pedido de desarquivamento desta proposição constante do REQ-262/2019porquanto a(s) proposição(ões) não foi(ram) arquivada(s).",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1713619"
+     },
+     {
+      "id": "31",
+      "d": "2016-01-07",
+      "orgao": "MESA",
+      "desc": "Notificação de Apensação – Apense-se a este(a) o(a) PL-4102/2015.",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1428145"
+     },
+     {
+      "id": "26",
+      "d": "2015-11-05",
+      "orgao": "CSAUDE",
+      "desc": "Devolução à CCP – Devolução à CCP, conforme Memo 358/15-COPER.",
+      "u": ""
+     },
+     {
+      "id": "25",
+      "d": "2015-11-04",
+      "orgao": "CCP",
+      "desc": "Notificações – À CSSF o Memorando nº 358/15 - COPER solicitando a devolução deste.",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1408617"
+     },
+     {
+      "id": "23",
+      "d": "2015-11-03",
+      "orgao": "MESA",
+      "desc": "Distribuição – Deferido parcialmente o Requerimento n. 3315/2015, conforme despacho do seguinte teor: “Defiro parcialmente o pedido contido no Requerimento n. 3.315/2015, com base no art. 142, caput, combinado com o art. 143, II, a, do Regimento Interno da Câmara dos Deputados. Por conseguinte, apensem-se ao Projeto de Lei n. 8.085/2014 os Projetos de Lei n. 2.741/2003, 2.819/2015, 647/2011, 8.138/2014, 1.250/2015, 1.888/2015, 584/2015, 1.745/2015, 3.053/2015, 7.987/2014, 1.376/2015, 2.060/2015, 2.108/2015, 2.624/2015, 2.914/2015, 2.944/2015, 3.020/2015, 3.055/2015, 3.104/2015, 3.635/2008, 6.932/2010, 429/2011, 4.245/2012, 4.256/2012, 4.993/2013, 6.040/2013, 6.337/2013, 6.661/2013, 7.733/2014, 7761/2014, 8.050/2014, 8.054/2014, 8.177/2014, 160/2015, 247/2015, 467/2015, 724/2015, 1.002/2015, 1.085/2015, 1.223/2015, 1.432/2015, 1.435/2015, 1499/2015, 1.569/2015, 1.584/2015, 1.890/2015, 2.010/2015, 2317/2015, 2.345/2015, 2.564/2015, 2.869/2015, 3120/2015, 7.909/2010, 3.479/2012, 4.058/2012, 4986/2013, 5.026/2013, 7.385/2014, 608/2015, 1.178/2015, 1.251/2015, 1.603/2015, 2.170/2015 e todos os que a esses se encontram apensados. Indefiro, por intempestividade, nos termos do parágrafo único do art. 142 do RICD, o pedido contido no Requerimento n. 3.315/2015 no que se refere à apensação dos Projetos de Lei n. 5.753/2009, 5.959/2013, 6.580/2013, 7.872/2014, 7.988/2014, 8.022/2014, 696/2015, 2.180/2015 e 2.300/2015, porquanto, tramitando conclusivamente, já receberam parecer da primeira comissão incumbida de analisar seu mérito, e do Projeto de Lei n. 6.376/2009, que se encontra em fase de apreciação das emendas oferecidas pelo Senado Federal.Declaro prejudicado o pedido relativo à apensação do Projeto de Lei n. 1.895/2015, porque a proposição foi retirada por sua autora, não mais se encontrando em tramitação.Por conseguinte, revejo o despacho inicial aposto ao Projeto de Lei n. 8.085/2014, para determinar sua distribuição para as Comissões de Defesa do Consumidor, de Desenvolvimento Econômico, Indústria e Comércio, de Finanças e Tributação, quanto à adequação financeira e orçamentária (art. 54 do RICD) e à de Constituição e Justiça e de Cidadania, quanto ao mérito, bem como para alterar o seu regime de tramitação para prioridade. Altere-se, ainda, a denominação da Comissão Especial destinada a proferir parecer ao Projeto de Lei n. 2.741/2003 para Comissão Especial destinada a emitir parecer sobre o Projeto de Lei n. 8.085/2014 e seus apensos.Publique-se. Oficie-se”.",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1407595"
+     },
+     {
+      "id": "17",
+      "d": "2015-10-20",
+      "orgao": "PLEN",
+      "desc": "Apresentação de Requerimento – Apresentação do Requerimento de Apensação n. 3315/2015, pelo Deputado Rogério Rosso (PSD-DF), que: \"Requer a apensação, nos termos do art. 142 e 143 do Regimento Interno, das proposições relacionadas neste requerimento, ao PL 2.741 de 2003\".",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1401842"
+     },
+     {
+      "id": "15",
+      "d": "2015-09-30",
+      "orgao": "CSAUDE",
+      "desc": "Recebimento – Recebimento pela CSSF.",
+      "u": ""
+     },
+     {
+      "id": "16",
+      "d": "2015-09-30",
+      "orgao": "CCP",
+      "desc": "Publicação de Proposição – Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 01/10/15 PÁG 448 COL 01.",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1435093"
+     },
+     {
+      "id": "13",
+      "d": "2015-09-29",
+      "orgao": "PLEN",
+      "desc": "Apresentação de Requerimento – Apresentação do Requerimento de Urgência (Art. 155 do RICD) n. 3143/2015, pela Deputada Christiane de Souza Yared (PTN-PR) e Líderes que: \"Requer Urgência Urgentíssima para o Projeto de Lei nº 3053, de 2015, que altera a Lei nº 9.503, de 23 de setembro de 1997, que 'institui o Código de Trânsito Brasileiro', para incluir na multa reparatória às vítimas de crimes de trânsito parcela indenizatória às despesas realizadas pelo Sistema Único de Saúde - SUS\".",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1392893"
+     },
+     {
+      "id": "9",
+      "d": "2015-09-25",
+      "orgao": "MESA",
+      "desc": "Distribuição – Às Comissões de Seguridade Social e Família; Viação e Transportes e Constituição e Justiça e de Cidadania (Art. 54 RICD) - Art. 24, IIProposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II. Regime de Tramitação: Ordinária",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1391021"
+     },
+     {
+      "id": "1",
+      "d": "2015-09-22",
+      "orgao": "PLEN",
+      "desc": "Apresentação de Proposição – Apresentação do Projeto de Lei n. 3053/2015, pela Deputada Christiane de Souza Yared (PTN-PR), que: \"Altera a Lei nº 9.503, de 23 de setembro de 1997, que \"institui o Código de Trânsito Brasileiro\", para incluir na multa reparatória às vítimas de crimes de trânsito parcela indenizatória às despesas realizadas pelo Sistema Único de Saúde - SUS\".",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1389015"
+     }
+    ]
+   },
+   "sf-9161852": {
+    "id": "sf-9161852",
+    "casa": "sf",
+    "sigla": "PL",
+    "numero": 6343,
+    "ano": 2026,
+    "identificacao": "PL 6343/2026",
+    "ementa": "Altera a Lei nº 8.906, de 4 de julho de 1994, para alterar normas sobre as eleições para os órgãos da Ordem dos Advogados do Brasil.",
+    "indexacao": "",
+    "apresentacao": "2026-12-16",
+    "autores": "Senadora Soraya Thronicke (PSB/MS)",
+    "situacao": "AGUARDANDO DESPACHO",
+    "ultAndamento": {
+     "d": "2026-12-16",
+     "desc": "AGUARDANDO DESPACHO"
+    },
+    "atualizado": "2026-12-16T16:10:42.421",
+    "emTramitacao": true,
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177087",
+    "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/77481e55-9d0d-491d-8ef7-aab57c196a4a",
+    "relev": {
+     "score": 4,
+     "nivel": "media",
+     "motivos": [
+      "Estatuto da Advocacia / prerrogativas do advogado"
+     ]
+    },
+    "nota": "",
+    "primeiroVisto": "2026-12-16",
+    "tram": [
+     {
+      "id": "2026-12-16AGUARDANDO DESPACHO",
+      "d": "2026-12-16",
+      "desc": "AGUARDANDO DESPACHO"
      }
     ]
    }
@@ -192741,6 +193048,102 @@
    "id": "sf-9155695",
    "data": "2026-12-16",
    "desc": "AGUARDANDO DESPACHO → MATÉRIA DESPACHADA",
+   "coleta": "2026-12-16"
+  },
+  {
+   "casa": "cd",
+   "tipo": "novo_processo",
+   "id": "cd-1734911",
+   "data": "2026-12-16",
+   "desc": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que \"institui o Código de Trânsito Brasileiro\", para incluir na multa reparatória às vítimas de crimes de trânsito parcela indenizatória às despesas realizadas pelo Sistema Único de Saúde - SUS.",
+   "coleta": "2026-12-16"
+  },
+  {
+   "casa": "cd",
+   "tipo": "nova_tramitacao",
+   "id": "cd-2617268",
+   "data": "2026-12-16",
+   "desc": "Encaminhamento (Plenário) – A matéria vai ao Senado Federal (PL 1.893-B/2026).",
+   "coleta": "2026-12-16"
+  },
+  {
+   "casa": "cd",
+   "tipo": "mudanca_situacao",
+   "id": "cd-2617268",
+   "data": "2026-12-16",
+   "desc": "Aguardando Deliberação → Aguardando Envio ao Senado Federal",
+   "coleta": "2026-12-16"
+  },
+  {
+   "casa": "cd",
+   "tipo": "nova_tramitacao",
+   "id": "cd-2630724",
+   "data": "2026-12-16",
+   "desc": "Aprovação do Parecer – Aprovado o Parecer.",
+   "coleta": "2026-12-16"
+  },
+  {
+   "casa": "cd",
+   "tipo": "mudanca_situacao",
+   "id": "cd-2630724",
+   "data": "2026-12-16",
+   "desc": "Aguardando Deliberação → Aguardando Encaminhamento",
+   "coleta": "2026-12-16"
+  },
+  {
+   "casa": "cd",
+   "tipo": "nova_tramitacao",
+   "id": "cd-2655477",
+   "data": "2026-12-16",
+   "desc": "Distribuição – Às Comissões deCultura eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD).",
+   "coleta": "2026-12-16"
+  },
+  {
+   "casa": "cd",
+   "tipo": "nova_tramitacao",
+   "id": "cd-2659238",
+   "data": "2026-12-16",
+   "desc": "Distribuição – Às Comissões deIndústria, Comércio e Serviços;Finanças e Tributação (Mérito e Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD).",
+   "coleta": "2026-12-16"
+  },
+  {
+   "casa": "cd",
+   "tipo": "nova_tramitacao",
+   "id": "cd-2660506",
+   "data": "2026-12-16",
+   "desc": "Distribuição – Às Comissões deViação e Transportes;Administração e Serviço Público;Finanças e Tributação (Art. 54, RICD) eConstituição e Justiça e de Cidadania (Mérito e Art. 54, RICD).Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Prioridade (Art. 151, II, RICD).",
+   "coleta": "2026-12-16"
+  },
+  {
+   "casa": "sf",
+   "tipo": "novo_processo",
+   "id": "sf-9161852",
+   "data": "2026-12-16",
+   "desc": "Altera a Lei nº 8.906, de 4 de julho de 1994, para alterar normas sobre as eleições para os órgãos da Ordem dos Advogados do Brasil.",
+   "coleta": "2026-12-16"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-8244753",
+   "data": "2026-12-16",
+   "desc": "RETIRADA PELO AUTOR",
+   "coleta": "2026-12-16"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-8244753",
+   "data": "2026-12-16",
+   "desc": "MATÉRIA COM A RELATORIA → RETIRADA PELO AUTOR",
+   "coleta": "2026-12-16"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-8244753",
+   "data": "2026-12-16",
+   "desc": "RETIRADA PELO AUTOR",
    "coleta": "2026-12-16"
   }
  ],
