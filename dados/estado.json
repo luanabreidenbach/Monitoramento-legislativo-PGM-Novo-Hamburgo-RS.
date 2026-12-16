@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "inicioMonitoramento": "2026-12-11",
- "ultimaColeta": "2026-12-15 18:22",
+ "ultimaColeta": "2026-12-16 08:56",
  "execucoes": [
   {
    "inicio": "2026-12-11 16:52",
@@ -81,6 +81,15 @@
    "falhas": [],
    "acessos": 187,
    "eventos": 64
+  },
+  {
+   "inicio": "2026-12-16 08:47",
+   "tipo": "coleta",
+   "textosPendentes": 0,
+   "fim": "2026-12-16 08:57",
+   "falhas": [],
+   "acessos": 162,
+   "eventos": 6
   }
  ],
  "camara": {
@@ -166276,12 +166285,12 @@
     "apresentacao": "2026-04-16",
     "autores": "Poder Executivo",
     "situacao": "Aguardando Deliberação",
-    "orgao": "PLEN",
+    "orgao": "CCP",
     "ultAndamento": {
-     "d": "2026-12-14",
-     "desc": "Encerramentos – Matéria não apreciada em face do encerramento da Ordem do Dia."
+     "d": "2026-12-15",
+     "desc": "Publicação de Proposição – Encaminhada à publicação. Parecer Proferido em Plenário publicado em avulso e no DCD de 16/12/2026, Letra A."
     },
-    "seq": 33,
+    "seq": 40,
     "emTramitacao": true,
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617268",
     "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3115560",
@@ -166295,6 +166304,55 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "39",
+      "d": "2026-12-15",
+      "orgao": "MESA",
+      "desc": "Recebimento - Relator(a) – Apresentação do PRLE n. 1 PLEN (Parecer Preliminar às Emendas de Plenário), pelo Deputado André Figueiredo (PDT/CE).",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3217235"
+     },
+     {
+      "id": "38",
+      "d": "2026-12-15",
+      "orgao": "PLEN",
+      "desc": "Encerramentos – Adiada a discussão em face da aprovação do Requerimento de adiamento da discussão por uma sessão.",
+      "u": ""
+     },
+     {
+      "id": "37",
+      "d": "2026-12-15",
+      "orgao": "PLEN",
+      "desc": "Aprovação de Proposição (Plenário) – Aprovado o Requerimento. Sim: 252; Não: 167; Abstenção: 2; Total: 421.",
+      "u": ""
+     },
+     {
+      "id": "36",
+      "d": "2026-12-15",
+      "orgao": "PLEN",
+      "desc": "Obstrução Discussão (Plenário) – Votação do Requerimento do Dep. Rodrigo Gambale, que solicita o adiamento da discussão por uma sessão.",
+      "u": ""
+     },
+     {
+      "id": "35",
+      "d": "2026-12-15",
+      "orgao": "PLEN",
+      "desc": "Parecer do(a) Relator(a) – Parecer proferido em Plenário pelo Relator Dep. André Figueiredo (PDT/CE) pela:• Comissão de Trabalho, que conclui pela aprovação do Projeto de Lei nº 1.893, de 2026, na forma do Substitutivo adotado pelo relator da Comissão de Administração e Serviço Público.• Comissão de Administração e Serviço Público, que conclui pela aprovação do Projeto de Lei nº 1.893, de 2026, com o Substitutivo adotado.• Comissão de Finanças e Tributação, que conclui pela não implicação em receitas ou despesas públicas do Projeto de Lei nº 1.893, de 2026, e do Substitutivo adotado pelo relator da Comissão de Administração e Serviço Público.• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 1.893, de 2026, e do Substitutivo adotado pelo relator da Comissão de Administração e Serviço Público.",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3170123"
+     },
+     {
+      "id": "34",
+      "d": "2026-12-15",
+      "orgao": "PLEN",
+      "desc": "Discussão (Plenário) – Discussão em turno único.",
+      "u": ""
+     },
+     {
+      "id": "40",
+      "d": "2026-12-15",
+      "orgao": "CCP",
+      "desc": "Publicação de Proposição – Encaminhada à publicação. Parecer Proferido em Plenário publicado em avulso e no DCD de 16/12/2026, Letra A.",
+      "u": ""
+     },
      {
       "id": "33",
       "d": "2026-12-14",
@@ -169370,10 +169428,10 @@
     "situacao": "Pronta para Pauta",
     "orgao": "CASP",
     "ultAndamento": {
-     "d": "2026-12-08",
-     "desc": "Abertura de Prazo – Prazo para Emendas ao Substitutivo (5 sessões a partir de 09/12/2026)"
+     "d": "2026-12-15",
+     "desc": "Encerramento de Prazo – Encerrado o prazo de 5 sessões para apresentação de emendas ao substitutivo (de 08/12/2026 a 15/12/2026). Não foram apresentadas emendas ao substitutivo."
     },
-    "seq": 20,
+    "seq": 21,
     "emTramitacao": true,
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601691",
     "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3080391",
@@ -169387,6 +169445,13 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "21",
+      "d": "2026-12-15",
+      "orgao": "CASP",
+      "desc": "Encerramento de Prazo – Encerrado o prazo de 5 sessões para apresentação de emendas ao substitutivo (de 08/12/2026 a 15/12/2026). Não foram apresentadas emendas ao substitutivo.",
+      "u": ""
+     },
      {
       "id": "20",
       "d": "2026-12-08",
@@ -187058,7 +187123,7 @@
      "d": "2026-12-15",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-15T14:20:03.987",
+    "atualizado": "2026-12-15T18:00:19.286",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/167018",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5ce0f2f0-339d-42f9-9ff9-8c18c79e7332",
@@ -188922,7 +188987,7 @@
      "d": "2026-10-30",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-10-30T14:34:41.853",
+    "atualizado": "2026-12-15T20:46:27.692",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176043",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/270cc97a-fc17-41e7-abd8-97f6a29bb346",
@@ -188988,15 +189053,15 @@
     "ano": 2026,
     "identificacao": "PLP 346/2026",
     "ementa": "Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), para autorizar o compartilhamento de informações protegidas por sigilo fiscal com órgãos responsáveis pela gestão de programas federais de transferência de renda e benefícios socioassistenciais, para fins de verificação dos requisitos legais de elegibilidade e prevenção de pagamentos indevidos.",
-    "indexacao": "",
+    "indexacao": "ALTERAÇÃO ,  CODIGO TRIBUTARIO NACIONAL ,  INFORMAÇÃO SIGILOSA ,  NATUREZA FISCAL ,  CRITERIOS ,  AUTORIZAÇÃO ,  COMPARTILHAMENTO ,  SIGILO ,  ADMINISTRAÇÃO FEDERAL ,  RECEITA FEDERAL DO BRASIL ,  ORGÃO PUBLICO ,  GESTÃO ,  PROGRAMA ,  TRANSFERENCIA ,  RENDA ,  BENEFICIO ,  ASSISTENCIA SOCIAL ,  BENEFICIO DE PRESTAÇÃO CONTINUADA (BPC) ,  OBJETIVO ,  ANALISE ,  REQUISITOS ,  ELEGIBILIDADE ,  BENEFICIARIO ,  PREVENÇÃO ,  PAGAMENTO INDEVIDO ,  CONTROLE ,  PROCEDIMENTO ,  ACESSO ,  REGISTRO ,  RESPONSABILIDADE ,  PROIBIÇÃO ,  DIVULGAÇÃO ,  DADOS PESSOAIS ,  DIREITO DE DEFESA ,  ELIMINAÇÃO ,  INTERCAMBIO ,  MEIO ELETRONICO .",
     "apresentacao": "2026-12-11",
     "autores": "Senadora Leany Lemos (PSB/DF)",
-    "situacao": "AGUARDANDO DESPACHO",
+    "situacao": "MATÉRIA DESPACHADA",
     "ultAndamento": {
-     "d": "2026-12-11",
-     "desc": "AGUARDANDO DESPACHO"
+     "d": "2026-12-15",
+     "desc": "MATÉRIA DESPACHADA"
     },
-    "atualizado": "2026-12-14T15:12:32.803",
+    "atualizado": "2026-12-15T18:36:37.895",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176949",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/46845fd5-718f-4ce7-81ae-32b2edd009c9",
@@ -189010,6 +189075,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-14",
     "tram": [
+     {
+      "id": "2026-12-15MATÉRIA DESPACHADA",
+      "d": "2026-12-15",
+      "desc": "MATÉRIA DESPACHADA"
+     },
      {
       "id": "2026-12-11AGUARDANDO DESPACHO",
       "d": "2026-12-11",
@@ -189033,7 +189103,7 @@
      "d": "2026-12-15",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "2026-12-15T13:45:21.143",
+    "atualizado": "2026-12-16T07:36:20.644",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176997",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/023ac9f8-ea85-4e12-b850-98e881b407bd",
@@ -189053,9 +189123,234 @@
       "desc": "AGUARDANDO DESPACHO"
      }
     ]
+   },
+   "cd-2564188": {
+    "id": "cd-2564188",
+    "casa": "cd",
+    "sigla": "PL",
+    "numero": 4745,
+    "ano": 2025,
+    "ementa": "Dispõe sobre a regularização fundiária das ocupações de boa-fé por produtores rurais em Florestas Públicas Não Destinadas da União, nos termos da Lei nº 11.952, de 25 de junho de 2009, e dá outras providências.",
+    "indexacao": "Regularização fundiária, Ocupação territorial, Floresta pública Não Destinada, Posse de boa-fé, produtor rural, agricultor familiar, diretrizes. ",
+    "apresentacao": "2025-09-24",
+    "autores": "Lucio Mosquini",
+    "situacao": "Aguardando Parecer",
+    "orgao": "CPOVOS",
+    "ultAndamento": {
+     "d": "2026-12-16",
+     "desc": "Abertura de Prazo – Prazo para Emendas ao Projeto (5 sessões a partir de 17/12/2026)"
+    },
+    "seq": 35,
+    "emTramitacao": true,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2564188",
+    "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3006998",
+    "relev": {
+     "score": 4,
+     "nivel": "media",
+     "motivos": [
+      "Desapropriação / regularização fundiária"
+     ]
+    },
+    "nota": "",
+    "primeiroVisto": "2026-12-16",
+    "tram": [
+     {
+      "id": "35",
+      "d": "2026-12-16",
+      "orgao": "CPOVOS",
+      "desc": "Abertura de Prazo – Prazo para Emendas ao Projeto (5 sessões a partir de 17/12/2026)",
+      "u": ""
+     },
+     {
+      "id": "34",
+      "d": "2026-12-15",
+      "orgao": "CPOVOS",
+      "desc": "Designação de Relator(a) – Designado Relator, Dep. Airton Faleiro (PT-PA).",
+      "u": ""
+     },
+     {
+      "id": "32",
+      "d": "2026-06-15",
+      "orgao": "CPOVOS",
+      "desc": "Recebimento – Recebimento pela CPOVOS.",
+      "u": ""
+     },
+     {
+      "id": "31",
+      "d": "2026-06-15",
+      "orgao": "CCP",
+      "desc": "Publicação de Proposição – Parecer recebido para publicação.",
+      "u": ""
+     },
+     {
+      "id": "33",
+      "d": "2026-06-15",
+      "orgao": "CCP",
+      "desc": "Publicação de Proposição – Encaminhada à publicação. Parecer da Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural Publicado em avulso e no DCD de 16/06/2026, Letra A.",
+      "u": ""
+     },
+     {
+      "id": "28",
+      "d": "2026-06-10",
+      "orgao": "CAPADR",
+      "desc": "Aprovação do Parecer – Aprovado o Parecer, contra o voto do Deputado Marcon (PT/RS).",
+      "u": ""
+     },
+     {
+      "id": "26",
+      "d": "2026-05-05",
+      "orgao": "CAPADR",
+      "desc": "Encerramento de Prazo – Prazo de Vista Encerrado",
+      "u": ""
+     },
+     {
+      "id": "25",
+      "d": "2026-04-29",
+      "orgao": "CAPADR",
+      "desc": "Pedido de Vista – Vista ao Deputado Padre João.",
+      "u": ""
+     },
+     {
+      "id": "24",
+      "d": "2026-04-29",
+      "orgao": "CAPADR",
+      "desc": "Leitura e publicação do Parecer – Lido o Parecer da Relatora, Deputada Marussa Boldrin, pelo Deputado Pedro Lupion.",
+      "u": ""
+     },
+     {
+      "id": "23",
+      "d": "2026-04-22",
+      "orgao": "CAPADR",
+      "desc": "Parecer do(a) Relator(a) – Parecer da Relatora, Dep. Marussa Boldrin (REPUBLIC-GO), pela aprovação.",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3112587"
+     },
+     {
+      "id": "22",
+      "d": "2026-04-22",
+      "orgao": "CAPADR",
+      "desc": "Recebimento - Relator(a) – Mantido o parecer da Relatora, Dep. Marussa Boldrin, PRL 1 CAPADR.",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3112587"
+     },
+     {
+      "id": "21",
+      "d": "2026-04-22",
+      "orgao": "CAPADR",
+      "desc": "Designação de Relator(a) – Designada Relatora, Dep. Marussa Boldrin (REPUBLIC-GO)",
+      "u": ""
+     },
+     {
+      "id": "20",
+      "d": "2026-04-17",
+      "orgao": "CAPADR",
+      "desc": "Saída de Relator(a) da Comissão - Com Parecer Apresentado – A Relatora, Dep. Marussa Boldrin, deixou de ser membro da Comissão",
+      "u": ""
+     },
+     {
+      "id": "19",
+      "d": "2026-04-13",
+      "orgao": "CAPADR",
+      "desc": "Parecer do(a) Relator(a) – Parecer da Relatora, Dep. Marussa Boldrin (REPUBLIC-GO), pela aprovação.",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3112587"
+     },
+     {
+      "id": "18",
+      "d": "2026-04-13",
+      "orgao": "CAPADR",
+      "desc": "Recebimento - Relator(a) – Apresentação do PRL n. 1 CAPADR (Parecer do Relator), pela Deputada Marussa Boldrin (REPUBLIC/GO).",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3112587"
+     },
+     {
+      "id": "17",
+      "d": "2025-11-12",
+      "orgao": "CAPADR",
+      "desc": "Encerramento de Prazo – Encerrado o prazo de 5 sessões para apresentação de emendas ao projeto (de 31/10/2025 a 12/11/2025). Não foram apresentadas emendas.",
+      "u": ""
+     },
+     {
+      "id": "16",
+      "d": "2025-10-31",
+      "orgao": "CAPADR",
+      "desc": "Abertura de Prazo – Prazo para Emendas ao Projeto (5 sessões a partir de 03/11/2025)",
+      "u": ""
+     },
+     {
+      "id": "15",
+      "d": "2025-10-30",
+      "orgao": "CAPADR",
+      "desc": "Designação de Relator(a) – Designada Relatora, Dep. Marussa Boldrin (MDB-GO).",
+      "u": ""
+     },
+     {
+      "id": "13",
+      "d": "2025-10-28",
+      "orgao": "CAPADR",
+      "desc": "Recebimento – Recebimento pelo(a) CAPADR.",
+      "u": ""
+     },
+     {
+      "id": "7",
+      "d": "2025-10-28",
+      "orgao": "MESA",
+      "desc": "Distribuição – Às Comissões de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural;  da Amazônia e dos Povos Originários e Tradicionais; Meio Ambiente e Desenvolvimento Sustentável; Finanças e Tributação (Mérito e Art. 54, RICD) e Constituição e Justiça e de Cidadania (Art. 54 RICD)Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 IIRegime de Tramitação: Ordinário (Art. 151, III, RICD)",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3027421"
+     },
+     {
+      "id": "14",
+      "d": "2025-10-28",
+      "orgao": "CCP",
+      "desc": "Publicação de Proposição – Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 29/10/2025.",
+      "u": ""
+     },
+     {
+      "id": "1",
+      "d": "2025-09-24",
+      "orgao": "MESA",
+      "desc": "Apresentação de Proposição – Apresentação do PL n. 4745/2025 (Projeto de Lei), pelo Deputado Lucio Mosquini (MDB/RO), que \"Dispõe sobre a regularização fundiária das ocupações de boa-fé por produtores rurais em Florestas Públicas Não Destinadas da União, nos termos da Lei nº 11.952, de 25 de junho de 2009, e dá outras providências\".",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3006998"
+     }
+    ]
+   },
+   "cd-2665861": {
+    "id": "cd-2665861",
+    "casa": "cd",
+    "sigla": "PLV",
+    "numero": 17,
+    "ano": 2026,
+    "ementa": "Institui a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas e Microempreendedores Individuais Inadimplentes – Desenrola Brasil 3.0; prevê a adoção de medidas de promoção do crédito responsável; aumenta os valores das multas aplicáveis em caso de elevação de preço sem justa causa na comercialização de combustíveis; aprimora o Programa Minha Casa, Minha Vida; amplia os prazos para novação de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários e assistenciais pagos pelo Instituto Nacional do Seguro Social (INSS).",
+    "indexacao": " ",
+    "apresentacao": "2026-12-15",
+    "autores": "Comissão Mista da MPV 1393/2026",
+    "situacao": "",
+    "orgao": "MESA",
+    "ultAndamento": {
+     "d": "2026-12-15",
+     "desc": "Apresentação de Proposição – Apresentação do PLV n. 17/2026 (Projeto de Lei de Conversão), pelo Comissão Mista da MPV 1393/2026, que \"Institui a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas e Microempreendedores Individuais Inadimplentes – Desenrola Brasil 3.0; prevê a adoção de medidas de promoção do crédito responsável; aumenta os valores das multas aplicáveis em caso de elevação de preço sem justa causa na comercialização de combustíveis; aprimora o Programa Minha Casa, Minha Vida; amplia os prazos para novação de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários e assistenciais pagos pelo Instituto Nacional do Seguro Social (INSS)\"."
+    },
+    "seq": 1,
+    "emTramitacao": true,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665861",
+    "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3217131",
+    "relev": {
+     "score": 4,
+     "nivel": "media",
+     "motivos": [
+      "Transação / autocomposição / Fazenda Pública em juízo"
+     ]
+    },
+    "nota": "",
+    "primeiroVisto": "2026-12-16",
+    "tram": [
+     {
+      "id": "1",
+      "d": "2026-12-15",
+      "orgao": "MESA",
+      "desc": "Apresentação de Proposição – Apresentação do PLV n. 17/2026 (Projeto de Lei de Conversão), pelo Comissão Mista da MPV 1393/2026, que \"Institui a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas e Microempreendedores Individuais Inadimplentes – Desenrola Brasil 3.0; prevê a adoção de medidas de promoção do crédito responsável; aumenta os valores das multas aplicáveis em caso de elevação de preço sem justa causa na comercialização de combustíveis; aprimora o Programa Minha Casa, Minha Vida; amplia os prazos para novação de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários e assistenciais pagos pelo Instituto Nacional do Seguro Social (INSS)\".",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3217131"
+     }
+    ]
    }
   },
-  "cdVarreduraAte": "2026-12-15"
+  "cdVarreduraAte": "2026-12-16"
  },
  "eventos": [
   {
@@ -192399,11 +192694,59 @@
    "data": "2026-12-15",
    "desc": "Altera a Lei nº 8.906, de 4 de julho de 1994, para assegurar participação mínima de mulheres nas listas sêxtuplas elaboradas pela Ordem dos Advogados do Brasil para o preenchimento de cargos nos tribunais judiciários.",
    "coleta": "2026-12-15"
+  },
+  {
+   "casa": "cd",
+   "tipo": "novo_processo",
+   "id": "cd-2564188",
+   "data": "2026-12-16",
+   "desc": "Dispõe sobre a regularização fundiária das ocupações de boa-fé por produtores rurais em Florestas Públicas Não Destinadas da União, nos termos da Lei nº 11.952, de 25 de junho de 2009, e dá outras providências.",
+   "coleta": "2026-12-16"
+  },
+  {
+   "casa": "cd",
+   "tipo": "nova_tramitacao",
+   "id": "cd-2601691",
+   "data": "2026-12-15",
+   "desc": "Encerramento de Prazo – Encerrado o prazo de 5 sessões para apresentação de emendas ao substitutivo (de 08/12/2026 a 15/12/2026). Não foram apresentadas emendas ao substitutivo.",
+   "coleta": "2026-12-16"
+  },
+  {
+   "casa": "cd",
+   "tipo": "nova_tramitacao",
+   "id": "cd-2617268",
+   "data": "2026-12-15",
+   "desc": "Publicação de Proposição – Encaminhada à publicação. Parecer Proferido em Plenário publicado em avulso e no DCD de 16/12/2026, Letra A.",
+   "coleta": "2026-12-16"
+  },
+  {
+   "casa": "cd",
+   "tipo": "novo_processo",
+   "id": "cd-2665861",
+   "data": "2026-12-16",
+   "desc": "Institui a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas e Microempreendedores Individuais Inadimplentes – Desenrola Brasil 3.0; prevê a adoção de medidas de promoção do crédito responsável; aumenta os valores das multas aplicáveis em caso de elevação de preço sem justa causa na comercialização de combustíveis; aprimora o Programa Minha Casa, Minha Vida; amplia os prazos para novação de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários e assistenciais pagos pelo Instituto Nacional do Seguro Social (INSS).",
+   "coleta": "2026-12-16"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-9155695",
+   "data": "2026-12-15",
+   "desc": "MATÉRIA DESPACHADA",
+   "coleta": "2026-12-16"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-9155695",
+   "data": "2026-12-16",
+   "desc": "AGUARDANDO DESPACHO → MATÉRIA DESPACHADA",
+   "coleta": "2026-12-16"
   }
  ],
  "_inicializadas": {
-  "camara": "2026-12-15",
-  "cespro": "2026-12-15",
-  "federal": "2026-12-15"
+  "camara": "2026-12-16",
+  "cespro": "2026-12-16",
+  "federal": "2026-12-16"
  }
 }
