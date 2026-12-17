@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "inicioMonitoramento": "2026-12-11",
- "ultimaColeta": "2026-12-16 17:57",
+ "ultimaColeta": "2026-12-17 08:58",
  "execucoes": [
   {
    "inicio": "2026-12-11 16:52",
@@ -99,6 +99,15 @@
    "falhas": [],
    "acessos": 174,
    "eventos": 18
+  },
+  {
+   "inicio": "2026-12-17 08:41",
+   "tipo": "coleta",
+   "textosPendentes": 0,
+   "fim": "2026-12-17 08:58",
+   "falhas": [],
+   "acessos": 186,
+   "eventos": 16
   }
  ],
  "camara": {
@@ -14487,7 +14496,8 @@
      "Urbanismo e Patrimônio"
     ],
     "situacaoFinal": "aprovado",
-    "desfecho": "Aprovado – Lei nº 3.767, de 08 de dezembro de 2026"
+    "desfecho": "Aprovado – Lei nº 3.767, de 08 de dezembro de 2026",
+    "cespro": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=20263767"
    },
    "110076": {
     "id": "110076",
@@ -16351,11 +16361,14 @@
     ],
     "nDocs": 11,
     "textoOriginal": "https://sapl.camaranh.rs.gov.br/media/sapl/public/materialegislativa/2026/106830/pl_59-2026.pdf",
-    "norma": null,
+    "norma": {
+     "t": "Lei nº 3.769, de 10 de dezembro de 2026",
+     "u": "https://sapl.camaranh.rs.gov.br/norma/8935"
+    },
     "url": "https://sapl.camaranh.rs.gov.br/materia/106830",
     "emTramitacao": true,
     "tipoCod": "1",
-    "_assin": "2026-11-26|Autógrafo|Aprovado(a) em 2ª votação|11||2|False|True",
+    "_assin": "2026-11-26|Autógrafo|Aprovado(a) em 2ª votação|11||2|True|True",
     "primeiroVisto": "2026-12-11",
     "anexadas": [],
     "_detalhado": true,
@@ -112848,6 +112861,36 @@
  },
  "cespro": {
   "normas": {
+   "20263767": {
+    "id": "20263767",
+    "titulo": "LEI COMPLEMENTAR Nº 3.767, DE 08/12/2026",
+    "ementa": "DISPÕE SOBRE O PROGRAMA DE REGULARIZAÇÃO DE LOCALIZAÇÕES DE PARCELA REALIZADAS EM ÁREA URBANA DO MUNICÍPIO DE NOVO HAMBURGO, ESTABELECE CONDIÇÕES PARA SUA ADEQUAÇÃO À LEGISLAÇÃO DE PARCELAMENTO DO SOLO, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "status": "EM VIGOR",
+    "numero": "3.767",
+    "data": "2026-12-08",
+    "u": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=20263767",
+    "tipo": "Leis Complementares",
+    "tipoCod": "1600",
+    "primeiroVisto": "2026-12-17",
+    "publicado": "2026-12-16",
+    "pdf": "https://www.cespro.com.br/geraPDF.php?pasta=7707/2026/Lc3767",
+    "assuntos": [],
+    "txt": "ok",
+    "_detalhado": true,
+    "relev": {
+     "score": 0,
+     "nivel": "nenhuma",
+     "motivos": []
+    },
+    "temas": [
+     "Urbanismo e Patrimônio"
+    ],
+    "origem": {
+     "id": "109903",
+     "t": "PLC 8/2026",
+     "u": "https://sapl.camaranh.rs.gov.br/materia/109903"
+    }
+   },
    "20263759": {
     "id": "20263759",
     "titulo": "LEI MUNICIPAL Nº 3.759, DE 09/11/2026",
@@ -166293,13 +166336,13 @@
     "indexacao": "Regulamentação, negociação coletiva de trabalho, representação sindical, sindicato, servidor público, empregado público, administração direta, autarquia, fundação pública, União, Estado (ente federado), Distrito Federal (Brasil), Município, relações trabalhistas. _Alteração, Regime Jurídico Único dos Servidores Públicos Civis da União (1990), garantia, direito à livre associação sindical, licença remunerada, mandato sindical. ",
     "apresentacao": "2026-04-16",
     "autores": "Poder Executivo",
-    "situacao": "Aguardando Envio ao Senado Federal",
-    "orgao": "PLEN",
+    "situacao": "Aguardando Apreciação pelo Senado Federal",
+    "orgao": "MESA",
     "ultAndamento": {
      "d": "2026-12-16",
-     "desc": "Encaminhamento (Plenário) – A matéria vai ao Senado Federal (PL 1.893-B/2026)."
+     "desc": "Expedição de Documento – Remessa ao Senado Federal por meio do Of. nº 330/2026/SGM-P."
     },
-    "seq": 57,
+    "seq": 63,
     "emTramitacao": true,
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617268",
     "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3115560",
@@ -166313,6 +166356,13 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "61",
+      "d": "2026-12-16",
+      "orgao": "MESA",
+      "desc": "Recebimento - Redação Final – Apresentação da RDF n. 1 PLEN (Redação Final), pelo Deputado André Figueiredo (PDT/CE).",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218452"
+     },
      {
       "id": "57",
       "d": "2026-12-16",
@@ -166431,6 +166481,20 @@
       "orgao": "PLEN",
       "desc": "Discussão (Plenário) – Discussão em turno único.",
       "u": ""
+     },
+     {
+      "id": "63",
+      "d": "2026-12-16",
+      "orgao": "MESA",
+      "desc": "Expedição de Documento – Remessa ao Senado Federal por meio do Of. nº 330/2026/SGM-P.",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218385"
+     },
+     {
+      "id": "62",
+      "d": "2026-12-16",
+      "orgao": "MESA",
+      "desc": "Expedição de Documento – Apresentação do Autógrafo.",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218406"
      },
      {
       "id": "39",
@@ -166571,27 +166635,6 @@
       "orgao": "MESA",
       "desc": "Recebimento - Relator(a) – Apresentação do PRLP n. 2 PLEN (Parecer Preliminar de Plenário), pelo Deputado André Figueiredo (PDT/CE).",
       "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3156384"
-     },
-     {
-      "id": "16",
-      "d": "2026-07-01",
-      "orgao": "MESA",
-      "desc": "Distribuição – Às Comissões deTrabalho;Administração e Serviço Público;Finanças e Tributação (Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Urgência (Art. 155, RICD).",
-      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3118138"
-     },
-     {
-      "id": "15",
-      "d": "2026-07-01",
-      "orgao": "MESA",
-      "desc": "Recebimento - Relator(a) – Apresentação do PRLP n. 1 PLEN (Parecer Preliminar de Plenário), pelo Deputado André Figueiredo (PDT/CE).",
-      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3154959"
-     },
-     {
-      "id": "20",
-      "d": "2026-07-01",
-      "orgao": "CCP",
-      "desc": "Publicação de Proposição – Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 02/07/2026.",
-      "u": ""
      }
     ]
    },
@@ -171009,10 +171052,10 @@
     "situacao": "Pronta para Pauta",
     "orgao": "CCJC",
     "ultAndamento": {
-     "d": "2026-12-09",
-     "desc": "Abertura de Prazo – Prazo para Emendas ao Substitutivo (5 sessões a partir de 10/12/2026)"
+     "d": "2026-12-17",
+     "desc": "Encerramento de Prazo – Encerrado o prazo de 5 sessões para apresentação de emendas ao substitutivo (de 09/12/2026 a 17/12/2026). Não foram apresentadas emendas ao substitutivo."
     },
-    "seq": 23,
+    "seq": 24,
     "emTramitacao": true,
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323796",
     "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2172489",
@@ -171026,6 +171069,13 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "24",
+      "d": "2026-12-17",
+      "orgao": "CCJC",
+      "desc": "Encerramento de Prazo – Encerrado o prazo de 5 sessões para apresentação de emendas ao substitutivo (de 09/12/2026 a 17/12/2026). Não foram apresentadas emendas ao substitutivo.",
+      "u": ""
+     },
      {
       "id": "23",
       "d": "2026-12-09",
@@ -184704,13 +184754,13 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  ESTATUTO ,  ORDEM DOS ADVOGADOS DO BRASIL (OAB) ,  NORMAS ,  ELEIÇÃO DIRETA ,  DIRETORIA ,  CONSELHO FEDERAL ,  CAIXA DE ASSISTENCIA DOS ADVOGADOS .",
     "apresentacao": "2019-09-09",
     "autores": "Senadora Soraya Thronicke (PSL/MS)",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "RETIRADA PELO AUTOR",
     "ultAndamento": {
-     "d": "2023-02-02",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-16",
+     "desc": "RETIRADA PELO AUTOR"
     },
     "atualizado": "",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/138664",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3e329f99-0b93-43eb-9658-9cd5dc408934",
     "relev": {
@@ -184723,6 +184773,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-16RETIRADA PELO AUTOR",
+      "d": "2026-12-16",
+      "desc": "RETIRADA PELO AUTOR"
+     },
      {
       "id": "2023-02-02AGUARDANDO DESIGNAÇÃ",
       "d": "2023-02-02",
@@ -185219,7 +185274,7 @@
     "ano": 2020,
     "identificacao": "PL 3683/2020",
     "ementa": "Altera a legislação criminal, eleitoral e de improbidade administrativa para elevar penas e sanções de crimes já tipificados e outras condutas ilegais, e criar novos tipos penais, especialmente quando praticados na internet.",
-    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  DEFINIÇÃO ,  IMPROBIDADE ADMINISTRATIVA ,  APLICAÇÃO ,  RECURSOS PUBLICOS ,  ATO ,  VIOLAÇÃO ,  NORMAS ,  RESPONSABILIDADE ,  UTILIZAÇÃO ,  INTERNET ,  IRREGULARIDADE ,  CONCESSÃO ,  ACESSO ,  PESSOA FISICA ,  MIDIA SOCIAL ,  COMUNICAÇÃO DE MENSAGENS ,  ORGÃO PUBLICO . ALTERAÇÃO ,  LEI FEDERAL ,  ELEIÇÕES ,  DEFINIÇÃO ,  INFRAÇÃO ,  MULTA ,  NOTICIA FALSA ,  IRREGULARIDADE ,  PROPAGANDA ELEITORAL ,  COMUNICAÇÃO DE MENSAGENS ,  UTILIZAÇÃO ,  INTERNET . ALTERAÇÃO ,  CODIGO ELEITORAL ,  TIPICIDADE ,  COMINAÇÃO ,  PENA ,  ORGANIZAÇÃO ,  GRUPO ,  CRIME ,  PROPAGAÇÃO ,  NOTICIA FALSA ,  CALUNIA ,  DIFAMAÇÃO ,  INJURIA ,  DENUNCIAÇÃO CALUNIOSA ,  OBJETIVO ,  INTERFERENCIA ,  ELEIÇÕES . ALTERAÇÃO ,  LEI FEDERAL ,  LAVAGEM DE DINHEIRO ,  RECURSOS FINANCEIROS ,  PROPAGAÇÃO ,  NOTICIA FALSA ,  INTERNET ,  CAUSA DE AUMENTO DE PENA ,  FUNCIONARIO PUBLICO . ALTERAÇÃO ,  CODIGO PENAL ,  DEFINIÇÃO ,  TIPICIDADE ,  AUMENTO ,  PENA ,  UTILIZAÇÃO ,  INTERNET ,  CRIME ,  NOTICIA FALSA ,  CALUNIA ,  INJURIA ,  DIFAMAÇÃO ,  AMEAÇA ,  INVASÃO ,  EQUIPAMENTOS ,  INFORMATICA ,  TRANSMISSÃO ,  FINANCIAMENTO ,  CONTEUDO ,  INCITAMENTO ,  VIOLENCIA ,  DISCRIMINAÇÃO ,  FALSIDADE ,  IDENTIDADE . ALTERAÇÃO ,  CODIGO DE PROCESSO CIVIL ,  COMPETENCIA ,  JUIZO ,  DOMICILIO ,  AUTOR ,  REPARAÇÃO ,  DANOS ,  RESPONSABILIDADE CIVIL ,  HIPOTESE ,  UTILIZAÇÃO ,  INTERNET ,  ATO ILICITO .",
+    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  ELEIÇÕES ,  DEFINIÇÃO ,  INFRAÇÃO ,  MULTA ,  NOTICIA FALSA ,  IRREGULARIDADE ,  PROPAGANDA ELEITORAL ,  COMUNICAÇÃO DE MENSAGENS ,  UTILIZAÇÃO ,  INTERNET . ALTERAÇÃO ,  CODIGO ELEITORAL ,  TIPICIDADE ,  COMINAÇÃO ,  PENA ,  ORGANIZAÇÃO ,  GRUPO ,  CRIME ,  PROPAGAÇÃO ,  NOTICIA FALSA ,  CALUNIA ,  DIFAMAÇÃO ,  INJURIA ,  DENUNCIAÇÃO CALUNIOSA ,  OBJETIVO ,  INTERFERENCIA ,  ELEIÇÕES . ALTERAÇÃO ,  LEI FEDERAL ,  LAVAGEM DE DINHEIRO ,  RECURSOS FINANCEIROS ,  PROPAGAÇÃO ,  NOTICIA FALSA ,  INTERNET ,  CAUSA DE AUMENTO DE PENA ,  FUNCIONARIO PUBLICO . ALTERAÇÃO ,  CODIGO PENAL ,  DEFINIÇÃO ,  TIPICIDADE ,  AUMENTO ,  PENA ,  UTILIZAÇÃO ,  INTERNET ,  CRIME ,  NOTICIA FALSA ,  CALUNIA ,  INJURIA ,  DIFAMAÇÃO ,  AMEAÇA ,  INVASÃO ,  EQUIPAMENTOS ,  INFORMATICA ,  TRANSMISSÃO ,  FINANCIAMENTO ,  CONTEUDO ,  INCITAMENTO ,  VIOLENCIA ,  DISCRIMINAÇÃO ,  FALSIDADE ,  IDENTIDADE . ALTERAÇÃO ,  CODIGO DE PROCESSO CIVIL ,  COMPETENCIA ,  JUIZO ,  DOMICILIO ,  AUTOR ,  REPARAÇÃO ,  DANOS ,  RESPONSABILIDADE CIVIL ,  HIPOTESE ,  UTILIZAÇÃO ,  INTERNET ,  ATO ILICITO . ALTERAÇÃO ,  LEI FEDERAL ,  DEFINIÇÃO ,  IMPROBIDADE ADMINISTRATIVA ,  APLICAÇÃO ,  RECURSOS PUBLICOS ,  ATO ,  VIOLAÇÃO ,  NORMAS ,  RESPONSABILIDADE ,  UTILIZAÇÃO ,  INTERNET ,  IRREGULARIDADE ,  CONCESSÃO ,  ACESSO ,  PESSOA FISICA ,  MIDIA SOCIAL ,  COMUNICAÇÃO DE MENSAGENS ,  ORGÃO PUBLICO .",
     "apresentacao": "2020-07-07",
     "autores": "Senador Angelo Coronel (PSD/BA)",
     "situacao": "MATÉRIA COM A RELATORIA",
@@ -185227,7 +185282,7 @@
      "d": "2026-02-26",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-16T19:23:22.582",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/143264",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3043a919-f5ae-4704-af18-219c5803f476",
@@ -185822,7 +185877,7 @@
      "d": "2023-04-28",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-16T20:27:30.428",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/151993",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3d2fc935-389b-4a63-85eb-e80bf85768e7",
@@ -189168,12 +189223,12 @@
     "indexacao": "ALTERAÇÃO ,  CODIGO TRIBUTARIO NACIONAL ,  INFORMAÇÃO SIGILOSA ,  NATUREZA FISCAL ,  CRITERIOS ,  AUTORIZAÇÃO ,  COMPARTILHAMENTO ,  SIGILO ,  ADMINISTRAÇÃO FEDERAL ,  RECEITA FEDERAL DO BRASIL ,  ORGÃO PUBLICO ,  GESTÃO ,  PROGRAMA ,  TRANSFERENCIA ,  RENDA ,  BENEFICIO ,  ASSISTENCIA SOCIAL ,  BENEFICIO DE PRESTAÇÃO CONTINUADA (BPC) ,  OBJETIVO ,  ANALISE ,  REQUISITOS ,  ELEGIBILIDADE ,  BENEFICIARIO ,  PREVENÇÃO ,  PAGAMENTO INDEVIDO ,  CONTROLE ,  PROCEDIMENTO ,  ACESSO ,  REGISTRO ,  RESPONSABILIDADE ,  PROIBIÇÃO ,  DIVULGAÇÃO ,  DADOS PESSOAIS ,  DIREITO DE DEFESA ,  ELIMINAÇÃO ,  INTERCAMBIO ,  MEIO ELETRONICO .",
     "apresentacao": "2026-12-11",
     "autores": "Senadora Leany Lemos (PSB/DF)",
-    "situacao": "MATÉRIA DESPACHADA",
+    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
     "ultAndamento": {
-     "d": "2026-12-15",
-     "desc": "MATÉRIA DESPACHADA"
+     "d": "2026-12-16",
+     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-15T18:36:37.895",
+    "atualizado": "2026-12-16T18:24:27.335",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176949",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/46845fd5-718f-4ce7-81ae-32b2edd009c9",
@@ -189187,6 +189242,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-14",
     "tram": [
+     {
+      "id": "2026-12-16AGUARDANDO DESIGNAÇÃ",
+      "d": "2026-12-16",
+      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     },
      {
       "id": "2026-12-15MATÉRIA DESPACHADA",
       "d": "2026-12-15",
@@ -189471,14 +189531,14 @@
     "indexacao": "Alteração, Código de Trânsito Brasileiro, percentual, multa reparatória, vítima, acidente de trânsito, indenização, Sistema Único de Saúde (SUS), despesa, tratamento. ",
     "apresentacao": "2015-09-22",
     "autores": "Christiane de Souza Yared",
-    "situacao": "Pronta para Pauta",
-    "orgao": "PLEN",
+    "situacao": "Arquivada",
+    "orgao": "MESA",
     "ultAndamento": {
      "d": "2026-12-16",
-     "desc": "Notificacao para Publicação Intermediária – Designado Relator, Dep. Aureo Ribeiro (SOLIDARI-RJ), para o PL 8085/2014, ao qual esta proposição está apensada."
+     "desc": "Desapensação – Desapensação deste do PL nº 8.085, de 2014, principal, em face da aprovação, em Plenário, da Subemenda Substitutiva ao Projeto de Lei nº 8.085, de 2014, adotada pelo relator da Comissão Especial. (Sessão Deliberativa Extraordinária Semipresencial de 16/12/2026 - 12:00 - 212ª Sessão)"
     },
-    "seq": 40,
-    "emTramitacao": true,
+    "seq": 42,
+    "emTramitacao": false,
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1734911",
     "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1389015",
     "relev": {
@@ -189496,6 +189556,20 @@
       "d": "2026-12-16",
       "orgao": "PLEN",
       "desc": "Notificacao para Publicação Intermediária – Designado Relator, Dep. Aureo Ribeiro (SOLIDARI-RJ), para o PL 8085/2014, ao qual esta proposição está apensada.",
+      "u": ""
+     },
+     {
+      "id": "42",
+      "d": "2026-12-16",
+      "orgao": "MESA",
+      "desc": "Desapensação – Desapensação deste do PL nº 8.085, de 2014, principal, em face da aprovação, em Plenário, da Subemenda Substitutiva ao Projeto de Lei nº 8.085, de 2014, adotada pelo relator da Comissão Especial. (Sessão Deliberativa Extraordinária Semipresencial de 16/12/2026 - 12:00 - 212ª Sessão)",
+      "u": ""
+     },
+     {
+      "id": "41",
+      "d": "2026-12-16",
+      "orgao": "PLEN",
+      "desc": "Declaração de Prejudicialidade – Matéria aprovada na forma da Subemenda Substitutiva ao Projeto de Lei nº 8.085, de 2014, adotada pelo relator da Comissão Especial (Sessão Deliberativa Extraordinária Semipresencial de 16/12/2026 - 12:00 - 212ª Sessão). Esta proposição fica prejudicada, na forma do art. 191 do RICD.",
       "u": ""
      },
      {
@@ -189655,9 +189729,124 @@
       "desc": "AGUARDANDO DESPACHO"
      }
     ]
+   },
+   "cd-2666897": {
+    "id": "cd-2666897",
+    "casa": "cd",
+    "sigla": "PL",
+    "numero": 6361,
+    "ano": 2026,
+    "ementa": "Altera a Lei nº 6.830, de 22 de setembro de 1980, para dispor sobre o alcance da indisponibilidade de ativos na execução fiscal, o dever de resposta discriminada das instituições destinatárias das ordens e a responsabilidade pelo valor não tornado indisponível, e dispõe sobre a identificação do beneficiário final das pessoas jurídicas e das entidades sem personalidade jurídica.",
+    "indexacao": " ",
+    "apresentacao": "2026-12-16",
+    "autores": "Julio Lopes, Vitor Lippi",
+    "situacao": "",
+    "orgao": "MESA",
+    "ultAndamento": {
+     "d": "2026-12-16",
+     "desc": "Apresentação de Proposição – Apresentação do PL n. 6361/2026 (Projeto de Lei), pelos Deputados Julio Lopes (PP/RJ) e Vitor Lippi PSD       , que \"Altera a Lei nº 6.830, de 22 de setembro de 1980, para dispor sobre o alcance da indisponibilidade de ativos na execução fiscal, o dever de resposta discriminada das instituições destinatárias das ordens e a responsabilidade pelo valor não tornado indisponível, e dispõe sobre a identificação do beneficiário final das pessoas jurídicas e das entidades sem personalidade jurídica\"."
+    },
+    "seq": 1,
+    "emTramitacao": true,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666897",
+    "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218503",
+    "relev": {
+     "score": 4,
+     "nivel": "media",
+     "motivos": [
+      "Dívida ativa / execução fiscal (atribuição da PGM)"
+     ]
+    },
+    "nota": "",
+    "primeiroVisto": "2026-12-17",
+    "tram": [
+     {
+      "id": "1",
+      "d": "2026-12-16",
+      "orgao": "MESA",
+      "desc": "Apresentação de Proposição – Apresentação do PL n. 6361/2026 (Projeto de Lei), pelos Deputados Julio Lopes (PP/RJ) e Vitor Lippi PSD       , que \"Altera a Lei nº 6.830, de 22 de setembro de 1980, para dispor sobre o alcance da indisponibilidade de ativos na execução fiscal, o dever de resposta discriminada das instituições destinatárias das ordens e a responsabilidade pelo valor não tornado indisponível, e dispõe sobre a identificação do beneficiário final das pessoas jurídicas e das entidades sem personalidade jurídica\".",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218503"
+     }
+    ]
+   },
+   "cd-2666902": {
+    "id": "cd-2666902",
+    "casa": "cd",
+    "sigla": "PLP",
+    "numero": 358,
+    "ano": 2026,
+    "ementa": "Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), para dispor sobre a responsabilidade solidária de integrantes de grupo econômico, sobre a indisponibilidade de bens e direitos do devedor tributário, sobre o fornecimento de informações protegidas por sigilo fiscal a órgãos e entidades de fiscalização, de regulação e de defesa comercial e a órgãos de persecução penal, sobre o intercâmbio eletrônico de informações e sobre a divulgação de dados estatísticos agregados e anonimizados.",
+    "indexacao": " ",
+    "apresentacao": "2026-12-16",
+    "autores": "Julio Lopes, Vitor Lippi",
+    "situacao": "",
+    "orgao": "MESA",
+    "ultAndamento": {
+     "d": "2026-12-16",
+     "desc": "Apresentação de Proposição – Apresentação do PLP n. 358/2026 (Projeto de Lei Complementar), pelos Deputados Julio Lopes (PP/RJ) e Vitor Lippi PSD       , que \"Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), para dispor sobre a responsabilidade solidária de integrantes de grupo econômico, sobre a indisponibilidade de bens e direitos do devedor tributário, sobre o fornecimento de informações protegidas por sigilo fiscal a órgãos e entidades de fiscalização, de regulação e de defesa comercial e a órgãos de persecução penal, sobre o intercâmbio eletrônico de informações e sobre a divulgação de dados estatísticos agregados e anonimizados\"."
+    },
+    "seq": 1,
+    "emTramitacao": true,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666902",
+    "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218509",
+    "relev": {
+     "score": 4,
+     "nivel": "media",
+     "motivos": [
+      "Tributos municipais / contencioso tributário (reforma tributária, IBS)"
+     ]
+    },
+    "nota": "",
+    "primeiroVisto": "2026-12-17",
+    "tram": [
+     {
+      "id": "1",
+      "d": "2026-12-16",
+      "orgao": "MESA",
+      "desc": "Apresentação de Proposição – Apresentação do PLP n. 358/2026 (Projeto de Lei Complementar), pelos Deputados Julio Lopes (PP/RJ) e Vitor Lippi PSD       , que \"Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), para dispor sobre a responsabilidade solidária de integrantes de grupo econômico, sobre a indisponibilidade de bens e direitos do devedor tributário, sobre o fornecimento de informações protegidas por sigilo fiscal a órgãos e entidades de fiscalização, de regulação e de defesa comercial e a órgãos de persecução penal, sobre o intercâmbio eletrônico de informações e sobre a divulgação de dados estatísticos agregados e anonimizados\".",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218509"
+     }
+    ]
+   },
+   "sf-9162693": {
+    "id": "sf-9162693",
+    "casa": "sf",
+    "sigla": "PL",
+    "numero": 1893,
+    "ano": 2026,
+    "identificacao": "PL 1893/2026",
+    "ementa": "Dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11 de dezembro de 1990.",
+    "indexacao": "",
+    "apresentacao": "2026-12-16",
+    "autores": "Câmara dos Deputados",
+    "situacao": "PRONTO PARA DELIBERAÇÃO DO PLENÁRIO",
+    "ultAndamento": {
+     "d": "2026-12-17",
+     "desc": "PRONTO PARA DELIBERAÇÃO DO PLENÁRIO"
+    },
+    "atualizado": "2026-12-17T00:57:03.336",
+    "emTramitacao": true,
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177125",
+    "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/abcdba19-22dd-4516-99cd-a0c2c8242bad",
+    "relev": {
+     "score": 4,
+     "nivel": "media",
+     "motivos": [
+      "Negociação coletiva / sindicalização de servidores públicos"
+     ]
+    },
+    "nota": "",
+    "primeiroVisto": "2026-12-17",
+    "tram": [
+     {
+      "id": "2026-12-17PRONTO PARA DELIBERA",
+      "d": "2026-12-17",
+      "desc": "PRONTO PARA DELIBERAÇÃO DO PLENÁRIO"
+     }
+    ]
    }
   },
-  "cdVarreduraAte": "2026-12-16"
+  "cdVarreduraAte": "2026-12-17"
  },
  "eventos": [
   {
@@ -193145,11 +193334,139 @@
    "data": "2026-12-16",
    "desc": "RETIRADA PELO AUTOR",
    "coleta": "2026-12-16"
+  },
+  {
+   "casa": "cmnh",
+   "tipo": "norma_gerada",
+   "id": "106830",
+   "data": "2026-12-17",
+   "desc": "Norma vinculada: Lei nº 3.769, de 10 de dezembro de 2026",
+   "coleta": "2026-12-17"
+  },
+  {
+   "casa": "cespro",
+   "tipo": "nova_norma",
+   "id": "20263767",
+   "data": "2026-12-17",
+   "desc": "LEI COMPLEMENTAR Nº 3.767, DE 08/12/2026 – DISPÕE SOBRE O PROGRAMA DE REGULARIZAÇÃO DE LOCALIZAÇÕES DE PARCELA REALIZADAS EM ÁREA URBANA DO MUNICÍPIO DE NOVO HAMBURGO, ESTABELECE CONDIÇÕES PARA SUA ADEQUAÇÃO À LEGISLAÇÃO DE PARCELAMENTO DO SOLO, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "coleta": "2026-12-17"
+  },
+  {
+   "casa": "cd",
+   "tipo": "nova_tramitacao",
+   "id": "cd-1734911",
+   "data": "2026-12-16",
+   "desc": "Desapensação – Desapensação deste do PL nº 8.085, de 2014, principal, em face da aprovação, em Plenário, da Subemenda Substitutiva ao Projeto de Lei nº 8.085, de 2014, adotada pelo relator da Comissão Especial. (Sessão Deliberativa Extraordinária Semipresencial de 16/12/2026 - 12:00 - 212ª Sessão)",
+   "coleta": "2026-12-17"
+  },
+  {
+   "casa": "cd",
+   "tipo": "mudanca_situacao",
+   "id": "cd-1734911",
+   "data": "2026-12-17",
+   "desc": "Pronta para Pauta → Arquivada",
+   "coleta": "2026-12-17"
+  },
+  {
+   "casa": "cd",
+   "tipo": "saiu_tramitacao",
+   "id": "cd-1734911",
+   "data": "2026-12-17",
+   "desc": "Arquivada",
+   "coleta": "2026-12-17"
+  },
+  {
+   "casa": "cd",
+   "tipo": "nova_tramitacao",
+   "id": "cd-2323796",
+   "data": "2026-12-17",
+   "desc": "Encerramento de Prazo – Encerrado o prazo de 5 sessões para apresentação de emendas ao substitutivo (de 09/12/2026 a 17/12/2026). Não foram apresentadas emendas ao substitutivo.",
+   "coleta": "2026-12-17"
+  },
+  {
+   "casa": "cd",
+   "tipo": "nova_tramitacao",
+   "id": "cd-2617268",
+   "data": "2026-12-16",
+   "desc": "Expedição de Documento – Remessa ao Senado Federal por meio do Of. nº 330/2026/SGM-P.",
+   "coleta": "2026-12-17"
+  },
+  {
+   "casa": "cd",
+   "tipo": "mudanca_situacao",
+   "id": "cd-2617268",
+   "data": "2026-12-17",
+   "desc": "Aguardando Envio ao Senado Federal → Aguardando Apreciação pelo Senado Federal",
+   "coleta": "2026-12-17"
+  },
+  {
+   "casa": "cd",
+   "tipo": "novo_processo",
+   "id": "cd-2666897",
+   "data": "2026-12-17",
+   "desc": "Altera a Lei nº 6.830, de 22 de setembro de 1980, para dispor sobre o alcance da indisponibilidade de ativos na execução fiscal, o dever de resposta discriminada das instituições destinatárias das ordens e a responsabilidade pelo valor não tornado indisponível, e dispõe sobre a identificação do beneficiário final das pessoas jurídicas e das entidades sem personalidade jurídica.",
+   "coleta": "2026-12-17"
+  },
+  {
+   "casa": "cd",
+   "tipo": "novo_processo",
+   "id": "cd-2666902",
+   "data": "2026-12-17",
+   "desc": "Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), para dispor sobre a responsabilidade solidária de integrantes de grupo econômico, sobre a indisponibilidade de bens e direitos do devedor tributário, sobre o fornecimento de informações protegidas por sigilo fiscal a órgãos e entidades de fiscalização, de regulação e de defesa comercial e a órgãos de persecução penal, sobre o intercâmbio eletrônico de informações e sobre a divulgação de dados estatísticos agregados e anonimizados.",
+   "coleta": "2026-12-17"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-9155695",
+   "data": "2026-12-16",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-17"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-9155695",
+   "data": "2026-12-17",
+   "desc": "MATÉRIA DESPACHADA → AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-17"
+  },
+  {
+   "casa": "sf",
+   "tipo": "novo_processo",
+   "id": "sf-9162693",
+   "data": "2026-12-17",
+   "desc": "Dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11 de dezembro de 1990.",
+   "coleta": "2026-12-17"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7800642",
+   "data": "2026-12-16",
+   "desc": "RETIRADA PELO AUTOR",
+   "coleta": "2026-12-17"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7800642",
+   "data": "2026-12-17",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → RETIRADA PELO AUTOR",
+   "coleta": "2026-12-17"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7800642",
+   "data": "2026-12-17",
+   "desc": "RETIRADA PELO AUTOR",
+   "coleta": "2026-12-17"
   }
  ],
  "_inicializadas": {
-  "camara": "2026-12-16",
-  "cespro": "2026-12-16",
-  "federal": "2026-12-16"
+  "camara": "2026-12-17",
+  "cespro": "2026-12-17",
+  "federal": "2026-12-17"
  }
 }
