@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "inicioMonitoramento": "2026-12-11",
- "ultimaColeta": "2026-12-17 08:58",
+ "ultimaColeta": "2026-12-17 17:53",
  "execucoes": [
   {
    "inicio": "2026-12-11 16:52",
@@ -108,6 +108,15 @@
    "falhas": [],
    "acessos": 186,
    "eventos": 16
+  },
+  {
+   "inicio": "2026-12-17 17:44",
+   "tipo": "coleta",
+   "textosPendentes": 0,
+   "fim": "2026-12-17 17:53",
+   "falhas": [],
+   "acessos": 171,
+   "eventos": 18
   }
  ],
  "camara": {
@@ -183720,7 +183729,7 @@
      "d": "2026-04-02",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-17T12:47:16.881",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/149097",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/77a6b816-d366-4e3c-8692-a367df675e9d",
@@ -183831,7 +183840,7 @@
      "d": "2023-05-02",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-17T12:52:50.733",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/154997",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ad376753-7ba7-4b73-b9fe-b21a0684ce6f",
@@ -183906,7 +183915,7 @@
      "d": "2023-03-23",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-07-27T14:05:34.21",
+    "atualizado": "2026-12-17T13:25:35.789",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/155977",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/87c20cf8-20e0-46d9-9897-4e70ec5896f7",
@@ -184092,7 +184101,7 @@
      "d": "2024-03-14",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-17T13:25:35.847",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/162513",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e9b9cfa2-c957-44ef-b377-2409ab1fc3b7",
@@ -184500,7 +184509,7 @@
      "d": "2024-05-15",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-17T12:33:33.347",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/137585",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c067c21f-fca3-458a-9e29-860e2910fcc6",
@@ -184722,7 +184731,7 @@
      "d": "2024-06-12",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-17T12:33:33.359",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/138313",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ac262645-205f-4c63-8dda-67b129b4eef6",
@@ -185023,7 +185032,7 @@
      "d": "2025-03-27",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-17T14:23:19.273",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/139696",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/26ecfec6-1652-481a-b5db-7c65d127bd19",
@@ -185430,7 +185439,7 @@
      "d": "2025-12-09",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-17T12:40:46.905",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/144927",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c0d1ad69-c9f9-4bbd-a138-c2e4d97eb00c",
@@ -185467,7 +185476,7 @@
      "d": "2023-05-30",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-17T12:40:46.907",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/145117",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b0adf1c2-876c-4456-a345-1313319a90cd",
@@ -185497,7 +185506,7 @@
     "ano": 2021,
     "identificacao": "PL 510/2021",
     "ementa": "Altera a Lei n° 11.952, de 25 de junho de 2009, que dispõe sobre a regularização fundiária das ocupações incidentes em terras situadas em áreas da União; a Lei n° 8.666, de 21 de junho de 1993, que institui normas para licitações e contratos da administração pública; a Lei nº 6.015, de 31 de dezembro de 1973, que dispõe sobre os registros públicos; a Lei nº 13.240, de 30 de dezembro de 2015, que dispõe sobre a administração, a alienação, a transferência de gestão de imóveis da União e seu uso para a constituição de fundos; e a Lei nº 10.304, de 5 de novembro de 2001, que Transfere ao domínio dos Estados de Roraima e do Amapá terras pertencentes à União, a fim de ampliar o alcance da regularização fundiária e dar outras providências.",
-    "indexacao": "CRIAÇÃO ,  LEI FEDERAL ,  CRITERIOS ,  AUTORIZAÇÃO ,  PRAZO DETERMINADO ,  CONCESSÃO ,  DESCONTO ,  LIQUIDAÇÃO ,  RENEGOCIAÇÃO ,  DIVIDA ,  OPERAÇÃO FINANCEIRA ,  CREDITO RURAL . ALTERAÇÃO ,  LEI FEDERAL ,  CRITERIOS ,  REGULARIZAÇÃO ,  TERRAS ,  AREA ,  UNIÃO FEDERAL ,  INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA AGRARIA (INCRA) ,  ALIENAÇÃO ,  CONCESSÃO ,  DIREITO REAL DE USO ,  DEFINIÇÃO ,  REQUISITOS ,  REQUERIMENTO ,  PROCESSO ADMINISTRATIVO ,  AUTORIZAÇÃO ,  DAÇÃO EM PAGAMENTO ,  DIVIDA ,  AÇÃO JUDICIAL . ALTERAÇÃO ,  LEI FEDERAL ,  CRITERIOS ,  REGISTRO PUBLICO ,  AVERBAÇÃO ,  TITULO ,  TRANSFERENCIA ,  TERRAS ,  UNIÃO FEDERAL ,  DESTINAÇÃO ,  ESTADO DE RORAIMA (RR) ,  ESTADO DO AMAPA (AP) . ALTERAÇÃO ,  LEI FEDERAL ,  AUTORIZAÇÃO ,  EXECUTIVO ,  CELEBRAÇÃO ,  CONVENIO ,  ESTADOS ,  DISTRITO FEDERAL (DF) ,  MUNICIPIOS ,  INICIATIVA PRIVADA ,  CADASTRO ,  REGULARIZAÇÃO ,  AVALIAÇÃO ,  FISCALIZAÇÃO ,  ALIENAÇÃO ,  BENS IMOVEIS ,  UNIÃO FEDERAL . ALTERAÇÃO ,  LEI FEDERAL ,  CRITERIOS ,  DISPENSA ,  LICITAÇÃO ,  CONCESSÃO ,  TITULO ,  PROPRIEDADE ,  DIREITO REAL DE USO ,  PESSOA FISICA ,  OCUPAÇÃO ,  TERRAS ,  UNIÃO FEDERAL ,  REQUISITOS ,  REGISTRO PUBLICO ,  REGISTRO DE IMOVEIS ,  EXCLUSÃO ,  INCIDENCIA ,  IMPOSTO SOBRE A TRANSMISSÃO CAUSA MORTIS E DOAÇÃO DE QUAISQUER BENS OU DIREITOS (ITCMD) .",
+    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  CRITERIOS ,  DISPENSA ,  LICITAÇÃO ,  CONCESSÃO ,  TITULO ,  PROPRIEDADE ,  DIREITO REAL DE USO ,  PESSOA FISICA ,  OCUPAÇÃO ,  TERRAS ,  UNIÃO FEDERAL ,  REQUISITOS ,  REGISTRO PUBLICO ,  REGISTRO DE IMOVEIS ,  EXCLUSÃO ,  INCIDENCIA ,  IMPOSTO SOBRE A TRANSMISSÃO CAUSA MORTIS E DOAÇÃO DE QUAISQUER BENS OU DIREITOS (ITCMD) . CRIAÇÃO ,  LEI FEDERAL ,  CRITERIOS ,  AUTORIZAÇÃO ,  PRAZO DETERMINADO ,  CONCESSÃO ,  DESCONTO ,  LIQUIDAÇÃO ,  RENEGOCIAÇÃO ,  DIVIDA ,  OPERAÇÃO FINANCEIRA ,  CREDITO RURAL . ALTERAÇÃO ,  LEI FEDERAL ,  CRITERIOS ,  REGULARIZAÇÃO ,  TERRAS ,  AREA ,  UNIÃO FEDERAL ,  INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA AGRARIA (INCRA) ,  ALIENAÇÃO ,  CONCESSÃO ,  DIREITO REAL DE USO ,  DEFINIÇÃO ,  REQUISITOS ,  REQUERIMENTO ,  PROCESSO ADMINISTRATIVO ,  AUTORIZAÇÃO ,  DAÇÃO EM PAGAMENTO ,  DIVIDA ,  AÇÃO JUDICIAL . ALTERAÇÃO ,  LEI FEDERAL ,  CRITERIOS ,  REGISTRO PUBLICO ,  AVERBAÇÃO ,  TITULO ,  TRANSFERENCIA ,  TERRAS ,  UNIÃO FEDERAL ,  DESTINAÇÃO ,  ESTADO DE RORAIMA (RR) ,  ESTADO DO AMAPA (AP) . ALTERAÇÃO ,  LEI FEDERAL ,  AUTORIZAÇÃO ,  EXECUTIVO ,  CELEBRAÇÃO ,  CONVENIO ,  ESTADOS ,  DISTRITO FEDERAL (DF) ,  MUNICIPIOS ,  INICIATIVA PRIVADA ,  CADASTRO ,  REGULARIZAÇÃO ,  AVALIAÇÃO ,  FISCALIZAÇÃO ,  ALIENAÇÃO ,  BENS IMOVEIS ,  UNIÃO FEDERAL .",
     "apresentacao": "2021-02-22",
     "autores": "Senador Irajá (PSD/TO)",
     "situacao": "MATÉRIA COM A RELATORIA",
@@ -185505,7 +185514,7 @@
      "d": "2025-03-13",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-17T12:40:46.92",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/146639",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c0159cc0-bd96-4f7a-ba29-bf5a61a094f1",
@@ -185683,7 +185692,7 @@
     "ano": 2020,
     "identificacao": "PL 2633/2020",
     "ementa": "Altera as Leis nºs 11.952, de 25 de junho de 2009, 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), e 6.015, de 31 de dezembro de 1973, a fim de ampliar o alcance da regularização fundiária; e dá outras providências.",
-    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  REGULARIZAÇÃO ,  OCUPAÇÃO ,  TERRAS ,  AREA ,  UNIÃO FEDERAL ,  INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA AGRARIA (INCRA) ,  ALIENAÇÃO ,  DIREITO REAL DE USO ,  IMOVEL ,  DEFINIÇÃO ,  GLEBA ,  CONSULTA ,  ORGÃOS ,  MINISTERIO DA ECONOMIA ,  MINISTERIO DA AGRICULTURA PECUARIA E ABASTECIMENTO (MAPA) ,  FUNDAÇÃO NACIONAL DOS POVOS INDIGENAS (FUNAI) ,  INSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE (ICMBIO) ,  REQUISITOS ,  OCUPANTE ,  ZONA RURAL ,  ZONA URBANA ,  PROCEDIMENTO ,  PROCESSO ADMINISTRATIVO . ALTERAÇÃO ,  LEI FEDERAL ,  REGISTRO PUBLICO ,  CORRELAÇÃO ,  RETIFICAÇÃO ,  REGISTRO ,  AVERBAÇÃO . ALTERAÇÃO ,  LEI FEDERAL ,  CONCESSÃO ,  TITULO ,  DIREITO REAL DE USO ,  IMOVEL ,  DISPENSA ,  LICITAÇÃO ,  COOPERATIVA ,  AGRICULTURA FAMILIAR .",
+    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  CONCESSÃO ,  TITULO ,  DIREITO REAL DE USO ,  IMOVEL ,  DISPENSA ,  LICITAÇÃO ,  COOPERATIVA ,  AGRICULTURA FAMILIAR . ALTERAÇÃO ,  LEI FEDERAL ,  REGISTRO PUBLICO ,  CORRELAÇÃO ,  RETIFICAÇÃO ,  REGISTRO ,  AVERBAÇÃO . ALTERAÇÃO ,  LEI FEDERAL ,  REGULARIZAÇÃO ,  OCUPAÇÃO ,  TERRAS ,  AREA ,  UNIÃO FEDERAL ,  INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA AGRARIA (INCRA) ,  ALIENAÇÃO ,  DIREITO REAL DE USO ,  IMOVEL ,  DEFINIÇÃO ,  GLEBA ,  CONSULTA ,  ORGÃOS ,  MINISTERIO DA ECONOMIA ,  MINISTERIO DA AGRICULTURA PECUARIA E ABASTECIMENTO (MAPA) ,  FUNDAÇÃO NACIONAL DOS POVOS INDIGENAS (FUNAI) ,  INSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE (ICMBIO) ,  REQUISITOS ,  OCUPANTE ,  ZONA RURAL ,  ZONA URBANA ,  PROCEDIMENTO ,  PROCESSO ADMINISTRATIVO .",
     "apresentacao": "2021-08-04",
     "autores": "Câmara dos Deputados",
     "situacao": "MATÉRIA COM A RELATORIA",
@@ -185691,7 +185700,7 @@
      "d": "2025-03-13",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-17T12:40:46.921",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/149358",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3e6c53ce-be63-4aef-9e4b-4bc3b54e64a5",
@@ -186179,7 +186188,7 @@
      "d": "2023-05-10",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-17T12:52:50.736",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/155121",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a5f6621f-b49b-452c-95f3-66af2975d529",
@@ -186216,7 +186225,7 @@
      "d": "2025-04-23",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-17T13:25:35.785",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/155816",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/16cfe7c8-f830-4853-8bbd-d85e0789e187",
@@ -186290,7 +186299,7 @@
      "d": "2023-04-17",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-17T13:25:35.787",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/155964",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d1241f35-80c6-42ec-811d-b58e8d2ba684",
@@ -186513,7 +186522,7 @@
      "d": "2023-10-17",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "2026-07-27T14:30:55.068",
+    "atualizado": "2026-12-17T13:25:35.826",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/159501",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/928fb34f-f775-4758-8d8e-1699a0482c4c",
@@ -187031,7 +187040,7 @@
      "d": "2026-11-13",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "2026-11-17T18:45:38.378",
+    "atualizado": "2026-12-17T14:57:07.552",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/164796",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bd2a38e3-d585-42fc-83fb-e3de1ee5d31b",
@@ -188784,7 +188793,7 @@
      "d": "2023-05-09",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-17T12:44:28.015",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/148415",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/7e47bb0f-79d4-404d-b1b7-4141429392de",
@@ -189228,7 +189237,7 @@
      "d": "2026-12-16",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-16T18:24:27.335",
+    "atualizado": "2026-12-17T11:45:01.852",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176949",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/46845fd5-718f-4ce7-81ae-32b2edd009c9",
@@ -189824,7 +189833,7 @@
      "d": "2026-12-17",
      "desc": "PRONTO PARA DELIBERAÇÃO DO PLENÁRIO"
     },
-    "atualizado": "2026-12-17T00:57:03.336",
+    "atualizado": "2026-12-17T15:13:21.322",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177125",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/abcdba19-22dd-4516-99cd-a0c2c8242bad",
@@ -189842,6 +189851,329 @@
       "id": "2026-12-17PRONTO PARA DELIBERA",
       "d": "2026-12-17",
       "desc": "PRONTO PARA DELIBERAÇÃO DO PLENÁRIO"
+     }
+    ]
+   },
+   "cd-2244087": {
+    "id": "cd-2244087",
+    "casa": "cd",
+    "sigla": "PL",
+    "numero": 4145,
+    "ano": 2019,
+    "ementa": "Altera a Lei n° 13.649, de 11 de abril de 2018, para permitir a retransmissão de serviços de radiodifusão sonora entre Municípios de um mesmo Estado da Amazônia Legal.",
+    "indexacao": "Alteração, Lei Federal, critério, retransmissão, Sinal de rádio, Radiodifusão sonora, Município, Estado (ente federado), Amazônia Legal. ",
+    "apresentacao": "2020-04-06",
+    "autores": "Senado Federal - Wellington Fagundes",
+    "situacao": "Aguardando Parecer",
+    "orgao": "CCOM",
+    "ultAndamento": {
+     "d": "2026-12-17",
+     "desc": "Designação de Relator(a) – Designada Relatora, Dep. Maria Rosas (REPUBLIC-SP)."
+    },
+    "seq": 55,
+    "emTramitacao": true,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2244087",
+    "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1874649",
+    "relev": {
+     "score": 4,
+     "nivel": "media",
+     "motivos": [
+      "Tributos municipais / contencioso tributário (reforma tributária, IBS)"
+     ]
+    },
+    "nota": "",
+    "primeiroVisto": "2026-12-17",
+    "tram": [
+     {
+      "id": "55",
+      "d": "2026-12-17",
+      "orgao": "CCOM",
+      "desc": "Designação de Relator(a) – Designada Relatora, Dep. Maria Rosas (REPUBLIC-SP).",
+      "u": ""
+     },
+     {
+      "id": "54",
+      "d": "2026-12-17",
+      "orgao": "CCOM",
+      "desc": "Recebimento - Relator(a) (Sem Manifestação) – Devolvida pelo Relator sem Manifestação.",
+      "u": ""
+     },
+     {
+      "id": "53",
+      "d": "2024-03-15",
+      "orgao": "CCOM",
+      "desc": "Designação de Relator(a) – Designado Relator, Dep. Cezinha de Madureira (PSD-SP)",
+      "u": ""
+     },
+     {
+      "id": "52",
+      "d": "2023-11-17",
+      "orgao": "CCOM",
+      "desc": "Parecer do(a) Relator(a) – Parecer do Relator, Dep. Silas Câmara (REPUBLIC-AM), pela rejeição deste, e da Emenda Adotada pela Comissão de Integração Nacional, Desenvolvimento Regional e da Amazônia.",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2360335"
+     },
+     {
+      "id": "51",
+      "d": "2023-11-17",
+      "orgao": "CCOM",
+      "desc": "Recebimento - Relator(a) – Apresentação do PRL n. 1 CCOM (Parecer do Relator), pelo Deputado Silas Câmara (REPUBLIC/AM).",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2360335"
+     },
+     {
+      "id": "50",
+      "d": "2023-06-23",
+      "orgao": "CIDOSO",
+      "desc": "Recebimento - Relator(a) – Apresentação do PRL n. 1 CIDOSO (Parecer do Relator), pela Deputada Flávia Morais (PDT/GO).",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2293229"
+     },
+     {
+      "id": "49",
+      "d": "2023-04-19",
+      "orgao": "CCOM",
+      "desc": "Encerramento de Prazo – Encerrado o prazo de 5 sessões para apresentação de emendas ao projeto (de 04/04/2023 a 19/04/2023). Não foram apresentadas emendas.",
+      "u": ""
+     },
+     {
+      "id": "48",
+      "d": "2023-04-04",
+      "orgao": "CCOM",
+      "desc": "Abertura de Prazo – Prazo para Emendas ao Projeto (5 sessões a partir de 05/04/2023)",
+      "u": ""
+     },
+     {
+      "id": "47",
+      "d": "2023-04-03",
+      "orgao": "CCOM",
+      "desc": "Designação de Relator(a) – Designado Relator, Dep. Silas Câmara (REPUBLIC-AM)",
+      "u": ""
+     },
+     {
+      "id": "45",
+      "d": "2023-03-23",
+      "orgao": "CCOM",
+      "desc": "Recebimento – Recebimento pela CCOM.",
+      "u": ""
+     },
+     {
+      "id": "41",
+      "d": "2023-03-22",
+      "orgao": "CCTI",
+      "desc": "Devolução à CCP – Devolução à CCP",
+      "u": ""
+     },
+     {
+      "id": "40",
+      "d": "2023-03-15",
+      "orgao": "MESA",
+      "desc": "Distribuição – Decisão da Presidência  de 15/03/2023, conforme o seguinte teor: \"Tendo em vista a edição da Resolução da Câmara dos Deputados n. 1/2023 [...], criando a Comissão de Ciência, Tecnologia e Inovação e a Comissão de Comunicação, revejo o despacho de distribuição aposto...\"...\"para o fim de determinar sua redistribuição à Comissão de Comunicação, em substituição à Comissão de Ciência e Tecnologia, Comunicação e Informática, extinta pela mesma Resolução.\" (ATUALIZAÇÃO DE DESPACHO:Às Comissões de Integração Nacional, Desenvolvimento Regional e da Amazônia; Comunicação  e Constituição e Justiça e de Cidadania (Art. 54 RICD) - Art. 24, IIProposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II. Regime de Tramitação: Prioridade (Art. 151, II, RICD)",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2243756"
+     },
+     {
+      "id": "39",
+      "d": "2023-01-31",
+      "orgao": "CCTI",
+      "desc": "Saída de Relator(a) da Comissão - Sem Parecer Apresentado – (Fim de Legislatura) O Relator, Dep. Silas Câmara, deixou de ser membro da Comissão",
+      "u": ""
+     },
+     {
+      "id": "38",
+      "d": "2021-10-28",
+      "orgao": "CCTI",
+      "desc": "Encerramento de Prazo – Encerrado o prazo de 5 sessões para apresentação de emendas ao projeto (de 14/10/2021 a 28/10/2021). Não foram apresentadas emendas.",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2098328"
+     },
+     {
+      "id": "37",
+      "d": "2021-10-14",
+      "orgao": "CCTI",
+      "desc": "Abertura de Prazo – Prazo para Emendas ao Projeto (5 sessões a partir de 15/10/2021)",
+      "u": ""
+     },
+     {
+      "id": "36",
+      "d": "2021-10-13",
+      "orgao": "CCTI",
+      "desc": "Designação de Relator(a) – Designado Relator, Dep. Silas Câmara (REPUBLIC-AM)",
+      "u": ""
+     },
+     {
+      "id": "34",
+      "d": "2021-09-27",
+      "orgao": "CCP",
+      "desc": "Publicação de Proposição – Parecer recebido para publicação.",
+      "u": ""
+     },
+     {
+      "id": "30",
+      "d": "2021-09-27",
+      "orgao": "CCTI",
+      "desc": "Recebimento – Recebimento pela CCTCI.",
+      "u": ""
+     },
+     {
+      "id": "35",
+      "d": "2021-09-27",
+      "orgao": "CCP",
+      "desc": "Publicação de Proposição – Encaminhada à publicação. Parecer da Comissão de Integração Nacional, Desenvolvimento Regional e da Amazônia Publicado em avulso e no DCD de 28/09/21 PAG 877, Letra A.",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2103289"
+     },
+     {
+      "id": "29",
+      "d": "2021-09-24",
+      "orgao": "CINDRE",
+      "desc": "Recebimento - Redação Final – Apresentação do Parecer de Comissão n. 1 CINDRA, pela INTEGRAÇÃO NACIONAL, DES. REGIONAL E AMAZÔNIA.",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2080083"
+     },
+     {
+      "id": "27",
+      "d": "2021-09-22",
+      "orgao": "CINDRE",
+      "desc": "Aprovação do Parecer – Aprovado o Parecer.",
+      "u": ""
+     },
+     {
+      "id": "26",
+      "d": "2021-09-22",
+      "orgao": "CINDRE",
+      "desc": "Encerramento de Discussão – Encerrada Discussão",
+      "u": ""
+     },
+     {
+      "id": "25",
+      "d": "2021-09-22",
+      "orgao": "CINDRE",
+      "desc": "Discussão (Inicio e Continuacao) – Iniciada a Discussão",
+      "u": ""
+     },
+     {
+      "id": "24",
+      "d": "2021-09-22",
+      "orgao": "CINDRE",
+      "desc": "Leitura e publicação do Parecer – Lido o Parecer pelo Relator, Deputado Nelson Barbudo.",
+      "u": ""
+     },
+     {
+      "id": "23",
+      "d": "2021-09-15",
+      "orgao": "CINDRE",
+      "desc": "Retirada de Pauta – Retirado de pauta, de ofício, em virtude da ausência do Relator, Deputado Nelson Barbudo.",
+      "u": ""
+     },
+     {
+      "id": "22",
+      "d": "2021-09-01",
+      "orgao": "CINDRE",
+      "desc": "Retirada de Pauta – Retirado de pauta, de ofício, em virtude da ausência do Relator.",
+      "u": ""
+     },
+     {
+      "id": "21",
+      "d": "2021-08-24",
+      "orgao": "CINDRE",
+      "desc": "Parecer do(a) Relator(a) – Parecer do Relator, Dep. Nelson Barbudo (PSL-MT), pela aprovação, com emenda.",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2062803"
+     },
+     {
+      "id": "20",
+      "d": "2021-08-24",
+      "orgao": "CINDRE",
+      "desc": "Recebimento - Relator(a) – Apresentação do Parecer do Relator n. 1 CINDRA, pelo Deputado Nelson Barbudo  (PSL/MT).",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2062805"
+     },
+     {
+      "id": "19",
+      "d": "2021-05-19",
+      "orgao": "CINDRE",
+      "desc": "Encerramento de Prazo – Encerrado o prazo de 5 sessões para apresentação de emendas ao projeto (de 10/05/2021 a 19/05/2021). Não foram apresentadas emendas.",
+      "u": ""
+     },
+     {
+      "id": "18",
+      "d": "2021-05-10",
+      "orgao": "CINDRE",
+      "desc": "Abertura de Prazo – Prazo para Emendas ao Projeto (5 sessões a partir de 11/05/2021)",
+      "u": ""
+     },
+     {
+      "id": "17",
+      "d": "2021-05-07",
+      "orgao": "CINDRE",
+      "desc": "Designação de Relator(a) – Designado Relator, Dep. Nelson Barbudo (PSL-MT)",
+      "u": ""
+     },
+     {
+      "id": "16",
+      "d": "2021-03-18",
+      "orgao": "CINDRE",
+      "desc": "Recebimento – Recebimento pela CINDRA.",
+      "u": ""
+     },
+     {
+      "id": "15",
+      "d": "2020-09-29",
+      "orgao": "CCP",
+      "desc": "Publicação de Proposição – Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 30/09/2020.",
+      "u": ""
+     },
+     {
+      "id": "10",
+      "d": "2020-09-29",
+      "orgao": "MESA",
+      "desc": "Distribuição – Às Comissões de Integração Nacional, Desenvolvimento Regional e da Amazônia; Ciência e Tecnologia, Comunicação e Informática e Constituição e Justiça e de Cidadania (Art. 54 RICD) - Art. 24, IIProposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II. Regime de Tramitação: Prioridade (Art. 151, II, RICD)",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1908834"
+     },
+     {
+      "id": "2",
+      "d": "2020-04-06",
+      "orgao": "PLEN",
+      "desc": "Apresentação de Proposição – Apresentação do Projeto de Lei n. 4145/2019, pelo Órgão do Poder Legislativo Senado Federal (PL-MT), que: \"Altera a Lei n° 13.649, de 11 de abril de 2018, para permitir a retransmissão de serviços de radiodifusão sonora entre Municípios de um mesmo Estado da Amazônia Legal.\".",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1874649"
+     },
+     {
+      "id": "1",
+      "d": "2020-04-06",
+      "orgao": "MESA",
+      "desc": "Recebimento – Recebido o Ofício nº 302/2020, do Senado Federal, que submete à revisão da Câmara dos Deputados, nos termos do art. 65 da Constituição Federal, o Projeto de Lei n° 4.145, de 2019, de autoria do Senador Wellington Fagundes, constante do autógrafo em anexo, que \"Altera a Lei n° 13.649, de 11 de abril de 2018, para permitir a retransmissão de serviços de radiodifusão sonora entre Municípios de um mesmo Estado da Amazônia Legal\".",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1879509"
+     }
+    ]
+   },
+   "cd-2667386": {
+    "id": "cd-2667386",
+    "casa": "cd",
+    "sigla": "PL",
+    "numero": 6462,
+    "ano": 2026,
+    "ementa": "Define, nos termos do § 11 do art. 37 da Constituição Federal, as parcelas de caráter indenizatório não sujeitas ao limite remuneratório previsto no inciso XI do caput e nos §§ 9º e 12 do art. 37 da Constituição Federal.",
+    "indexacao": " ",
+    "apresentacao": "2026-12-17",
+    "autores": "Doutor Luizinho",
+    "situacao": "",
+    "orgao": "MESA",
+    "ultAndamento": {
+     "d": "2026-12-17",
+     "desc": "Apresentação de Proposição – Apresentação do PL n. 6462/2026 (Projeto de Lei), pelo Deputado Doutor Luizinho (PP/RJ), que \"Define, nos termos do § 11 do art. 37 da Constituição Federal, as parcelas de caráter indenizatório não sujeitas ao limite remuneratório previsto no inciso XI do caput e nos §§ 9º e 12 do art. 37 da Constituição Federal. \"."
+    },
+    "seq": 1,
+    "emTramitacao": true,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667386",
+    "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219336",
+    "relev": {
+     "score": 5,
+     "nivel": "media",
+     "motivos": [
+      "Teto remuneratório / verbas indenizatórias (afeta a remuneração dos procuradores)"
+     ]
+    },
+    "nota": "",
+    "primeiroVisto": "2026-12-17",
+    "tram": [
+     {
+      "id": "1",
+      "d": "2026-12-17",
+      "orgao": "MESA",
+      "desc": "Apresentação de Proposição – Apresentação do PL n. 6462/2026 (Projeto de Lei), pelo Deputado Doutor Luizinho (PP/RJ), que \"Define, nos termos do § 11 do art. 37 da Constituição Federal, as parcelas de caráter indenizatório não sujeitas ao limite remuneratório previsto no inciso XI do caput e nos §§ 9º e 12 do art. 37 da Constituição Federal. \".",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219336"
      }
     ]
    }
@@ -193461,6 +193793,22 @@
    "id": "sf-7800642",
    "data": "2026-12-17",
    "desc": "RETIRADA PELO AUTOR",
+   "coleta": "2026-12-17"
+  },
+  {
+   "casa": "cd",
+   "tipo": "novo_processo",
+   "id": "cd-2244087",
+   "data": "2026-12-17",
+   "desc": "Altera a Lei n° 13.649, de 11 de abril de 2018, para permitir a retransmissão de serviços de radiodifusão sonora entre Municípios de um mesmo Estado da Amazônia Legal.",
+   "coleta": "2026-12-17"
+  },
+  {
+   "casa": "cd",
+   "tipo": "novo_processo",
+   "id": "cd-2667386",
+   "data": "2026-12-17",
+   "desc": "Define, nos termos do § 11 do art. 37 da Constituição Federal, as parcelas de caráter indenizatório não sujeitas ao limite remuneratório previsto no inciso XI do caput e nos §§ 9º e 12 do art. 37 da Constituição Federal.",
    "coleta": "2026-12-17"
   }
  ],
