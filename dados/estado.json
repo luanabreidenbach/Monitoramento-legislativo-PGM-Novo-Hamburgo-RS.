@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "inicioMonitoramento": "2026-12-11",
- "ultimaColeta": "2026-12-17 17:53",
+ "ultimaColeta": "2026-12-18 08:48",
  "execucoes": [
   {
    "inicio": "2026-12-11 16:52",
@@ -117,6 +117,15 @@
    "falhas": [],
    "acessos": 171,
    "eventos": 18
+  },
+  {
+   "inicio": "2026-12-18 08:42",
+   "tipo": "coleta",
+   "textosPendentes": 0,
+   "fim": "2026-12-18 08:48",
+   "falhas": [],
+   "acessos": 152,
+   "eventos": 0
   }
  ],
  "camara": {
@@ -189710,7 +189719,7 @@
     "ano": 2026,
     "identificacao": "PL 6343/2026",
     "ementa": "Altera a Lei nº 8.906, de 4 de julho de 1994, para alterar normas sobre as eleições para os órgãos da Ordem dos Advogados do Brasil.",
-    "indexacao": "",
+    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  ESTATUTO ,  ORDEM DOS ADVOGADOS DO BRASIL (OAB) ,  CRITERIOS ,  ELEIÇÕES ,  ORGÃO ,  CONSELHO FEDERAL ,  CONSELHO SECCIONAL ,  CAIXA DE ASSISTENCIA DOS ADVOGADOS ,  CANDIDATURA ,  CHAPA ,  VOTO ,  PROCEDIMENTO ,  HIPOTESE ,  EXTINÇÃO ,  MANDATO ,  DURAÇÃO ,  REGISTRO .",
     "apresentacao": "2026-12-16",
     "autores": "Senadora Soraya Thronicke (PSB/MS)",
     "situacao": "AGUARDANDO DESPACHO",
@@ -189718,7 +189727,7 @@
      "d": "2026-12-16",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "2026-12-16T16:10:42.421",
+    "atualizado": "2026-12-17T19:11:25.43",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177087",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/77481e55-9d0d-491d-8ef7-aab57c196a4a",
@@ -190178,7 +190187,7 @@
     ]
    }
   },
-  "cdVarreduraAte": "2026-12-17"
+  "cdVarreduraAte": "2026-12-18"
  },
  "eventos": [
   {
@@ -193813,8 +193822,8 @@
   }
  ],
  "_inicializadas": {
-  "camara": "2026-12-17",
-  "cespro": "2026-12-17",
-  "federal": "2026-12-17"
+  "camara": "2026-12-18",
+  "cespro": "2026-12-18",
+  "federal": "2026-12-18"
  }
 }
