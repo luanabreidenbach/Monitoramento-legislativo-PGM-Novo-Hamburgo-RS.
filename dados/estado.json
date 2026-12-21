@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "inicioMonitoramento": "2026-12-11",
- "ultimaColeta": "2026-12-18 08:48",
+ "ultimaColeta": "2026-12-21 08:55",
  "execucoes": [
   {
    "inicio": "2026-12-11 16:52",
@@ -126,6 +126,15 @@
    "falhas": [],
    "acessos": 152,
    "eventos": 0
+  },
+  {
+   "inicio": "2026-12-21 08:48",
+   "tipo": "coleta",
+   "textosPendentes": 0,
+   "fim": "2026-12-21 08:55",
+   "falhas": [],
+   "acessos": 157,
+   "eventos": 6
   }
  ],
  "camara": {
@@ -166748,13 +166757,13 @@
     "indexacao": "Isenção tributária, Imposto sobre a Renda da Pessoa Física (IRPF), rendimento, natureza militar, Profissional da segurança pública, benefício fiscal, tributação. ",
     "apresentacao": "2026-06-09",
     "autores": "Cabo Gilberto Silva",
-    "situacao": "Aguardando Encaminhamento",
-    "orgao": "CSPCCO",
+    "situacao": "Aguardando Designação de Relator(a)",
+    "orgao": "CFT",
     "ultAndamento": {
-     "d": "2026-12-16",
-     "desc": "Aprovação do Parecer – Aprovado o Parecer."
+     "d": "2026-12-18",
+     "desc": "Recebimento – Recebimento pelo(a) CFT."
     },
-    "seq": 25,
+    "seq": 28,
     "emTramitacao": true,
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630724",
     "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3143592",
@@ -166768,6 +166777,13 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "28",
+      "d": "2026-12-18",
+      "orgao": "CFT",
+      "desc": "Recebimento – Recebimento pelo(a) CFT.",
+      "u": ""
+     },
      {
       "id": "25",
       "d": "2026-12-16",
@@ -170606,13 +170622,13 @@
     "indexacao": "alteração; Lei de Execução Fiscal (1980); impenhorabilidade; Aposentadoria; Pensão; Idoso; Vulnerabilidade econômica; Execução fiscal ",
     "apresentacao": "2026-10-20",
     "autores": "Eros Biondini",
-    "situacao": "Aguardando Parecer",
+    "situacao": "Aguardando Deliberação",
     "orgao": "CIDOSO",
     "ultAndamento": {
-     "d": "2026-12-11",
-     "desc": "Encerramento de Prazo – Encerrado o prazo de 5 sessões para apresentação de emendas ao projeto (de 03/12/2026 a 11/12/2026). Não foram apresentadas emendas."
+     "d": "2026-12-18",
+     "desc": "Parecer do(a) Relator(a) – Parecer do Relator, Dep. Weliton Prado (PSD-MG), pela aprovação."
     },
-    "seq": 16,
+    "seq": 18,
     "emTramitacao": true,
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648421",
     "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3185122",
@@ -170626,6 +170642,20 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "18",
+      "d": "2026-12-18",
+      "orgao": "CIDOSO",
+      "desc": "Parecer do(a) Relator(a) – Parecer do Relator, Dep. Weliton Prado (PSD-MG), pela aprovação.",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219600"
+     },
+     {
+      "id": "17",
+      "d": "2026-12-18",
+      "orgao": "CIDOSO",
+      "desc": "Recebimento - Relator(a) – Apresentação do PRL n. 1 CIDOSO (Parecer do Relator), pelo Deputado Weliton Prado (PSD/MG).",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219600"
+     },
      {
       "id": "16",
       "d": "2026-12-11",
@@ -185189,7 +185219,7 @@
      "d": "2025-08-12",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-18T16:37:44.877",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/141356",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6f1682a8-4df6-40ab-b1eb-1d33bd5357ec",
@@ -189507,16 +189537,16 @@
     "numero": 17,
     "ano": 2026,
     "ementa": "Institui a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas e Microempreendedores Individuais Inadimplentes – Desenrola Brasil 3.0; prevê a adoção de medidas de promoção do crédito responsável; aumenta os valores das multas aplicáveis em caso de elevação de preço sem justa causa na comercialização de combustíveis; aprimora o Programa Minha Casa, Minha Vida; amplia os prazos para novação de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários e assistenciais pagos pelo Instituto Nacional do Seguro Social (INSS).",
-    "indexacao": " ",
+    "indexacao": "alteração; Código de Defesa do Consumidor (1990); Lei do Programa Minha Casa, Minha Vida (2009); Lei do Abastecimento Nacional de Combustíveis (1999); Revogação; Lei federal; Programa Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes (Desenrola Brasil); Conselho Monetário Nacional (CMN); Pessoa física; Microempreendedor Individual (MEI); Inadimplente; Dívida; Crédito responsável; Multa; Preço; Combustível; Distribuidor de combustível; Revenda varejista; Programa Minha Casa, Minha Vida (PMCMV); Fundo Garantidor da Habitação Popular (FGHab); Fundo de Compensação de Variações Salariais (FCVS); Novação de dívida; Transação resolutiva de litígio; Auxílio Gás do Povo; prorrogação; Portabilidade salarial automática; Instituto Nacional do Seguro Social (INSS); Benefício previdenciário; Benefício assistencial; Consumidor ",
     "apresentacao": "2026-12-15",
     "autores": "Comissão Mista da MPV 1393/2026",
     "situacao": "",
     "orgao": "MESA",
     "ultAndamento": {
-     "d": "2026-12-15",
-     "desc": "Apresentação de Proposição – Apresentação do PLV n. 17/2026 (Projeto de Lei de Conversão), pelo Comissão Mista da MPV 1393/2026, que \"Institui a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas e Microempreendedores Individuais Inadimplentes – Desenrola Brasil 3.0; prevê a adoção de medidas de promoção do crédito responsável; aumenta os valores das multas aplicáveis em caso de elevação de preço sem justa causa na comercialização de combustíveis; aprimora o Programa Minha Casa, Minha Vida; amplia os prazos para novação de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários e assistenciais pagos pelo Instituto Nacional do Seguro Social (INSS)\"."
+     "d": "2026-12-18",
+     "desc": "Apresentação de Proposição – Apresentação do DOC n. 2253/2026 (Ofício da Primeira-Secretaria), pelo Deputado Carlos Veras (PT/PE -Fdr PT-PCdoB-PV), que \"Of. n. 949/2026/PS-GSE, que comunica ao Senado Federal o envio à sanção presidencial do PLv n. 17/2026 (MPV n. 1393/2026) do Poder Executivo, que “Institui a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas e Microempreendedores Individuais Inadimplentes – Desenrola Brasil 3.0; prevê a adoção de medidas de promoção do crédito responsável; aumenta os valores das multas aplicáveis em caso de elevação de preço sem justa causa na comercialização de combustíveis; aprimora o Programa Minha Casa, Minha Vida;  amplia os prazos para novação de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários e assistenciais pagos pelo Instituto Nacional do Seguro Social (INSS)”. \"."
     },
-    "seq": 1,
+    "seq": 5,
     "emTramitacao": true,
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665861",
     "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3217131",
@@ -189530,6 +189560,20 @@
     "nota": "",
     "primeiroVisto": "2026-12-16",
     "tram": [
+     {
+      "id": "5",
+      "d": "2026-12-18",
+      "orgao": "MESA",
+      "desc": "Apresentação de Proposição – Apresentação do DOC n. 2253/2026 (Ofício da Primeira-Secretaria), pelo Deputado Carlos Veras (PT/PE -Fdr PT-PCdoB-PV), que \"Of. n. 949/2026/PS-GSE, que comunica ao Senado Federal o envio à sanção presidencial do PLv n. 17/2026 (MPV n. 1393/2026) do Poder Executivo, que “Institui a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas e Microempreendedores Individuais Inadimplentes – Desenrola Brasil 3.0; prevê a adoção de medidas de promoção do crédito responsável; aumenta os valores das multas aplicáveis em caso de elevação de preço sem justa causa na comercialização de combustíveis; aprimora o Programa Minha Casa, Minha Vida;  amplia os prazos para novação de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários e assistenciais pagos pelo Instituto Nacional do Seguro Social (INSS)”. \".",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219579"
+     },
+     {
+      "id": "4",
+      "d": "2026-12-18",
+      "orgao": "MESA",
+      "desc": "Apresentação de Proposição – Apresentação do DOC n. 2252/2026 (Ofício da Primeira-Secretaria), pelo Deputado Carlos Veras (PT/PE -Fdr PT-PCdoB-PV), que \"Of. n. 948/2026/PS-GSE, que encaminha a Mensagem n. 72/2026 de envio à sanção presidencial do PLv n. 17/2026 (MPV n. 1393/2026) do Poder Executivo, que “Institui a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas e Microempreendedores Individuais Inadimplentes – Desenrola Brasil 3.0; prevê a adoção de medidas de promoção do crédito responsável; aumenta os valores das multas aplicáveis em caso de elevação de preço sem justa causa na comercialização de combustíveis; aprimora o Programa Minha Casa, Minha Vida;  amplia os prazos para novação de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários e assistenciais pagos pelo Instituto Nacional do Seguro Social (INSS)”\".",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219578"
+     },
      {
       "id": "1",
       "d": "2026-12-15",
@@ -189727,7 +189771,7 @@
      "d": "2026-12-16",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "2026-12-17T19:11:25.43",
+    "atualizado": "2026-12-18T20:46:04.488",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177087",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/77481e55-9d0d-491d-8ef7-aab57c196a4a",
@@ -190185,9 +190229,48 @@
       "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219336"
      }
     ]
+   },
+   "cd-2667613": {
+    "id": "cd-2667613",
+    "casa": "cd",
+    "sigla": "PL",
+    "numero": 6471,
+    "ano": 2026,
+    "ementa": "Altera a Lei nº 13.465, de 11 de julho de 2017, para disciplinar o reconhecimento do interesse público da ocupação de imóvel urbano com finalidade não residencial, inclusive por organizações religiosas, para fins de legitimação fundiária na Regularização Fundiária Urbana de Interesse Social (Reurb-S).",
+    "indexacao": "alteração; Lei federal; Regularização fundiária de interesse social (Reurb-S); Interesse público; Legitimação fundiária; ocupação; Imóvel urbano; Imóvel não residencial; Organização religiosa; Templo religioso; Equipamento comunitário; Entidade sem fins lucrativos; inalienabilidade; Condição resolutiva ",
+    "apresentacao": "2026-12-18",
+    "autores": "Marcelo Crivella",
+    "situacao": "",
+    "orgao": "MESA",
+    "ultAndamento": {
+     "d": "2026-12-18",
+     "desc": "Apresentação de Proposição – Apresentação do PL n. 6471/2026 (Projeto de Lei), pelo Deputado Marcelo Crivella (REPUBLIC/RJ), que \"Altera a Lei nº 13.465, de 11 de julho de 2017, para disciplinar o reconhecimento do interesse público da ocupação de imóvel urbano com finalidade não residencial, inclusive por organizações religiosas, para fins de legitimação fundiária na Regularização Fundiária Urbana de Interesse Social (Reurb-S)\"."
+    },
+    "seq": 1,
+    "emTramitacao": true,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667613",
+    "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219884",
+    "relev": {
+     "score": 4,
+     "nivel": "media",
+     "motivos": [
+      "Desapropriação / regularização fundiária"
+     ]
+    },
+    "nota": "",
+    "primeiroVisto": "2026-12-21",
+    "tram": [
+     {
+      "id": "1",
+      "d": "2026-12-18",
+      "orgao": "MESA",
+      "desc": "Apresentação de Proposição – Apresentação do PL n. 6471/2026 (Projeto de Lei), pelo Deputado Marcelo Crivella (REPUBLIC/RJ), que \"Altera a Lei nº 13.465, de 11 de julho de 2017, para disciplinar o reconhecimento do interesse público da ocupação de imóvel urbano com finalidade não residencial, inclusive por organizações religiosas, para fins de legitimação fundiária na Regularização Fundiária Urbana de Interesse Social (Reurb-S)\".",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219884"
+     }
+    ]
    }
   },
-  "cdVarreduraAte": "2026-12-18"
+  "cdVarreduraAte": "2026-12-21"
  },
  "eventos": [
   {
@@ -193819,11 +193902,59 @@
    "data": "2026-12-17",
    "desc": "Define, nos termos do § 11 do art. 37 da Constituição Federal, as parcelas de caráter indenizatório não sujeitas ao limite remuneratório previsto no inciso XI do caput e nos §§ 9º e 12 do art. 37 da Constituição Federal.",
    "coleta": "2026-12-17"
+  },
+  {
+   "casa": "cd",
+   "tipo": "nova_tramitacao",
+   "id": "cd-2630724",
+   "data": "2026-12-18",
+   "desc": "Recebimento – Recebimento pelo(a) CFT.",
+   "coleta": "2026-12-21"
+  },
+  {
+   "casa": "cd",
+   "tipo": "mudanca_situacao",
+   "id": "cd-2630724",
+   "data": "2026-12-21",
+   "desc": "Aguardando Encaminhamento → Aguardando Designação de Relator(a)",
+   "coleta": "2026-12-21"
+  },
+  {
+   "casa": "cd",
+   "tipo": "nova_tramitacao",
+   "id": "cd-2648421",
+   "data": "2026-12-18",
+   "desc": "Parecer do(a) Relator(a) – Parecer do Relator, Dep. Weliton Prado (PSD-MG), pela aprovação.",
+   "coleta": "2026-12-21"
+  },
+  {
+   "casa": "cd",
+   "tipo": "mudanca_situacao",
+   "id": "cd-2648421",
+   "data": "2026-12-21",
+   "desc": "Aguardando Parecer → Aguardando Deliberação",
+   "coleta": "2026-12-21"
+  },
+  {
+   "casa": "cd",
+   "tipo": "nova_tramitacao",
+   "id": "cd-2665861",
+   "data": "2026-12-18",
+   "desc": "Apresentação de Proposição – Apresentação do DOC n. 2253/2026 (Ofício da Primeira-Secretaria), pelo Deputado Carlos Veras (PT/PE -Fdr PT-PCdoB-PV), que \"Of. n. 949/2026/PS-GSE, que comunica ao Senado Federal o envio à sanção presidencial do PLv n. 17/2026 (MPV n. 1393/2026) do Poder Executivo, que “Institui a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas e Microempreendedores Individuais Inadimplentes – Desenrola Brasil 3.0; prevê a adoção de medidas de promoção do crédito responsável; aumenta os valores das multas aplicáveis em caso de elevação de preço sem justa causa na comercialização de combustíveis; aprimora o Programa Minha Casa, Minha Vida;  amplia os prazos para novação de dívidas do Fundo de Compensação de Variações Salariais (FCVS); trata da transação resolutiva de litígios referentes a dívidas do FCVS; prorroga por cinco anos o prazo de vigência do Auxílio Gás do Povo; exclui da portabilidade automática de salários os benefícios previdenciários e assistenciais pagos pelo Instituto Nacional do Seguro Social (INSS)”. \".",
+   "coleta": "2026-12-21"
+  },
+  {
+   "casa": "cd",
+   "tipo": "novo_processo",
+   "id": "cd-2667613",
+   "data": "2026-12-21",
+   "desc": "Altera a Lei nº 13.465, de 11 de julho de 2017, para disciplinar o reconhecimento do interesse público da ocupação de imóvel urbano com finalidade não residencial, inclusive por organizações religiosas, para fins de legitimação fundiária na Regularização Fundiária Urbana de Interesse Social (Reurb-S).",
+   "coleta": "2026-12-21"
   }
  ],
  "_inicializadas": {
-  "camara": "2026-12-18",
-  "cespro": "2026-12-18",
-  "federal": "2026-12-18"
+  "camara": "2026-12-21",
+  "cespro": "2026-12-21",
+  "federal": "2026-12-21"
  }
 }
