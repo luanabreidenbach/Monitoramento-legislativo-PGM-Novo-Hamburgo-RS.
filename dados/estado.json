@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "inicioMonitoramento": "2026-12-11",
- "ultimaColeta": "2026-12-21 08:55",
+ "ultimaColeta": "2026-12-22 17:56",
  "execucoes": [
   {
    "inicio": "2026-12-11 16:52",
@@ -135,6 +135,15 @@
    "falhas": [],
    "acessos": 157,
    "eventos": 6
+  },
+  {
+   "inicio": "2026-12-22 17:49",
+   "tipo": "coleta",
+   "textosPendentes": 0,
+   "fim": "2026-12-22 17:56",
+   "falhas": [],
+   "acessos": 262,
+   "eventos": 21
   }
  ],
  "camara": {
@@ -120362,6 +120371,222 @@
     },
     "temas": []
    },
+   "202612759": {
+    "id": "202612759",
+    "titulo": "DECRETO MUNICIPAL Nº 12.759, DE 21/12/2026",
+    "ementa": "ESTABELECE O ÍNDICE DE ATUALIZAÇÃO MONETÁRIA PARA OS VALORES DE METRO QUADRADO APLICÁVEIS AO IPTU, OS VALORES DE METRO QUADRADO E DE METRO LINEAR APLICÁVEIS À TCLI, O PERCENTUAL DE DESCONTO PARA PAGAMENTO ANTECIPADO DO IPTU E O CALENDÁRIO FISCAL PARA PAGAMENTO PARCELADO DO IPTU/TCLI, REFERENTES AO EXERCÍCIO DE 2027, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "status": "EM VIGOR",
+    "numero": "12.759",
+    "data": "2026-12-21",
+    "u": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=202612759",
+    "tipo": "Decretos Municipais",
+    "tipoCod": "1615",
+    "primeiroVisto": "2026-12-22",
+    "publicado": "2026-12-22",
+    "pdf": "https://www.cespro.com.br/geraPDF.php?pasta=7707/2026/D12759",
+    "assuntos": [],
+    "txt": "ok",
+    "_detalhado": true,
+    "relev": {
+     "score": 2,
+     "nivel": "baixa",
+     "motivos": [
+      "Matéria tributária municipal (LC nº 1.031/2003 – CTM; contencioso fiscal da PGM)"
+     ]
+    },
+    "temas": [
+     "Tributário"
+    ]
+   },
+   "202612758": {
+    "id": "202612758",
+    "titulo": "DECRETO MUNICIPAL Nº 12.758, DE 18/12/2026",
+    "ementa": "NOMEIA OS MEMBROS DA COMISSÃO DO PATRIMÔNIO CULTURAL E NATURAL DE NOVO HAMBURGO PARA O BIÊNIO 2026 -2028 E DÁ OUTRAS PROVIDÊNCIAS.",
+    "status": "EM VIGOR",
+    "numero": "12.758",
+    "data": "2026-12-18",
+    "u": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=202612758",
+    "tipo": "Decretos Municipais",
+    "tipoCod": "1615",
+    "primeiroVisto": "2026-12-22",
+    "publicado": "2026-12-22",
+    "pdf": "https://www.cespro.com.br/geraPDF.php?pasta=7707/2026/D12758",
+    "assuntos": [
+     "Servidores Municipais",
+     "Nomeações"
+    ],
+    "txt": "ok",
+    "_detalhado": true,
+    "relev": {
+     "score": 0,
+     "nivel": "nenhuma",
+     "motivos": []
+    },
+    "temas": [
+     "Urbanismo e Patrimônio",
+     "Organização administrativa",
+     "Nomeações e designações"
+    ]
+   },
+   "202612749": {
+    "id": "202612749",
+    "titulo": "DECRETO MUNICIPAL Nº 12.749, DE 17/12/2026",
+    "ementa": "DISPÕE SOBRE AS REGRAS E PROCEDIMENTOS PARA A APRESENTAÇÃO, ANÁLISE, ELABORAÇÃO, EXECUÇÃO, MONITORAMENTO, AVALIAÇÃO E PRESTAÇÃO DE CONTAS DE PROJETOS, BEM COMO PARA A CAPTAÇÃO DE RECURSOS EXTERNOS, NO ÂMBITO DO PODER EXECUTIVO MUNICIPAL.",
+    "status": "EM VIGOR",
+    "numero": "12.749",
+    "data": "2026-12-17",
+    "u": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=202612749",
+    "tipo": "Decretos Municipais",
+    "tipoCod": "1615",
+    "primeiroVisto": "2026-12-22",
+    "publicado": "2026-12-22",
+    "pdf": "https://www.cespro.com.br/geraPDF.php?pasta=7707/2026/D12749",
+    "assuntos": [],
+    "txt": "ok",
+    "_detalhado": true,
+    "relev": {
+     "score": 0,
+     "nivel": "nenhuma",
+     "motivos": []
+    },
+    "temas": []
+   },
+   "202612748": {
+    "id": "202612748",
+    "titulo": "DECRETO MUNICIPAL Nº 12.748, DE 17/12/2026",
+    "ementa": "FIXA O VALOR DA UNIDADE DE REFERÊNCIA MUNICIPAL URM PARA O EXERCÍCIO DE 2027.",
+    "status": "EM VIGOR",
+    "numero": "12.748",
+    "data": "2026-12-17",
+    "u": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=202612748",
+    "tipo": "Decretos Municipais",
+    "tipoCod": "1615",
+    "primeiroVisto": "2026-12-22",
+    "publicado": "2026-12-22",
+    "pdf": "https://www.cespro.com.br/geraPDF.php?pasta=7707/2026/D12748",
+    "assuntos": [],
+    "txt": "ok",
+    "_detalhado": true,
+    "relev": {
+     "score": 0,
+     "nivel": "nenhuma",
+     "motivos": []
+    },
+    "temas": []
+   },
+   "202612747": {
+    "id": "202612747",
+    "titulo": "DECRETO MUNICIPAL Nº 12.747, DE 17/12/2026",
+    "ementa": "NOMEIA OS REPRESENTANTES, TITULARES E SUPLENTES, DO CONSELHO MUNICIPAL DE ACOMPANHAMENTO E CONTROLE SOCIAL DO FUNDO DE MANUTENÇÃO E DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA E DE VALORIZAÇÃO DOS PROFISSIONAIS DA EDUCAÇÃO (CACS-FUNDEB), PARA O MANDATO 2027 -2030, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "status": "EM VIGOR",
+    "numero": "12.747",
+    "data": "2026-12-17",
+    "u": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=202612747",
+    "tipo": "Decretos Municipais",
+    "tipoCod": "1615",
+    "primeiroVisto": "2026-12-22",
+    "publicado": "2026-12-22",
+    "pdf": "https://www.cespro.com.br/geraPDF.php?pasta=7707/2026/D12747",
+    "assuntos": [
+     "Servidores Municipais",
+     "Nomeações"
+    ],
+    "txt": "ok",
+    "_detalhado": true,
+    "relev": {
+     "score": 0,
+     "nivel": "nenhuma",
+     "motivos": []
+    },
+    "temas": [
+     "Educação",
+     "Organização administrativa",
+     "Nomeações e designações"
+    ]
+   },
+   "202612746": {
+    "id": "202612746",
+    "titulo": "DECRETO MUNICIPAL Nº 12.746, DE 17/12/2026",
+    "ementa": "REGULAMENTA OS BENEFÍCIOS TRIBUTÁRIOS RELATIVOS AO IPTU E AO ITBI PREVISTOS NA LEI COMPLEMENTAR Nº 3763/2026, NO ÂMBITO DO PROGRAMA INVEST NH.",
+    "status": "EM VIGOR",
+    "numero": "12.746",
+    "data": "2026-12-17",
+    "u": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=202612746",
+    "tipo": "Decretos Municipais",
+    "tipoCod": "1615",
+    "primeiroVisto": "2026-12-22",
+    "publicado": "2026-12-22",
+    "pdf": "https://www.cespro.com.br/geraPDF.php?pasta=7707/2026/D12746",
+    "assuntos": [],
+    "txt": "ok",
+    "_detalhado": true,
+    "relev": {
+     "score": 2,
+     "nivel": "baixa",
+     "motivos": [
+      "Matéria tributária municipal (LC nº 1.031/2003 – CTM; contencioso fiscal da PGM)"
+     ]
+    },
+    "temas": [
+     "Tributário"
+    ]
+   },
+   "202612745": {
+    "id": "202612745",
+    "titulo": "DECRETO MUNICIPAL Nº 12.745, DE 17/12/2026",
+    "ementa": "ALTERA O DECRETO Nº 12.541, DE 20 DE JULHO DE 2026, QUE NOMEIA A JUNTA ADMINISTRATIVA DE RECURSOS DE INFRAÇÕES JARI, GESTÃO 2026/2027, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "status": "EM VIGOR",
+    "numero": "12.745",
+    "data": "2026-12-17",
+    "u": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=202612745",
+    "tipo": "Decretos Municipais",
+    "tipoCod": "1615",
+    "primeiroVisto": "2026-12-22",
+    "publicado": "2026-12-22",
+    "pdf": "https://www.cespro.com.br/geraPDF.php?pasta=7707/2026/D12745",
+    "assuntos": [],
+    "txt": "ok",
+    "_detalhado": true,
+    "relev": {
+     "score": 0,
+     "nivel": "nenhuma",
+     "motivos": []
+    },
+    "temas": [
+     "Mobilidade e Transporte",
+     "Nomeações e designações"
+    ]
+   },
+   "202612742": {
+    "id": "202612742",
+    "titulo": "DECRETO MUNICIPAL Nº 12.742, DE 14/12/2026",
+    "ementa": "ALTERA O DECRETO MUNICIPAL Nº 12.249, DE 19 DE DEZEMBRO DE 2025, QUE NOMEIA A COMISSÃO COORDENADORA PARA MONITORAMENTO E AVALIAÇÃO DO PLANO MUNICIPAL DE EDUCAÇÃO PME DO MUNICÍPIO DE NOVO HAMBURGO, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "status": "EM VIGOR",
+    "numero": "12.742",
+    "data": "2026-12-14",
+    "u": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=202612742",
+    "tipo": "Decretos Municipais",
+    "tipoCod": "1615",
+    "primeiroVisto": "2026-12-22",
+    "publicado": "2026-12-22",
+    "pdf": "https://www.cespro.com.br/geraPDF.php?pasta=7707/2026/D12742",
+    "assuntos": [
+     "Servidores Municipais",
+     "Nomeações"
+    ],
+    "txt": "ok",
+    "_detalhado": true,
+    "relev": {
+     "score": 0,
+     "nivel": "nenhuma",
+     "motivos": []
+    },
+    "temas": [
+     "Educação",
+     "Organização administrativa",
+     "Nomeações e designações"
+    ]
+   },
    "202612741": {
     "id": "202612741",
     "titulo": "DECRETO MUNICIPAL Nº 12.741, DE 10/12/2026",
@@ -120413,6 +120638,31 @@
     "temas": [
      "Finanças e Orçamento",
      "Nomeações e designações"
+    ]
+   },
+   "202612733": {
+    "id": "202612733",
+    "titulo": "DECRETO MUNICIPAL Nº 12.733, DE 09/12/2026",
+    "ementa": "ALTERA O DECRETO MUNICIPAL Nº 12.659, DE 8 DE OUTUBRO DE 2026, QUE INSTITUI E REGULAMENTA A CARTEIRA DE IDENTIFICAÇÃO FUNCIONAL DOS INTEGRANTES ATIVOS E INATIVOS DA GUARDA MUNICIPAL DE NOVO HAMBURGO, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "status": "EM VIGOR",
+    "numero": "12.733",
+    "data": "2026-12-09",
+    "u": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=202612733",
+    "tipo": "Decretos Municipais",
+    "tipoCod": "1615",
+    "primeiroVisto": "2026-12-22",
+    "publicado": "2026-12-22",
+    "pdf": "https://www.cespro.com.br/geraPDF.php?pasta=7707/2026/D12733",
+    "assuntos": [],
+    "txt": "ok",
+    "_detalhado": true,
+    "relev": {
+     "score": 0,
+     "nivel": "nenhuma",
+     "motivos": []
+    },
+    "temas": [
+     "Segurança e Ordem pública"
     ]
    },
    "202612732": {
@@ -135845,7 +136095,7 @@
     "id": "202512016",
     "titulo": "DECRETO MUNICIPAL Nº 12.016, DE 05/08/2025",
     "ementa": "ALTERA O DECRETO Nº 10.568 , DE 28 DE DEZEMBRO DE 2022, QUE NOMEIA OS REPRESENTANTES, TITULARES E SUPLENTES, DO CONSELHO MUNICIPAL DE ACOMPANHAMENTO E CONTROLE SOCIAL (CACS) E DÁ OUTRAS PROVIDÊNCIAS.",
-    "status": "EM VIGOR",
+    "status": "REVOGADO",
     "numero": "12.016",
     "data": "2025-08-05",
     "u": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=202512016",
@@ -140958,7 +141208,7 @@
     "id": "202511834",
     "titulo": "DECRETO MUNICIPAL Nº 11.834, DE 14/04/2025",
     "ementa": "ALTERA O DECRETO Nº 11.400 , DE 14 DE AGOSTO DE 2024, QUE NOMEIA A COMISSÃO DO PATRIMÔNIO CULTURAL E NATURAL DE NOVO HAMBURGO, PARA O BIÊNIO 2024-2026 E DÁ OUTRAS PROVIDÊNCIAS.",
-    "status": "EM VIGOR",
+    "status": "REVOGADO",
     "numero": "11.834",
     "data": "2025-04-14",
     "u": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=202511834",
@@ -170622,13 +170872,13 @@
     "indexacao": "alteração; Lei de Execução Fiscal (1980); impenhorabilidade; Aposentadoria; Pensão; Idoso; Vulnerabilidade econômica; Execução fiscal ",
     "apresentacao": "2026-10-20",
     "autores": "Eros Biondini",
-    "situacao": "Aguardando Deliberação",
+    "situacao": "Aguardando Encaminhamento",
     "orgao": "CIDOSO",
     "ultAndamento": {
-     "d": "2026-12-18",
-     "desc": "Parecer do(a) Relator(a) – Parecer do Relator, Dep. Weliton Prado (PSD-MG), pela aprovação."
+     "d": "2026-12-21",
+     "desc": "Aprovação do Parecer – Aprovado o Parecer."
     },
-    "seq": 18,
+    "seq": 20,
     "emTramitacao": true,
     "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648421",
     "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3185122",
@@ -170642,6 +170892,20 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "20",
+      "d": "2026-12-21",
+      "orgao": "CIDOSO",
+      "desc": "Aprovação do Parecer – Aprovado o Parecer.",
+      "u": ""
+     },
+     {
+      "id": "19",
+      "d": "2026-12-21",
+      "orgao": "CIDOSO",
+      "desc": "Leitura e publicação do Parecer – Lido o Parecer pelo Relator, Deputado Weliton Prado (PSD/MG).",
+      "u": ""
+     },
      {
       "id": "18",
       "d": "2026-12-18",
@@ -183508,7 +183772,7 @@
      "d": "2023-05-03",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:14:17.114",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/136742",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8c00a20b-9eda-43a1-b421-e9833f3fbaed",
@@ -183545,7 +183809,7 @@
      "d": "2020-02-07",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:31:46.67",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/140576",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/7068143e-b570-4867-938d-0168456d49c6",
@@ -183582,7 +183846,7 @@
      "d": "2022-02-18",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:29:02.914",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/143960",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/66fb73e1-87ff-4c24-a4af-60d3ef7aa289",
@@ -183657,7 +183921,7 @@
      "d": "2023-09-22",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-07-14T10:07:05.432",
+    "atualizado": "2026-12-22T16:55:12.162",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/160083",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/25064182-64c2-4683-972f-f2c110a409db",
@@ -183694,7 +183958,7 @@
      "d": "2024-12-10",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-07-01T10:51:49.729",
+    "atualizado": "2026-12-22T16:55:12.19",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/166348",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6ef1cf6b-c9dc-4835-acb3-f713c179f993",
@@ -183991,7 +184255,7 @@
      "d": "2023-09-11",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-06-30T08:44:35.813",
+    "atualizado": "2026-12-21T16:24:27.713",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/159669",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3a6f0187-95f2-4edb-b860-aa20f7581bea",
@@ -184289,7 +184553,7 @@
      "d": "2021-10-05",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:12:04.793",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/135342",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/31865eaa-a492-4549-964b-732b93547133",
@@ -184326,7 +184590,7 @@
      "d": "2019-06-04",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:14:17.084",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/135588",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bbe9c348-8d3e-49ab-b94a-4b1548b79c4d",
@@ -184363,7 +184627,7 @@
      "d": "2026-11-19",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-11-19T15:16:43.014",
+    "atualizado": "2026-12-21T15:07:59.983",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/136033",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2aed35c7-12bc-4ef4-a86d-621fa44b370e",
@@ -184400,7 +184664,7 @@
      "d": "2019-04-23",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:12:04.805",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/136292",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/eb0c07bd-fb84-4610-99c3-6a247727a1da",
@@ -184437,7 +184701,7 @@
      "d": "2020-10-21",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:12:04.826",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/136580",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6f888b1d-60cf-4892-8054-106f8cdfe65e",
@@ -184474,7 +184738,7 @@
      "d": "2019-05-16",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:12:04.827",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/136593",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ee59de87-a078-440d-9d62-baf8e9edefbd",
@@ -184511,7 +184775,7 @@
      "d": "2023-02-02",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:08:00.032",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/137182",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/65f372dd-462e-464e-bf26-e0deadc6bcfd",
@@ -184585,7 +184849,7 @@
      "d": "2019-08-14",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:29:02.888",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/137845",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/90fd75a5-b46f-4987-b36b-544581f5a47b",
@@ -184622,7 +184886,7 @@
      "d": "2019-08-14",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:14:17.133",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/137861",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e39f07e8-0ff3-4008-a801-5136bf7ba7f0",
@@ -184659,7 +184923,7 @@
      "d": "2024-03-08",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:14:17.14",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/137914",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/85041cca-e272-4447-b4f1-ae19b6e76640",
@@ -184696,7 +184960,7 @@
      "d": "2023-02-02",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:18:17.006",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/137997",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f7ee9a72-80ee-43c2-b7f4-4792b172484c",
@@ -184733,7 +184997,7 @@
      "d": "2021-02-25",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:14:17.149",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/138463",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c36a197c-13b3-4ca7-8c6b-0d3be9bed793",
@@ -184849,7 +185113,7 @@
      "d": "2019-09-27",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:18:17.041",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/138871",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/12e13b37-e434-4abb-bc40-c52bb70df1ad",
@@ -184886,7 +185150,7 @@
      "d": "2019-10-09",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:22:12.323",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/139028",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/52e4b608-1240-4e01-a6b7-174ecc60afae",
@@ -184923,7 +185187,7 @@
      "d": "2019-10-10",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:22:12.327",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/139061",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d5a5a265-1580-4cf9-9832-d96388d3c102",
@@ -184960,7 +185224,7 @@
      "d": "2019-10-10",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:22:12.327",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/139062",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a67a0fab-894b-48fe-b2b3-cf3cb0b5b31c",
@@ -184997,7 +185261,7 @@
      "d": "2019-10-29",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:22:12.348",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/139442",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b7b55d87-0380-4466-9dc1-0c9dc7e10afe",
@@ -185034,7 +185298,7 @@
      "d": "2020-03-04",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:29:02.892",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/139581",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/55c941f2-3cad-43ab-8b5d-ab9154341014",
@@ -185108,7 +185372,7 @@
      "d": "2020-03-03",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:34:30.527",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/140739",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b9a57561-bf9d-4775-b974-1fc080cbe95c",
@@ -185145,7 +185409,7 @@
      "d": "2023-02-03",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:34:30.531",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/140789",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e12cfe25-11eb-4719-8426-b634e58e596f",
@@ -185182,7 +185446,7 @@
      "d": "2020-03-23",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:34:30.544",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/141090",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/24f67835-2f49-43a0-954e-dd04f87666ef",
@@ -185256,7 +185520,7 @@
      "d": "2023-03-28",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:31:46.688",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/141890",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a16a155e-0f91-47e8-b967-88d2f95e6df9",
@@ -185367,7 +185631,7 @@
      "d": "2022-06-24",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:31:46.724",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/144728",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/30691f8b-5422-4fb2-a70f-caf8b81b9fb4",
@@ -185404,7 +185668,7 @@
      "d": "2025-05-14",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:31:46.727",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/144733",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/7c0d6f93-8560-43d0-a2dc-eeba83b35743",
@@ -185441,7 +185705,7 @@
      "d": "2022-06-24",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:31:46.725",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/144731",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8f3b2c8a-7e21-42df-9e80-18772e967699",
@@ -185553,7 +185817,7 @@
      "d": "2025-03-13",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "2026-12-17T12:40:46.92",
+    "atualizado": "2026-12-22T14:45:13.757",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/146639",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c0159cc0-bd96-4f7a-ba29-bf5a61a094f1",
@@ -185590,7 +185854,7 @@
      "d": "2024-10-16",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:41:14.2",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/147429",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5deaebf5-ecb4-4536-b595-45d70aad5b77",
@@ -185627,7 +185891,7 @@
      "d": "2023-03-21",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:41:14.227",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/148116",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d66bfffd-4e42-48bd-847f-93686d175099",
@@ -185664,7 +185928,7 @@
      "d": "2023-05-30",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:45:43.594",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/149067",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/59498e64-e5b2-4c21-939d-8619b9c1b25b",
@@ -185701,7 +185965,7 @@
      "d": "2023-11-17",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T20:41:21.981",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/149262",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ddf9caed-6a5f-4fc5-9d17-cb85da518b76",
@@ -185731,7 +185995,7 @@
     "ano": 2020,
     "identificacao": "PL 2633/2020",
     "ementa": "Altera as Leis nºs 11.952, de 25 de junho de 2009, 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), e 6.015, de 31 de dezembro de 1973, a fim de ampliar o alcance da regularização fundiária; e dá outras providências.",
-    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  CONCESSÃO ,  TITULO ,  DIREITO REAL DE USO ,  IMOVEL ,  DISPENSA ,  LICITAÇÃO ,  COOPERATIVA ,  AGRICULTURA FAMILIAR . ALTERAÇÃO ,  LEI FEDERAL ,  REGISTRO PUBLICO ,  CORRELAÇÃO ,  RETIFICAÇÃO ,  REGISTRO ,  AVERBAÇÃO . ALTERAÇÃO ,  LEI FEDERAL ,  REGULARIZAÇÃO ,  OCUPAÇÃO ,  TERRAS ,  AREA ,  UNIÃO FEDERAL ,  INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA AGRARIA (INCRA) ,  ALIENAÇÃO ,  DIREITO REAL DE USO ,  IMOVEL ,  DEFINIÇÃO ,  GLEBA ,  CONSULTA ,  ORGÃOS ,  MINISTERIO DA ECONOMIA ,  MINISTERIO DA AGRICULTURA PECUARIA E ABASTECIMENTO (MAPA) ,  FUNDAÇÃO NACIONAL DOS POVOS INDIGENAS (FUNAI) ,  INSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE (ICMBIO) ,  REQUISITOS ,  OCUPANTE ,  ZONA RURAL ,  ZONA URBANA ,  PROCEDIMENTO ,  PROCESSO ADMINISTRATIVO .",
+    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  REGISTRO PUBLICO ,  CORRELAÇÃO ,  RETIFICAÇÃO ,  REGISTRO ,  AVERBAÇÃO . ALTERAÇÃO ,  LEI FEDERAL ,  CONCESSÃO ,  TITULO ,  DIREITO REAL DE USO ,  IMOVEL ,  DISPENSA ,  LICITAÇÃO ,  COOPERATIVA ,  AGRICULTURA FAMILIAR . ALTERAÇÃO ,  LEI FEDERAL ,  REGULARIZAÇÃO ,  OCUPAÇÃO ,  TERRAS ,  AREA ,  UNIÃO FEDERAL ,  INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA AGRARIA (INCRA) ,  ALIENAÇÃO ,  DIREITO REAL DE USO ,  IMOVEL ,  DEFINIÇÃO ,  GLEBA ,  CONSULTA ,  ORGÃOS ,  MINISTERIO DA ECONOMIA ,  MINISTERIO DA AGRICULTURA PECUARIA E ABASTECIMENTO (MAPA) ,  FUNDAÇÃO NACIONAL DOS POVOS INDIGENAS (FUNAI) ,  INSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE (ICMBIO) ,  REQUISITOS ,  OCUPANTE ,  ZONA RURAL ,  ZONA URBANA ,  PROCEDIMENTO ,  PROCESSO ADMINISTRATIVO .",
     "apresentacao": "2021-08-04",
     "autores": "Câmara dos Deputados",
     "situacao": "MATÉRIA COM A RELATORIA",
@@ -185739,7 +186003,7 @@
      "d": "2025-03-13",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "2026-12-17T12:40:46.921",
+    "atualizado": "2026-12-22T14:45:13.756",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/149358",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3e6c53ce-be63-4aef-9e4b-4bc3b54e64a5",
@@ -185777,7 +186041,7 @@
      "d": "2025-04-08",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:45:43.605",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/149286",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0f71086b-e5b8-4c9f-8c62-e9b53884b9db",
@@ -185814,7 +186078,7 @@
      "d": "2022-03-25",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:41:14.27",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/149876",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b1b975f2-9d81-4a76-9997-8e6b216057f6",
@@ -185851,7 +186115,7 @@
      "d": "2023-05-18",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:41:14.297",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/151377",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e63154e6-6a49-4192-a869-83f794de0699",
@@ -185888,7 +186152,7 @@
      "d": "2026-03-12",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:41:14.297",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/151384",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d0f9a94a-9a02-4f47-98d7-5339c0c9c127",
@@ -186004,7 +186268,7 @@
      "d": "2023-03-17",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:29:02.924",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/154426",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2b703382-3c7a-48d5-9148-9a89e157a40b",
@@ -186078,7 +186342,7 @@
      "d": "2024-04-16",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:41:14.31",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/154915",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/216980a3-6c93-4d20-bf86-9f45804880db",
@@ -186190,7 +186454,7 @@
      "d": "2023-05-10",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:53:57.999",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/155092",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/37b803e7-d2c9-4d44-a06f-f52d7ef10df5",
@@ -186301,7 +186565,7 @@
      "d": "2023-12-14",
      "desc": "PRONTA PARA A PAUTA NA COMISSÃO"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-22T17:03:31.341994",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/155884",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/49b6628c-6d31-4160-908c-cd3c5c7aa9c6",
@@ -186375,7 +186639,7 @@
      "d": "2024-10-16",
      "desc": "PRONTA PARA A PAUTA NA COMISSÃO"
     },
-    "atualizado": "2026-07-14T14:09:46.601",
+    "atualizado": "2026-12-22T16:57:44.383",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/156458",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/82ebe675-7869-4982-905a-ab110f14980c",
@@ -186413,7 +186677,7 @@
      "d": "2024-04-24",
      "desc": "PRONTA PARA A PAUTA NA COMISSÃO"
     },
-    "atualizado": "2026-07-14T11:16:06.386",
+    "atualizado": "2026-12-22T12:14:01.933",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157475",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/688971e2-3eb4-4e9c-9a65-ff1d856f85f6",
@@ -186450,7 +186714,7 @@
      "d": "2023-09-14",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "2026-07-27T15:37:07.048",
+    "atualizado": "2026-12-22T11:58:29.71",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/158499",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9b1bf64c-6a7c-4042-b4cd-dd47502020cb",
@@ -186635,7 +186899,7 @@
      "d": "2023-09-28",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-07-10T11:12:28.03",
+    "atualizado": "2026-12-22T17:01:39.958919",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/159952",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5239c79f-7cfe-45ed-b7c0-7958b04da2c7",
@@ -186672,7 +186936,7 @@
      "d": "2023-11-27",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-06-30T12:19:08.653",
+    "atualizado": "2026-12-21T16:30:30.865",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/161067",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/96d43faf-ea80-4928-8ebe-3fde36290cdb",
@@ -186775,7 +187039,7 @@
     "ano": 2023,
     "identificacao": "PL 6047/2023",
     "ementa": "Estabelece regras de transparência e governança que devem ser observadas pelas organizações da sociedade civil com atuação no território nacional; veda a participação, e a respectiva remuneração, de servidores públicos na composição de conselho ou diretoria dessas entidades, impondo, ainda, um período vedado de atuação nessas funções; e altera a Lei n° 8.429, de 1992, para punir como atos de improbidade administrativa a violação dessa disposição.",
-    "indexacao": "CRIAÇÃO ,  LEI FEDERAL ,  NORMAS ,  TRANSPARENCIA ADMINISTRATIVA ,  GOVERNANÇA PUBLICA ,  ORGANIZAÇÃO SOCIAL ,  SOCIEDADE CIVIL ,  RELEVANCIA ,  INTERESSE SOCIAL ,  ORGANIZAÇÃO DA SOCIEDADE CIVIL DE INTERESSE PUBLICO (OSCIP) . ALTERAÇÃO ,  LEI FEDERAL ,  INCLUSÃO ,  ATO ,  IMPROBIDADE ADMINISTRATIVA ,  SERVIDOR PUBLICO CIVIL ,  RECEBIMENTO ,  REMUNERAÇÃO ,  SUBSIDIO ,  VANTAGENS ,  ORGANIZAÇÃO DA SOCIEDADE CIVIL DE INTERESSE PUBLICO (OSCIP) ,  PARTICIPAÇÃO ,  CONSELHO ,  DIRETORIA . ALTERAÇÃO ,  LEI FEDERAL ,  QUALIFICAÇÃO ,  ORGANIZAÇÃO DA SOCIEDADE CIVIL DE INTERESSE PUBLICO (OSCIP) ,  PROIBIÇÃO ,  PARTICIPAÇÃO ,  SERVIDOR PUBLICO CIVIL ,  COMPOSIÇÃO ,  CONSELHO ,  DIRETORIA ,  RECEBIMENTO ,  REMUNERAÇÃO ,  SUBSIDIO ,  VANTAGENS .",
+    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  QUALIFICAÇÃO ,  ORGANIZAÇÃO DA SOCIEDADE CIVIL DE INTERESSE PUBLICO (OSCIP) ,  PROIBIÇÃO ,  PARTICIPAÇÃO ,  SERVIDOR PUBLICO CIVIL ,  COMPOSIÇÃO ,  CONSELHO ,  DIRETORIA ,  RECEBIMENTO ,  REMUNERAÇÃO ,  SUBSIDIO ,  VANTAGENS . ALTERAÇÃO ,  LEI FEDERAL ,  INCLUSÃO ,  ATO ,  IMPROBIDADE ADMINISTRATIVA ,  SERVIDOR PUBLICO CIVIL ,  RECEBIMENTO ,  REMUNERAÇÃO ,  SUBSIDIO ,  VANTAGENS ,  ORGANIZAÇÃO DA SOCIEDADE CIVIL DE INTERESSE PUBLICO (OSCIP) ,  PARTICIPAÇÃO ,  CONSELHO ,  DIRETORIA . CRIAÇÃO ,  LEI FEDERAL ,  NORMAS ,  TRANSPARENCIA ADMINISTRATIVA ,  GOVERNANÇA PUBLICA ,  ORGANIZAÇÃO SOCIAL ,  SOCIEDADE CIVIL ,  RELEVANCIA ,  INTERESSE SOCIAL ,  ORGANIZAÇÃO DA SOCIEDADE CIVIL DE INTERESSE PUBLICO (OSCIP) .",
     "apresentacao": "2023-12-14",
     "autores": "CPI DAS ONGS",
     "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -186783,7 +187047,7 @@
      "d": "2025-03-28",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-06-30T11:06:52.297",
+    "atualizado": "2026-12-22T17:03:31.364621",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/161630",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/72a40e69-6582-4781-bbfb-cdc48473b588",
@@ -186820,7 +187084,7 @@
      "d": "2024-02-27",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-07-01T09:47:23.625",
+    "atualizado": "2026-12-22T17:03:31.372879",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/162015",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0e0fb6fe-53c4-49af-96f6-500fe64d60c2",
@@ -186857,7 +187121,7 @@
      "d": "2024-03-01",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-07-01T11:06:22.249",
+    "atualizado": "2026-12-22T16:58:52.234259",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/162058",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1c771966-a0d7-423f-b7bd-74fcb666db5b",
@@ -186894,7 +187158,7 @@
      "d": "2024-05-22",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-07-01T09:25:31.604",
+    "atualizado": "2026-12-22T16:57:44.403",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/163444",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3f676d60-8321-4bd0-99db-51b0f58fa494",
@@ -186931,7 +187195,7 @@
      "d": "2024-06-13",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T16:58:15.325",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/163789",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ed6d7556-b823-46ea-a8aa-533ff770957b",
@@ -186968,7 +187232,7 @@
      "d": "2024-08-14",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-22T16:57:44.408",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/164279",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/302f90c6-3514-43be-af6f-179c52ad8dd9",
@@ -187005,7 +187269,7 @@
      "d": "2025-04-08",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:45:43.635",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/164284",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/76f92d54-2f82-4f27-ba12-1f0c141b539c",
@@ -187042,7 +187306,7 @@
      "d": "2024-08-13",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-22T17:03:31.376267",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/164474",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2c7285b6-fb76-4ab8-b1c9-196c7b1e57a8",
@@ -187153,7 +187417,7 @@
      "d": "2024-09-23",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T16:37:43.075",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/165318",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/69ae56a1-2460-4d0a-bb1c-709a5cd8d9aa",
@@ -187227,7 +187491,7 @@
      "d": "2024-11-12",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-22T17:01:02.931856",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/165862",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c75e9193-1ad5-4ab9-8b81-af31af08c076",
@@ -187256,7 +187520,7 @@
     "ano": 2024,
     "identificacao": "PL 4810/2024",
     "ementa": "Altera a Lei nº 8.906, de 4 de julho de 1994 (Estatuto da Advocacia) e a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), para aprimorar o direito processual com medidas inibitórias da litigância frívola e predatória.",
-    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  ESTATUTO ,  ADVOCACIA ,  ORDEM DOS ADVOGADOS DO BRASIL (OAB) ,  INFRAÇÃO DISCIPLINAR ,  LITIGIO ,  MA-FE ,  NEGLIGENCIA ,  OPORTUNIDADE ,  CONCILIAÇÃO ,  CAPTAÇÃO ,  CLIENTE ,  SORTEIO ,  PREMIO ,  RECURSOS FINANCEIROS ,  AMPLIAÇÃO ,  HIPOTESE ,  SUSPENSÃO . ALTERAÇÃO ,  LEI FEDERAL ,  CODIGO DE PROCESSO CIVIL ,  PRINCIPIO JURIDICO ,  COOPERAÇÃO ,  REQUISITOS ,  ADMISSÃO ,  AÇÃO JUDICIAL ,  TENTATIVA ,  SOLUÇÃO ,  ATO EXTRAJUDICIAL ,  DEVERES ,  PARTES PROCESSUAIS ,  PROCURADOR ,  CONCILIAÇÃO ,  MEDIAÇÃO ,  REITERAÇÃO ,  VIOLAÇÃO ,  SANÇÃO ,  MULTA ,  AMPLIAÇÃO ,  HIPOTESE ,  LITIGIO ,  MA-FE ,  CRITERIOS ,  FIXAÇÃO ,  HONORARIOS ,  NORMAS ,  GRATUIDADE ,  CUSTAS ,  PETIÇÃO INICIAL ,  PROVA ,  GUARDA ,  PRESERVAÇÃO ,  DOCUMENTO ,  RECOLHIMENTO ,  DESPESA ,  DEPOSITO ,  RECURSO JUDICIAL .",
+    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  CODIGO DE PROCESSO CIVIL ,  PRINCIPIO JURIDICO ,  COOPERAÇÃO ,  REQUISITOS ,  ADMISSÃO ,  AÇÃO JUDICIAL ,  TENTATIVA ,  SOLUÇÃO ,  ATO EXTRAJUDICIAL ,  DEVERES ,  PARTES PROCESSUAIS ,  PROCURADOR ,  CONCILIAÇÃO ,  MEDIAÇÃO ,  REITERAÇÃO ,  VIOLAÇÃO ,  SANÇÃO ,  MULTA ,  AMPLIAÇÃO ,  HIPOTESE ,  LITIGIO ,  MA-FE ,  CRITERIOS ,  FIXAÇÃO ,  HONORARIOS ,  NORMAS ,  GRATUIDADE ,  CUSTAS ,  PETIÇÃO INICIAL ,  PROVA ,  GUARDA ,  PRESERVAÇÃO ,  DOCUMENTO ,  RECOLHIMENTO ,  DESPESA ,  DEPOSITO ,  RECURSO JUDICIAL . ALTERAÇÃO ,  LEI FEDERAL ,  ESTATUTO ,  ADVOCACIA ,  ORDEM DOS ADVOGADOS DO BRASIL (OAB) ,  INFRAÇÃO DISCIPLINAR ,  LITIGIO ,  MA-FE ,  NEGLIGENCIA ,  OPORTUNIDADE ,  CONCILIAÇÃO ,  CAPTAÇÃO ,  CLIENTE ,  SORTEIO ,  PREMIO ,  RECURSOS FINANCEIROS ,  AMPLIAÇÃO ,  HIPOTESE ,  SUSPENSÃO .",
     "apresentacao": "2024-12-10",
     "autores": "Senador Jorge Seif (PL/SC)",
     "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -187264,7 +187528,7 @@
      "d": "2025-02-10",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-22T17:01:39.968086",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/166492",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/7638ca15-eae8-426a-a9d1-01bafe1959c0",
@@ -187301,7 +187565,7 @@
      "d": "2025-02-10",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-07-01T09:44:24.186",
+    "atualizado": "2026-12-22T17:01:39.968687",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/166666",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9ab99096-f2ab-4e4d-9e0d-c4688537f7bb",
@@ -187338,7 +187602,7 @@
      "d": "2026-12-15",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-15T18:00:19.286",
+    "atualizado": "2026-12-22T17:03:31.380194",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/167018",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5ce0f2f0-339d-42f9-9ff9-8c18c79e7332",
@@ -187380,7 +187644,7 @@
      "d": "2025-03-14",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-22T16:57:44.412",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/167026",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2c9b1e51-9791-47d1-841e-b6340e2c163e",
@@ -187491,7 +187755,7 @@
      "d": "2026-07-10",
      "desc": "PRONTA PARA A PAUTA NA COMISSÃO"
     },
-    "atualizado": "2026-07-10T14:20:07.729",
+    "atualizado": "2026-12-22T16:20:52.429",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/167137",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/62e70fad-3eff-47da-91d1-99cf541fcbd6",
@@ -187602,7 +187866,7 @@
      "d": "2026-07-07",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-08-27T17:24:34.212",
+    "atualizado": "2026-12-22T17:04:40.794819",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/167529",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/767cbb4d-0e36-4af6-907a-d55b5b29774e",
@@ -187639,7 +187903,7 @@
      "d": "2025-06-03",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T16:58:15.356",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/167737",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2ccefe0e-6d9b-4a05-81e7-25e2c5464744",
@@ -187742,7 +188006,7 @@
     "ano": 2025,
     "identificacao": "PL 4195/2025",
     "ementa": "Altera o Decreto-Lei nº 3.365, de 21 de junho de 1941, que dispõe sobre as desapropriações por utilidade pública, e a Lei nº 9.985, de 18 de julho de 2000, que institui o Sistema Nacional de Unidades de Conservação da Natureza, para disciplinar o processo de desapropriação por utilidade pública para criação de unidades de conservação de posse e domínio públicos.",
-    "indexacao": "ALTERAÇÃO ,  DECRETO LEI FEDERAL ,  DESAPROPRIAÇÃO ,  UTILIDADE PUBLICA ,  ACRESCIMO ,  HIPOTESE ,  CRITERIOS ,  CRIAÇÃO ,  UNIDADE DE CONSERVAÇÃO (UC) ,  INDENIZAÇÃO ,  POSSUIDOR ,  PROPRIETARIO ,  PROIBIÇÃO ,  IMISSÃO DE POSSE ,  CARATER PROVISORIO . CRIAÇÃO ,  LEI FEDERAL ,  FIXAÇÃO ,  PRAZO ,  PRESCRIÇÃO ,  QUINQUENIO ,  POSSUIDOR ,  PROPRIETARIO ,  IMOVEL RURAL ,  AMBITO ,  UNIDADE DE CONSERVAÇÃO (UC) ,  AÇÃO JUDICIAL ,  COBRANÇA ,  INDENIZAÇÃO ,  DESAPROPRIAÇÃO . ALTERAÇÃO ,  LEI FEDERAL ,  Sistema Nacional de Unidades de Conservação da Natureza (SNUC) ,  CRIAÇÃO ,  UNIDADE DE CONSERVAÇÃO (UC) ,  EQUIPARAÇÃO ,  EFICACIA ,  DECLARAÇÃO ,  UTILIDADE PUBLICA ,  DESAPROPRIAÇÃO ,  GARANTIA ,  INDENIZAÇÃO ,  POSSUIDOR ,  PROPRIETARIO .",
+    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  Sistema Nacional de Unidades de Conservação da Natureza (SNUC) ,  CRIAÇÃO ,  UNIDADE DE CONSERVAÇÃO (UC) ,  EQUIPARAÇÃO ,  EFICACIA ,  DECLARAÇÃO ,  UTILIDADE PUBLICA ,  DESAPROPRIAÇÃO ,  GARANTIA ,  INDENIZAÇÃO ,  POSSUIDOR ,  PROPRIETARIO . CRIAÇÃO ,  LEI FEDERAL ,  FIXAÇÃO ,  PRAZO ,  PRESCRIÇÃO ,  QUINQUENIO ,  POSSUIDOR ,  PROPRIETARIO ,  IMOVEL RURAL ,  AMBITO ,  UNIDADE DE CONSERVAÇÃO (UC) ,  AÇÃO JUDICIAL ,  COBRANÇA ,  INDENIZAÇÃO ,  DESAPROPRIAÇÃO . ALTERAÇÃO ,  DECRETO LEI FEDERAL ,  DESAPROPRIAÇÃO ,  UTILIDADE PUBLICA ,  ACRESCIMO ,  HIPOTESE ,  CRITERIOS ,  CRIAÇÃO ,  UNIDADE DE CONSERVAÇÃO (UC) ,  INDENIZAÇÃO ,  POSSUIDOR ,  PROPRIETARIO ,  PROIBIÇÃO ,  IMISSÃO DE POSSE ,  CARATER PROVISORIO .",
     "apresentacao": "2025-08-25",
     "autores": "Senador Zequinha Marinho (PODEMOS/PA)",
     "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -187750,7 +188014,7 @@
      "d": "2025-11-27",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T17:03:17.379",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/170020",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8d03ab5d-3a34-4908-9cb2-bd652db7e445",
@@ -187826,7 +188090,7 @@
      "d": "2026-03-04",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-22T17:03:31.390612",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171432",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/86368a5c-8bc4-4fc4-aff4-ae56e3be0dc9",
@@ -187938,7 +188202,7 @@
      "d": "2026-10-14",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "2026-10-14T12:51:34.907",
+    "atualizado": "2026-12-22T17:04:40.799561",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172041",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1370c4ad-2bca-46b1-a2ec-a0e58430dd0c",
@@ -188012,7 +188276,7 @@
      "d": "2026-02-24",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-22T17:00:09.58657",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172306",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/da19186a-4d89-4cdd-aac4-461409b56b80",
@@ -188049,7 +188313,7 @@
      "d": "2026-03-11",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-05-08T18:15:14.304",
+    "atualizado": "2026-12-22T17:01:02.955273",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172495",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6d5a1deb-173f-4704-816f-655494e18ee6",
@@ -188086,7 +188350,7 @@
      "d": "2026-07-15",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-09-01T07:37:55.282",
+    "atualizado": "2026-12-22T16:57:44.425",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172517",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0e7ecb7a-1a47-40bc-834d-ab766e6f1a6c",
@@ -188160,7 +188424,7 @@
      "d": "2026-11-12",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-03T08:44:11.616",
+    "atualizado": "2026-12-22T16:57:44.433",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173419",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bd4c1aa6-1f87-4460-939d-7b9da157182f",
@@ -188197,7 +188461,7 @@
      "d": "2026-11-17",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-11-17T09:34:16.764",
+    "atualizado": "2026-12-22T16:58:52.275461",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173792",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f386854b-8982-48a8-b99e-31d424fa862d",
@@ -188308,7 +188572,7 @@
      "d": "2026-09-01",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-09-15T17:15:04.901",
+    "atualizado": "2026-12-22T17:03:31.397653",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174164",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5a72ac99-03e6-4cfc-86ec-7e4378de554f",
@@ -188345,7 +188609,7 @@
      "d": "",
      "desc": ""
     },
-    "atualizado": "2026-08-12T08:05:20.594",
+    "atualizado": "2026-12-22T15:40:50.415",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174385",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c4f60d0f-cb00-4c8a-9003-a0b28a736587",
@@ -188376,7 +188640,7 @@
      "d": "2026-11-19",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-09T10:29:24.608",
+    "atualizado": "2026-12-22T16:58:52.284",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174405",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/cc1ae4d7-98b3-4e66-b982-9d5c589e3d50",
@@ -188413,7 +188677,7 @@
      "d": "2026-11-24",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "2026-12-09T10:19:11.103",
+    "atualizado": "2026-12-22T16:51:45.059",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174459",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a2ebe852-d682-4d7c-83fc-1835a88eb76f",
@@ -188524,7 +188788,7 @@
      "d": "2026-12-15",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-15T09:07:33.98",
+    "atualizado": "2026-12-22T17:01:39.987515",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174591",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0b220d48-fe95-49dc-b28b-3ee41b959473",
@@ -188609,7 +188873,7 @@
      "d": "2026-11-11",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-11-24T10:44:03.41",
+    "atualizado": "2026-12-22T17:01:39.990368",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175429",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f15a654c-fb83-47eb-8059-9eb838e01499",
@@ -188712,7 +188976,7 @@
     "ano": 2026,
     "identificacao": "PL 5877/2026",
     "ementa": "Altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), a Lei nº 8.906, de 4 de julho de 1994 (Estatuto da Advocacia), e a Lei nº 9.099, de 26 de setembro de 1995, para conceituar a litigância abusiva e a litigância predatória, dispor sobre a transparência da cessão e do financiamento de direitos litigiosos e estabelecer as consequências processuais e disciplinares do uso abusivo do processo.",
-    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  JUIZADO ESPECIAL ,  APLICAÇÃO ,  PAGAMENTO ,  CUSTAS ,  HONORARIOS ,  HIPOTESE ,  LITIGANCIA DE MA-FE ,  ABUSO . ALTERAÇÃO ,  LEI FEDERAL ,  ESTATUTO ,  ADVOCACIA ,  INCLUSÃO ,  INFRAÇÃO DISCIPLINAR ,  ADVOGADO ,  ABUSO ,  DIREITO DE AÇÃO ,  LITIGANCIA DE MA-FE ,  PENA DISCIPLINAR . ALTERAÇÃO ,  LEI FEDERAL ,  CODIGO DE PROCESSO CIVIL ,  DEFINIÇÃO JURIDICA ,  CATEGORIA ,  LITIGANCIA DE MA-FE ,  CARACTERIZAÇÃO ,  ABUSO ,  DIREITO DE AÇÃO ,  OBJETIVO ,  MA-FE ,  CONSTRANGIMENTO ,  PREJUIZO ,  REU ,  DEFINIÇÃO ,  SANÇÃO ,  PARTES PROCESSUAIS ,  ADVOGADO ,  NOTIFICAÇÃO ,  ORDEM DOS ADVOGADOS DO BRASIL (OAB) ,  REVOGAÇÃO ,  JUSTIÇA GRATUITA ,  DEVERES ,  ALIENAÇÃO ,  INFORMAÇÃO ,  JUIZO ,  HIPOTESE ,  SUCESSÃO ,  CESSÃO DE DIREITOS ,  OBJETO ,  LITIGIO .",
+    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  CODIGO DE PROCESSO CIVIL ,  DEFINIÇÃO JURIDICA ,  CATEGORIA ,  LITIGANCIA DE MA-FE ,  CARACTERIZAÇÃO ,  ABUSO ,  DIREITO DE AÇÃO ,  OBJETIVO ,  MA-FE ,  CONSTRANGIMENTO ,  PREJUIZO ,  REU ,  DEFINIÇÃO ,  SANÇÃO ,  PARTES PROCESSUAIS ,  ADVOGADO ,  NOTIFICAÇÃO ,  ORDEM DOS ADVOGADOS DO BRASIL (OAB) ,  REVOGAÇÃO ,  JUSTIÇA GRATUITA ,  DEVERES ,  ALIENAÇÃO ,  INFORMAÇÃO ,  JUIZO ,  HIPOTESE ,  SUCESSÃO ,  CESSÃO DE DIREITOS ,  OBJETO ,  LITIGIO . ALTERAÇÃO ,  LEI FEDERAL ,  ESTATUTO ,  ADVOCACIA ,  INCLUSÃO ,  INFRAÇÃO DISCIPLINAR ,  ADVOGADO ,  ABUSO ,  DIREITO DE AÇÃO ,  LITIGANCIA DE MA-FE ,  PENA DISCIPLINAR . ALTERAÇÃO ,  LEI FEDERAL ,  JUIZADO ESPECIAL ,  APLICAÇÃO ,  PAGAMENTO ,  CUSTAS ,  HONORARIOS ,  HIPOTESE ,  LITIGANCIA DE MA-FE ,  ABUSO .",
     "apresentacao": "2026-11-17",
     "autores": "Senador Alessandro Vieira (MDB/SE)",
     "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
@@ -188720,7 +188984,7 @@
      "d": "2026-12-09",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-09T12:18:02.086",
+    "atualizado": "2026-12-22T17:03:31.435774",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176437",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4df9e726-b2b5-418e-8b99-a12474c3810e",
@@ -188757,7 +189021,7 @@
      "d": "2026-12-04",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "2026-12-14T15:16:29.1",
+    "atualizado": "2026-12-22T09:14:36.531",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176733",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5f330bbe-dfb2-4233-8cfe-4f261bb96ec9",
@@ -188795,7 +189059,7 @@
      "d": "2019-05-21",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-21T15:14:17.123",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/136851",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5ce17ab5-e72e-4492-b7e1-d870d7e010e2",
@@ -189017,7 +189281,7 @@
      "d": "2026-05-04",
      "desc": "INCLUÍDA NA PAUTA DA REUNIÃO"
     },
-    "atualizado": "2026-07-07T08:35:04.021",
+    "atualizado": "2026-12-22T16:55:12.169",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/161439",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/fc441172-8dad-41ad-a7a0-b57bf0ad61d4",
@@ -189054,7 +189318,7 @@
      "d": "2025-04-02",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-22T16:55:12.185",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/165713",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ae338ac9-7cfd-4dd1-a20c-428062d32410",
@@ -189276,7 +189540,7 @@
      "d": "2026-12-16",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-17T11:45:01.852",
+    "atualizado": "2026-12-22T13:37:08.023",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176949",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/46845fd5-718f-4ce7-81ae-32b2edd009c9",
@@ -189771,7 +190035,7 @@
      "d": "2026-12-16",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "2026-12-18T20:46:04.488",
+    "atualizado": "2026-12-22T16:39:22.862",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177087",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/77481e55-9d0d-491d-8ef7-aab57c196a4a",
@@ -189878,16 +190142,16 @@
     "ano": 2026,
     "identificacao": "PL 1893/2026",
     "ementa": "Dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11 de dezembro de 1990.",
-    "indexacao": "",
+    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  REGIME JURIDICO UNICO ,  LICENÇA ,  REMUNERAÇÃO ,  MANDATO ,  DIRIGENTE SINDICAL ,  SERVIDOR PUBLICO CIVIL ,  CONTAGEM ,  TEMPO DE SERVIÇO ,  PROGRESSÃO FUNCIONAL . CRIAÇÃO ,  LEI FEDERAL ,  NEGOCIAÇÃO COLETIVA DE TRABALHO ,  RELAÇÃO DE EMPREGO ,  SETOR PUBLICO ,  ADMINISTRAÇÃO DIRETA ,  AUTARQUIA ,  FUNDAÇÃO PUBLICA ,  UNIÃO FEDERAL ,  ESTADOS ,  DISTRITO FEDERAL (DF) ,  MUNICIPIO ,  SERVIDOR PUBLICO CIVIL ,  EMPREGADO ,  APOSENTADO ,  PARIDADE ,  TRANSPARENCIA ,  BOA-FE ,  NEGOCIAÇÃO ANUAL ,  CALENDARIO ,  PAUTA ,  ACORDO ,  MEDIAÇÃO ,  REPRESENTAÇÃO ,  SINDICATO ,  FEDERAÇÃO SINDICAL ,  CONFEDERAÇÃO SINDICAL ,  CENTRAL SINDICAL ,  ASSOCIAÇÃO DE CLASSE ,  DIREITO DE GREVE .",
     "apresentacao": "2026-12-16",
     "autores": "Câmara dos Deputados",
-    "situacao": "PRONTO PARA DELIBERAÇÃO DO PLENÁRIO",
+    "situacao": "REMETIDA À CÂMARA DOS DEPUTADOS",
     "ultAndamento": {
-     "d": "2026-12-17",
-     "desc": "PRONTO PARA DELIBERAÇÃO DO PLENÁRIO"
+     "d": "2026-12-22",
+     "desc": "REMETIDA À CÂMARA DOS DEPUTADOS"
     },
     "atualizado": "2026-12-17T15:13:21.322",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177125",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/abcdba19-22dd-4516-99cd-a0c2c8242bad",
     "relev": {
@@ -189900,6 +190164,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-17",
     "tram": [
+     {
+      "id": "2026-12-22REMETIDA À CÂMARA DO",
+      "d": "2026-12-22",
+      "desc": "REMETIDA À CÂMARA DOS DEPUTADOS"
+     },
      {
       "id": "2026-12-17PRONTO PARA DELIBERA",
       "d": "2026-12-17",
@@ -190268,9 +190537,204 @@
       "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219884"
      }
     ]
+   },
+   "cd-2667883": {
+    "id": "cd-2667883",
+    "casa": "cd",
+    "sigla": "PL",
+    "numero": 6585,
+    "ano": 2026,
+    "ementa": "Altera a Lei nº 8.429, de 2 de junho de 1992, para explicitar critérios de configuração do ato de improbidade administrativa consistente em enriquecimento ilícito decorrente da percepção de vantagem indevida por agente público, inclusive detentor de mandato eletivo, em conformidade com as garantias constitucionais aplicáveis.",
+    "indexacao": " ",
+    "apresentacao": "2026-12-21",
+    "autores": "Amom Mandel",
+    "situacao": "",
+    "orgao": "MESA",
+    "ultAndamento": {
+     "d": "2026-12-21",
+     "desc": "Apresentação de Proposição – Apresentação do PL n. 6585/2026 (Projeto de Lei), pelo Deputado Amom Mandel (REPUBLIC/AM), que \"Altera a Lei nº 8.429, de 2 de junho de 1992, para explicitar critérios de configuração do ato de improbidade administrativa consistente em enriquecimento ilícito decorrente da percepção de vantagem indevida por agente público, inclusive detentor de mandato eletivo, em conformidade com as garantias constitucionais aplicáveis\"."
+    },
+    "seq": 1,
+    "emTramitacao": true,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667883",
+    "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220269",
+    "relev": {
+     "score": 4,
+     "nivel": "media",
+     "motivos": [
+      "Improbidade / Lei Anticorrupção (atuação da PGM)"
+     ]
+    },
+    "nota": "",
+    "primeiroVisto": "2026-12-22",
+    "tram": [
+     {
+      "id": "1",
+      "d": "2026-12-21",
+      "orgao": "MESA",
+      "desc": "Apresentação de Proposição – Apresentação do PL n. 6585/2026 (Projeto de Lei), pelo Deputado Amom Mandel (REPUBLIC/AM), que \"Altera a Lei nº 8.429, de 2 de junho de 1992, para explicitar critérios de configuração do ato de improbidade administrativa consistente em enriquecimento ilícito decorrente da percepção de vantagem indevida por agente público, inclusive detentor de mandato eletivo, em conformidade com as garantias constitucionais aplicáveis\".",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220269"
+     }
+    ]
+   },
+   "cd-2668023": {
+    "id": "cd-2668023",
+    "casa": "cd",
+    "sigla": "PL",
+    "numero": 6708,
+    "ano": 2026,
+    "ementa": "Altera a Lei nº 8.906, de 4 de julho de 1994 (Estatuto da Advocacia e da Ordem dos Advogados do Brasil), para assegurar adaptações nas condições de realização do Exame da Ordem aos candidatos com deficiência ou limitação funcional decorrente de condição de saúde, mediante comprovação da necessidade.",
+    "indexacao": " ",
+    "apresentacao": "2026-12-21",
+    "autores": "Amom Mandel",
+    "situacao": "",
+    "orgao": "MESA",
+    "ultAndamento": {
+     "d": "2026-12-21",
+     "desc": "Apresentação de Proposição – Apresentação do PL n. 6708/2026 (Projeto de Lei), pelo Deputado Amom Mandel (REPUBLIC/AM), que \"Altera a Lei nº 8.906, de 4 de julho de 1994 (Estatuto da Advocacia e da Ordem dos Advogados do Brasil), para assegurar adaptações nas condições de realização do Exame da Ordem aos candidatos com deficiência ou limitação funcional decorrente de condição de saúde, mediante comprovação da necessidade\"."
+    },
+    "seq": 1,
+    "emTramitacao": true,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668023",
+    "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220488",
+    "relev": {
+     "score": 4,
+     "nivel": "media",
+     "motivos": [
+      "Estatuto da Advocacia / prerrogativas do advogado"
+     ]
+    },
+    "nota": "",
+    "primeiroVisto": "2026-12-22",
+    "tram": [
+     {
+      "id": "1",
+      "d": "2026-12-21",
+      "orgao": "MESA",
+      "desc": "Apresentação de Proposição – Apresentação do PL n. 6708/2026 (Projeto de Lei), pelo Deputado Amom Mandel (REPUBLIC/AM), que \"Altera a Lei nº 8.906, de 4 de julho de 1994 (Estatuto da Advocacia e da Ordem dos Advogados do Brasil), para assegurar adaptações nas condições de realização do Exame da Ordem aos candidatos com deficiência ou limitação funcional decorrente de condição de saúde, mediante comprovação da necessidade\".",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220488"
+     }
+    ]
+   },
+   "cd-2668024": {
+    "id": "cd-2668024",
+    "casa": "cd",
+    "sigla": "PLP",
+    "numero": 369,
+    "ano": 2026,
+    "ementa": "Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), para dispor sobre o fornecimento de informações fiscais destinadas à apuração de índices oficiais de preços ao consumidor.",
+    "indexacao": "alteração; Código Tributário Nacional (1966); Informação fiscal; Índice de Preços ao Consumidor (IPC); Fundação Instituto Brasileiro de Geografia e Estatística (IBGE); Documento fiscal eletrônico; Convênio; Anonimização; Compartilhamento de dados; Sigilo fiscal; Tributação ",
+    "apresentacao": "2026-12-21",
+    "autores": "Amom Mandel",
+    "situacao": "",
+    "orgao": "MESA",
+    "ultAndamento": {
+     "d": "2026-12-21",
+     "desc": "Apresentação de Proposição – Apresentação do PLP n. 369/2026 (Projeto de Lei Complementar), pelo Deputado Amom Mandel (REPUBLIC/AM), que \"Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), para dispor sobre o fornecimento de informações fiscais destinadas à apuração de índices oficiais de preços ao consumidor\"."
+    },
+    "seq": 1,
+    "emTramitacao": true,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668024",
+    "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220489",
+    "relev": {
+     "score": 4,
+     "nivel": "media",
+     "motivos": [
+      "Tributos municipais / contencioso tributário (reforma tributária, IBS)"
+     ]
+    },
+    "nota": "",
+    "primeiroVisto": "2026-12-22",
+    "tram": [
+     {
+      "id": "1",
+      "d": "2026-12-21",
+      "orgao": "MESA",
+      "desc": "Apresentação de Proposição – Apresentação do PLP n. 369/2026 (Projeto de Lei Complementar), pelo Deputado Amom Mandel (REPUBLIC/AM), que \"Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), para dispor sobre o fornecimento de informações fiscais destinadas à apuração de índices oficiais de preços ao consumidor\".",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220489"
+     }
+    ]
+   },
+   "cd-2668094": {
+    "id": "cd-2668094",
+    "casa": "cd",
+    "sigla": "PLP",
+    "numero": 370,
+    "ano": 2026,
+    "ementa": "Dispõe sobre o tratamento e o compartilhamento de informações provenientes de documentos fiscais eletrônicos para fins estatísticos e de pesquisa econômica e altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional).",
+    "indexacao": " ",
+    "apresentacao": "2026-12-21",
+    "autores": "Amom Mandel",
+    "situacao": "",
+    "orgao": "MESA",
+    "ultAndamento": {
+     "d": "2026-12-21",
+     "desc": "Apresentação de Proposição – Apresentação do PLP n. 370/2026 (Projeto de Lei Complementar), pelo Deputado Amom Mandel (REPUBLIC/AM), que \"Dispõe sobre o tratamento e o compartilhamento de informações provenientes de documentos fiscais eletrônicos para fins estatísticos e de pesquisa econômica e altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional)\"."
+    },
+    "seq": 1,
+    "emTramitacao": true,
+    "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668094",
+    "inteiroTeor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220559",
+    "relev": {
+     "score": 4,
+     "nivel": "media",
+     "motivos": [
+      "Tributos municipais / contencioso tributário (reforma tributária, IBS)"
+     ]
+    },
+    "nota": "",
+    "primeiroVisto": "2026-12-22",
+    "tram": [
+     {
+      "id": "1",
+      "d": "2026-12-21",
+      "orgao": "MESA",
+      "desc": "Apresentação de Proposição – Apresentação do PLP n. 370/2026 (Projeto de Lei Complementar), pelo Deputado Amom Mandel (REPUBLIC/AM), que \"Dispõe sobre o tratamento e o compartilhamento de informações provenientes de documentos fiscais eletrônicos para fins estatísticos e de pesquisa econômica e altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional)\".",
+      "u": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220559"
+     }
+    ]
+   },
+   "sf-9167791": {
+    "id": "sf-9167791",
+    "casa": "sf",
+    "sigla": "MPV",
+    "numero": 1408,
+    "ano": 2026,
+    "identificacao": "MPV 1408/2026",
+    "ementa": "Institui regime jurídico transitório destinado à preservação da integridade e da disponibilidade dos depósitos judiciais, dos depósitos administrativos e dos valores destinados ao pagamento de precatórios e requisições de pequeno valor mantidos no Banco de Brasília S.A., para fins da execução dos termos do acordo homologado pelo Supremo Tribunal Federal nos autos da Ação Cível Originária nº 3.755, e estabelece medidas patrimoniais, financeiras e fiscais necessárias à sua implementação.",
+    "indexacao": "CRIAÇÃO ,  REGIME JURIDICO ,  TRANSITORIEDADE ,  OBJETIVO ,  PRESERVAÇÃO ,  INTEGRIDADE ,  DISPONIBILIDADE ,  DEPOSITO JUDICIAL ,  DEPOSITO ,  NATUREZA ADMINISTRATIVA ,  VALOR ,  PAGAMENTO ,  PRECATORIO ,  REQUISIÇÃO DE PEQUENO VALOR (RPV) ,  AMBITO ,  BANCO DE BRASILIA (BRB) ,  EXECUÇÃO ,  ACORDO JUDICIAL ,  HOMOLOGAÇÃO ,  SUPREMO TRIBUNAL FEDERAL (STF) ,  ADESÃO ,  OBRIGAÇÕES ,  EMPRESA PUBLICA ,  EXECUTIVO ,  GOVERNO DO DISTRITO FEDERAL (GDF) ,  TRIBUNAIS ,  AUTORIZAÇÃO ,  CAIXA ECONOMICA FEDERAL (CEF) ,  AGENTE FINANCEIRO ,  FIXAÇÃO ,  COMITE GESTOR ,  REQUISITOS ,  COMPOSIÇÃO ,  COMPETENCIA ,  LIQUIDEZ ,  FUNDO DE RESERVA ,  CONCESSÃO ,  OPERAÇÃO FINANCEIRA ,  AJUSTE FISCAL ,  ATUAÇÃO ,  ADVOCACIA-GERAL DA UNIÃO (AGU) .",
+    "apresentacao": "2026-12-19",
+    "autores": "Presidência da República",
+    "situacao": "AGUARDANDO DESIGNAÇÃO MEMBROS COMISSÃO",
+    "ultAndamento": {
+     "d": "2026-12-21",
+     "desc": "AGUARDANDO DESIGNAÇÃO MEMBROS COMISSÃO"
+    },
+    "atualizado": "2026-12-21T14:20:38.63",
+    "emTramitacao": true,
+    "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177177",
+    "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d33e7027-bbad-446f-b912-6899aa9f600a",
+    "relev": {
+     "score": 20,
+     "nivel": "alta",
+     "motivos": [
+      "Advocacia pública da União/Estados (AGU, PGEs, PGFN) – parâmetro para a carreira municipal",
+      "Precatórios / RPV (atribuição da PGM)",
+      "Tributos municipais / contencioso tributário (reforma tributária, IBS)"
+     ]
+    },
+    "nota": "",
+    "primeiroVisto": "2026-12-22",
+    "tram": [
+     {
+      "id": "2026-12-21AGUARDANDO DESIGNAÇÃ",
+      "d": "2026-12-21",
+      "desc": "AGUARDANDO DESIGNAÇÃO MEMBROS COMISSÃO"
+     }
+    ]
    }
   },
-  "cdVarreduraAte": "2026-12-21"
+  "cdVarreduraAte": "2026-12-22"
  },
  "eventos": [
   {
@@ -193950,11 +194414,179 @@
    "data": "2026-12-21",
    "desc": "Altera a Lei nº 13.465, de 11 de julho de 2017, para disciplinar o reconhecimento do interesse público da ocupação de imóvel urbano com finalidade não residencial, inclusive por organizações religiosas, para fins de legitimação fundiária na Regularização Fundiária Urbana de Interesse Social (Reurb-S).",
    "coleta": "2026-12-21"
+  },
+  {
+   "casa": "cespro",
+   "tipo": "nova_norma",
+   "id": "202612759",
+   "data": "2026-12-22",
+   "desc": "DECRETO MUNICIPAL Nº 12.759, DE 21/12/2026 – ESTABELECE O ÍNDICE DE ATUALIZAÇÃO MONETÁRIA PARA OS VALORES DE METRO QUADRADO APLICÁVEIS AO IPTU, OS VALORES DE METRO QUADRADO E DE METRO LINEAR APLICÁVEIS À TCLI, O PERCENTUAL DE DESCONTO PARA PAGAMENTO ANTECIPADO DO IPTU E O CALENDÁRIO FISCAL PARA PAGAMENTO PARCELADO DO IPTU/TCLI, REFERENTES AO EXERCÍCIO DE 2027, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "coleta": "2026-12-22"
+  },
+  {
+   "casa": "cespro",
+   "tipo": "nova_norma",
+   "id": "202612758",
+   "data": "2026-12-22",
+   "desc": "DECRETO MUNICIPAL Nº 12.758, DE 18/12/2026 – NOMEIA OS MEMBROS DA COMISSÃO DO PATRIMÔNIO CULTURAL E NATURAL DE NOVO HAMBURGO PARA O BIÊNIO 2026 -2028 E DÁ OUTRAS PROVIDÊNCIAS.",
+   "coleta": "2026-12-22"
+  },
+  {
+   "casa": "cespro",
+   "tipo": "nova_norma",
+   "id": "202612749",
+   "data": "2026-12-22",
+   "desc": "DECRETO MUNICIPAL Nº 12.749, DE 17/12/2026 – DISPÕE SOBRE AS REGRAS E PROCEDIMENTOS PARA A APRESENTAÇÃO, ANÁLISE, ELABORAÇÃO, EXECUÇÃO, MONITORAMENTO, AVALIAÇÃO E PRESTAÇÃO DE CONTAS DE PROJETOS, BEM COMO PARA A CAPTAÇÃO DE RECURSOS EXTERNOS, NO ÂMBITO DO PODER EXECUTIVO MUNICIPAL.",
+   "coleta": "2026-12-22"
+  },
+  {
+   "casa": "cespro",
+   "tipo": "nova_norma",
+   "id": "202612748",
+   "data": "2026-12-22",
+   "desc": "DECRETO MUNICIPAL Nº 12.748, DE 17/12/2026 – FIXA O VALOR DA UNIDADE DE REFERÊNCIA MUNICIPAL URM PARA O EXERCÍCIO DE 2027.",
+   "coleta": "2026-12-22"
+  },
+  {
+   "casa": "cespro",
+   "tipo": "nova_norma",
+   "id": "202612747",
+   "data": "2026-12-22",
+   "desc": "DECRETO MUNICIPAL Nº 12.747, DE 17/12/2026 – NOMEIA OS REPRESENTANTES, TITULARES E SUPLENTES, DO CONSELHO MUNICIPAL DE ACOMPANHAMENTO E CONTROLE SOCIAL DO FUNDO DE MANUTENÇÃO E DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA E DE VALORIZAÇÃO DOS PROFISSIONAIS DA EDUCAÇÃO (CACS-FUNDEB), PARA O MANDATO 2027 -2030, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "coleta": "2026-12-22"
+  },
+  {
+   "casa": "cespro",
+   "tipo": "nova_norma",
+   "id": "202612746",
+   "data": "2026-12-22",
+   "desc": "DECRETO MUNICIPAL Nº 12.746, DE 17/12/2026 – REGULAMENTA OS BENEFÍCIOS TRIBUTÁRIOS RELATIVOS AO IPTU E AO ITBI PREVISTOS NA LEI COMPLEMENTAR Nº 3763/2026, NO ÂMBITO DO PROGRAMA INVEST NH.",
+   "coleta": "2026-12-22"
+  },
+  {
+   "casa": "cespro",
+   "tipo": "nova_norma",
+   "id": "202612745",
+   "data": "2026-12-22",
+   "desc": "DECRETO MUNICIPAL Nº 12.745, DE 17/12/2026 – ALTERA O DECRETO Nº 12.541, DE 20 DE JULHO DE 2026, QUE NOMEIA A JUNTA ADMINISTRATIVA DE RECURSOS DE INFRAÇÕES JARI, GESTÃO 2026/2027, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "coleta": "2026-12-22"
+  },
+  {
+   "casa": "cespro",
+   "tipo": "nova_norma",
+   "id": "202612742",
+   "data": "2026-12-22",
+   "desc": "DECRETO MUNICIPAL Nº 12.742, DE 14/12/2026 – ALTERA O DECRETO MUNICIPAL Nº 12.249, DE 19 DE DEZEMBRO DE 2025, QUE NOMEIA A COMISSÃO COORDENADORA PARA MONITORAMENTO E AVALIAÇÃO DO PLANO MUNICIPAL DE EDUCAÇÃO PME DO MUNICÍPIO DE NOVO HAMBURGO, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "coleta": "2026-12-22"
+  },
+  {
+   "casa": "cespro",
+   "tipo": "nova_norma",
+   "id": "202612733",
+   "data": "2026-12-22",
+   "desc": "DECRETO MUNICIPAL Nº 12.733, DE 09/12/2026 – ALTERA O DECRETO MUNICIPAL Nº 12.659, DE 8 DE OUTUBRO DE 2026, QUE INSTITUI E REGULAMENTA A CARTEIRA DE IDENTIFICAÇÃO FUNCIONAL DOS INTEGRANTES ATIVOS E INATIVOS DA GUARDA MUNICIPAL DE NOVO HAMBURGO, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "coleta": "2026-12-22"
+  },
+  {
+   "casa": "cespro",
+   "tipo": "norma_status",
+   "id": "202512016",
+   "data": "2026-12-22",
+   "desc": "EM VIGOR → REVOGADO",
+   "coleta": "2026-12-22"
+  },
+  {
+   "casa": "cespro",
+   "tipo": "norma_status",
+   "id": "202511834",
+   "data": "2026-12-22",
+   "desc": "EM VIGOR → REVOGADO",
+   "coleta": "2026-12-22"
+  },
+  {
+   "casa": "cd",
+   "tipo": "nova_tramitacao",
+   "id": "cd-2648421",
+   "data": "2026-12-21",
+   "desc": "Aprovação do Parecer – Aprovado o Parecer.",
+   "coleta": "2026-12-22"
+  },
+  {
+   "casa": "cd",
+   "tipo": "mudanca_situacao",
+   "id": "cd-2648421",
+   "data": "2026-12-22",
+   "desc": "Aguardando Deliberação → Aguardando Encaminhamento",
+   "coleta": "2026-12-22"
+  },
+  {
+   "casa": "cd",
+   "tipo": "novo_processo",
+   "id": "cd-2667883",
+   "data": "2026-12-22",
+   "desc": "Altera a Lei nº 8.429, de 2 de junho de 1992, para explicitar critérios de configuração do ato de improbidade administrativa consistente em enriquecimento ilícito decorrente da percepção de vantagem indevida por agente público, inclusive detentor de mandato eletivo, em conformidade com as garantias constitucionais aplicáveis.",
+   "coleta": "2026-12-22"
+  },
+  {
+   "casa": "cd",
+   "tipo": "novo_processo",
+   "id": "cd-2668023",
+   "data": "2026-12-22",
+   "desc": "Altera a Lei nº 8.906, de 4 de julho de 1994 (Estatuto da Advocacia e da Ordem dos Advogados do Brasil), para assegurar adaptações nas condições de realização do Exame da Ordem aos candidatos com deficiência ou limitação funcional decorrente de condição de saúde, mediante comprovação da necessidade.",
+   "coleta": "2026-12-22"
+  },
+  {
+   "casa": "cd",
+   "tipo": "novo_processo",
+   "id": "cd-2668024",
+   "data": "2026-12-22",
+   "desc": "Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), para dispor sobre o fornecimento de informações fiscais destinadas à apuração de índices oficiais de preços ao consumidor.",
+   "coleta": "2026-12-22"
+  },
+  {
+   "casa": "cd",
+   "tipo": "novo_processo",
+   "id": "cd-2668094",
+   "data": "2026-12-22",
+   "desc": "Dispõe sobre o tratamento e o compartilhamento de informações provenientes de documentos fiscais eletrônicos para fins estatísticos e de pesquisa econômica e altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional).",
+   "coleta": "2026-12-22"
+  },
+  {
+   "casa": "sf",
+   "tipo": "novo_processo",
+   "id": "sf-9167791",
+   "data": "2026-12-22",
+   "desc": "Institui regime jurídico transitório destinado à preservação da integridade e da disponibilidade dos depósitos judiciais, dos depósitos administrativos e dos valores destinados ao pagamento de precatórios e requisições de pequeno valor mantidos no Banco de Brasília S.A., para fins da execução dos termos do acordo homologado pelo Supremo Tribunal Federal nos autos da Ação Cível Originária nº 3.755, e estabelece medidas patrimoniais, financeiras e fiscais necessárias à sua implementação.",
+   "coleta": "2026-12-22"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-9162693",
+   "data": "2026-12-22",
+   "desc": "REMETIDA À CÂMARA DOS DEPUTADOS",
+   "coleta": "2026-12-22"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-9162693",
+   "data": "2026-12-22",
+   "desc": "PRONTO PARA DELIBERAÇÃO DO PLENÁRIO → REMETIDA À CÂMARA DOS DEPUTADOS",
+   "coleta": "2026-12-22"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-9162693",
+   "data": "2026-12-22",
+   "desc": "REMETIDA À CÂMARA DOS DEPUTADOS",
+   "coleta": "2026-12-22"
   }
  ],
  "_inicializadas": {
-  "camara": "2026-12-21",
-  "cespro": "2026-12-21",
-  "federal": "2026-12-21"
+  "camara": "2026-12-22",
+  "cespro": "2026-12-22",
+  "federal": "2026-12-22"
  }
 }
