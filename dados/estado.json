@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "inicioMonitoramento": "2026-12-11",
- "ultimaColeta": "2026-12-22 17:56",
+ "ultimaColeta": "2026-12-23 08:52",
  "execucoes": [
   {
    "inicio": "2026-12-11 16:52",
@@ -144,6 +144,15 @@
    "falhas": [],
    "acessos": 262,
    "eventos": 21
+  },
+  {
+   "inicio": "2026-12-23 08:45",
+   "tipo": "coleta",
+   "textosPendentes": 0,
+   "fim": "2026-12-23 08:52",
+   "falhas": [],
+   "acessos": 160,
+   "eventos": 3
   }
  ],
  "camara": {
@@ -184329,7 +184338,7 @@
      "d": "2024-02-06",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-06-30T12:18:38.054",
+    "atualizado": "2026-12-22T17:06:53.333",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/161714",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/88e73e37-7f17-4c2a-8778-3fe3b4a4f363",
@@ -184516,7 +184525,7 @@
      "d": "2026-07-15",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "2026-08-14T15:44:16.621",
+    "atualizado": "2026-12-23T06:43:56.73",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175168",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/96c3b1fb-361f-4504-980f-be0f086f78eb",
@@ -186565,7 +186574,7 @@
      "d": "2023-12-14",
      "desc": "PRONTA PARA A PAUTA NA COMISSÃO"
     },
-    "atualizado": "2026-12-22T17:03:31.341994",
+    "atualizado": "2026-12-22T17:19:15.124074",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/155884",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/49b6628c-6d31-4160-908c-cd3c5c7aa9c6",
@@ -186639,7 +186648,7 @@
      "d": "2024-10-16",
      "desc": "PRONTA PARA A PAUTA NA COMISSÃO"
     },
-    "atualizado": "2026-12-22T16:57:44.383",
+    "atualizado": "2026-12-22T17:19:15.532155",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/156458",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/82ebe675-7869-4982-905a-ab110f14980c",
@@ -186973,7 +186982,7 @@
      "d": "2025-04-10",
      "desc": "PRONTO PARA DELIBERAÇÃO DO PLENÁRIO"
     },
-    "atualizado": "2026-07-10T11:36:26.569",
+    "atualizado": "2026-12-23T07:33:00.603",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/161228",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9b9954d8-9ffa-494c-af45-8e29db756f06",
@@ -187866,7 +187875,7 @@
      "d": "2026-07-07",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-22T17:04:40.794819",
+    "atualizado": "2026-12-22T17:04:40.794",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/167529",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/767cbb4d-0e36-4af6-907a-d55b5b29774e",
@@ -188051,7 +188060,7 @@
      "d": "2025-10-16",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "2026-09-01T15:00:52.753",
+    "atualizado": "2026-12-23T07:36:12.883",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171013",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3c4625dd-4e4f-4a50-b88f-b948194bd4a8",
@@ -188202,7 +188211,7 @@
      "d": "2026-10-14",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "2026-12-22T17:04:40.799561",
+    "atualizado": "2026-12-22T17:19:18.581",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172041",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1370c4ad-2bca-46b1-a2ec-a0e58430dd0c",
@@ -188751,7 +188760,7 @@
      "d": "2026-06-10",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "2026-06-18T19:15:03.672",
+    "atualizado": "2026-12-23T07:05:01.798",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174537",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d6c6ea7a-cddd-4928-9eff-ca3a24b5ec67",
@@ -188836,7 +188845,7 @@
      "d": "2026-07-07",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "2026-07-17T11:30:04.456",
+    "atualizado": "2026-12-23T07:09:56.488",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174992",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/26c653e5-ba48-41f5-a273-51b50945ff8c",
@@ -188947,7 +188956,7 @@
      "d": "2026-10-21",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "2026-10-29T19:00:07.557",
+    "atualizado": "2026-12-23T07:16:16.131",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176028",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a1914787-252f-41ed-8a19-f235e9791a33",
@@ -189281,7 +189290,7 @@
      "d": "2026-05-04",
      "desc": "INCLUÍDA NA PAUTA DA REUNIÃO"
     },
-    "atualizado": "2026-12-22T16:55:12.169",
+    "atualizado": "2026-12-22T17:19:16.37917",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/161439",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/fc441172-8dad-41ad-a7a0-b57bf0ad61d4",
@@ -189355,7 +189364,7 @@
      "d": "2025-12-16",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "2026-08-05T16:10:26.067",
+    "atualizado": "2026-12-23T06:47:11.394",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172072",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d113d3a9-bc63-4307-90c6-c9dfbe2dec10",
@@ -189587,7 +189596,7 @@
      "d": "2026-12-15",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "2026-12-16T12:05:38.034",
+    "atualizado": "2026-12-23T07:16:16.14",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176997",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/023ac9f8-ea85-4e12-b850-98e881b407bd",
@@ -190030,13 +190039,13 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  ESTATUTO ,  ORDEM DOS ADVOGADOS DO BRASIL (OAB) ,  CRITERIOS ,  ELEIÇÕES ,  ORGÃO ,  CONSELHO FEDERAL ,  CONSELHO SECCIONAL ,  CAIXA DE ASSISTENCIA DOS ADVOGADOS ,  CANDIDATURA ,  CHAPA ,  VOTO ,  PROCEDIMENTO ,  HIPOTESE ,  EXTINÇÃO ,  MANDATO ,  DURAÇÃO ,  REGISTRO .",
     "apresentacao": "2026-12-16",
     "autores": "Senadora Soraya Thronicke (PSB/MS)",
-    "situacao": "AGUARDANDO DESPACHO",
+    "situacao": "RETIRADA PELO AUTOR",
     "ultAndamento": {
-     "d": "2026-12-16",
-     "desc": "AGUARDANDO DESPACHO"
+     "d": "2026-12-22",
+     "desc": "RETIRADA PELO AUTOR"
     },
     "atualizado": "2026-12-22T16:39:22.862",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177087",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/77481e55-9d0d-491d-8ef7-aab57c196a4a",
     "relev": {
@@ -190049,6 +190058,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-16",
     "tram": [
+     {
+      "id": "2026-12-22RETIRADA PELO AUTOR",
+      "d": "2026-12-22",
+      "desc": "RETIRADA PELO AUTOR"
+     },
      {
       "id": "2026-12-16AGUARDANDO DESPACHO",
       "d": "2026-12-16",
@@ -190734,7 +190748,7 @@
     ]
    }
   },
-  "cdVarreduraAte": "2026-12-22"
+  "cdVarreduraAte": "2026-12-23"
  },
  "eventos": [
   {
@@ -194582,11 +194596,35 @@
    "data": "2026-12-22",
    "desc": "REMETIDA À CÂMARA DOS DEPUTADOS",
    "coleta": "2026-12-22"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-9161852",
+   "data": "2026-12-22",
+   "desc": "RETIRADA PELO AUTOR",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-9161852",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESPACHO → RETIRADA PELO AUTOR",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-9161852",
+   "data": "2026-12-23",
+   "desc": "RETIRADA PELO AUTOR",
+   "coleta": "2026-12-23"
   }
  ],
  "_inicializadas": {
-  "camara": "2026-12-22",
-  "cespro": "2026-12-22",
-  "federal": "2026-12-22"
+  "camara": "2026-12-23",
+  "cespro": "2026-12-23",
+  "federal": "2026-12-23"
  }
 }
