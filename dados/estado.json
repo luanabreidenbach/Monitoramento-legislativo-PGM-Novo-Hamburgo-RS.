@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "inicioMonitoramento": "2026-12-11",
- "ultimaColeta": "2026-12-23 08:52",
+ "ultimaColeta": "2026-12-23 17:53",
  "execucoes": [
   {
    "inicio": "2026-12-11 16:52",
@@ -153,6 +153,15 @@
    "falhas": [],
    "acessos": 160,
    "eventos": 3
+  },
+  {
+   "inicio": "2026-12-23 17:46",
+   "tipo": "coleta",
+   "textosPendentes": 0,
+   "fim": "2026-12-23 17:53",
+   "falhas": [],
+   "acessos": 185,
+   "eventos": 78
   }
  ],
  "camara": {
@@ -183776,13 +183785,13 @@
     "indexacao": "ALTERAÇÃO ,  CONSTITUIÇÃO FEDERAL ,  FIXAÇÃO ,  LIMITAÇÃO ,  TETO REMUNERATORIO ,  INSTITUIÇÃO BENEFICENTE ,  SOCIEDADE CIVIL ,  RECEBIMENTO ,  RECURSOS ,  CONTRIBUIÇÃO ,  UNIÃO FEDERAL ,  ESTADOS ,  DISTRITO FEDERAL (DF) ,  MUNICIPIOS ,  OBJETIVO ,  PAGAMENTO ,  DESPESA GERAL ,  DESPESA ,  PESSOAL .",
     "apresentacao": "2019-05-14",
     "autores": "Senadora Soraya Thronicke (PSL/MS), Senador Alessandro Vieira (CIDADANIA/SE), Senador Alvaro Dias (PODEMOS/PR), Senador Angelo Coronel (PSD/BA), Senador Antonio Anastasia (PSDB/MG), Senador Arolde de Oliveira (PSD/RJ), Senador Carlos Viana (PSD/MG), Senador Eduardo Girão (PODEMOS/CE), Senador Esperidião Amin (PP/SC), Senador Fabiano Contarato (REDE/ES), Senador Flávio Bolsonaro (PSL/RJ), Senador Humberto Costa (PT/PE), Senador Izalci Lucas (PSDB/DF), Senador Jayme Campos (DEM/MT), Senador Jorge Kajuru (PSB/GO), Senadora Juíza Selma (PSL/MT), Senador Lasier Martins (PODEMOS/RS), Senador Major Olimpio (PSL/SP), Senador Marcos do Val (CIDADANIA/ES), Senadora Maria do Carmo Alves (DEM/SE), Senador Paulo Paim (PT/RS), Senador Plínio Valério (PSDB/AM), Senador Randolfe Rodrigues (REDE/AP), Senador Reguffe (S/Partido/DF), Senador Romário (PODEMOS/RJ), Senadora Rose de Freitas (PODEMOS/ES), Senador Styvenson Valentim (PODEMOS/RN)",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2023-05-03",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-21T15:14:17.114",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/136742",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/8c00a20b-9eda-43a1-b421-e9833f3fbaed",
     "relev": {
@@ -183795,6 +183804,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2023-05-03AGUARDANDO DESIGNAÇÃ",
       "d": "2023-05-03",
@@ -183892,7 +183906,7 @@
      "d": "2024-08-08",
      "desc": "PRONTO PARA DELIBERAÇÃO DO PLENÁRIO"
     },
-    "atualizado": "2026-07-27T15:13:18.889",
+    "atualizado": "2026-12-23T11:26:34.98",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157895",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/49299472-01f5-4913-b7cb-8b1cd3071259",
@@ -183999,13 +184013,13 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  AUTORIZAÇÃO ,  INCIDENCIA ,  IMPOSTO SOBRE SERVIÇO (ISS) ,  SANEAMENTO AMBIENTAL ,  TRATAMENTO ,  PURIFICAÇÃO ,  AGUA .",
     "apresentacao": "2019-06-11",
     "autores": "Senador Eduardo Gomes (MDB/TO)",
-    "situacao": "PRONTO PARA DELIBERAÇÃO DO PLENÁRIO",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2019-11-19",
-     "desc": "PRONTO PARA DELIBERAÇÃO DO PLENÁRIO"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/137252",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f7c2311b-2a8c-4e5e-97ed-7ed3f7f03cfa",
     "relev": {
@@ -184018,6 +184032,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2019-11-19PRONTO PARA DELIBERA",
       "d": "2019-11-19",
@@ -184375,7 +184394,7 @@
      "d": "2024-02-06",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-07-14T13:55:13.281",
+    "atualizado": "2026-12-23T14:38:46.921",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/161713",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/089838a2-4eac-40f4-9a0f-a152706213b3",
@@ -184450,7 +184469,7 @@
      "d": "2026-04-07",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-10-09T07:38:29.451",
+    "atualizado": "2026-12-23T14:38:46.937",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/170669",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/77d28b3f-176c-4656-9dbe-bd335804928f",
@@ -184557,13 +184576,13 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  COMBATE ,  CORRUPÇÃO ,  RESPONSABILIDADE ADMINISTRATIVA ,  RESPONSABILIDADE CIVIL ,  PESSOA JURIDICA ,  DIRETOR ,  ADMINISTRADOR ,  HIPOTESE ,  OBRIGAÇÃO ,  DEVOLUÇÃO ,  VALORES ,  REMUNERAÇÃO ,  RECEBIMENTO ,  EXERCICIO ,  FUNÇÃO .",
     "apresentacao": "2019-02-19",
     "autores": "Senador Alessandro Vieira (CIDADANIA/SE)",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2021-10-05",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-21T15:12:04.793",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/135342",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/31865eaa-a492-4549-964b-732b93547133",
     "relev": {
@@ -184576,6 +184595,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2021-10-05AGUARDANDO DESIGNAÇÃ",
       "d": "2021-10-05",
@@ -184594,13 +184618,13 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  DISPOSITIVOS ,  INCLUSÃO ,  HIPOTESE ,  ATO ,  IMPROBIDADE ADMINISTRATIVA ,  NOMEAÇÃO ,  INDICAÇÃO ,  EXONERAÇÃO ,  CARGO PUBLICO ,  CARGO EM COMISSÃO ,  OBJETIVO ,  OBTENÇÃO ,  VANTAGENS .",
     "apresentacao": "2019-03-12",
     "autores": "Senador Fabiano Contarato (REDE/ES)",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2019-06-04",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-21T15:14:17.084",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/135588",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/bbe9c348-8d3e-49ab-b94a-4b1548b79c4d",
     "relev": {
@@ -184613,6 +184637,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2019-06-04AGUARDANDO DESIGNAÇÃ",
       "d": "2019-06-04",
@@ -184631,13 +184660,13 @@
     "indexacao": "ALTERAÇÃO ,  CODIGO PENAL ,  CODIGO DE PROCESSO PENAL ,  LEI DE EXECUÇÃO PENAL ,  FIXAÇÃO ,  NORMAS ,  SANÇÃO ,  CRIME ,  CORRUPÇÃO ,  CRIME ORGANIZADO ,  DELITO ,  VIOLENCIA ,  VITIMA ,  PESSOAS .",
     "apresentacao": "2019-03-29",
     "autores": "Senadora Eliziane Gama (CIDADANIA/MA), Senador Rodrigo Cunha (PSDB/AL), Senador Alvaro Dias (PODEMOS/PR), Senador Major Olimpio (PSL/SP), Senador Eduardo Girão (PODEMOS/CE), Senador Elmano Férrer (PODEMOS/PI), Senador Alessandro Vieira (CIDADANIA/SE), Senadora Soraya Thronicke (PSL/MS), Senador Styvenson Valentim (PODEMOS/RN), Senador Jorge Kajuru (PSB/GO), Senador Randolfe Rodrigues (REDE/AP), Senador Fabiano Contarato (REDE/ES), Senador Lasier Martins (PODEMOS/RS)",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2026-11-19",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-21T15:07:59.983",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/136033",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2aed35c7-12bc-4ef4-a86d-621fa44b370e",
     "relev": {
@@ -184650,6 +184679,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2026-11-19AGUARDANDO DESIGNAÇÃ",
       "d": "2026-11-19",
@@ -184668,13 +184702,13 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  PROGRAMA ,  REGULARIZAÇÃO ,  POLITICA FUNDIARIA ,  CRITERIOS ,  PROCEDIMENTO ,  ALIENAÇÃO ,  BENS PUBLICOS ,  OCUPANTE ,  SITUAÇÃO ,  IRREGULARIDADE .",
     "apresentacao": "2019-04-10",
     "autores": "Senadora Leila Barros (PSB/DF)",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2019-04-23",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-21T15:12:04.805",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/136292",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/eb0c07bd-fb84-4610-99c3-6a247727a1da",
     "relev": {
@@ -184687,6 +184721,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2019-04-23AGUARDANDO DESIGNAÇÃ",
       "d": "2019-04-23",
@@ -184705,13 +184744,13 @@
     "indexacao": "ALTERAÇÃO ,  ESTATUTO ,  ADVOCACIA ,  ORDEM DOS ADVOGADOS DO BRASIL (OAB) ,  FIXAÇÃO ,  PRAZO DETERMINADO ,  DURAÇÃO ,  PERIODO ,  ESTAGIO ,  ESTUDANTE ,  DIREITO .",
     "apresentacao": "2019-05-07",
     "autores": "Senador Rodrigo Pacheco (DEM/MG)",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2020-10-21",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-21T15:12:04.826",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/136580",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6f888b1d-60cf-4892-8054-106f8cdfe65e",
     "relev": {
@@ -184724,6 +184763,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2020-10-21AGUARDANDO DESIGNAÇÃ",
       "d": "2020-10-21",
@@ -184742,13 +184786,13 @@
     "indexacao": "ALTERAÇÃO ,  CONSOLIDAÇÃO DAS LEIS DO TRABALHO (CLT) ,  PROCESSO TRABALHISTA ,  CRITERIOS ,  FIXAÇÃO ,  HONORARIOS ,  ADVOGADO ,  CODIGO DE PROCESSO CIVIL ,  EXIGIBILIDADE ,  VERBA ,  SUCUMBENCIA ,  BENEFICIARIO ,  JUSTIÇA GRATUITA .",
     "apresentacao": "2019-05-07",
     "autores": "Senador Rodrigo Pacheco (DEM/MG)",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2019-05-16",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-21T15:12:04.827",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/136593",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ee59de87-a078-440d-9d62-baf8e9edefbd",
     "relev": {
@@ -184761,6 +184805,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2019-05-16AGUARDANDO DESIGNAÇÃ",
       "d": "2019-05-16",
@@ -184779,13 +184828,13 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  NORMAS ,  SANÇÃO ,  SERVIDOR ,  INSTITUIÇÃO PUBLICA ,  ENRIQUECIMENTO ILICITO ,  EXERCICIO ,  MANDATO ,  CARGO PUBLICO ,  EMPREGO ,  FUNÇÃO PUBLICA ,  ADMINISTRAÇÃO PUBLICA ,  IMPROBIDADE ,  PROCEDIMENTO ADMINISTRATIVO ,  PROCESSO JUDICIAL ,  OBJETIVO ,  AUMENTO ,  EFICIENCIA ,  PROCESSO .",
     "apresentacao": "2019-06-05",
     "autores": "Senador Flávio Arns (REDE/PR)",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2023-02-02",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-21T15:08:00.032",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/137182",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/65f372dd-462e-464e-bf26-e0deadc6bcfd",
     "relev": {
@@ -184798,6 +184847,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2023-02-02AGUARDANDO DESIGNAÇÃ",
       "d": "2023-02-02",
@@ -184816,13 +184870,13 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  AUTORIZAÇÃO ,  AMPLIAÇÃO ,  PRAZO DETERMINADO ,  CONCESSÃO ,  DESCONTO ,  ABATIMENTO ,  LIQUIDAÇÃO ,  DIVIDA ,  CREDITO RURAL ,  INSCRIÇÃO ,  DIVIDA ATIVA .",
     "apresentacao": "2019-07-04",
     "autores": "Senador Luis Carlos Heinze (PP/RS)",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2024-05-15",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-17T12:33:33.347",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/137585",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c067c21f-fca3-458a-9e29-860e2910fcc6",
     "relev": {
@@ -184835,6 +184889,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2024-05-15AGUARDANDO DESIGNAÇÃ",
       "d": "2024-05-15",
@@ -184853,13 +184912,13 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  OBRIGATORIEDADE ,  AFASTAMENTO ,  CARGO ,  EMPREGO ,  FUNÇÃO ,  AGENTE PUBLICO ,  HIPOTESE ,  PROCESSO ,  IMPROBIDADE ADMINISTRATIVA .",
     "apresentacao": "2019-07-23",
     "autores": "Senador Jorge Kajuru (PSB/GO)",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2019-08-14",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-21T15:29:02.888",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/137845",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/90fd75a5-b46f-4987-b36b-544581f5a47b",
     "relev": {
@@ -184872,6 +184931,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2019-08-14AGUARDANDO DESIGNAÇÃ",
       "d": "2019-08-14",
@@ -184890,13 +184954,13 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  HIPOTESE ,  MEDIDA CAUTELAR ,  AFASTAMENTO ,  PESSOA FISICA ,  CONTROLADOR ,  ADMINISTRADOR ,  RELAÇÃO ,  PESSOA JURIDICA ,  INTERVENÇÃO ,  CRIME CONTRA A ADMINISTRAÇÃO PUBLICA .",
     "apresentacao": "2019-08-05",
     "autores": "Senador Siqueira Campos (DEM/TO), Senador Lasier Martins (PODEMOS/RS)",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2019-08-14",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-21T15:14:17.133",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/137861",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e39f07e8-0ff3-4008-a801-5136bf7ba7f0",
     "relev": {
@@ -184909,6 +184973,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2019-08-14AGUARDANDO DESIGNAÇÃ",
       "d": "2019-08-14",
@@ -184927,13 +184996,13 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  HIPOTESE ,  EXECUÇÃO FISCAL ,  COBRANÇA ADMINISTRATIVA ,  DIVIDA ATIVA .",
     "apresentacao": "2019-08-06",
     "autores": "Senador Antonio Anastasia (PSDB/MG)",
-    "situacao": "MATÉRIA COM A RELATORIA",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2024-03-08",
-     "desc": "MATÉRIA COM A RELATORIA"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-21T15:14:17.14",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/137914",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/85041cca-e272-4447-b4f1-ae19b6e76640",
     "relev": {
@@ -184946,6 +185015,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2024-03-08MATÉRIA COM A RELATO",
       "d": "2024-03-08",
@@ -184964,13 +185038,13 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  INCLUSÃO ,  ATO ,  IMPROBIDADE ADMINISTRATIVA ,  PARTICIPAÇÃO ,  AGENTE PUBLICO ,  CONFERENCIA ,  EVENTO ,  REALIZAÇÃO ,  ENTIDADE ,  CONFLITO ,  INTERESSE ,  DEMANDA ,  DECISÃO ,  ORGÃO ,  ADMINISTRAÇÃO PUBLICA ,  VINCULO EMPREGATICIO .",
     "apresentacao": "2019-08-07",
     "autores": "Senador Alessandro Vieira (CIDADANIA/SE)",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2023-02-02",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-21T15:18:17.006",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/137997",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f7ee9a72-80ee-43c2-b7f4-4792b172484c",
     "relev": {
@@ -184983,6 +185057,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2023-02-02AGUARDANDO DESIGNAÇÃ",
       "d": "2023-02-02",
@@ -185001,13 +185080,13 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  CRITERIOS ,  ISENÇÃO ,  EMOLUMENTO ,  REGISTRO PUBLICO ,  REGISTRO DE IMOVEIS ,  PROGRAMA ,  POLITICA FUNDIARIA ,  HABITAÇÃO ,  INTERESSE SOCIAL ,  IMOVEL RURAL .",
     "apresentacao": "2019-08-23",
     "autores": "Senador Irajá (PSD/TO)",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2021-02-25",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-21T15:14:17.149",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/138463",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c36a197c-13b3-4ca7-8c6b-0d3be9bed793",
     "relev": {
@@ -185020,6 +185099,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2021-02-25AGUARDANDO DESIGNAÇÃ",
       "d": "2021-02-25",
@@ -185038,13 +185122,13 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  MEDIDA PROVISORIA (MPV) ,  OFERTA ,  COMPUTADOR ,  LIVRO ,  ACESSO ,  INTERNET ,  DESTINAÇÃO ,  RESIDENCIA ,  FINANCIAMENTO ,  PROGRAMA MINHA CASA MINHA VIDA (PMCMV) .",
     "apresentacao": "2019-08-23",
     "autores": "Senador Jorge Kajuru (PATRIOTA/GO)",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2024-06-12",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-17T12:33:33.359",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/138313",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ac262645-205f-4c63-8dda-67b129b4eef6",
     "relev": {
@@ -185057,6 +185141,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2024-06-12AGUARDANDO DESIGNAÇÃ",
       "d": "2024-06-12",
@@ -185117,13 +185206,13 @@
     "indexacao": "CRIAÇÃO ,  LEI FEDERAL ,  FIXAÇÃO ,  PERCENTAGEM ,  RETENÇÃO ,  RECURSOS FINANCEIROS ,  MUNICIPIOS ,  PAGAMENTO ,  PRECATORIO ,  ORIGEM ,  ARRECADAÇÃO ,  IMPOSTO DE RENDA ,  IMPOSTO SOBRE CIRCULAÇÃO DE MERCADORIAS E SERVIÇOS (ICMS) ,  FUNDO DE PARTICIPAÇÃO DOS MUNICIPIOS (FPM) ,  FUNDO DE PARTICIPAÇÃO DOS ESTADOS E DO DISTRITO FEDERAL (FPE) .",
     "apresentacao": "2019-09-18",
     "autores": "Senador Styvenson Valentim (PODEMOS/RN)",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2019-09-27",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-21T15:18:17.041",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/138871",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/12e13b37-e434-4abb-bc40-c52bb70df1ad",
     "relev": {
@@ -185136,6 +185225,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2019-09-27AGUARDANDO DESIGNAÇÃ",
       "d": "2019-09-27",
@@ -185154,13 +185248,13 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  LEGISLAÇÃO ELEITORAL ,  PROIBIÇÃO ,  PARTICIPAÇÃO ,  PROPAGANDA ELEITORAL ,  RADIO ,  TELEVISÃO ,  PESSOA FISICA ,  CUMPRIMENTO ,  CONDENAÇÃO CRIMINAL ,  IMPROBIDADE ADMINISTRATIVA .",
     "apresentacao": "2019-09-27",
     "autores": "Senador Styvenson Valentim (PODEMOS/RN)",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2019-10-09",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-21T15:22:12.323",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/139028",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/52e4b608-1240-4e01-a6b7-174ecc60afae",
     "relev": {
@@ -185173,6 +185267,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2019-10-09AGUARDANDO DESIGNAÇÃ",
       "d": "2019-10-09",
@@ -185191,13 +185290,13 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  PROIBIÇÃO ,  CLASSIFICAÇÃO ,  IMPROBIDADE ADMINISTRATIVA ,  CONTRATAÇÃO ,  ARTISTA ,  INEXIGIBILIDADE ,  LICITAÇÃO ,  CORRELAÇÃO ,  DIFICULDADE ,  SITUAÇÃO FINANCEIRA ,  FINANÇAS PUBLICAS .",
     "apresentacao": "2019-10-01",
     "autores": "Senador Styvenson Valentim (PODEMOS/RN)",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2019-10-10",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-21T15:22:12.327",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/139061",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d5a5a265-1580-4cf9-9832-d96388d3c102",
     "relev": {
@@ -185210,6 +185309,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2019-10-10AGUARDANDO DESIGNAÇÃ",
       "d": "2019-10-10",
@@ -185228,13 +185332,13 @@
     "indexacao": "REVOGAÇÃO ,  LEI FEDERAL ,  DEFINIÇÃO ,  CRIME ,  ABUSO ,  AUTORIDADE ,  AGENTE PUBLICO ,  FIXAÇÃO ,  PENA ,  EFEITO ,  CONDENAÇÃO ,  PROCEDIMENTO ,  PROCESSO PENAL .",
     "apresentacao": "2019-10-01",
     "autores": "Senador Major Olimpio (PSL/SP)",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2019-10-10",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-21T15:22:12.327",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/139062",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a67a0fab-894b-48fe-b2b3-cf3cb0b5b31c",
     "relev": {
@@ -185247,6 +185351,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2019-10-10AGUARDANDO DESIGNAÇÃ",
       "d": "2019-10-10",
@@ -185265,13 +185374,13 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  CRIME DE RESPONSABILIDADE ,  IMPROBIDADE ADMINISTRATIVA ,  PREFEITO ,  AUSENCIA ,  PROVIDENCIA ,  GARANTIA ,  ELABORAÇÃO ,  ROTA ,  ACESSIBILIDADE ,  CIDADE ,  OBRIGATORIEDADE ,  PLANO DIRETOR .",
     "apresentacao": "2019-10-17",
     "autores": "Senadora Mara Gabrilli (PSDB/SP)",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2019-10-29",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-21T15:22:12.348",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/139442",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b7b55d87-0380-4466-9dc1-0c9dc7e10afe",
     "relev": {
@@ -185284,6 +185393,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2019-10-29AGUARDANDO DESIGNAÇÃ",
       "d": "2019-10-29",
@@ -185302,13 +185416,13 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  IDENTIFICAÇÃO ,  PLANO URBANISTICO ,  ESTATUTO ,  CIDADE ,  COMPETENCIA ,  EXECUTIVO ,  RESPONSABILIDADE ,  NORMALIZAÇÃO ,  CONDICIONAMENTO ,  INTERVENÇÃO ,  TERRITORIO ,  ZONA URBANA ,  PREVISÃO ,  PROGRAMAÇÃO ,  PLANO ,  APROVAÇÃO ,  DECRETO LEGISLATIVO .",
     "apresentacao": "2019-10-23",
     "autores": "Senador Antonio Anastasia (PSDB/MG)",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2020-03-04",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-21T15:29:02.892",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/139581",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/55c941f2-3cad-43ab-8b5d-ab9154341014",
     "relev": {
@@ -185321,6 +185435,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2020-03-04AGUARDANDO DESIGNAÇÃ",
       "d": "2020-03-04",
@@ -185339,13 +185458,13 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  DECRETO LEI FEDERAL ,  DISPOSITIVOS ,  CONTROLE ,  REGULARIZAÇÃO ,  EXTINÇÃO ,  PARCELAMENTO ,  SOLO URBANO ,  CORRELAÇÃO ,  IRREGULARIDADE ,  AUSENCIA ,  REGISTRO CIVIL .",
     "apresentacao": "2019-11-05",
     "autores": "Senador Jorge Kajuru (CIDADANIA/GO)",
-    "situacao": "MATÉRIA COM A RELATORIA",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2025-03-27",
-     "desc": "MATÉRIA COM A RELATORIA"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-17T14:23:19.273",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/139696",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/26ecfec6-1652-481a-b5db-7c65d127bd19",
     "relev": {
@@ -185358,6 +185477,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2025-03-27MATÉRIA COM A RELATO",
       "d": "2025-03-27",
@@ -186050,7 +186174,7 @@
      "d": "2025-04-08",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-21T15:45:43.605",
+    "atualizado": "2026-12-23T09:40:12.075",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/149286",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/0f71086b-e5b8-4c9f-8c62-e9b53884b9db",
@@ -186272,13 +186396,13 @@
     "indexacao": "ALTERAÇÃO ,  CODIGO DE PROCESSO CIVIL ,  PROIBIÇÃO ,  FIXAÇÃO ,  REDUÇÃO ,  EQUIDADE ,  HONORARIOS ,  ADVOGADO ,  HIPOTESE ,  CAUSA JUDICIAL ,  VALOR ,  LIQUIDEZ .",
     "apresentacao": "2022-06-02",
     "autores": "Câmara dos Deputados",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2023-03-17",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-21T15:29:02.924",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/154426",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2b703382-3c7a-48d5-9148-9a89e157a40b",
     "relev": {
@@ -186291,6 +186415,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2023-03-17AGUARDANDO DESIGNAÇÃ",
       "d": "2023-03-17",
@@ -186417,7 +186546,7 @@
     "ano": 2022,
     "identificacao": "PL 2744/2022",
     "ementa": "Insere disposições nas Leis nºs 4.737, de 15 de julho de 1965 – Código Eleitoral; 8.429, de 2 de junho de 1992 – Lei da Improbidade Administrativa; 9.504, de 30 de setembro de 1997 – Lei das Eleições, e 14.133, de 1º de abril de 2021 – Lei de Licitações e Contratos Administrativos, para prevenir a prática de assédio eleitoral.",
-    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  VIOLAÇÃO ,  LEGISLAÇÃO ELEITORAL ,  CAPTAÇÃO ,  VOTO ,  OFERECIMENTO ,  VANTAGENS ,  VIOLENCIA ,  AMEAÇA GRAVE ,  PENA ,  MULTA . ALTERAÇÃO ,  CODIGO ELEITORAL ,  DEFINIÇÃO ,  CRIME ,  EMPREGADOR ,  OFERECIMENTO ,  VANTAGENS ,  ASSEDIO MORAL ,  COAÇÃO ,  VIOLENCIA ,  AMEAÇA GRAVE ,  LIBERDADE ,  VOTO ,  CIDADÃO ,  AMBITO ,  ELEIÇÕES ,  PENA ,  RECLUSÃO ,  PAGAMENTO ,  MULTA . ALTERAÇÃO ,  LEI FEDERAL ,  PROIBIÇÃO ,  PARTICIPAÇÃO ,  LICITAÇÃO ,  CONTRATO ADMINISTRATIVO ,  CONDENAÇÃO ,  CRIME ,  ASSEDIO MORAL ,  ELEIÇÕES . ALTERAÇÃO ,  LEI FEDERAL ,  IMPROBIDADE ADMINISTRATIVA ,  ASSEDIO MORAL ,  AMEAÇA ,  SERVIDOR PUBLICO CIVIL ,  EMPREGO PUBLICO ,  LIBERDADE ,  VOTO ,  EMPREGADO ,  AMBITO ,  ELEIÇÕES .",
+    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  VIOLAÇÃO ,  LEGISLAÇÃO ELEITORAL ,  CAPTAÇÃO ,  VOTO ,  OFERECIMENTO ,  VANTAGENS ,  VIOLENCIA ,  AMEAÇA GRAVE ,  PENA ,  MULTA . ALTERAÇÃO ,  CODIGO ELEITORAL ,  DEFINIÇÃO ,  CRIME ,  EMPREGADOR ,  OFERECIMENTO ,  VANTAGENS ,  ASSEDIO MORAL ,  COAÇÃO ,  VIOLENCIA ,  AMEAÇA GRAVE ,  LIBERDADE ,  VOTO ,  CIDADÃO ,  AMBITO ,  ELEIÇÕES ,  PENA ,  RECLUSÃO ,  PAGAMENTO ,  MULTA . ALTERAÇÃO ,  LEI FEDERAL ,  IMPROBIDADE ADMINISTRATIVA ,  ASSEDIO MORAL ,  AMEAÇA ,  SERVIDOR PUBLICO CIVIL ,  EMPREGO PUBLICO ,  LIBERDADE ,  VOTO ,  EMPREGADO ,  AMBITO ,  ELEIÇÕES . ALTERAÇÃO ,  LEI FEDERAL ,  PROIBIÇÃO ,  PARTICIPAÇÃO ,  LICITAÇÃO ,  CONTRATO ADMINISTRATIVO ,  CONDENAÇÃO ,  CRIME ,  ASSEDIO MORAL ,  ELEIÇÕES .",
     "apresentacao": "2022-11-08",
     "autores": "Senador Alessandro Vieira (PSDB/SE)",
     "situacao": "MATÉRIA COM A RELATORIA",
@@ -186425,7 +186554,7 @@
      "d": "2023-05-10",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "2026-12-14T15:51:46.3",
+    "atualizado": "2026-12-23T09:41:08.285",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/155060",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e3fbc7b3-65e5-46f1-b430-ee0c52123dd8",
@@ -186797,7 +186926,7 @@
      "d": "2023-09-01",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-07-02T12:03:13.135",
+    "atualizado": "2026-12-23T14:32:26.793",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/159376",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/78e12583-35b7-42fd-95fb-9ba86b492008",
@@ -186871,7 +187000,7 @@
      "d": "2024-12-29",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-07-27T16:36:40.06",
+    "atualizado": "2026-12-23T14:32:26.798",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/159749",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f27eb7ca-921e-4028-9b91-1b812ff714fa",
@@ -187019,7 +187148,7 @@
      "d": "2024-02-06",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-06-30T11:06:09.735",
+    "atualizado": "2026-12-23T14:35:04.844",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/161610",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/56c544c2-20e0-48e6-bf8d-13901240e7ac",
@@ -187278,7 +187407,7 @@
      "d": "2025-04-08",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-21T15:45:43.635",
+    "atualizado": "2026-12-23T11:35:28.905",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/164284",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/76f92d54-2f82-4f27-ba12-1f0c141b539c",
@@ -187389,7 +187518,7 @@
      "d": "2026-04-02",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-23T11:17:40.281",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/164887",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3982eabf-ba1f-423c-9509-a4541f56cabe",
@@ -187690,7 +187819,7 @@
      "d": "2025-02-03",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-23T11:41:09.607",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/167052",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d4d2d201-cfb6-441d-b44f-f3280a600463",
@@ -187801,7 +187930,7 @@
      "d": "2025-02-12",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-23T11:41:09.615",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/167190",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/774c81de-3d1d-4dd6-b8b5-121cc30abc0a",
@@ -187838,7 +187967,7 @@
      "d": "2025-02-13",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-23T11:41:09.616",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/167203",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e4a2851b-3300-4b0e-b247-3a02f8e7fb3b",
@@ -188723,7 +188852,7 @@
      "d": "2026-06-10",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "2026-06-18T19:15:01.596",
+    "atualizado": "2026-12-23T11:54:50.981",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174512",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c75928af-f85c-43bf-9a49-89d710f348f9",
@@ -188919,7 +189048,7 @@
      "d": "2026-12-02",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-11T09:20:49.297",
+    "atualizado": "2026-12-23T14:35:04.859",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175682",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5c15fe4c-31ba-4a80-b862-94c5dbfa0c78",
@@ -189063,13 +189192,13 @@
     "indexacao": "SUSTAÇÃO ,  EFEITO JURIDICO ,  ATO NORMATIVO ,  DECRETO FEDERAL ,  CRITERIOS ,  NOMEAÇÃO ,  DESIGNAÇÃO ,  CARGO EM COMISSÃO ,  FUNÇÃO EM COMISSÃO ,  COMPETENCIA ,  PRESIDENCIA DA REPUBLICA ,  CRIAÇÃO ,  SISTEMA INTEGRADO ,  CONSULTA ,  AMBITO ,  ADMINISTRAÇÃO PUBLICA .",
     "apresentacao": "2019-05-21",
     "autores": "Senador Alessandro Vieira (CIDADANIA/SE)",
-    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+    "situacao": "ARQUIVADA AO FINAL DA LEGISLATURA",
     "ultAndamento": {
-     "d": "2019-05-21",
-     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     "d": "2026-12-22",
+     "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
     },
     "atualizado": "2026-12-21T15:14:17.123",
-    "emTramitacao": true,
+    "emTramitacao": false,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/136851",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5ce17ab5-e72e-4492-b7e1-d870d7e010e2",
     "relev": {
@@ -189082,6 +189211,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22ARQUIVADA AO FINAL D",
+      "d": "2026-12-22",
+      "desc": "ARQUIVADA AO FINAL DA LEGISLATURA"
+     },
      {
       "id": "2019-05-21AGUARDANDO DESIGNAÇÃ",
       "d": "2019-05-21",
@@ -189216,7 +189350,7 @@
      "d": "2023-02-03",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "2026-07-14T10:50:03.64",
+    "atualizado": "2026-12-23T11:20:49.348",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/155750",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3445e644-c53b-49c2-8454-3782d7a49355",
@@ -189253,7 +189387,7 @@
      "d": "2023-02-08",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-23T11:20:49.349",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/155800",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e862e8b0-f185-46b7-befd-6b70df383d7b",
@@ -194619,6 +194753,606 @@
    "id": "sf-9161852",
    "data": "2026-12-23",
    "desc": "RETIRADA PELO AUTOR",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7752094",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7752094",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7752094",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7763491",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7763491",
+   "data": "2026-12-23",
+   "desc": "PRONTO PARA DELIBERAÇÃO DO PLENÁRIO → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7763491",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7719675",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7719675",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7719675",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7725046",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7725046",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7725046",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7735287",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7735287",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7735287",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7741035",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7741035",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7741035",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7748528",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7748528",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7748528",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7748668",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7748668",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7748668",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7761808",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7761808",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7761808",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7776689",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7776689",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7776689",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7781990",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7781990",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7781990",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7782159",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7782159",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7782159",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7783100",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7783100",
+   "data": "2026-12-23",
+   "desc": "MATÉRIA COM A RELATORIA → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7783100",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7786060",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7786060",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7786060",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7797104",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7797104",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7797104",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7793204",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7793204",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7793204",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7811964",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7811964",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7811964",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7816767",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7816767",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7816767",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7817741",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7817741",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7817741",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7817751",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7817751",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7817751",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7826754",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7826754",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7826754",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7829730",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7829730",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7829730",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7833438",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7833438",
+   "data": "2026-12-23",
+   "desc": "MATÉRIA COM A RELATORIA → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7833438",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-8267406",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-8267406",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-8267406",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-7754985",
+   "data": "2026-12-22",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-7754985",
+   "data": "2026-12-23",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR → ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-23"
+  },
+  {
+   "casa": "sf",
+   "tipo": "saiu_tramitacao",
+   "id": "sf-7754985",
+   "data": "2026-12-23",
+   "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
    "coleta": "2026-12-23"
   }
  ],
