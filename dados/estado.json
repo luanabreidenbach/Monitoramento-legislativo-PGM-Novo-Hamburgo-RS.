@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "inicioMonitoramento": "2026-12-11",
- "ultimaColeta": "2026-12-23 17:53",
+ "ultimaColeta": "2026-12-24 08:54",
  "execucoes": [
   {
    "inicio": "2026-12-11 16:52",
@@ -162,6 +162,15 @@
    "falhas": [],
    "acessos": 185,
    "eventos": 78
+  },
+  {
+   "inicio": "2026-12-24 08:48",
+   "tipo": "coleta",
+   "textosPendentes": 0,
+   "fim": "2026-12-24 08:54",
+   "falhas": [],
+   "acessos": 144,
+   "eventos": 0
   }
  ],
  "camara": {
@@ -188266,7 +188275,7 @@
      "d": "2025-12-02",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "2026-08-18T14:28:45.341",
+    "atualizado": "2026-12-23T20:19:15.499",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171881",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6dbe043a-d0ea-4cda-8bff-abc177f2492d",
@@ -190882,7 +190891,7 @@
     ]
    }
   },
-  "cdVarreduraAte": "2026-12-23"
+  "cdVarreduraAte": "2026-12-24"
  },
  "eventos": [
   {
@@ -195357,8 +195366,8 @@
   }
  ],
  "_inicializadas": {
-  "camara": "2026-12-23",
-  "cespro": "2026-12-23",
-  "federal": "2026-12-23"
+  "camara": "2026-12-24",
+  "cespro": "2026-12-24",
+  "federal": "2026-12-24"
  }
 }
