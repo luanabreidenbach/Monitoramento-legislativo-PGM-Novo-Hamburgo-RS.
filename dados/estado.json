@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "inicioMonitoramento": "2026-12-11",
- "ultimaColeta": "2026-12-24 08:54",
+ "ultimaColeta": "2026-12-25 08:47",
  "execucoes": [
   {
    "inicio": "2026-12-11 16:52",
@@ -170,6 +170,15 @@
    "fim": "2026-12-24 08:54",
    "falhas": [],
    "acessos": 144,
+   "eventos": 0
+  },
+  {
+   "inicio": "2026-12-25 08:41",
+   "tipo": "coleta",
+   "textosPendentes": 0,
+   "fim": "2026-12-25 08:47",
+   "falhas": [],
+   "acessos": 142,
    "eventos": 0
   }
  ],
@@ -190891,7 +190900,7 @@
     ]
    }
   },
-  "cdVarreduraAte": "2026-12-24"
+  "cdVarreduraAte": "2026-12-25"
  },
  "eventos": [
   {
@@ -195366,8 +195375,8 @@
   }
  ],
  "_inicializadas": {
-  "camara": "2026-12-24",
-  "cespro": "2026-12-24",
-  "federal": "2026-12-24"
+  "camara": "2026-12-25",
+  "cespro": "2026-12-25",
+  "federal": "2026-12-25"
  }
 }
