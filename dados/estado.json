@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "inicioMonitoramento": "2026-12-11",
- "ultimaColeta": "2026-12-28 08:55",
+ "ultimaColeta": "2026-12-28 17:51",
  "execucoes": [
   {
    "inicio": "2026-12-11 16:52",
@@ -188,6 +188,15 @@
    "fim": "2026-12-28 08:55",
    "falhas": [],
    "acessos": 147,
+   "eventos": 0
+  },
+  {
+   "inicio": "2026-12-28 17:45",
+   "tipo": "coleta",
+   "textosPendentes": 0,
+   "fim": "2026-12-28 17:51",
+   "falhas": [],
+   "acessos": 146,
    "eventos": 0
   }
  ],
@@ -121209,7 +121218,7 @@
    "202612659": {
     "id": "202612659",
     "titulo": "DECRETO MUNICIPAL Nº 12.659, DE 08/10/2026",
-    "ementa": "INSTITUI E REGULAMENTA A CARTEIRA DE IDENTIFICAÇÃO FUNCIONAL DOS INTEGRANTES ATIVOS E INATIVOS DA GUARDA MUNICIPAL DE NOVO HAMBURGO, ESTABELECE AS PRERROGATIVAS DE USO E PORTE DE ARMA DE FOGO, E DÁ OUTRAS PROVIDÊNCIAS.",
+    "ementa": "INSTITUI E REGULAMENTA A CARTEIRA DE IDENTIDADE FUNCIONAL DOS INTEGRANTES ATIVOS E INATIVOS DA GUARDA MUNICIPAL DE NOVO HAMBURGO, ESTABELECE AS PRERROGATIVAS DE USO E PORTE DE ARMA DE FOGO, E DÁ OUTRAS PROVIDÊNCIAS. ➭ (NR DM 12.733/2026 )",
     "status": "EM VIGOR",
     "numero": "12.659",
     "data": "2026-10-08",
@@ -184534,7 +184543,7 @@
      "d": "2026-11-17",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "2026-12-03T16:09:08.966",
+    "atualizado": "2026-12-28T14:49:09.973",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172842",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/66156029-d94a-47b3-bd18-d46ad867802e",
@@ -188105,7 +188114,7 @@
      "d": "2025-09-09",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "",
+    "atualizado": "2026-12-28T10:20:36.589",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/167794",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4dbb0d23-02c2-4e5e-a9bf-fc385bda6cfa",
@@ -188663,7 +188672,7 @@
      "d": "2026-11-27",
      "desc": "MATÉRIA COM A RELATORIA"
     },
-    "atualizado": "2026-11-27T17:31:49.717",
+    "atualizado": "2026-12-28T10:20:36.632",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173801",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2caf74f4-daf7-4f49-aa01-8cc2118bfa83",
@@ -189186,7 +189195,7 @@
      "d": "2026-12-04",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "2026-12-22T09:14:36.531",
+    "atualizado": "2026-12-28T15:13:18.064",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176733",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5f330bbe-dfb2-4233-8cfe-4f261bb96ec9",
