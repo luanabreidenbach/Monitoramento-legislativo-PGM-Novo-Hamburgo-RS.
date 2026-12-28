@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "inicioMonitoramento": "2026-12-11",
- "ultimaColeta": "2026-12-25 08:47",
+ "ultimaColeta": "2026-12-28 08:55",
  "execucoes": [
   {
    "inicio": "2026-12-11 16:52",
@@ -179,6 +179,15 @@
    "fim": "2026-12-25 08:47",
    "falhas": [],
    "acessos": 142,
+   "eventos": 0
+  },
+  {
+   "inicio": "2026-12-28 08:50",
+   "tipo": "coleta",
+   "textosPendentes": 0,
+   "fim": "2026-12-28 08:55",
+   "falhas": [],
+   "acessos": 147,
    "eventos": 0
   }
  ],
@@ -186907,7 +186916,7 @@
      "d": "2025-11-04",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-07-14T10:56:33.582",
+    "atualizado": "2026-12-26T10:27:42.379",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/159164",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ecb05283-f6ea-4677-8c1e-3bd632c4e579",
@@ -189294,7 +189303,7 @@
      "d": "2026-10-06",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-10-06T12:15:47.241",
+    "atualizado": "2026-12-26T09:56:46.85",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/152118",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/aac9c48f-0b1e-4015-8c18-09759455afd7",
@@ -189331,7 +189340,7 @@
      "d": "2026-08-06",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-08-06T19:30:19.836",
+    "atualizado": "2026-12-26T09:58:22.758",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/152546",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ee98e044-6b51-4f49-a343-5bbf2f68087e",
@@ -189590,7 +189599,7 @@
      "d": "2026-08-06",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-08-26T07:55:59.816",
+    "atualizado": "2026-12-26T09:54:41.756",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175300",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/912cb339-3f87-4998-9704-48b82efa3319",
@@ -189627,7 +189636,7 @@
      "d": "2026-10-30",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-15T20:46:27.692",
+    "atualizado": "2026-12-26T09:54:41.767",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176043",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/270cc97a-fc17-41e7-abd8-97f6a29bb346",
@@ -190900,7 +190909,7 @@
     ]
    }
   },
-  "cdVarreduraAte": "2026-12-25"
+  "cdVarreduraAte": "2026-12-28"
  },
  "eventos": [
   {
@@ -195375,8 +195384,8 @@
   }
  ],
  "_inicializadas": {
-  "camara": "2026-12-25",
-  "cespro": "2026-12-25",
-  "federal": "2026-12-25"
+  "camara": "2026-12-28",
+  "cespro": "2026-12-28",
+  "federal": "2026-12-28"
  }
 }
