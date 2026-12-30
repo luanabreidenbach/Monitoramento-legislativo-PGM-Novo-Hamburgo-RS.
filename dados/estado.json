@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "inicioMonitoramento": "2026-12-11",
- "ultimaColeta": "2026-12-30 08:52",
+ "ultimaColeta": "2026-12-30 17:54",
  "execucoes": [
   {
    "inicio": "2026-12-11 16:52",
@@ -207,6 +207,15 @@
    "falhas": [],
    "acessos": 202,
    "eventos": 160
+  },
+  {
+   "inicio": "2026-12-30 17:48",
+   "tipo": "coleta",
+   "textosPendentes": 0,
+   "fim": "2026-12-30 17:54",
+   "falhas": [],
+   "acessos": 146,
+   "eventos": 166
   }
  ],
  "camara": {
@@ -120434,6 +120443,86 @@
     },
     "temas": []
    },
+   "202612766": {
+    "id": "202612766",
+    "titulo": "DECRETO MUNICIPAL Nº 12.766, DE 22/12/2026",
+    "ementa": "RECONDUZ MEMBROS DA DIRETORIA EXECUTIVA DA COMUSA SERVIÇOS DE ÁGUA E ESGOTO DE NOVO HAMBURGO PARA A GESTÃO 2027/2028, ESTABELECE OS PERÍODOS DE MANDATO DOS DEMAIS MEMBROS E DÁ OUTRAS PROVIDÊNCIAS.",
+    "status": "EM VIGOR",
+    "numero": "12.766",
+    "data": "2026-12-22",
+    "u": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=202612766",
+    "tipo": "Decretos Municipais",
+    "tipoCod": "1615",
+    "primeiroVisto": "2026-12-30",
+    "publicado": "2026-12-30",
+    "pdf": "https://www.cespro.com.br/geraPDF.php?pasta=7707/2026/D12766",
+    "assuntos": [],
+    "txt": "ok",
+    "_detalhado": true,
+    "relev": {
+     "score": 0,
+     "nivel": "nenhuma",
+     "motivos": []
+    },
+    "temas": [
+     "Meio ambiente"
+    ]
+   },
+   "202612765": {
+    "id": "202612765",
+    "titulo": "DECRETO MUNICIPAL Nº 12.765, DE 22/12/2026",
+    "ementa": "NOMEIA OS MEMBROS DA COMISSÃO DE SELEÇÃO RESPONSÁVEL PELA AVALIAÇÃO DOS PROJETOS INSCRITOS NO CHAMAMENTO PÚBLICO CULTURAL N° 04/2026, EDITAL DE FOMENTO À CONCESSÃO DE BOLSAS CULTURAIS (PNAB), E DÁ OUTRAS PROVIDÊNCIAS.",
+    "status": "EM VIGOR",
+    "numero": "12.765",
+    "data": "2026-12-22",
+    "u": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=202612765",
+    "tipo": "Decretos Municipais",
+    "tipoCod": "1615",
+    "primeiroVisto": "2026-12-30",
+    "publicado": "2026-12-30",
+    "pdf": "https://www.cespro.com.br/geraPDF.php?pasta=7707/2026/D12765",
+    "assuntos": [
+     "Servidores Municipais",
+     "Nomeações"
+    ],
+    "txt": "ok",
+    "_detalhado": true,
+    "relev": {
+     "score": 0,
+     "nivel": "nenhuma",
+     "motivos": []
+    },
+    "temas": [
+     "Organização administrativa",
+     "Nomeações e designações"
+    ]
+   },
+   "202612761": {
+    "id": "202612761",
+    "titulo": "DECRETO MUNICIPAL Nº 12.761, DE 22/12/2026",
+    "ementa": "ALTERA O DECRETO N° 12.636, DE 23 DE SETEMBRO DE 2026, QUE DISPÕE SOBRE A CRIAÇÃO DA COMISSÃO DE AVALIAÇÃO DE DOCUMENTOS NO ÂMBITO DO MUNICÍPIO DE NOVO HAMBURGO E DESIGNA SEUS MEMBROS.",
+    "status": "EM VIGOR",
+    "numero": "12.761",
+    "data": "2026-12-22",
+    "u": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=202612761",
+    "tipo": "Decretos Municipais",
+    "tipoCod": "1615",
+    "primeiroVisto": "2026-12-30",
+    "publicado": "2026-12-30",
+    "pdf": "https://www.cespro.com.br/geraPDF.php?pasta=7707/2026/D12761",
+    "assuntos": [],
+    "txt": "ok",
+    "_detalhado": true,
+    "relev": {
+     "score": 0,
+     "nivel": "nenhuma",
+     "motivos": []
+    },
+    "temas": [
+     "Organização administrativa",
+     "Nomeações e designações"
+    ]
+   },
    "202612759": {
     "id": "202612759",
     "titulo": "DECRETO MUNICIPAL Nº 12.759, DE 21/12/2026",
@@ -120489,6 +120578,41 @@
      "Urbanismo e Patrimônio",
      "Organização administrativa",
      "Nomeações e designações"
+    ]
+   },
+   "202612752": {
+    "id": "202612752",
+    "titulo": "DECRETO MUNICIPAL Nº 12.752, DE 17/12/2026",
+    "ementa": "REGULAMENTA AS CONSIGNAÇÕES EM FOLHA DE PAGAMENTO NO ÂMBITO DA ADMINISTRAÇÃO DIRETA, AUTÁRQUICA E FUNDACIONAL DO PODER EXECUTIVO DO MUNICÍPIO DE NOVO HAMBURGO E REVOGA O DECRETO MUNICIPAL N° 3.294, DE 23 DE ABRIL DE 2008.",
+    "status": "EM VIGOR",
+    "numero": "12.752",
+    "data": "2026-12-17",
+    "u": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=202612752",
+    "tipo": "Decretos Municipais",
+    "tipoCod": "1615",
+    "primeiroVisto": "2026-12-30",
+    "publicado": "2026-12-30",
+    "pdf": "https://www.cespro.com.br/geraPDF.php?pasta=7707/2026/D12752",
+    "assuntos": [],
+    "txt": "ok",
+    "_detalhado": true,
+    "relev": {
+     "score": 20,
+     "nivel": "alta",
+     "motivos": [
+      "Menciona a Procuradoria-Geral do Município (PGM)"
+     ],
+     "trechos": [
+      {
+       "doc": "DECRETO MUNICIPAL Nº 12.752, DE 17/12/2026",
+       "u": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=202612752",
+       "trecho": "…MPROVACAO ELETRONICA E A VERIFICACAO EM BASES OFICIAIS. § 2O A UNIDADE COMPETENTE PROCEDERA A ANALISE ADMINISTRATIVA E OPERACIONAL E ENCAMINHARA O EXPEDIENTE A PROCURADORIA-GERAL DO MUNICIPIO PARA EXAME JURIDICO. ART. 13. O CREDENCIAMENTO SERA AUTORIZADO PELA AUTORIDADE COMPETENTE E FORMALIZADO EM INSTRUMENTO QUE DISPONHA SOBRE MODALIDADES, OBRIGACO…",
+       "motivo": "Menciona a Procuradoria-Geral do Município (PGM)"
+      }
+     ]
+    },
+    "temas": [
+     "Organização administrativa"
     ]
    },
    "202612749": {
@@ -121004,7 +121128,7 @@
     "id": "202612692",
     "titulo": "DECRETO MUNICIPAL Nº 12.692, DE 04/11/2026",
     "ementa": "ALTERA O DECRETO Nº 11.647/2025, DE 01 DE JANEIRO DE 2025, QUE NOMEIA E DÁ POSSE AOS MEMBROS DA DIRETORIA EXECUTIVA DA COMUSA SERVIÇO DE ÁGUA E ESGOTO DE NOVO HAMBURGO GESTÃO 2025/2026.",
-    "status": "EM VIGOR",
+    "status": "REVOGADO",
     "numero": "12.692",
     "data": "2026-11-04",
     "u": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=202612692",
@@ -146618,7 +146742,7 @@
     "id": "202511647",
     "titulo": "DECRETO MUNICIPAL Nº 11.647, DE 01/01/2025",
     "ementa": "NOMEIA E DÁ POSSE AOS MEMBROS DA DIRETORIA EXECUTIVA DA COMUSA - SERVIÇO DE ÁGUA E ESGOTO DE NOVO HAMBURGO - GESTÃO 2025/2026, E DÁ OUTRAS PROVIDÊNCIAS.",
-    "status": "EM VIGOR",
+    "status": "REVOGADO",
     "numero": "11.647",
     "data": "2025-01-01",
     "u": "https://www.cespro.com.br/visualizarDiploma.php?cdMunicipio=7707&cdDiploma=202511647",
@@ -196943,6 +197067,54 @@
    "id": "sf-8078491",
    "data": "2026-12-30",
    "desc": "ARQUIVADA AO FINAL DA LEGISLATURA",
+   "coleta": "2026-12-30"
+  },
+  {
+   "casa": "cespro",
+   "tipo": "nova_norma",
+   "id": "202612766",
+   "data": "2026-12-30",
+   "desc": "DECRETO MUNICIPAL Nº 12.766, DE 22/12/2026 – RECONDUZ MEMBROS DA DIRETORIA EXECUTIVA DA COMUSA SERVIÇOS DE ÁGUA E ESGOTO DE NOVO HAMBURGO PARA A GESTÃO 2027/2028, ESTABELECE OS PERÍODOS DE MANDATO DOS DEMAIS MEMBROS E DÁ OUTRAS PROVIDÊNCIAS.",
+   "coleta": "2026-12-30"
+  },
+  {
+   "casa": "cespro",
+   "tipo": "nova_norma",
+   "id": "202612765",
+   "data": "2026-12-30",
+   "desc": "DECRETO MUNICIPAL Nº 12.765, DE 22/12/2026 – NOMEIA OS MEMBROS DA COMISSÃO DE SELEÇÃO RESPONSÁVEL PELA AVALIAÇÃO DOS PROJETOS INSCRITOS NO CHAMAMENTO PÚBLICO CULTURAL N° 04/2026, EDITAL DE FOMENTO À CONCESSÃO DE BOLSAS CULTURAIS (PNAB), E DÁ OUTRAS PROVIDÊNCIAS.",
+   "coleta": "2026-12-30"
+  },
+  {
+   "casa": "cespro",
+   "tipo": "nova_norma",
+   "id": "202612761",
+   "data": "2026-12-30",
+   "desc": "DECRETO MUNICIPAL Nº 12.761, DE 22/12/2026 – ALTERA O DECRETO N° 12.636, DE 23 DE SETEMBRO DE 2026, QUE DISPÕE SOBRE A CRIAÇÃO DA COMISSÃO DE AVALIAÇÃO DE DOCUMENTOS NO ÂMBITO DO MUNICÍPIO DE NOVO HAMBURGO E DESIGNA SEUS MEMBROS.",
+   "coleta": "2026-12-30"
+  },
+  {
+   "casa": "cespro",
+   "tipo": "nova_norma",
+   "id": "202612752",
+   "data": "2026-12-30",
+   "desc": "DECRETO MUNICIPAL Nº 12.752, DE 17/12/2026 – REGULAMENTA AS CONSIGNAÇÕES EM FOLHA DE PAGAMENTO NO ÂMBITO DA ADMINISTRAÇÃO DIRETA, AUTÁRQUICA E FUNDACIONAL DO PODER EXECUTIVO DO MUNICÍPIO DE NOVO HAMBURGO E REVOGA O DECRETO MUNICIPAL N° 3.294, DE 23 DE ABRIL DE 2008.",
+   "coleta": "2026-12-30"
+  },
+  {
+   "casa": "cespro",
+   "tipo": "norma_status",
+   "id": "202612692",
+   "data": "2026-12-30",
+   "desc": "EM VIGOR → REVOGADO",
+   "coleta": "2026-12-30"
+  },
+  {
+   "casa": "cespro",
+   "tipo": "norma_status",
+   "id": "202511647",
+   "data": "2026-12-30",
+   "desc": "EM VIGOR → REVOGADO",
    "coleta": "2026-12-30"
   }
  ],
