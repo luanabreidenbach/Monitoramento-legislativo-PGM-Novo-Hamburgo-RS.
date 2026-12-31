@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "inicioMonitoramento": "2026-12-11",
- "ultimaColeta": "2026-12-30 17:54",
+ "ultimaColeta": "2026-12-31 08:51",
  "execucoes": [
   {
    "inicio": "2026-12-11 16:52",
@@ -216,6 +216,15 @@
    "falhas": [],
    "acessos": 146,
    "eventos": 166
+  },
+  {
+   "inicio": "2026-12-31 08:45",
+   "tipo": "coleta",
+   "textosPendentes": 0,
+   "fim": "2026-12-31 08:51",
+   "falhas": [],
+   "acessos": 155,
+   "eventos": 22
   }
  ],
  "camara": {
@@ -184721,12 +184730,12 @@
     "indexacao": "CRIAÇÃO ,  LEI COMPLEMENTAR ,  REGULAMENTAÇÃO ,  CONSTITUIÇÃO FEDERAL ,  CRITERIOS ,  ORDEM ,  PAGAMENTO ,  PRECATORIO ,  PRIORIDADE ,  PESSOAS ,  VULNERABILIDADE ,  PESSOA IDOSA ,  PORTADOR ,  DOENÇA GRAVE ,  PESSOA COM DEFICIENCIA ,  MULHER ,  VITIMA ,  VIOLENCIA DOMESTICA ,  AGRICULTOR ,  AGRICULTURA FAMILIAR ,  INDIGENA ,  QUILOMBOLA ,  REQUISIÇÃO DE PEQUENO VALOR (RPV) .",
     "apresentacao": "2026-03-02",
     "autores": "Senador Mecias de Jesus (REPUBLICANOS/RR)",
-    "situacao": "MATÉRIA COM A RELATORIA",
+    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
     "ultAndamento": {
-     "d": "2026-11-17",
-     "desc": "MATÉRIA COM A RELATORIA"
+     "d": "2026-12-22",
+     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-29T11:18:19.065",
+    "atualizado": "2026-12-30T22:45:47.689573",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172842",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/66156029-d94a-47b3-bd18-d46ad867802e",
@@ -184740,6 +184749,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22AGUARDANDO DESIGNAÇÃ",
+      "d": "2026-12-22",
+      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     },
      {
       "id": "2026-11-17MATÉRIA COM A RELATO",
       "d": "2026-11-17",
@@ -187067,12 +187081,12 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  ACRESCIMO ,  HIPOTESE ,  IMPROBIDADE ADMINISTRATIVA ,  VIOLAÇÃO ,  PRINCIPIO JURIDICO ,  ADMINISTRAÇÃO PUBLICA ,  PERDA ,  DESVIO ,  RECURSOS PUBLICOS ,  DESTINAÇÃO ,  TRANSFERENCIA ,  ESTADOS ,  DISTRITO FEDERAL (DF) ,  MUNICIPIOS ,  ATRASO ,  INVESTIMENTO .",
     "apresentacao": "2023-02-14",
     "autores": "Senador Styvenson Valentim (PODEMOS/RN)",
-    "situacao": "PRONTA PARA A PAUTA NA COMISSÃO",
+    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
     "ultAndamento": {
-     "d": "2023-12-14",
-     "desc": "PRONTA PARA A PAUTA NA COMISSÃO"
+     "d": "2026-12-22",
+     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-22T17:19:15.124074",
+    "atualizado": "2026-12-30T22:43:39.49807",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/155884",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/49b6628c-6d31-4160-908c-cd3c5c7aa9c6",
@@ -187086,6 +187100,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22AGUARDANDO DESIGNAÇÃ",
+      "d": "2026-12-22",
+      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     },
      {
       "id": "2023-12-14PRONTA PARA A PAUTA ",
       "d": "2023-12-14",
@@ -187146,12 +187165,12 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  AUTORIZAÇÃO ,  LIQUIDAÇÃO ,  RENEGOCIAÇÃO ,  DIVIDA ,  CREDITO RURAL ,  AREA ,  ABRANGENCIA ,  SUPERINTENDENCIA DO DESENVOLVIMENTO DO NORDESTE (SUDENE) ,  SUPERINTENDENCIA DO DESENVOLVIMENTO DA REGIÃO CENTRO OESTE (SUDECO) ,  SUPERINTENDENCIA DO DESENVOLVIMENTO DA AMAZONIA (SUDAM) ,  ATIVO ,  UNIÃO FEDERAL ,  INSCRIÇÃO ,  DIVIDA ATIVA ,  COBRANÇA ,  PROCURADORIA GERAL DA FAZENDA NACIONAL ,  ADVOCACIA-GERAL DA UNIÃO (AGU) .",
     "apresentacao": "2023-03-23",
     "autores": "Senador Efraim Filho (UNIÃO/PB)",
-    "situacao": "PRONTA PARA A PAUTA NA COMISSÃO",
+    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
     "ultAndamento": {
-     "d": "2024-10-16",
-     "desc": "PRONTA PARA A PAUTA NA COMISSÃO"
+     "d": "2026-12-22",
+     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-22T17:19:15.532155",
+    "atualizado": "2026-12-30T22:43:54.402501",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/156458",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/82ebe675-7869-4982-905a-ab110f14980c",
@@ -187166,6 +187185,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22AGUARDANDO DESIGNAÇÃ",
+      "d": "2026-12-22",
+      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     },
      {
       "id": "2024-10-16PRONTA PARA A PAUTA ",
       "d": "2024-10-16",
@@ -187184,12 +187208,12 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  POLITICA FUNDIARIA ,  ZONA URBANA ,  RISCOS ,  DESASTRE ,  GEOLOGIA ,  CRITERIOS ,  REGULARIZAÇÃO ,  IMOVEL ,  REALIZAÇÃO ,  OBRAS ,  ATENDIMENTO ,  ANALISE ,  ESTUDO TECNICO ,  PREVENÇÃO . ALTERAÇÃO ,  LEI FEDERAL ,  POLITICA NACIONAL ,  DEFESA CIVIL ,  OBRIGATORIEDADE ,  MUNICIPIOS ,  MAPEAMENTO ,  AREA ,  RISCOS ,  GEOLOGIA ,  DESASTRE ,  DIVULGAÇÃO ,  INTERNET ,  ENCAMINHAMENTO ,  MINISTERIO PUBLICO .",
     "apresentacao": "2023-05-17",
     "autores": "Senador Romário (PL/RJ)",
-    "situacao": "PRONTA PARA A PAUTA NA COMISSÃO",
+    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
     "ultAndamento": {
-     "d": "2024-04-24",
-     "desc": "PRONTA PARA A PAUTA NA COMISSÃO"
+     "d": "2026-12-22",
+     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-22T12:14:01.933",
+    "atualizado": "2026-12-30T22:44:05.777684",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157475",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/688971e2-3eb4-4e9c-9a65-ff1d856f85f6",
@@ -187203,6 +187227,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22AGUARDANDO DESIGNAÇÃ",
+      "d": "2026-12-22",
+      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     },
      {
       "id": "2024-04-24PRONTA PARA A PAUTA ",
       "d": "2024-04-24",
@@ -187221,12 +187250,12 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  IMPROBIDADE ADMINISTRATIVA ,  MEDIDA CAUTELAR ,  DECISÃO JUDICIAL ,  AFASTAMENTO ,  AGENTE PUBLICO ,  EXERCICIO ,  CARGO PUBLICO ,  EMPREGO PUBLICO ,  FUNÇÃO ,  PREVENÇÃO ,  ATO ILICITO ,  SUSPENSÃO ,  SUBSIDIO ,  REMUNERAÇÃO ,  POSSIBILIDADE ,  RECEBIMENTO ,  HIPOTESE ,  INOCENCIA .",
     "apresentacao": "2023-06-28",
     "autores": "Senador Cleitinho (REPUBLICANOS/MG)",
-    "situacao": "MATÉRIA COM A RELATORIA",
+    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
     "ultAndamento": {
-     "d": "2023-09-14",
-     "desc": "MATÉRIA COM A RELATORIA"
+     "d": "2026-12-22",
+     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-22T11:58:29.71",
+    "atualizado": "2026-12-30T22:36:40.38",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/158499",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9b1bf64c-6a7c-4042-b4cd-dd47502020cb",
@@ -187240,6 +187269,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22AGUARDANDO DESIGNAÇÃ",
+      "d": "2026-12-22",
+      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     },
      {
       "id": "2023-09-14MATÉRIA COM A RELATO",
       "d": "2023-09-14",
@@ -188144,7 +188178,7 @@
      "d": "2026-12-15",
      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-22T17:03:31.380194",
+    "atualizado": "2026-12-30T17:45:10.528",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/167018",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5ce0f2f0-339d-42f9-9ff9-8c18c79e7332",
@@ -188297,12 +188331,12 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  ESTATUTO ,  ADVOCACIA ,  FUNÇÃO PRIVATIVA ,  ADVOGADO ,  PETIÇÃO ,  TRIBUNAL DE CONTAS . ALTERAÇÃO ,  LEI FEDERAL ,  CODIGO DE PROCESSO CIVIL ,  OBRIGATORIEDADE ,  ADVOGADO ,  REPRESENTAÇÃO ,  PARTES PROCESSUAIS ,  AMBITO ,  PROCESSO ADMINISTRATIVO ,  TRIBUNAL DE CONTAS .",
     "apresentacao": "2025-02-06",
     "autores": "Senador Carlos Portinho (PL/RJ)",
-    "situacao": "PRONTA PARA A PAUTA NA COMISSÃO",
+    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
     "ultAndamento": {
-     "d": "2026-07-10",
-     "desc": "PRONTA PARA A PAUTA NA COMISSÃO"
+     "d": "2026-12-22",
+     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-22T16:20:52.429",
+    "atualizado": "2026-12-30T22:45:05.155625",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/167137",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/62e70fad-3eff-47da-91d1-99cf541fcbd6",
@@ -188316,6 +188350,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22AGUARDANDO DESIGNAÇÃ",
+      "d": "2026-12-22",
+      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     },
      {
       "id": "2026-07-10PRONTA PARA A PAUTA ",
       "d": "2026-07-10",
@@ -188484,15 +188523,15 @@
     "ano": 2025,
     "identificacao": "PL 1300/2025",
     "ementa": "Altera a Lei nº 8.906, de 4 de julho de 1994, que dispõe sobre o Estatuto da Advocacia e a Ordem dos Advogados do Brasil (OAB), a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), e o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para instituir, no âmbito da inscrição na OAB, a averbação da informação sobre a condição de pessoa com deficiência do advogado e para conceder-lhe o direito ao prazo em dobro para todas as suas manifestações, em qualquer juízo ou tribunal, e o direito à apresentação de razões finais escritas ou de memoriais.",
-    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  CODIGO DE PROCESSO CIVIL ,  CONCESSÃO ,  DIREITO ,  ADVOGADO ,  PESSOA COM DEFICIENCIA ,  AUMENTO ,  PRAZO ,  MANIFESTAÇÃO ,  JUIZ ,  TRIBUNAL DE JUSTIÇA ,  NECESSIDADE ,  REQUERIMENTO . ALTERAÇÃO ,  LEI FEDERAL ,  ESTATUTO ,  ORDEM DOS ADVOGADOS DO BRASIL (OAB) ,  AVERBAÇÃO ,  INFORMAÇÃO ,  INSCRIÇÃO ,  CONSELHO SECCIONAL ,  ADVOGADO ,  PESSOA COM DEFICIENCIA ,  RECONHECIMENTO ,  ESTATUTO DA PESSOA COM DEFICIENCIA ,  EXERCICIO ,  PRERROGATIVA ,  ADVOCACIA . ALTERAÇÃO ,  LEI FEDERAL ,  CODIGO DE PROCESSO PENAL ,  CONCESSÃO ,  DIREITO ,  ADVOGADO ,  PESSOA COM DEFICIENCIA ,  APRESENTAÇÃO ,  REDAÇÃO ,  MEMORIAL ,  ENCERRAMENTO ,  DEBATE ,  DEFENSOR PUBLICO ,  AUMENTO ,  PRAZO ,  MANIFESTAÇÃO ,  JUIZ ,  TRIBUNAL DE JUSTIÇA ,  NECESSIDADE ,  REQUERIMENTO .",
+    "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  CODIGO DE PROCESSO CIVIL ,  CONCESSÃO ,  DIREITO ,  ADVOGADO ,  PESSOA COM DEFICIENCIA ,  AUMENTO ,  PRAZO ,  MANIFESTAÇÃO ,  JUIZ ,  TRIBUNAL DE JUSTIÇA ,  NECESSIDADE ,  REQUERIMENTO . ALTERAÇÃO ,  LEI FEDERAL ,  CODIGO DE PROCESSO PENAL ,  CONCESSÃO ,  DIREITO ,  ADVOGADO ,  PESSOA COM DEFICIENCIA ,  APRESENTAÇÃO ,  REDAÇÃO ,  MEMORIAL ,  ENCERRAMENTO ,  DEBATE ,  DEFENSOR PUBLICO ,  AUMENTO ,  PRAZO ,  MANIFESTAÇÃO ,  JUIZ ,  TRIBUNAL DE JUSTIÇA ,  NECESSIDADE ,  REQUERIMENTO . ALTERAÇÃO ,  LEI FEDERAL ,  ESTATUTO ,  ORDEM DOS ADVOGADOS DO BRASIL (OAB) ,  AVERBAÇÃO ,  INFORMAÇÃO ,  INSCRIÇÃO ,  CONSELHO SECCIONAL ,  ADVOGADO ,  PESSOA COM DEFICIENCIA ,  RECONHECIMENTO ,  ESTATUTO DA PESSOA COM DEFICIENCIA ,  EXERCICIO ,  PRERROGATIVA ,  ADVOCACIA .",
     "apresentacao": "2025-03-28",
     "autores": "Senador Lucas Barreto (PSD/AP)",
-    "situacao": "MATÉRIA COM A RELATORIA",
+    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
     "ultAndamento": {
-     "d": "2025-09-09",
-     "desc": "MATÉRIA COM A RELATORIA"
+     "d": "2026-12-22",
+     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-29T11:18:18.371",
+    "atualizado": "2026-12-30T22:45:05.171677",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/167794",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4dbb0d23-02c2-4e5e-a9bf-fc385bda6cfa",
@@ -188506,6 +188545,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22AGUARDANDO DESIGNAÇÃ",
+      "d": "2026-12-22",
+      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     },
      {
       "id": "2025-09-09MATÉRIA COM A RELATO",
       "d": "2025-09-09",
@@ -188764,12 +188808,12 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  PRINCIPIO JURIDICO ,  INTEGRALIDADE ,  SERVIÇOS PUBLICOS ,  SANEAMENTO BASICO ,  GARANTIA ,  PLANEJAMENTO ,  EXECUÇÃO ,  IMPLANTAÇÃO ,  INFRAESTRUTURA ,  INTEGRAÇÃO ,  SERVIÇO DE ESGOTOS ,  ABASTECIMENTO DE AGUA ,  RESIDUOS SOLIDOS ,  DRENAGEM ,  AGUAS PLUVIAIS ,  CONTRATO ADMINISTRATIVO ,  CONCESSÃO ,  REGIONALIZAÇÃO ,  SERVIÇO ,  ARTICULAÇÃO ,  REGULARIZAÇÃO FUNDIÁRIA ,  PREVENÇÃO ,  CONFLITO ,  OCUPAÇÃO ,  AREA .",
     "apresentacao": "2025-12-11",
     "autores": "Comissão de Desenvolvimento Regional e Turismo",
-    "situacao": "MATÉRIA COM A RELATORIA",
+    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
     "ultAndamento": {
-     "d": "2026-10-14",
-     "desc": "MATÉRIA COM A RELATORIA"
+     "d": "2026-12-22",
+     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-22T17:19:18.581",
+    "atualizado": "2026-12-30T22:45:27.01371",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172041",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1370c4ad-2bca-46b1-a2ec-a0e58430dd0c",
@@ -188783,6 +188827,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22AGUARDANDO DESIGNAÇÃ",
+      "d": "2026-12-22",
+      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     },
      {
       "id": "2026-10-14MATÉRIA COM A RELATO",
       "d": "2026-10-14",
@@ -189060,12 +189109,12 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  ESTATUTO ,  ADVOGADO ,  DIREITOS ,  MULHER ,  EXERCICIO ,  ADVOCACIA ,  SUSPENSÃO ,  PRAZO ,  PROCESSO ,  UTILIZAÇÃO ,  TECNOLOGIA ,  VIDEO ,  AUDIOVISUAL ,  REALIZAÇÃO ,  AUDIENCIA ,  DISTANCIA ,  HIPOTESE ,  VIOLENCIA DOMESTICA ,  RESPONSAVEL ,  CRIANÇA ,  ADOLESCENTE ,  SITUAÇÃO ,  MEDIDA PROTETIVA .",
     "apresentacao": "2026-04-29",
     "autores": "Senador Rogério Carvalho (PT/SE)",
-    "situacao": "MATÉRIA COM A RELATORIA",
+    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
     "ultAndamento": {
-     "d": "2026-11-27",
-     "desc": "MATÉRIA COM A RELATORIA"
+     "d": "2026-12-22",
+     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-29T11:18:20.654",
+    "atualizado": "2026-12-30T22:45:37.03401",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173801",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2caf74f4-daf7-4f49-aa01-8cc2118bfa83",
@@ -189079,6 +189128,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22AGUARDANDO DESIGNAÇÃ",
+      "d": "2026-12-22",
+      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     },
      {
       "id": "2026-11-27MATÉRIA COM A RELATO",
       "d": "2026-11-27",
@@ -189239,12 +189293,12 @@
     "indexacao": "ALTERAÇÃO ,  LEI FEDERAL ,  MEDIDA DE EMERGENCIA ,  AUXILIO FINANCEIRO ,  SETOR ,  ESPORTE ,  PERIODO ,  CALAMIDADE PUBLICA ,  EPIDEMIA ,  PANDEMIA ,  NOVO CORONAVIRUS (COVID-19) ,  POSSIBILIDADE ,  INSTITUIÇÃO ESPORTIVA ,  COMITE OLIMPICO BRASILEIRO (COB) ,  COMITE BRASILEIRO DE CLUBES (CBC) ,  AUSENCIA ,  VINCULAÇÃO ,  FUTEBOL ,  UTILIZAÇÃO ,  RECURSOS ,  LOTERIA ,  PAGAMENTO ,  PARCELA ,  TRANSAÇÃO ,  TRIBUTOS ,  PRAZO ,  DURAÇÃO ,  VIGENCIA ,  ACORDO .",
     "apresentacao": "2026-06-08",
     "autores": "Senadora Leila Barros (PDT/DF)",
-    "situacao": "MATÉRIA COM A RELATORIA",
+    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
     "ultAndamento": {
-     "d": "2026-11-24",
-     "desc": "MATÉRIA COM A RELATORIA"
+     "d": "2026-12-22",
+     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-22T16:51:45.059",
+    "atualizado": "2026-12-30T22:45:37.049643",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174459",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/a2ebe852-d682-4d7c-83fc-1835a88eb76f",
@@ -189258,6 +189312,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22AGUARDANDO DESIGNAÇÃ",
+      "d": "2026-12-22",
+      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     },
      {
       "id": "2026-11-24MATÉRIA COM A RELATO",
       "d": "2026-11-24",
@@ -189853,12 +189912,12 @@
     "indexacao": "SUSTAÇÃO ,  EFEITO JURIDICO ,  DECRETO FEDERAL ,  DISPOSITIVOS ,  ALTERAÇÃO ,  REGULAMENTAÇÃO ,  OCUPAÇÃO ,  TERRAS ,  AREA ,  DOMINIO ,  UNIÃO FEDERAL ,  LOCALIZAÇÃO ,  Amazônia Legal ,  CRITERIOS ,  DESTINAÇÃO ,  FLORESTA .",
     "apresentacao": "2023-12-05",
     "autores": "Senador Marcos Rogério (PL/RO)",
-    "situacao": "INCLUÍDA NA PAUTA DA REUNIÃO",
+    "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
     "ultAndamento": {
-     "d": "2026-05-04",
-     "desc": "INCLUÍDA NA PAUTA DA REUNIÃO"
+     "d": "2026-12-22",
+     "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
     },
-    "atualizado": "2026-12-22T17:19:16.37917",
+    "atualizado": "2026-12-30T22:42:00.443106",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/161439",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/fc441172-8dad-41ad-a7a0-b57bf0ad61d4",
@@ -189872,6 +189931,11 @@
     "nota": "",
     "primeiroVisto": "2026-12-11",
     "tram": [
+     {
+      "id": "2026-12-22AGUARDANDO DESIGNAÇÃ",
+      "d": "2026-12-22",
+      "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR"
+     },
      {
       "id": "2026-05-04INCLUÍDA NA PAUTA DA",
       "d": "2026-05-04",
@@ -190164,7 +190228,7 @@
      "d": "2026-12-15",
      "desc": "AGUARDANDO DESPACHO"
     },
-    "atualizado": "2026-12-23T07:16:16.14",
+    "atualizado": "2026-12-30T17:45:05.292",
     "emTramitacao": true,
     "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176997",
     "inteiroTeor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/023ac9f8-ea85-4e12-b850-98e881b407bd",
@@ -191316,7 +191380,7 @@
     ]
    }
   },
-  "cdVarreduraAte": "2026-12-30"
+  "cdVarreduraAte": "2026-12-31"
  },
  "eventos": [
   {
@@ -197116,11 +197180,187 @@
    "data": "2026-12-30",
    "desc": "EM VIGOR → REVOGADO",
    "coleta": "2026-12-30"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-9000000",
+   "data": "2026-12-22",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-31"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-9000000",
+   "data": "2026-12-31",
+   "desc": "MATÉRIA COM A RELATORIA → AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-31"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-8368984",
+   "data": "2026-12-22",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-31"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-8368984",
+   "data": "2026-12-31",
+   "desc": "PRONTA PARA A PAUTA NA COMISSÃO → AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-31"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-8396037",
+   "data": "2026-12-22",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-31"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-8396037",
+   "data": "2026-12-31",
+   "desc": "PRONTA PARA A PAUTA NA COMISSÃO → AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-31"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-8452337",
+   "data": "2026-12-22",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-31"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-8452337",
+   "data": "2026-12-31",
+   "desc": "PRONTA PARA A PAUTA NA COMISSÃO → AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-31"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-8486458",
+   "data": "2026-12-22",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-31"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-8486458",
+   "data": "2026-12-31",
+   "desc": "MATÉRIA COM A RELATORIA → AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-31"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-8788644",
+   "data": "2026-12-22",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-31"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-8788644",
+   "data": "2026-12-31",
+   "desc": "PRONTA PARA A PAUTA NA COMISSÃO → AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-31"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-8808520",
+   "data": "2026-12-22",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-31"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-8808520",
+   "data": "2026-12-31",
+   "desc": "MATÉRIA COM A RELATORIA → AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-31"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-8974001",
+   "data": "2026-12-22",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-31"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-8974001",
+   "data": "2026-12-31",
+   "desc": "MATÉRIA COM A RELATORIA → AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-31"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-9038451",
+   "data": "2026-12-22",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-31"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-9038451",
+   "data": "2026-12-31",
+   "desc": "MATÉRIA COM A RELATORIA → AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-31"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-9059135",
+   "data": "2026-12-22",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-31"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-9059135",
+   "data": "2026-12-31",
+   "desc": "MATÉRIA COM A RELATORIA → AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-31"
+  },
+  {
+   "casa": "sf",
+   "tipo": "nova_tramitacao",
+   "id": "sf-8598781",
+   "data": "2026-12-22",
+   "desc": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-31"
+  },
+  {
+   "casa": "sf",
+   "tipo": "mudanca_situacao",
+   "id": "sf-8598781",
+   "data": "2026-12-31",
+   "desc": "INCLUÍDA NA PAUTA DA REUNIÃO → AGUARDANDO DESIGNAÇÃO DO RELATOR",
+   "coleta": "2026-12-31"
   }
  ],
  "_inicializadas": {
-  "camara": "2026-12-30",
-  "cespro": "2026-12-30",
-  "federal": "2026-12-30"
+  "camara": "2026-12-31",
+  "cespro": "2026-12-31",
+  "federal": "2026-12-31"
  }
 }
