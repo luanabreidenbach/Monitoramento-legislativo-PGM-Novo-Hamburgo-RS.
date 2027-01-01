@@ -1,7 +1,7 @@
 {
  "versao": 1,
  "inicioMonitoramento": "2026-12-11",
- "ultimaColeta": "2027-01-01 08:48",
+ "ultimaColeta": "2027-01-01 17:49",
  "execucoes": [
   {
    "inicio": "2026-12-11 16:52",
@@ -240,6 +240,15 @@
    "tipo": "coleta",
    "textosPendentes": 0,
    "fim": "2027-01-01 08:48",
+   "falhas": [],
+   "acessos": 152,
+   "eventos": 0
+  },
+  {
+   "inicio": "2027-01-01 17:44",
+   "tipo": "coleta",
+   "textosPendentes": 0,
+   "fim": "2027-01-01 17:49",
    "falhas": [],
    "acessos": 152,
    "eventos": 0
